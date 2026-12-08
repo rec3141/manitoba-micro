@@ -237,7 +237,7 @@
           World.pos(W, i, t, tmp);
           const X = sx(tmp.x), Y = sy(tmp.y), R = T.len * s * 1.6 + 6;
           if (X < -R || Y < -R || X > Wc + R || Y > Hc + R) continue;
-          Draw.drawCell(ctx, T, X, Y, tmp.a, W.ph[i], t, s);
+          Draw.drawCell(ctx, T, X, Y, tmp.a, W.ph[i], t, s, tmp.tb ? { tumble: tmp.tb } : null);
         }
       }
     ctx.restore();

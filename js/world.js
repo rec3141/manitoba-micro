@@ -29,6 +29,16 @@
     do { k++; p *= rnd(); } while (p > L);
     return k - 1;
   }
+  const RUN_SPEED = 25, TUMBLE = 0.3; // µm/s per unit of taxon speed; minimum tumble (s)
+  const wp0 = { x: 0, y: 0 }, wp1 = { x: 0, y: 0 }, wp2 = { x: 0, y: 0 };
+  function hash1(n) { const s = Math.sin(n * 12.9898 + 4.1414) * 43758.5453; return s - Math.floor(s); }
+  // k-th waypoint of a swimmer: spread around the home spot by a jittered golden angle,
+  // so runs have steady lengths (±~15%) and cross the home area at random-looking angles
+  function waypoint(bx, by, R, p0, k, o) {
+    const h1 = hash1(p0 * 1000 + k * 1.618), h2 = hash1(p0 * 777 + k * 2.718);
+    const th = k * 2.39996 + (h1 - 0.5) * 0.9 + p0 * 6.283, r = R * (0.85 + 0.15 * h2);
+    o.x = bx + Math.cos(th) * r; o.y = by + Math.sin(th) * r; return o;
+  }
   const MOVE = { drift: 0, swim: 1, dart: 2, glide: 3, north: 4, corkscrew: 5, hitch: 6 };
 
   function rarityOf(p) {
@@ -104,9 +114,31 @@
     if (T.morph === 'stalked' && p0 < 0.5) code = 0; // stalked Caulobacter stays put
     const A = T.amp, f = T.speed * 0.35 * (0.8 + 0.4 * p0);
     let bx = W.x[i], by = W.y[i];
+    out.tb = 0; // tumble intensity 0..1 (flagella splay)
     switch (code) {
-      case 1: case 2: case 5: { // swim / dart / corkscrew: smooth wander loops
-        const ff = code === 2 ? f * 1.6 : f;
+      case 1: case 2: { // flagellar swimmers: run and tumble
+        // Waypoints W_k circle the cell's home spot; run k is a straight line from
+        // W_k to W_k+1 at constant speed, and the time left in the cycle is a tumble:
+        // the cell flails in place and comes out pointing the new way. Each waypoint
+        // is a pure function of (cell, k), so any moment costs O(1).
+        const v = T.speed * RUN_SPEED * (0.8 + 0.4 * p0);   // typical run speed, µm/s
+        const runT = 1.8 * A / v, period = runT + TUMBLE;   // every run lasts runT, then a tumble
+        const tt = t + p0 * 37, k = Math.floor(tt / period), tau = tt - k * period;
+        waypoint(bx, by, A, p0, k, wp0); waypoint(bx, by, A, p0, k + 1, wp1);
+        const dx = wp1.x - wp0.x, dy = wp1.y - wp0.y, run = runT;
+        const head = Math.atan2(dy, dx);
+        if (tau < run) { const f = tau / run; out.x = wp0.x + dx * f; out.y = wp0.y + dy * f; out.a = head; out.tb = 0; return out; }
+        // tumble: spin from this heading to the next run's heading, with a flail
+        waypoint(bx, by, A, p0, k + 2, wp2);
+        let next = Math.atan2(wp2.y - wp1.y, wp2.x - wp1.x) - head;
+        next = Math.atan2(Math.sin(next), Math.cos(next));
+        const u = Math.min(1, (tau - run) / Math.max(0.05, period - run)), e = u * u * (3 - 2 * u);
+        out.x = wp1.x + Math.sin(u * 23 + p) * 0.15; out.y = wp1.y + Math.cos(u * 19 + q) * 0.15;
+        out.a = head + next * e + Math.sin(u * Math.PI * 3) * 0.9 * Math.sin(u * Math.PI);
+        out.tb = Math.sin(u * Math.PI); return out;
+      }
+      case 5: { // corkscrew: smooth wander loops
+        const ff = f;
         const dx = A * (Math.sin(ff * t + p) + 0.5 * Math.sin(1.7 * ff * t + q));
         const dy = A * (Math.sin(1.3 * ff * t + r) + 0.5 * Math.sin(0.8 * ff * t + p * 1.3));
         const vx = Math.cos(ff * t + p) + 0.85 * Math.cos(1.7 * ff * t + q);
