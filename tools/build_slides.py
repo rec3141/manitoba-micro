@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build real slides for Manitoba Micro from MAG abundances.
 
-Usage: build_slides.py <k>     (k = number of sample clusters, see cluster_samples.py)
+Usage: build_slides.py [--dry-run]
+Builds every fetched dataset in tools/datasets.json (k and slide ids from there, slide names from
+tools/slide_names_<dataset>.json) in one run, so nicknames stay unique across the whole game.
 
 For each cluster of water samples (Ward linkage on Hellinger-transformed abundance) the slide holds the
 cluster's mean relative abundance profile, cut to the most abundant MAGs that together
@@ -9,7 +11,7 @@ make up 95% of cells and renormalised. Every MAG becomes a microbe: its look and
 movement come from its GTDB lineage (a hand-written catalogue genus when we have one,
 otherwise a per-phylum template) until genotype-driven phenotypes replace them.
 
-Writes js/data-real.js (window.MM_REAL) and tools/data/slides.tsv.
+Writes js/data-real.js (window.MM_REAL) and tools/data/<dataset>/{slides,slide_members}.tsv.
 """
 import sys, os, re, json, csv, colorsys, zlib, collections
 import numpy as np
@@ -17,7 +19,8 @@ from scipy.cluster.hierarchy import linkage, fcluster
 from scipy.spatial.distance import pdist
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from cluster_samples import load, MIN_DEPTH, MIN_CLUSTER, D  # noqa: E402
+from cluster_samples import load, keep_samples, taxon, MIN_DEPTH, MIN_CLUSTER  # noqa: E402
+from mmdata import DATASETS, ddir, available, merged_tsv, merged_extra, merged_modules  # noqa: E402
 
 TOP = 0.95
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -227,8 +230,8 @@ def microbe(mag, info, idx, total, G=None):
     return apply_genotype(e, genes, phy, e.get("morph", "")) if G else e
 
 
-def site_table():
-    """flowcell_barcode -> site row from the merged run metadata (tools/data/site_latlon.tsv)."""
+def site_table(D):
+    """flowcell_barcode -> site row from the merged run metadata (tools/data/<dataset>/site_latlon.tsv)."""
     f = os.path.join(D, 'site_latlon.tsv')
     if not os.path.exists(f):
         return {}
@@ -260,21 +263,9 @@ def slide_sites(members, sites):
 # ---------- genotype -> phenotype ----------
 def load_genes():
     """Marker-gene evidence per MAG: Bakta product/Pfam counts, KofamScan KO counts, KEGG module completeness."""
-    def tsv(name):
-        f = os.path.join(D, name)
-        return {r['mag']: r for r in csv.DictReader(open(f), delimiter='\t')} if os.path.exists(f) else {}
-    bakta, ko = tsv('mag_bakta_traits.tsv'), tsv('mag_traits.tsv')
-    mods = {}
-    f = os.path.join(D, 'microscape', 'kegg_heatmap.json')
-    if os.path.exists(f):
-        k = json.load(open(f))
-        for m, row in zip(k['mag_ids'], k['matrix']):
-            mods[m] = dict(zip(k['module_ids'], row))
-    prods = {}
-    f = os.path.join(D, 'mag_dossier_extra.json.gz')
-    if os.path.exists(f):
-        import gzip
-        prods = {m: x.get('products', []) for m, x in json.load(gzip.open(f)).items()}
+    bakta, ko = merged_tsv('mag_bakta_traits.tsv'), merged_tsv('mag_traits.tsv')
+    mods = merged_modules()[0]
+    prods = {m: x.get('products', []) for m, x in merged_extra().items()}
     return bakta, ko, mods, prods
 
 
@@ -410,8 +401,21 @@ SLIDE_COLORS = ['#6ec6ff', '#7ed957', '#ffb23f', '#ff7eb6', '#a77bff', '#2fd3c4'
 SPARE_NICKS = ['Juniper', 'Biscuit', 'Waffle', 'Sprout', 'Comet', 'Noodle', 'Pickle', 'Maple', 'Sunny', 'Bubbles', 'Ziggy',
                'Poppy', 'Clover', 'Pixel', 'Tumble', 'Rascal', 'Twig', 'Ripple', 'Puddle', 'Gizmo', 'Marble', 'Cricket', 'Nugget',
                'Sparky', 'Willow', 'Domino', 'Peanut', 'Jellybean', 'Moss', 'Echo', 'Kernel', 'Sprinkle', 'Button', 'Hopper',
-               'Truffle', 'Basil', 'Cosmo', 'Flicker', 'Wiggles', 'Toffee', 'Saffron', 'Dewdrop', 'Snickers', 'Ember', 'Fern',
+               'Truffle', 'Basil', 'Cosmo', 'Flicker', 'Wiggles', 'Toffee', 'Saffron', 'Dewdrop', 'Sprocket', 'Ember', 'Fern',
                'Tango', 'Quill', 'Bramble', 'Pudding', 'Zephyr', 'Lumen', 'Glimmer', 'Sesame', 'Tadpole', 'Chickpea', 'Mango']
+
+
+# Nicknames that must never appear: slurs, crude or unkind words, names of peoples or identities, brands,
+# celebrities and scare memes. Generated names are checked against this list and a few crude substrings.
+BAD_NICKS = {'Hate', 'Assy', 'Paki', 'Gono', 'Cloaci', 'Pima', 'Roma', 'Hapa', 'Gomi', 'Daeji', 'Snickers', 'Momo',
+             'Bono', 'Papi', 'Nitty', 'Hahhy', 'Kike', 'Coon', 'Gook', 'Jap', 'Spic', 'Wop', 'Homo', 'Dumbo', 'Fatty',
+             'Pooh', 'Poopy', 'Sexy', 'Titty', 'Slutty', 'Nazi', 'Kafir', 'Gypsy', 'Eskimo', 'Injun', 'Squaw', 'Mami',
+             'Baka', 'Suka', 'Puta', 'Pute', 'Kuso', 'Mierda', 'Haram', 'Isis', 'Kkk'}
+BAD_PART = re.compile(r'ass|fag|nig|cum|tit|sex|shit|fuc|dick|cock|piss|slut|whor|rape|nazi|hate|kill|dead|die\b', re.I)
+
+
+def bad_nick(n):
+    return bool(n) and (n in BAD_NICKS or bool(BAD_PART.search(n)))
 
 
 def dedupe_nicknames(taxa, slides):
@@ -419,21 +423,31 @@ def dedupe_nicknames(taxa, slides):
     Renames are saved to tools/nick_renames.json so build_mag_js.py can update the agent-written chat text."""
     cat = open(os.path.join(ROOT, 'js', 'data.js')).read()
     cat_nick = dict(re.findall(r"\n\s*(\w+):\s*\{[^{}]*?nickname:\s*'([^']+)'", cat))
-    total = collections.Counter()
+    total, first = collections.Counter(), {}
+    order = list(DATASETS)  # earlier datasets keep their names when a new dataset is added
     for sl in slides:
         tot = sum(sl['mix'].values())
         for m, v in sl['mix'].items():
             total[m] += v / tot
+            first[m] = min(first.get(m, 99), order.index(sl.get('dataset', order[0])))
     # spare names: the hand-picked list, then generated two-syllable names (Boki, Lumo, ...)
     syl = ['Bo', 'Ki', 'Lu', 'Mi', 'No', 'Pa', 'Ri', 'Su', 'Te', 'Vi', 'Za', 'Fe', 'Go', 'Ha', 'Ju', 'Ko', 'Ma', 'Pi', 'Ro', 'Ta']
     gen = [a + b.lower() for a in syl for b in syl if a != b]
     gen.sort(key=lambda n: zlib.crc32(n.encode()))
-    seen, renames, spare = set(), {}, iter(SPARE_NICKS + gen)
+    seen, renames, spare = set(), {}, iter(n for n in SPARE_NICKS + gen if not bad_nick(n))
     taken = {e.get('nickname') or cat_nick.get(e.get('like'), '') for e in taxa.values()}
-    for m in sorted(taxa, key=lambda x: -total[x]):
+    # renames are sticky: a microbe keeps the name it was given before, unless that name is now blocked or taken
+    f = os.path.join(ROOT, 'tools', 'nick_renames.json')
+    prev = json.load(open(f)) if os.path.exists(f) else {}
+    taken |= {v['new'] for v in prev.values()}
+    for m in sorted(taxa, key=lambda x: (first.get(x, 0), -total[x])):
         e = taxa[m]; nick = e.get('nickname') or cat_nick.get(e.get('like'), '')
-        if nick and nick in seen:
-            new = next(n for n in spare if n not in taken)
+        if nick and (nick in seen or bad_nick(nick)):  # duplicate, or on the blocklist
+            p = prev.get(m)
+            if p and p['old'] == nick and not bad_nick(p['new']) and p['new'] not in seen:
+                new = p['new']
+            else:
+                new = next(n for n in spare if n not in taken)
             taken.add(new); renames[m] = {'old': nick, 'new': new}; nick = new
             e['nickname'] = new
             if e.get('hello'):
@@ -462,19 +476,18 @@ def use_chat_text(taxa):
     print(f'own text for {n} of {len(taxa)} microbes', file=sys.stderr)
 
 
-def main():
-    k = int(sys.argv[1])
-    names = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}
-    samples, mags, X, info, meta = load()
-    sites = site_table()
-    keep = [i for i, s in enumerate(samples)
-            if meta.get(s, {}).get('habitat', '?') != 'soil' and X[i].sum() >= MIN_DEPTH]
+def build_dataset(name, slides, used, dry):
+    C = DATASETS[name]; D = ddir(name); k = C['k']
+    nf = os.path.join(ROOT, 'tools', f'slide_names_{name}.json')
+    names = json.load(open(nf)) if os.path.exists(nf) else {}
+    samples, mags, X, info, meta = load(name)
+    sites = site_table(D)
+    keep = keep_samples(name, samples, X, meta)
     S = [samples[i] for i in keep]
     R = X[keep] / X[keep].sum(1, keepdims=True)
     lab = fcluster(linkage(np.sqrt(R), 'ward'), k, 'maxclust')
     clusters = [c for c in sorted(set(lab), key=lambda c: -(lab == c).sum()) if (lab == c).sum() >= MIN_CLUSTER]
-
-    slides, used, members = [], {}, []
+    members = []
     for n, c in enumerate(clusters):
         idx = np.where(lab == c)[0]
         prof = R[idx].mean(0)
@@ -489,34 +502,58 @@ def main():
             m = meta.get(S[i], {})
             hab[m.get('habitat', '?')] = hab.get(m.get('habitat', '?'), 0) + 1
             proj[m.get('project', '?')] = proj.get(m.get('project', '?'), 0) + 1
-        letter = 'ABCDEFGH'[n]
+        letter = 'ABCDEFGHIJ'[n]
         nm = names.get(letter, {})
-        slides.append(dict(id=f'group-{letter.lower()}', name=nm.get('name', f'Group {letter}'), tag='REAL', habitat=max(hab, key=hab.get),
+        sid = f"{C['slide_prefix']}-{letter.lower()}"
+        ci = len(slides)
+        slides.append(dict(id=sid, dataset=name, name=nm.get('name', f'{name.title()} group {letter}'), tag='REAL', habitat=max(hab, key=hab.get),
                            where=nm.get('where', f'{len(idx)} water samples with a similar mix of microbes'),
-                           blurb=nm.get('blurb', ''), color=SLIDE_COLORS[n % len(SLIDE_COLORS)], seed=101 + n,
+                           blurb=nm.get('blurb', ''), color=SLIDE_COLORS[ci % len(SLIDE_COLORS)], seed=101 + ci,
                            nSamples=int(len(idx)), habitats=hab, projects=proj,
                            sites=slide_sites([S[i] for i in idx], sites), mix=mix))
-        members.append((letter, [S[i] for i in idx]))
+        members.append((sid, [S[i] for i in idx]))
+        if dry:
+            sc = collections.Counter(site_label(sites[S[i]]) if S[i] in sites else '(no metadata)' for i in idx)
+            print(f'\n{sid} ({letter}): {len(idx)} samples, {n95} microbes; habitats {hab}\n  sites: ' +
+                  ', '.join(f'{a} ×{b}' for a, b in sc.most_common(12)) +
+                  '\n  top: ' + ', '.join(f"{taxon(info, mags[j], 'g')} {prof[j]:.1%}" for j in order[:8]))
+    if not dry:
+        with open(os.path.join(D, 'slide_members.tsv'), 'w') as o:  # local only: which samples made each slide
+            o.write('slide\tsample\n')
+            for sid, ss in members:
+                for x in ss:
+                    o.write(f'{sid}\t{x}\n')
+    return info
+
+
+def main():
+    dry = '--dry-run' in sys.argv
+    slides, used, info = [], {}, {}
+    for name in available():
+        if DATASETS[name].get('k'):
+            info.update(build_dataset(name, slides, used, dry))
+        else:
+            print(f'{name}: no k in datasets.json yet, skipped (run cluster_samples.py --dataset {name})', file=sys.stderr)
+    if dry:
+        return
     G = load_genes()
     taxa = {m: microbe(m, info, i, len(used), G) for m, i in used.items()}
     dedupe_nicknames(taxa, slides)
     use_chat_text(taxa)
     with open(os.path.join(ROOT, 'js', 'data-real.js'), 'w') as o:
-        o.write('// GENERATED by tools/build_slides.py from mag_freshwater per-MAG depths. Do not edit by hand.\n')
-        o.write(f'// {len(slides)} slides = clusters of water samples (Ward on Hellinger abundance, k={k});\n')
+        o.write('// GENERATED by tools/build_slides.py from per-MAG depths (see docs/PIPELINE.md). Do not edit by hand.\n')
+        o.write(f'// {len(slides)} slides = clusters of water samples (Ward on Hellinger abundance, k per dataset);\n')
         o.write(f'// each slide is the cluster mean profile cut to the top {TOP:.0%} of relative abundance.\n')
         o.write('window.MM_REAL = ' + json.dumps({'taxa': taxa, 'samples': slides}, indent=1) + ';\n')
-    with open(os.path.join(D, 'slides.tsv'), 'w') as o:
-        o.write('slide\tmag\trel_abundance\tnickname\tname\tphylum\tlike\n')
-        for s in slides:
-            for m, v in s['mix'].items():
-                t = taxa[m]
-                o.write(f"{s['id']}\t{m}\t{v}\t{t.get('nickname', '(catalogue)')}\t{t['name']}\t{t['group']}\t{t.get('like', '')}\n")
-    with open(os.path.join(D, 'slide_members.tsv'), 'w') as o:  # local only: which samples made each slide
-        o.write('slide\tsample\n')
-        for letter, ss in members:
-            for x in ss:
-                o.write(f'group-{letter.lower()}\t{x}\n')
+    for name in {s['dataset'] for s in slides}:
+        with open(os.path.join(ddir(name), 'slides.tsv'), 'w') as o:
+            o.write('slide\tmag\trel_abundance\tnickname\tname\tphylum\tlike\n')
+            for s in slides:
+                if s['dataset'] != name:
+                    continue
+                for m, v in s['mix'].items():
+                    t = taxa[m]
+                    o.write(f"{s['id']}\t{m}\t{v}\t{t.get('nickname', '(catalogue)')}\t{t['name']}\t{t['group']}\t{t.get('like', '')}\n")
     for s in slides:
         print(s['id'], s['nSamples'], 'samples', len(s['mix']), 'MAGs', s['habitats'])
 

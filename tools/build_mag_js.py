@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Turn tools/chat/<mag>.json (agent-written dossiers) into js/mags/<mag>.js, loaded by the game on demand.
-Adds the MAG's Bakta gene symbols (from tools/data/mag_dossier_extra.json.gz) for "do you have gene X?" questions."""
+Adds the MAG's Bakta gene symbols (from tools/data/<dataset>/mag_dossier_extra.json.gz) for "do you have gene X?" questions."""
 import os, json, gzip, glob, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, '..', 'js', 'mags')
 os.makedirs(OUT, exist_ok=True)
-extra = json.load(gzip.open(os.path.join(H, 'data', 'mag_dossier_extra.json.gz')))
+sys.path.insert(0, H)
+from mmdata import merged_extra  # noqa: E402
+extra = merged_extra()
 renames = json.load(open(os.path.join(H, 'nick_renames.json'))) if os.path.exists(os.path.join(H, 'nick_renames.json')) else {}
 import re
 def rename(x, old, new):

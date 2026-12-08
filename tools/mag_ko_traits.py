@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Count phenotype marker genes per representative MAG from the danaSeq per-MAG annotation tables.
 
-Usage: mag_ko_traits.py <mag_analysis_dir> <out.tsv>
+Usage: mag_ko_traits.py <mag_analysis_dir> <out.tsv> [reps_dir]
+(reps_dir: output of run-reps-metabolism-grex.sh; its per_mag/ tables are used when present)
 For every representative MAG (binning/derep/representatives) reads
 metabolism/per_mag/per_mag/<mag>.tsv (KO and PFAMs per protein) and reports, per marker set,
 how many of its genes are present ("n/total"). Pure stdlib (Grex python3.6).
 """
 import os, sys, glob, csv
 src, out = sys.argv[1], sys.argv[2]
+PER_MAG = [os.path.join(sys.argv[3], 'per_mag')] if len(sys.argv) > 3 else []
+PER_MAG.append(os.path.join(src, 'metabolism/per_mag/per_mag'))
 KO = {
     # flagellum: basal body, motor switch, export, hook, filament; motor stator
     'flagellum': ['K02409', 'K02410', 'K02416', 'K02417', 'K02400', 'K02401', 'K02387', 'K02388', 'K02390', 'K02406'],
@@ -31,7 +34,7 @@ cols = list(KO) + list(PFAM)
 with open(out, 'w') as o:
     o.write('mag\tn_proteins\t' + '\t'.join(cols) + '\n')
     for m in reps:
-        f = os.path.join(src, 'metabolism/per_mag/per_mag', m + '.tsv')
+        f = next((os.path.join(d, m + '.tsv') for d in PER_MAG if os.path.exists(os.path.join(d, m + '.tsv'))), '')
         kos, pf, n = set(), set(), 0
         if os.path.exists(f):
             for r in csv.DictReader(open(f), delimiter='\t'):

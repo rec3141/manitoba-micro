@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Per-representative-MAG extras for the chat dossiers (Grex, stdlib).
 
-Usage: mag_dossier_extra.py <mag_analysis_dir> <out.json>
+Usage: mag_dossier_extra.py <mag_analysis_dir> <out.json> [reps_dir]
+(reps_dir: output of run-reps-metabolism-grex.sh; its per_mag/ and kegg_decoder_output.tsv are used when present)
 Collects: KEGG-Decoder function completeness (>0), antiSMASH regions, dbCAN CAZyme families and
 substrates, ecosystem-service scores (ecossdb), and Bakta gene symbols / named products / GC / N50.
 """
 import os, sys, glob, json, csv, collections
 src, out = sys.argv[1], sys.argv[2]
+REPS = sys.argv[3] if len(sys.argv) > 3 else None
 M = os.path.join(src, 'metabolism')
 c2m, clen = {}, {}
 for f in glob.glob(os.path.join(src, 'binning/derep/representatives/*.fa')):
@@ -25,16 +27,22 @@ for c, m in c2m.items():
 p2m = {}
 for m in mags:
     f = os.path.join(M, 'per_mag/per_mag', m + '.tsv')
+    if REPS and os.path.exists(os.path.join(REPS, 'per_mag', m + '.tsv')):
+        f = os.path.join(REPS, 'per_mag', m + '.tsv')
     if os.path.exists(f):
         with open(f) as fh:
             next(fh)
             for line in fh:
                 p2m[line.split('\t', 1)[0]] = m
 # KEGG-Decoder
-with open(os.path.join(M, 'kegg_decoder/kegg_decoder_output.tsv')) as fh:
+alias = {m.replace('_', '-'): m for m in mags}  # KEGG-Decoder genome names use '-' for '_'
+for kd in [os.path.join(M, 'kegg_decoder/kegg_decoder_output.tsv')] + ([os.path.join(REPS, 'kegg_decoder_output.tsv')] if REPS else []):
+  if not os.path.exists(kd):
+    continue
+  with open(kd) as fh:
     hdr = next(fh).rstrip('\n').split('\t')
     for line in fh:
-        f = line.rstrip('\n').split('\t'); name = f[0].lstrip('-')
+        f = line.rstrip('\n').split('\t'); name = f[0].lstrip('-'); name = name if name in D else alias.get(name, name)
         if name in D:
             D[name]['kegg_decoder'] = {h: round(float(v), 2) for h, v in zip(hdr[1:], f[1:]) if v.strip() and float(v) > 0}
 # antiSMASH

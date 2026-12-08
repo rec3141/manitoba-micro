@@ -11,12 +11,14 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import VOCAB, band_of  # noqa: E402
+from common import VOCAB, band_of, us_variants  # noqa: E402
 
 CEILING = {'basic': 4, 'intermediate': 8, 'advanced': 12}
 TARGET = {'basic': 3, 'intermediate': 6, 'advanced': 10}
-SUFFIXES = [('ies', 'y'), ('es', ''), ('s', ''), ('ed', ''), ('ed', 'e'), ('ing', ''),
-            ('ing', 'e'), ('ly', ''), ('er', ''), ('est', ''), ("'s", '')]
+SUFFIXES = [("'s", ''), ("'re", ''), ("'ve", ''), ("'ll", ''), ("'d", ''), ("n't", ''),
+            ('ies', 'y'), ('es', ''), ('s', ''), ('ed', ''), ('ed', 'e'), ('ing', ''),
+            ('ing', 'e'), ('ly', ''), ('er', ''), ('er', 'e'), ('r', ''), ('est', ''),
+            ('ness', ''), ('ful', '')]
 
 
 class Lookup:
@@ -49,15 +51,19 @@ class Lookup:
         return None, None
 
     def grade(self, word):
-        w = word.lower().replace('’', "'")
-        g, s = self._direct(w)
-        if g is not None:
-            return g, s
-        for suf, rep in SUFFIXES:
-            if w.endswith(suf) and len(w) - len(suf) >= 3:
-                g, s = self._direct(w[:-len(suf)] + rep)
-                if g is not None:
-                    return g, s
+        """Easiest grade among the word, its US spellings and its de-inflected
+        forms (so "means" gets the grade of "mean", "legs" that of "leg")."""
+        w = word.lower().replace('\u2019', "'")
+        best = (None, None)
+        for cand in [w] + us_variants(w):
+            forms = [cand] + [cand[:-len(suf)] + rep for suf, rep in SUFFIXES
+                              if cand.endswith(suf) and len(cand) - len(suf) >= 3]
+            for f in forms:
+                g, s = self._direct(f)
+                if g is not None and (best[0] is None or g < best[0]):
+                    best = (g, s)
+            if best[0] is not None:
+                return best
         if '-' in w:
             parts = [self.grade(p)[0] for p in w.split('-') if p]
             if parts and all(p is not None for p in parts):
@@ -65,7 +71,13 @@ class Lookup:
         return None, None
 
 
-TOKEN = re.compile(r"[A-Za-z]+(?:['’-][A-Za-z]+)*")
+# words only: skip tokens glued to digits ("28th", "16S", "H2S")
+TOKEN = re.compile(r"(?<![\w])[A-Za-z]+(?:['\u2019-][A-Za-z]+)*(?![\w])")
+
+
+def is_name(w):
+    """Capitalised or gene-style tokens (Nib, acI, nosZ) are treated as names."""
+    return w[:1].isupper() or any(c.isupper() for c in w[1:])
 
 
 def flag(text, band, lk=None):
@@ -75,7 +87,7 @@ def flag(text, band, lk=None):
     for i, m in enumerate(TOKEN.finditer(text)):
         w = m.group()
         g, _ = lk.grade(w)
-        if g is None and w[:1].isupper():
+        if g is None and is_name(w):
             continue  # probably a name
         if g is None or g > CEILING[band]:
             out.append((w, g))

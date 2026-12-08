@@ -1,0 +1,27 @@
+{
+ "freshwater": {
+  "grex_dir": "mag_freshwater",
+  "group_tsv": "group_freshwater.tsv",
+  "latlon": "freshwater_nanopore_latlon.tsv",
+  "microscape_slug": "freshwater-coassembly-flye-nanoraw",
+  "id_prefix": "",
+  "slide_prefix": "group",
+  "k": 5,
+  "exclude_habitats": [
+   "soil"
+  ]
+ },
+ "marine": {
+  "grex_dir": "mag_marine",
+  "group_tsv": "group_marine.tsv",
+  "latlon": "marine_nanopore_latlon.tsv",
+  "microscape_slug": "marine-coassembly-flye",
+  "id_prefix": "sea-",
+  "slide_prefix": "sea",
+  "k": null,
+  "exclude_habitats": [
+   "soil"
+  ],
+  "k_chosen": 7
+ }
+}

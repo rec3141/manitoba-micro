@@ -6,11 +6,11 @@ os.makedirs(OUT, exist_ok=True)
 t = open(os.path.join(H, '..', 'js', 'data-real.js')).read()
 real = json.loads(t[t.index('{'):t.rstrip().rstrip(';').rindex('}') + 1])
 cat = open(os.path.join(H, '..', 'js', 'data.js')).read()
-tsv = lambda f: {r['mag']: r for r in csv.DictReader(open(os.path.join(D, f)), delimiter='\t')}
-info, bakta, ko = tsv('mag_info.tsv'), tsv('mag_bakta_traits.tsv'), tsv('mag_traits.tsv')
-extra = json.load(gzip.open(os.path.join(D, 'mag_dossier_extra.json.gz')))
-k = json.load(open(os.path.join(D, 'microscape', 'kegg_heatmap.json')))
-mods = {m: row for m, row in zip(k['mag_ids'], k['matrix'])}
+import sys; sys.path.insert(0, H)
+from mmdata import merged_tsv, merged_extra, merged_modules  # all datasets; MAG ids carry the dataset prefix
+info, bakta, ko = merged_tsv('mag_info.tsv'), merged_tsv('mag_bakta_traits.tsv'), merged_tsv('mag_traits.tsv')
+extra = merged_extra()
+mods, mod_names = merged_modules()
 NOTABLE = re.compile(r'flagell|chemotaxis|pil[iu]|gliding|gas vesicle|rhodopsin|photosystem|phycobili|bacteriochlorophyll|chlorophyll|carotenoid|'
                      r'nitrogenase|urease|nitrate|nitrite|ammonia|methane|methanol|sulfide|sulfur (oxygenase|dioxygenase|carrier)|thiosulfate|sulfite (reductase|oxidase)|sulfate adenylyl|(?<!de)hydrogenase|'
                      r'CRISPR|Cas\d|restriction|toxin|antitoxin|phage|prophage|integrase|transposase|antibiotic|lactamase|efflux|multidrug|'
@@ -41,7 +41,7 @@ for mag, T in real['taxa'].items():
         game_phenotype={kk: T.get(kk) for kk in ('morph', 'move', 'flagella', 'genes', 'gas', 'photo', 'pili', 'rhodo', 'noHet') if T.get(kk) is not None},
         marker_gene_counts_bakta={kk: vv for kk, vv in bakta.get(mag, {}).items() if kk != 'mag'},
         marker_genes_kofam_present_of_total={kk: vv for kk, vv in ko.get(mag, {}).items() if kk not in ('mag', 'n_proteins')},
-        kegg_modules_completeness={n_: round(v, 2) for n_, v in zip(k['module_names'], row) if v > 0} if row else {},
+        kegg_modules_completeness={mod_names.get(i, i): round(v, 2) for i, v in row.items() if v > 0} if row else {},
         kegg_decoder_functions=X.get('kegg_decoder', {}),
         biosynthetic_gene_clusters=X.get('bgc', []),
         cazymes_top_families=X.get('cazy', {}), cazyme_substrates=X.get('cazy_substrates', {}),

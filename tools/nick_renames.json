@@ -4,7 +4,7 @@
   "old": "Nib"
  },
  "dastool-comebin_008": {
-  "new": "Pima",
+  "new": "Pari",
   "old": "Perry"
  },
  "dastool-comebin_019": {
@@ -84,7 +84,7 @@
   "old": "Boba"
  },
  "dastool-comebin_1274": {
-  "new": "Snickers",
+  "new": "Mibo",
   "old": "Pip"
  },
  "dastool-comebin_1281": {
@@ -136,7 +136,7 @@
   "old": "Bean"
  },
  "dastool-comebin_1991": {
-  "new": "Paki",
+  "new": "Pasu",
   "old": "Jelly"
  },
  "dastool-comebin_1994": {
@@ -235,6 +235,10 @@
   "new": "Febo",
   "old": "Terry"
  },
+ "dastool-comebin_3630": {
+  "new": "Vife",
+  "old": "Nitty"
+ },
  "dastool-comebin_3692": {
   "new": "Kife",
   "old": "Peppy"
@@ -244,7 +248,7 @@
   "old": "Nori"
  },
  "dastool-comebin_3730": {
-  "new": "Gomi",
+  "new": "Goza",
   "old": "Pebble"
  },
  "dastool-comebin_3731": {
@@ -358,6 +362,10 @@
  "dastool-comebin_5692_sub": {
   "new": "Piro",
   "old": "Pip"
+ },
+ "dastool-comebin_5793": {
+  "new": "Robo",
+  "old": "Momo"
  },
  "dastool-comebin_5806": {
   "new": "Suza",
@@ -500,7 +508,7 @@
   "old": "Ferry"
  },
  "dastool-comebin_6523": {
-  "new": "Hapa",
+  "new": "Pisu",
   "old": "Nib"
  },
  "dastool-comebin_6538": {
@@ -547,6 +555,10 @@
   "new": "Maple",
   "old": "Polly"
  },
+ "dastool-comebin_687": {
+  "new": "Pano",
+  "old": "Daeji"
+ },
  "dastool-comebin_706": {
   "new": "Vigo",
   "old": "Zuzu"
@@ -559,6 +571,10 @@
   "new": "Feju",
   "old": "Nori"
  },
+ "dastool-comebin_765": {
+  "new": "Lusu",
+  "old": "Assy"
+ },
  "dastool-comebin_832": {
   "new": "Flicker",
   "old": "Sprout"
@@ -570,6 +586,10 @@
  "dastool-comebin_998": {
   "new": "Lumen",
   "old": "Syn"
+ },
+ "dastool-lorbin_039": {
+  "new": "Haju",
+  "old": "Hahhy"
  },
  "dastool-lorbin_046": {
   "new": "Note",
@@ -780,7 +800,7 @@
   "old": "Jelly"
  },
  "dastool-metabat_11499": {
-  "new": "Gono",
+  "new": "Feko",
   "old": "Boba"
  },
  "dastool-metabat_403": {
@@ -840,7 +860,7 @@
   "old": "Rhodi"
  },
  "dastool-metabat_7721": {
-  "new": "Bono",
+  "new": "Pino",
   "old": "Hahhy"
  },
  "dastool-metabat_787": {
@@ -854,6 +874,10 @@
  "dastool-metabat_7979": {
   "new": "Marble",
   "old": "Flavi"
+ },
+ "dastool-metabat_810_sub": {
+  "new": "Sprocket",
+  "old": "Cloaci"
  },
  "dastool-metabat_8124": {
   "new": "Tari",
@@ -880,7 +904,7 @@
   "old": "Nori"
  },
  "dastool-metabat_902": {
-  "new": "Hate",
+  "new": "Jufe",
   "old": "Momo"
  },
  "dastool-metabat_9234": {

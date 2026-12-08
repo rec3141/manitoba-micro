@@ -1,0 +1,9 @@
+{
+ "A": {"name": "Sea-Ice Tanks, Churchill", "where": "48 samples of seawater and sea ice from the outdoor sea-ice tanks at the Churchill Marine Observatory, mostly the clean (control) tanks, winter 2024", "blurb": "Cold-loving Sulfitobacter, Yoonia and Colwellia live in the seawater and inside the ice."},
+ "B": {"name": "Oil Spill Tanks, Churchill", "where": "46 samples from sea-ice tanks at the Churchill Marine Observatory where scientists tested a small, controlled oil spill, winter 2024", "blurb": "When oil is spilled under the ice, oil-eaters like Cycloclasticus and Sulfurimonas move in."},
+ "C": {"name": "Hudson Bay Coast", "where": "41 samples from the Hudson Bay coast near Churchill and Chesterfield Inlet, plus bottles of seawater given a little oil", "blurb": "Fast-growing Pseudoalteromonas and Halopseudomonas bloom wherever there is extra food."},
+ "D": {"name": "Arctic Sea Ice", "where": "36 samples of sea ice and surface water from the High Arctic, between Ellesmere Island and Greenland, on a 2025 research cruise", "blurb": "Tiny Aquiluna drifters rule the ice and the top of the Arctic Ocean."},
+ "E": {"name": "Arctic Green Layer", "where": "23 samples from about 10 to 40 metres down in the High Arctic Ocean, where algae gather in a green layer, on a 2025 research cruise", "blurb": "Where the light fades, lots of microbes that scientists haven't even named yet."},
+ "F": {"name": "Deep Arctic Ocean", "where": "21 samples from deep, dark Arctic water, 80 to 200 metres down and near the sea floor, on a 2025 research cruise", "blurb": "In the cold dark, Polaribacter and sulfur-users like Pseudothioglobus."},
+ "G": {"name": "Oil Spill Tanks 2025, Churchill", "where": "19 samples from the 2025 sea-ice tank experiment at the Churchill Marine Observatory, with oiled and clean tanks", "blurb": "Sulfurimonas takes over: almost a third of all the cells here!"}
+}

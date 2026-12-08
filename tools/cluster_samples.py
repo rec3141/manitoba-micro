@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Cluster water samples by MAG composition and report the groups.
 
-Usage: cluster_samples.py [k]
-Reads tools/data/{mag_depths.tsv, mag_info.tsv, group_freshwater.tsv};
-writes tools/data/clusters.tsv (sample -> cluster) and prints a summary per k.
+Usage: cluster_samples.py --dataset <name> [k]
+Reads tools/data/<name>/{mag_depths.tsv, mag_info.tsv, groups.tsv};
+writes tools/data/<name>/clusters.tsv (sample -> cluster) and prints a summary per k.
 
 Relative abundance of a MAG in a sample = its length-weighted mean depth divided by the
 sum over all MAGs in that sample (depth ~ genome copies ~ cells, one genome per cell).
@@ -18,19 +18,21 @@ from scipy.spatial.distance import pdist, squareform
 from sklearn.metrics import silhouette_score
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-D = os.path.join(HERE, 'data')
+sys.path.insert(0, HERE)
+from mmdata import DATASETS, ddir  # noqa: E402
 MIN_DEPTH = 5.0       # samples whose MAGs sum to less total depth are too thin to profile
 MIN_CLUSTER = 5       # smaller clusters are reported but not made into slides
 
 
-def load():
+def load(name):
+    D = ddir(name)
     rows = list(csv.reader(open(os.path.join(D, 'mag_depths.tsv')), delimiter='\t'))
     samples = rows[0][2:]
     mags = [r[0] for r in rows[1:]]
     X = np.array([[float(v) for v in r[2:]] for r in rows[1:]]).T  # samples x mags
     info = {r['mag']: r for r in csv.DictReader(open(os.path.join(D, 'mag_info.tsv')), delimiter='\t')}
     meta = {}
-    for r in csv.reader(open(os.path.join(D, 'group_freshwater.tsv')), delimiter='\t'):
+    for r in csv.reader(open(os.path.join(D, 'groups.tsv')), delimiter='\t'):
         fc = r[0].split('_')[3]
         meta[fc + '_' + r[1]] = {'project': r[2], 'habitat': r[3], 'mb': r[4]}
     return samples, mags, X, info, meta
@@ -44,16 +46,24 @@ def taxon(info, m, rank):
     return 'unclassified'
 
 
+def keep_samples(name, samples, X, meta):
+    ex = set(DATASETS[name].get('exclude_habitats', []))
+    return [i for i, s in enumerate(samples) if meta.get(s, {}).get('habitat', '?') not in ex and X[i].sum() >= MIN_DEPTH]
+
+
 def main():
-    samples, mags, X, info, meta = load()
-    keep = [i for i, s in enumerate(samples)
-            if meta.get(s, {}).get('habitat', '?') != 'soil' and X[i].sum() >= MIN_DEPTH]
-    print(f'{len(samples)} samples; {len(keep)} kept (not soil, total MAG depth >= {MIN_DEPTH})')
+    args = sys.argv[1:]
+    name = args[args.index('--dataset') + 1] if '--dataset' in args else 'freshwater'
+    args = [a for i, a in enumerate(args) if a != '--dataset' and (i == 0 or args[i - 1] != '--dataset')]
+    D = ddir(name)
+    samples, mags, X, info, meta = load(name)
+    keep = keep_samples(name, samples, X, meta)
+    print(f'{len(samples)} samples; {len(keep)} kept (habitat not excluded, total MAG depth >= {MIN_DEPTH})')
     S = [samples[i] for i in keep]
     R = X[keep] / X[keep].sum(1, keepdims=True)
     dist = pdist(R, 'braycurtis')
     Z = linkage(np.sqrt(R), 'ward')
-    ks = [int(sys.argv[1])] if len(sys.argv) > 1 else range(2, 11)
+    ks = [int(args[0])] if args else range(2, 11)
     for k in ks:
         lab = fcluster(Z, k, 'maxclust')
         sizes = np.bincount(lab)[1:]

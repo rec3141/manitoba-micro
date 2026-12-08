@@ -88,3 +88,19 @@ def read_tsv(path):
 
 
 WORD_RE = re.compile(r"[A-Za-z]+(?:['’-][A-Za-z]+)*")
+
+
+_UK_US = [(r'our(s?|ed|ing|ite|ites|able|ful|less)$', r'or\1'), (r'([^aeiou])our$', r'\1or'),
+          (r'is(e|es|ed|ing|er|ers|ation|ations|able)$', r'iz\1'), (r'ys(e|es|ed|ing)$', r'yz\1'),
+          (r'([bt])re(s?)$', r'\1er\2'), (r'([aeiou])ll(ed|ing|er|ers)$', r'\1l\2'),
+          (r'ogue$', 'og'), (r'^(h?)ae', r'\1e'), (r'oe', 'e'), (r'yogourt', 'yogurt')]
+
+
+def us_variants(word):
+    """Canadian/British spelling -> candidate US spellings (the norms are US)."""
+    out = []
+    for pat, rep in _UK_US:
+        v = re.sub(pat, rep, word)
+        if v != word and v not in out:
+            out.append(v)
+    return out
