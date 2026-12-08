@@ -337,7 +337,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       return /^[\w.-]+\.[a-z]{2,}$/i.test(label) ? '' : label; // ([site.org](url)) citations vanish, [words](url) keep the words
     });
     t = t.replace(/^\s*(?:I'll|I will|Let me|I'm going to)\s+(?:look|search|check|find|dig)[^.!?\n]*[.!?:]\s*/i, ''); // "Let me look that up."
-    t = t.replace(/\*\*|__|`/g, '').replace(/^#{1,6}\s*/gm, '').replace(/^\s*[-*•]\s+/gm, '').replace(/^\s*\d+\.\s+/gm, '')
+    t = t.replace(/\*\*|__|`/g, '').replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)]|$)/g, '$1$2').replace(/^#{1,6}\s*/gm, '').replace(/^\s*[-*•]\s+/gm, '').replace(/^\s*\d+\.\s+/gm, '')
       .replace(/([a-z][.!?])([A-Z][a-z])/g, '$1 $2').replace(/[ \t]+([.,!?])/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
     if (cut) { const i = Math.max(t.lastIndexOf('. '), t.lastIndexOf('! '), t.lastIndexOf('? '), t.lastIndexOf('.\n')); if (i > t.length * 0.4) t = t.slice(0, i + 1); }
     return t;
@@ -395,7 +395,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
         }
       }
       reply.content = tidy(reply.content, srcs, finish === 'length');
-      if (!reply.content) reply.content = '(…the microbe wiggles but says nothing)';
+      if (!reply.content) reply.content = "Hmm, that's not something I can talk about. Ask me about my life in the water instead!"; // e.g. a model's safety filter returned nothing
       bubble.textContent = reply.content;
       if (srcs.length) { reply.sources = srcs.slice(0, 4); appendSources(bubble, reply.sources); }
     } catch (err) {

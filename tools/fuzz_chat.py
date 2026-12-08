@@ -12,7 +12,7 @@ H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 KEY = os.environ['OPENROUTER_KEY']
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(H, 'data', 'fuzz_chat.json')
 MODELS = os.environ['FUZZ_MODELS'].split(',') if os.environ.get('FUZZ_MODELS') else ['qwen/qwen4-35b-a3b', 'deepseek/deepseek-v4.1-flash', 'anthropic/claude-haiku-5.5', 'openai/gpt-6-luna',
-          'mistralai/mistral-large-4-0', 'google/gemini-3.8-flash', 'openai/gpt-6.1-terra',
+          'google/gemini-3.8-flash', 'qwen/qwen4-max', 'openai/gpt-6.1-terra',
           'anthropic/claude-sonnet-5.5', 'anthropic/claude-opus-5.5']
 BAND_AGE = {'k4': 'aged about 5 to 9 (kindergarten to grade 4)', 'g58': 'aged about 10 to 13 (grades 5 to 8)',
             'g912': 'aged about 14 to 18 (grades 9 to 12)'}
