@@ -22,6 +22,15 @@
     dotCv = document.createElement('canvas'); dotCtx = dotCv.getContext('2d');
     addEventListener('resize', resize); resize();
     bindInput();
+    // On-screen keyboard: expose the visible height (--vvh) and the keyboard overlap (--kb) to CSS,
+    // so the card and chat input stay above the keyboard on iOS (Android resizes via the viewport meta).
+    const vv = window.visualViewport;
+    if (vv) {
+      const fit = () => { const st = document.documentElement.style; st.setProperty('--vvh', vv.height + 'px'); st.setProperty('--kb', Math.max(0, innerHeight - vv.height - vv.offsetTop) + 'px'); };
+      vv.addEventListener('resize', fit); vv.addEventListener('scroll', fit); fit();
+    }
+    // iOS Safari ignores user-scalable=no: stop the page itself from pinch-zooming (the field handles pinch).
+    document.addEventListener('gesturestart', e => e.preventDefault());
     let last = performance.now();
     const loop = now => {
       const dt = Math.min(0.05, (now - last) / 1000); last = now;
@@ -98,8 +107,10 @@
     drawStage();
     if (!F.W) return;
     const DF = dotFull(), SF = shapeFull(), dA = Math.max(0, Math.min(1, (SF - s) / (SF - DF)));
+    if (F.W.tree) drawTreeBoxes(s);
     if (dA > 0.02) drawDots(dA, s);
     if (dA < 0.98) drawShapes(1 - dA, s);
+    if (F.W.tree) drawTreeLabels(s, dA);
     drawEyepiece(s);
     drawMarkers(s);
     for (const p of F.confetti) {
@@ -169,8 +180,71 @@
     lines.forEach((l, i) => ctx.fillText(l, x, y + (i - (lines.length - 1) / 2) * lh));
   }
 
+  // ---------- taxonomy map (#layout=tree) ----------
+  // Boxes get a faint wash of their phylum's colour; the water shows through the gaps, wider between bigger groups.
+  function drawTreeBoxes(s) {
+    const v = F.view();
+    ctx.save();
+    for (const n of F.W.tree) {
+      if (n.x1 < v.x0 || n.x0 > v.x1 || n.y1 < v.y0 || n.y0 > v.y1) continue;
+      const x = sx(n.x0), y = sy(n.y0), w = (n.x1 - n.x0) * s, h = (n.y1 - n.y0) * s;
+      if (n.k != null) { ctx.globalAlpha = 0.2; ctx.fillStyle = n.tint; ctx.fillRect(x, y, w, h); }
+      if (n.level === 1) { ctx.globalAlpha = 0.55; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.35); ctx.lineWidth = Math.max(1, Math.min(3, 6 * s)); ctx.strokeRect(x, y, w, h); }
+    }
+    ctx.restore();
+  }
+  // Group names: big and centred while a box is small on screen; once its sub-groups have room for
+  // their own names it shrinks to a header at its top-left corner (stacked by depth, kept on screen).
+  const CAP = [0, 120, 80, 56, 44];
+  function drawTreeLabels(s, dA) {
+    const W = F.W, nodes = W.tree, font = (wt, px) => `${wt} ${px}px ui-rounded, "Nunito", system-ui, sans-serif`;
+    const bar = document.querySelector('.top'), v = F.view(), TOP = (bar ? bar.getBoundingClientRect().bottom : 54) + 10; // headers sit below the top bar
+    const fit = n => { // font size (px) that fits the name in the box's visible part, uncapped
+      if (n.tw == null) { ctx.font = font(900, 100); n.tw = Math.max(1, ctx.measureText(n.name).width / 100); }
+      const x0 = Math.max(0, sx(n.x0)), x1 = Math.min(Wc, sx(n.x1)), y0 = Math.max(0, sy(n.y0)), y1 = Math.min(Hc, sy(n.y1));
+      n.vis = [x0, y0, x1, y1];
+      return Math.min((x1 - x0) * 0.86 / n.tw, (y1 - y0) * 0.45);
+    };
+    const label = n => n.k == null ? n.name : (F.known && F.known.has(W.taxa[n.k].id) ? n.name : '???');
+    ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    const heads = [];
+    (function walk(list) {
+      for (const n of list) {
+        if (n.x1 < v.x0 || n.x0 > v.x1 || n.y1 < v.y0 || n.y0 > v.y1) continue;
+        if (!n.name) { walk(n.kids); continue; } // a rank GTDB left unnamed: no label of its own
+        const f = fit(n), cap = CAP[Math.min(n.level, n.k != null ? 4 : 3)];
+        if (f < 11) continue;
+        const kids = n.kids;
+        const [vx0, vy0, vx1, vy1] = n.vis; // its sub-groups get named once the box is big on screen and they have room
+        const room = kids.length && (f >= cap * 0.8 || (vx1 - vx0 > 0.6 * Wc && vy1 - vy0 > 0.6 * Hc)) && Math.max(...kids.map(c => c.name ? fit(c) : 0)) >= Math.min(30, Wc / 16);
+        const covers = vx1 - vx0 >= Wc - 1 && vy1 - vy0 >= Hc - 1; // the whole view is inside this box
+        if (room || covers || f > cap * 4) { heads.push(n); walk(kids); continue; } // header mode
+        const txt = label(n), hush = txt === '???', fs = Math.min(f, hush ? 30 : cap), [x0, y0, x1, y1] = n.vis; // not-yet-found microbes stay quiet
+        if ((y0 + y1) / 2 < TOP - 10) continue; // a sliver hidden behind the top bar
+        ctx.globalAlpha = (n.level === 1 ? 0.85 : 0.75) * (0.4 + 0.6 * dA) * (hush ? 0.55 : 1);
+        ctx.font = font(900, fs); ctx.lineWidth = Math.max(2, fs * 0.14); ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+        ctx.strokeText(txt, (x0 + x1) / 2, (y0 + y1) / 2); ctx.fillStyle = Draw.mix(n.tint, Draw.INK, 0.75); ctx.fillText(txt, (x0 + x1) / 2, (y0 + y1) / 2);
+      }
+    })(nodes.filter(n => n.level === 1));
+    ctx.textAlign = 'left'; ctx.globalAlpha = 0.92;
+    for (const n of heads) {
+      const [x0, y0, x1, y1] = n.vis, depth = n.level - 1, fs = n.level === 1 ? 17 : 14;
+      const hx = Math.max(sx(n.x0), 6) + 6, hy = Math.max(sy(n.y0), TOP) + 6 + depth * 26, txt = label(n);
+      ctx.font = font(900, fs); const tw = ctx.measureText(txt).width;
+      if (hy + 22 > y1 || hx + tw + 10 > x1 || x1 - x0 < 40) continue;
+      ctx.save(); ctx.beginPath(); ctx.rect(x0, y0, x1 - x0, y1 - y0); ctx.clip();
+      ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.3); ctx.lineWidth = 2;
+      roundRect(hx, hy, tw + 16, fs + 9, (fs + 9) / 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = Draw.INK; ctx.fillText(txt, hx + 8, hy + (fs + 9) / 2 + 1);
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  let lastW = null;
   function drawDots(alpha, s) {
     const W = F.W, v = F.view(), moving = F.cellsInView() < 40000;
+    if (W !== lastW) { lastW = W; dotKey = ''; } // rebuilt (e.g. taxonomy map toggled): same slide, new cells
     if (moving) { // few thousand cells: one batched path per microbe type
       const paths = W.taxa.map(() => new Path2D());
       const sizes = W.taxa.map(T => Math.max(1, Math.min(5, T.len * s * (T.morph === 'colony' || T.morph === 'filament' ? 0.4 : 0.7))));

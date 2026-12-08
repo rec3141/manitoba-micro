@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="theme-color" content="#3d2c7d">
 <title>Manitoba Micro · a drop of lake water</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
@@ -17,7 +17,7 @@
   <button id="slideBtn" class="pill"><span id="slideDrop" class="drop"></span><span id="slideName">…</span><span class="small">Switch slide ▾</span></button>
   <div class="spacer"></div>
   <button id="bandBtn" class="pill" title="Level: changes how much detail microbes give">🎒 <b id="bandName">Intermediate</b></button>
-  <button id="mapBtn" class="round" title="Map: where the water came from">🗺️</button>
+  <button id="mapBtn" class="round" title="Map: where the water came from" aria-label="Map">🗺️</button>
   <button id="logBtn" class="pill">📒 <span class="logword">Microbe Log</span> <b id="foundCount">0/0</b></button>
   <button id="pauseBtn" class="round" title="Pause">⏸</button>
   <button id="helpBtn" class="round" title="How to play">?</button>
@@ -38,17 +38,18 @@
 <canvas id="mini" width="150" height="150" title="Map of the coverslip: tap to jump"></canvas>
 
 <aside id="log" class="panel">
-  <div class="panelhead"><div><h2>📒 Microbe Log</h2><small id="logSub"></small></div><button id="logClose" class="round">✕</button></div>
+  <div class="panelhead"><div><h2>📒 Microbe Log</h2><small id="logSub"></small></div><button id="logClose" class="round" title="Close" aria-label="Close">✕</button></div>
   <div id="logList"></div>
   <p class="note">Find every microbe on each slide. Stars show how rare it is. 🔍 points you to one.</p>
 </aside>
 
 <section id="card" class="card" aria-live="polite">
-  <button id="cardClose" class="round close">✕</button>
+  <button id="cardClose" class="round close" title="Close" aria-label="Close">✕</button>
   <canvas id="portrait"></canvas>
   <div class="cardbody">
     <div id="cardStars" class="rarity"></div>
     <h2 id="cardName"></h2>
+    <button id="chatBack" type="button" class="pill back">◀ Info</button>
     <div><i id="cardSci"></i> · <span id="cardGroup"></span></div>
     <blockquote id="cardHello"></blockquote>
     <div id="cardTraits" class="chips"></div>
@@ -93,6 +94,7 @@
     <li>📒 Collect them all in your <b>Microbe Log</b>. Some are super rare!</li>
     <li>🎒 Pick a <b>level</b>: <b>Basic</b> (made for kindergarten to grade 4), <b>Intermediate</b> (grades 5 to 8) or <b>Advanced</b> (grades 9 to 12). It changes how much detail the microbes give.</li>
     <li>🗺️ The <b>map</b> shows where each slide's water came from.</li>
+    <li>🧩 Turn on the <b>taxonomy map</b> in ⚙️ Settings to sort the microbes into boxes by family, sized by how many there are.</li>
   </ul>
   <form method="dialog"><button class="big">Let's explore!</button></form>
 </dialog>
@@ -113,6 +115,7 @@
     <option value="anthropic/claude-sonnet-5.5" title="$2/10 per million tokens (in/out)">$$$ Claude Sonnet 5.5</option>
     <option value="anthropic/claude-opus-5.5" title="$4/20 per million tokens (in/out)">$$$ Claude Opus 5.5</option>
   </select></label>
+  <label class="check"><input id="treeMap" type="checkbox"> 🧩 Taxonomy map: sort the microbes into boxes by family tree (phylum, class, family), each box sized by how many cells it holds</label>
   <label class="check"><input id="orWeb" type="checkbox"> Let microbes look things up on the web (adds a small search cost per message)</label>
   <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button><button id="settingsSave" class="big">Save</button></div></form>
 </dialog>

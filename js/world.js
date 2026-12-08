@@ -78,6 +78,67 @@
     return { stars: 5, label: 'Legendary' };
   }
 
+  // Taxonomy map (#layout=tree): a squarified treemap (Bruls, Huizing & van Wijk 2000) of
+  // phylum → class → family → taxon over the coverslip, each box's area ∝ its share of cells.
+  const GAP = [0, 36, 16, 8], LEAF_GAP = 4; // µm between sibling boxes, by nesting level
+  const rankOf = (L, r) => ((L.match(new RegExp('(?:^|;)' + r + '__([^;]*)')) || [])[1] || '').replace(/_[A-Z]+$/, '').replace(/"/g, '');
+  function squarify(items, x0, y0, x1, y1) { // items sorted biggest first; sets x0..y1 on each
+    let i = 0, rest = items.reduce((s, c) => s + c.v, 0);
+    while (i < items.length) {
+      const w = x1 - x0, h = y1 - y0, scale = w * h / rest, side = Math.min(w, h), mx = items[i].v * scale;
+      let j = i, sum = 0, worst = Infinity;
+      while (j < items.length) { // grow the row while its worst aspect ratio improves
+        const a = items[j].v * scale, s2 = sum + a, wst = Math.max(side * side * mx / (s2 * s2), s2 * s2 / (side * side * a));
+        if (wst > worst) break;
+        worst = wst; sum = s2; j++;
+      }
+      const thick = sum / side; let off = 0;
+      for (let q = i; q < j; q++) {
+        const c = items[q], len = c.v * scale / thick;
+        if (w >= h) { c.x0 = x0; c.x1 = x0 + thick; c.y0 = y0 + off; c.y1 = y0 + off + len; }
+        else { c.y0 = y0; c.y1 = y0 + thick; c.x0 = x0 + off; c.x1 = x0 + off + len; }
+        off += len;
+      }
+      if (w >= h) x0 += thick; else y0 += thick;
+      rest -= sum / scale; i = j;
+    }
+  }
+  function treemap(taxa) {
+    const root = { kids: [], map: {}, v: 0 };
+    taxa.forEach((T, k) => { // taxa come biggest first, so a phylum's tint is its commonest member's colour
+      const L = T.lineage || '', path = [T.group || rankOf(L, 'p') || 'Unknown', rankOf(L, 'c'), rankOf(L, 'f')];
+      let node = root; root.v += T.frac;
+      for (const nm of path) {
+        let c = node.map[nm];
+        if (!c) { c = node.map[nm] = { name: nm, kids: [], map: {}, v: 0, tint: node.tint || T.color }; node.kids.push(c); }
+        c.v += T.frac; node = c;
+      }
+      node.kids.push({ name: String(T.name).replace(/"/g, ''), k, v: T.frac, kids: [], tint: node.tint });
+    });
+    // drop levels that add nothing: a rank with one sub-rank takes its children; a lone taxon replaces its rank
+    (function tidy(n, d) {
+      n.kids.forEach(c => tidy(c, d + 1));
+      while (n.kids.length === 1 && n.kids[0].k == null) n.kids = n.kids[0].kids;
+      if (d > 0) n.kids = n.kids.map(c => c.k == null && c.kids.length === 1 && c.kids[0].k != null ? c.kids[0] : c);
+    })(root, 0);
+    const nodes = [], rect = new Float32Array(taxa.length * 4);
+    (function lay(n, level, parent) {
+      if (level > 0) { n.level = level; n.parent = parent; parent = nodes.push(n) - 1; }
+      if (n.k != null) {
+        const T = taxa[n.k], m = Math.min((T.len || 1) * 0.6 + 1, (n.x1 - n.x0) / 4, (n.y1 - n.y0) / 4); // keep bodies off the border
+        rect.set([n.x0 + m, n.y0 + m, n.x1 - m, n.y1 - m], n.k * 4); return;
+      }
+      n.kids.sort((a, b) => b.v - a.v);
+      squarify(n.kids, n.x0, n.y0, n.x1, n.y1);
+      for (const c of n.kids) {
+        const g = Math.min((c.k != null ? LEAF_GAP : GAP[Math.min(level + 1, 3)]) / 2, (c.x1 - c.x0) / 4, (c.y1 - c.y0) / 4);
+        c.x0 += g; c.y0 += g; c.x1 -= g; c.y1 -= g; delete c.map;
+        lay(c, level + 1, parent);
+      }
+    })(Object.assign(root, { x0: 40, y0: 40, x1: SIZE - 40, y1: SIZE - 40 }), 0, -1);
+    return { nodes, rect };
+  }
+
   function build(sample, catalogue, opts) {
     const total = Math.round(opts.cellsPerMl * opts.mountedMl);
     const ids = Object.keys(sample.mix).filter(id => catalogue[id] && sample.mix[id] > 0);
@@ -110,6 +171,33 @@
     const MINI = 200, mini = new Float32Array(MINI * MINI * 4); // minimap colour accumulator
     const rgb = taxa.map(t => hexRgb(t.color));
 
+    if (window.World.LAYOUT === 'tree') { // taxonomy map: every cell starts inside its taxon's box
+      const { nodes, rect } = treemap(taxa), cnt = new Uint32Array(NT * NT + 1);
+      const X = new Float32Array(n), Y = new Float32Array(n), P = new Float32Array(n), A = new Float32Array(n), K = new Uint8Array(n), tl = new Uint32Array(n);
+      for (let i = 0; i < n; i++) {
+        const u = rnd();
+        let lo = 0, hi = taxa.length - 1;
+        while (lo < hi) { const m = (lo + hi) >> 1; if (cum[m] < u) lo = m + 1; else hi = m; }
+        const r = lo * 4;
+        K[i] = lo; X[i] = rect[r] + rnd() * (rect[r + 2] - rect[r]); Y[i] = rect[r + 1] + rnd() * (rect[r + 3] - rect[r + 1]);
+        P[i] = rnd(); A[i] = rnd() * TAU;
+        tl[i] = Math.min(NT - 1, Math.floor(Y[i] / TILE)) * NT + Math.min(NT - 1, Math.floor(X[i] / TILE)); cnt[tl[i] + 1]++;
+      }
+      for (let t = 0; t < NT * NT; t++) tileStart[t + 1] = tileStart[t] + cnt[t + 1];
+      const fill = tileStart.slice(0, NT * NT);
+      for (let i = 0; i < n; i++) { // counting sort by tile, so rendering still only touches tiles in view
+        const j = fill[tl[i]]++;
+        x[j] = X[i]; y[j] = Y[i]; ph[j] = P[i]; ang[j] = A[i]; tax[j] = K[i];
+      }
+      for (let i = 0; i < n; i++) { // epibionts don't ride on hosts here: they stay inside their own box
+        const lo = tax[i], c = count[lo]++;
+        if (c < 64) examples[lo].push(i); else if (rnd() < 64 / (c + 1)) examples[lo][Math.floor(rnd() * 64)] = i;
+        const mi = (Math.floor(y[i] / SIZE * MINI) * MINI + Math.floor(x[i] / SIZE * MINI)) * 4, col = rgb[lo];
+        mini[mi] += col[0]; mini[mi + 1] += col[1]; mini[mi + 2] += col[2]; mini[mi + 3]++;
+      }
+      return { sample, taxa, n, x, y, ph, ang, tax, host, count, examples, tileStart, mini, MINI, total, tree: nodes, rect };
+    }
+
     for (let tile = 0; tile < NT * NT; tile++) {
       const tx0 = (tile % NT) * TILE, ty0 = Math.floor(tile / NT) * TILE;
       const a = tileStart[tile], b = tileStart[tile + 1];
@@ -137,8 +225,26 @@
 
   function hexRgb(h) { const v = parseInt(h.slice(1), 16); return [v >> 16, (v >> 8) & 255, v & 255]; }
 
-  // Position and heading of cell i at time t → out = {x, y, a}
+  // Position and heading of cell i at time t → out = {x, y, a}. On the taxonomy map the
+  // wander is folded back (mirror bounce) at the edges of the cell's box, so it never leaves it.
   function pos(W, i, t, out) {
+    move(W, i, t, out);
+    const R = W.rect; if (!R) return out;
+    const r = W.tax[i] * 4;
+    for (let d = 0; d < 2; d++) {
+      const a = R[r + d], b = R[r + 2 + d], w = b - a, v = d ? out.y : out.x;
+      if (v >= a && v <= b) continue;
+      let nv;
+      if (w <= 0) nv = (a + b) / 2;
+      else {
+        let u = (v - a) % (2 * w); if (u < 0) u += 2 * w;
+        if (u > w) { nv = a + 2 * w - u; out.a = d ? -out.a : Math.PI - out.a; } else nv = a + u;
+      }
+      if (d) out.y = nv; else out.x = nv;
+    }
+    return out;
+  }
+  function move(W, i, t, out) {
     const T = W.taxa[W.tax[i]], p0 = W.ph[i];
     const p = p0 * TAU, q = ((p0 * 7.13) % 1) * TAU, r = ((p0 * 13.7) % 1) * TAU;
     let code = T.moveCode;
@@ -204,5 +310,5 @@
     }
   }
 
-  window.World = { CARTOON, SIZE, TILE, NT, build, pos, rarityOf, hexRgb, mulberry32 };
+  window.World = { CARTOON, LAYOUT: 'mix', SIZE, TILE, NT, build, pos, rarityOf, hexRgb, mulberry32 };
 })();

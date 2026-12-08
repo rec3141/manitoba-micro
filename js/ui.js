@@ -44,6 +44,15 @@
       setTimeout(() => F.flyTo(World.SIZE / 2, World.SIZE / 2, F.sForMag(opts && opts.mag || 60)), 700);
     }, 30);
   }
+  // taxonomy map on/off: rebuild the same slide in place, keeping the camera where it is
+  function setLayout(lay) {
+    if (World.LAYOUT === lay) return;
+    World.LAYOUT = lay; if (!W) return;
+    const t0 = performance.now();
+    W = World.build(D.samples[sampleIdx], D.taxa, D); F.W = W; F.sel = -1; F.hint = -1; F.follow = false;
+    console.log(`[manitoba-micro] rebuilt ${fmt(W.n)} cells (${lay}) in ${Math.round(performance.now() - t0)} ms`);
+    closeCard(); renderLog(); drawMini();
+  }
   function openTray() {
     const tray = $('trayCards'); tray.innerHTML = '';
     D.samples.forEach((s, i) => {
@@ -104,7 +113,7 @@
   }
   function renderLog() {
     const list = $('logList'); list.innerHTML = '';
-    const fs = foundSet();
+    const fs = foundSet(); F.known = fs; // the taxonomy map names only microbes already found
     // group by phylum, biggest groups first; each group is a collapsible section
     const groups = new Map();
     W.taxa.forEach((T, k) => { const g = T.group || 'Unknown'; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(k); });
@@ -206,6 +215,7 @@
 
   // ---------- info card ----------
   function openCard(i) {
+    if (cardCell !== i) setChatting(false);
     cardCell = i;
     const T = W.taxa[W.tax[i]], k = T.k, n = W.count[k];
     const card = $('card'); card.classList.add('open'); card.style.setProperty('--accent', T.color);
@@ -246,6 +256,12 @@
     if (cardCell >= 0) openCard(cardCell);
   }
 
+  // chat mode: the chat fills the whole card (.card.chatting); layout lives in style.css
+  function setChatting(on) {
+    const c = $('card'); if (c.classList.contains('chatting') === on) return;
+    c.classList.toggle('chatting', on); c.scrollTop = 0;
+    if (on) $('chatLog').scrollTop = $('chatLog').scrollHeight;
+  }
   function closeCard() { cardCell = -1; $('card').classList.remove('open'); F.sel = -1; F.follow = false; }
   function drawPortrait() {
     const c = $('portrait'), dpr = Math.min(devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight;
@@ -418,7 +434,11 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('logClose').onclick = () => $('log').classList.remove('open');
     $('cardClose').onclick = closeCard;
     $('followBtn').onclick = () => { F.follow = !F.follow; $('followBtn').classList.toggle('on', F.follow); };
-    $('chatBtn').onclick = () => { $('chat').classList.toggle('open'); renderChat(); $('chatInput').focus(); };
+    $('chatBtn').onclick = () => { setChatting(true); renderChat(); $('chatInput').focus(); };
+    $('chatInput').addEventListener('focus', () => setChatting(true));
+    $('chatForm').addEventListener('submit', () => setChatting(true));
+    $('chatStarters').addEventListener('click', e => { if (e.target.closest('.chip')) setChatting(true); });
+    $('chatBack').onclick = () => { $('chatInput').blur(); setChatting(false); };
     $('chatForm').onsubmit = e => { e.preventDefault(); const v = $('chatInput').value.trim(); if (!v || cardCell < 0) return; $('chatInput').value = ''; send(v); };
     $('zin').onclick = () => F.zoomAt(innerWidth / 2, innerHeight / 2, 1.8);
     $('zout').onclick = () => F.zoomAt(innerWidth / 2, innerHeight / 2, 1 / 1.8);
@@ -432,12 +452,14 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('bandBtn').onclick = () => { const ks = Object.keys(BANDS); setBand(ks[(ks.indexOf(band) + 1) % ks.length]); toast(`🎒 Level: <b>${BANDS[band]}</b>`); };
     $('settingsBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
       if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
-      sel.value = mv; $('settings').showModal(); };
+      sel.value = mv; $('treeMap').checked = World.LAYOUT === 'tree'; $('settings').showModal(); };
+    $('treeMap').onchange = () => { const lay = $('treeMap').checked ? 'tree' : 'mix'; store.set('layout', lay); setLayout(lay); };
     $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
     $('resetLog').onclick = () => { found = {}; store.set('found', found); renderLog(); };
     addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) closeCard(); });
     // deep link: #slide=group-c&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
+    World.LAYOUT = h.layout === 'tree' || h.layout === 'mix' ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);
     const opts = h.x ? { x: +h.x, y: +h.y, mag: +h.mag } : h.mag ? { mag: +h.mag } : null;
