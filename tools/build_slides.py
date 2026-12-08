@@ -11,7 +11,7 @@ otherwise a per-phylum template) until genotype-driven phenotypes replace them.
 
 Writes js/data-real.js (window.MM_REAL) and tools/data/slides.tsv.
 """
-import sys, os, re, json, csv, colorsys, zlib
+import sys, os, re, json, csv, colorsys, zlib, collections
 import numpy as np
 from scipy.cluster.hierarchy import linkage, fcluster
 from scipy.spatial.distance import pdist
@@ -31,6 +31,12 @@ LIKE_GENUS = {
     'Limnocylindrus': 'limnocyl', 'Nitrospira': 'nitrospira', 'Bdellovibrio': 'bdello', 'Spirochaeta': 'spiro',
     'Omnitrophus': 'omni', 'Nitrosarchaeum': 'archie',
 }
+# the catalogue's motion/morph for 'like' microbes (mirrors js/data.js)
+LIKE_MOVE = {'limno': 'swim', 'polynuc': 'drift', 'caulo': 'swim', 'flavo': 'glide', 'fluvi': 'glide', 'nanopel': 'drift',
+             'verruco': 'drift', 'plancto': 'swim', 'synecho': 'drift', 'microcystis': 'drift', 'dolicho': 'drift',
+             'bacillus': 'swim', 'desulfo': 'swim', 'limnocyl': 'drift', 'nitrospira': 'drift', 'bdello': 'dart',
+             'spiro': 'corkscrew', 'omni': 'north', 'archie': 'drift'}
+LIKE_MORPH = {'dolicho': 'filament', 'bacillus': 'spore'}
 LIKE_FAMILY = {'Nanopelagicaceae': 'nanopel', 'Nostocaceae': 'dolicho', 'Microcystaceae': 'microcystis',
                'Cyanobiaceae': 'synecho', 'Bdellovibrionaceae': 'bdello', 'Nitrosopumilaceae': 'archie'}
 
@@ -161,7 +167,7 @@ def color(i, n):
     return '#%02x%02x%02x' % (int(r * 255), int(g * 255), int(b * 255))
 
 
-def microbe(mag, info, idx, total):
+def microbe(mag, info, idx, total, G=None):
     row = info.get(mag, {})
     L = lineage(row.get('classification', ''))
     phy = clean(L.get('p', ''))
@@ -193,9 +199,15 @@ def microbe(mag, info, idx, total):
              hello=(f"Hi, I'm {nick}! I'm {who} from the {phy or 'microbe'} group. "
                     + ("Scientists don't even have a proper name for me yet!" if not named else "My genome was pieced together from lake-water DNA.")),
              facts=facts, traits=list(T['traits']), genomeMb=genome_mb)
-    if like:  # a catalogue microbe: keep its hand-written story, add this MAG's identity
-        return dict(like=like, name=e['name'], group=e['group'], domain=domain, color=e['color'], mag=mag,
-                    lineage=e['lineage'], genomeMb=genome_mb, magFact=facts[-1] if genome_mb else None)
+    genes = genotype(mag, phy, *G) if G else []
+    if like:  # a catalogue microbe: keep its hand-written story, add this MAG's identity and genes
+        L0 = dict(like=like, name=e['name'], group=e['group'], domain=domain, color=e['color'], mag=mag,
+                  lineage=e['lineage'], genomeMb=genome_mb, magFact=facts[-1] if genome_mb else None,
+                  move=LIKE_MOVE.get(like, 'drift'))
+        out = apply_genotype(L0, genes, phy, LIKE_MORPH.get(like, ''))
+        if out['move'] == LIKE_MOVE.get(like):
+            del out['move']  # unchanged: keep the catalogue's own motion settings
+        return out
     else:
         for k in ('morph', 'len', 'wid', 'move', 'amp', 'speed', 'flagella', 'mood', 'noHet'):
             if k in T:
@@ -203,6 +215,151 @@ def microbe(mag, info, idx, total):
         if genome_mb and T['morph'] in ('rod', 'coccus', 'vibrio', 'spore', 'budding'):
             f = max(0.75, min(1.4, (genome_mb / 3.5) ** 0.3))  # bigger genomes, slightly bigger cells
             e['len'], e['wid'] = round(T['len'] * f, 2), round(T['wid'] * f, 2)
+    return apply_genotype(e, genes, phy, e.get("morph", "")) if G else e
+
+
+def site_table():
+    """flowcell_barcode -> site row from the merged run metadata (tools/data/site_latlon.tsv)."""
+    f = os.path.join(D, 'site_latlon.tsv')
+    if not os.path.exists(f):
+        return {}
+    return {r['flow_cell'] + '_' + r['barcode']: r for r in csv.DictReader(open(f), delimiter='\t')}
+
+
+def site_label(r):
+    n = (r.get('site') or '').strip()
+    if not n or n.lower() in ('freshwater', '?'):
+        return 'Sampling site'
+    return n if len(n) > 4 and not re.fullmatch(r'[A-Z0-9_.\- ]+', n) else f'Station {n}'
+
+
+def slide_sites(members, sites):
+    """Public map points: coordinates rounded to 0.01° (~1 km), samples pooled per point."""
+    pts = collections.OrderedDict()
+    for smp in members:
+        r = sites.get(smp)
+        if not r or not r.get('lat'):
+            continue
+        key = (round(float(r['lat']), 2), round(float(r['lon']), 2))
+        p = pts.setdefault(key, {'lat': key[0], 'lon': key[1], 'n': 0, 'names': collections.Counter()})
+        p['n'] += 1
+        p['names'][site_label(r)] += 1
+    return [{'lat': p['lat'], 'lon': p['lon'], 'n': p['n'], 'name': ' / '.join(n for n, _ in p['names'].most_common(2))}
+            for p in pts.values()]
+
+
+# ---------- genotype -> phenotype ----------
+def load_genes():
+    """Marker-gene evidence per MAG: Bakta product/Pfam counts, KofamScan KO counts, KEGG module completeness."""
+    def tsv(name):
+        f = os.path.join(D, name)
+        return {r['mag']: r for r in csv.DictReader(open(f), delimiter='\t')} if os.path.exists(f) else {}
+    bakta, ko = tsv('mag_bakta_traits.tsv'), tsv('mag_traits.tsv')
+    mods = {}
+    f = os.path.join(D, 'microscape', 'kegg_heatmap.json')
+    if os.path.exists(f):
+        k = json.load(open(f))
+        for m, row in zip(k['mag_ids'], k['matrix']):
+            mods[m] = dict(zip(k['module_ids'], row))
+    return bakta, ko, mods
+
+
+# kid-level wording for each gene-based trait: (chip, fact)
+GENE_TEXT = {
+    'flagellum': ('🌀 swims with a flagellum', 'My genome has the genes to build a flagellum, a tail that spins like a propeller.'),
+    'chemotaxis': ('👃 smells food', 'I have chemotaxis genes, so I can "smell" food and steer toward it.'),
+    'pili': ('🪝 grabby pili', 'I can grow pili, tiny hairs for grabbing onto things and pulling myself along.'),
+    'gliding': ('🛷 glider', 'I have gliding genes: tiny conveyor belts on my surface pull me along.'),
+    'gas': ('🎈 gas bubbles', 'I make gas vesicles, tiny protein balloons that help me float up toward the light.'),
+    'rhodopsin': ('🌈 light-powered pump', 'I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.'),
+    'oxygenic': ('🌿 makes oxygen', 'I carry photosystem genes, so I make food from sunlight and give off oxygen.'),
+    'anoxygenic': ('🟣 purple light catcher', 'I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.'),
+    'nif': ('🌬️ nitrogen fixer', 'I have nitrogenase genes, so I can turn nitrogen gas from the air into food.'),
+    'spores': ('🛡️ makes spores', 'I can pack myself into a tough spore that survives drying and boiling.'),
+    'crispr': ('🧬 CRISPR virus defense', 'My genome has CRISPR, a memory system that helps me fight off viruses.'),
+    'nitrification': ('♻️ ammonia eater', 'I get my energy by turning ammonia into nitrite or nitrate.'),
+    'sulfate': ('🥚 breathes sulfate', 'I can breathe sulfate instead of oxygen, which makes a rotten-egg smell.'),
+    'denitrification': ('💨 breathes nitrate', 'When oxygen runs out I can breathe nitrate and turn it into nitrogen gas.'),
+    'methanotroph': ('🔥 eats methane', 'I eat methane, a greenhouse gas, before it can escape into the air.'),
+    'methanogen': ('🫧 makes methane', 'I make methane gas as I get my energy.'),
+    'b12': ('💊 makes vitamin B12', 'I can make vitamin B12, which many of my neighbours need but cannot make.'),
+    'drifter': ('🍃 drifter', 'My genome shows no swimming or gliding genes, so I drift wherever the water takes me.'),
+}
+GENE_ORDER = ['oxygenic', 'anoxygenic', 'nif', 'gas', 'rhodopsin', 'flagellum', 'gliding', 'chemotaxis', 'pili', 'spores',
+              'methanotroph', 'methanogen', 'nitrification', 'sulfate', 'denitrification', 'b12', 'crispr', 'drifter']
+
+
+def genotype(mag, phylum, bakta, ko, mods):
+    b, k, m = bakta.get(mag, {}), ko.get(mag, {}), mods.get(mag, {})
+    bi = lambda c: int(b.get(c, 0) or 0)
+    kn = lambda c: int((k.get(c) or '0/1').split('/')[0])
+    mc = lambda c: float(m.get(c, 0) or 0)
+    g = set()
+    if kn('flagellum') >= 6 or (bi('flagellar') >= 6 and (bi('flagellin') or bi('motor') or kn('motor'))):
+        g.add('flagellum')
+    if kn('chemotaxis') >= 4 or bi('chemotaxis') >= 4:
+        g.add('chemotaxis')
+    if kn('pili') >= 3 or bi('pili') >= 6:
+        g.add('pili')
+    if bi('gliding') >= 3:
+        g.add('gliding')
+    if bi('gas_vesicle') >= 3:
+        g.add('gas')
+    if bi('rhodopsin') >= 1 or kn('rhodopsin') >= 1:
+        g.add('rhodopsin')
+    if mc('M00161') >= 0.5 or bi('photosystem') >= 5 or kn('photosystem2') >= 1:
+        g.add('oxygenic')
+    elif kn('anoxygenic_photo') >= 2 or bi('reaction_center') >= 2:
+        g.add('anoxygenic')
+    if kn('nitrogen_fixation') >= 2 or mc('M00175') >= 0.66:
+        g.add('nif')
+    if phylum.startswith('Bacillota') and (bi('sporulation') >= 15 or kn('sporulation') >= 3):
+        g.add('spores')
+    if bi('crispr') >= 2:
+        g.add('crispr')
+    if mc('M00528') >= 0.5 or kn('ammonia_oxidation') >= 2:
+        g.add('nitrification')
+    if mc('M00596') >= 0.66 or kn('sulfate_reduction') >= 2:
+        g.add('sulfate')
+    if mc('M00529') >= 0.75:
+        g.add('denitrification')
+    if mc('M00174') >= 0.66:
+        g.add('methanotroph')
+    if mc('M00567') >= 0.66:
+        g.add('methanogen')
+    if mc('M00120') >= 0.75:
+        g.add('b12')
+    if not g & {'flagellum', 'gliding', 'pili'}:
+        g.add('drifter')
+    return [x for x in GENE_ORDER if x in g]
+
+
+def apply_genotype(e, genes, phylum, morph):
+    """Fold gene evidence into the game fields: movement, flagella and visual cues."""
+    special = e.get('move') in ('hitch', 'north', 'corkscrew')
+    if not special:
+        if 'flagellum' in genes:
+            if e.get('move') not in ('swim', 'dart'):
+                e.update(move='swim', amp=14, speed=0.9)
+            if e.get('flagella', 'none') == 'none':
+                e['flagella'] = 'peri' if phylum.startswith('Bacillota') else 'polar'
+        else:
+            e['flagella'] = 'none'
+            if 'gliding' in genes:
+                e.update(move='glide', amp=6, speed=0.45)
+            elif e.get('move') in ('swim', 'dart', 'glide'):
+                e.update(move='drift', amp=0.6, speed=0.3)
+    if morph == 'spore' and 'spores' not in genes:
+        e['morph'] = 'rod'
+    if morph == 'filament' or e.get('like') == 'dolicho':
+        e['noHet'] = 'nif' not in genes
+    if 'gas' in genes: e['gas'] = True
+    if 'rhodopsin' in genes: e['rhodo'] = True
+    if 'pili' in genes: e['pili'] = True
+    if 'oxygenic' in genes: e['photo'] = 'oxy'
+    elif 'anoxygenic' in genes: e['photo'] = 'anoxy'
+    e['genes'] = [GENE_TEXT[x][0] for x in genes]
+    e['geneFacts'] = [GENE_TEXT[x][1] for x in genes if x != 'drifter'][:3] or [GENE_TEXT['drifter'][1]]
     return e
 
 
@@ -213,6 +370,7 @@ def main():
     k = int(sys.argv[1])
     names = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}
     samples, mags, X, info, meta = load()
+    sites = site_table()
     keep = [i for i, s in enumerate(samples)
             if meta.get(s, {}).get('habitat', '?') != 'soil' and X[i].sum() >= MIN_DEPTH]
     S = [samples[i] for i in keep]
@@ -240,9 +398,11 @@ def main():
         slides.append(dict(id=f'group-{letter.lower()}', name=nm.get('name', f'Group {letter}'), tag='REAL', habitat=max(hab, key=hab.get),
                            where=nm.get('where', f'{len(idx)} water samples with a similar mix of microbes'),
                            blurb=nm.get('blurb', ''), color=SLIDE_COLORS[n % len(SLIDE_COLORS)], seed=101 + n,
-                           nSamples=int(len(idx)), habitats=hab, projects=proj, mix=mix))
+                           nSamples=int(len(idx)), habitats=hab, projects=proj,
+                           sites=slide_sites([S[i] for i in idx], sites), mix=mix))
         members.append((letter, [S[i] for i in idx]))
-    taxa = {m: microbe(m, info, i, len(used)) for m, i in used.items()}
+    G = load_genes()
+    taxa = {m: microbe(m, info, i, len(used), G) for m, i in used.items()}
     with open(os.path.join(ROOT, 'js', 'data-real.js'), 'w') as o:
         o.write('// GENERATED by tools/build_slides.py from mag_freshwater per-MAG depths. Do not edit by hand.\n')
         o.write(f'// {len(slides)} slides = clusters of water samples (Ward on Hellinger abundance, k={k});\n')

@@ -59,6 +59,36 @@
     $('tray').showModal();
   }
 
+  // ---------- map of where each real slide's water came from ----------
+  let map = null;
+  function openMap() {
+    $('mapDlg').showModal();
+    const legend = $('mapLegend'); legend.innerHTML = '';
+    D.samples.forEach((s, i) => {
+      if (!s.sites || !s.sites.length) return;
+      const b = document.createElement('button');
+      b.className = 'legend' + (i === sampleIdx ? ' current' : '');
+      b.innerHTML = `<span class="dot" style="background:${s.color}"></span>${esc(s.name)}`;
+      b.onclick = () => pickFromMap(i);
+      legend.appendChild(b);
+    });
+    if (!window.L) { $('mapBox').innerHTML = '<p class="note">The map could not load.</p>'; return; }
+    if (map) { map.invalidateSize(); return; }
+    map = L.map('mapBox', { zoomSnap: 0.5, attributionControl: true }).setView([53.5, -97.5], 5);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 13, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    const all = [];
+    D.samples.forEach((s, i) => (s.sites || []).forEach(p => {
+      all.push([p.lat, p.lon]);
+      L.circleMarker([p.lat, p.lon], { radius: 6 + 3 * Math.sqrt(p.n), color: '#2a1b5c', weight: 2.5, fillColor: s.color, fillOpacity: 0.9 })
+        .bindTooltip(`<b>${esc(s.name)}</b><br>${esc(p.name)}${p.n > 1 ? ` · ${p.n} samples` : ''}<br><i>Click to load this slide</i>`)
+        .on('click', () => pickFromMap(i)).addTo(map);
+    }));
+    if (all.length) map.fitBounds(all, { padding: [24, 24] });
+  }
+  function pickFromMap(i) { $('mapDlg').close(); if (i !== sampleIdx) loadSample(i); }
+
   // ---------- microbe log ----------
   const foundSet = () => new Set(found[W.sample.id] || []);
   function icon(T, size, known) {
@@ -174,8 +204,9 @@
     $('cardHello').textContent = T.hello;
     $('cardCount').innerHTML = `On this slide: <b>${approx(n)}</b> ${T.morph === 'colony' ? 'colonies' : T.morph === 'filament' ? 'chains' : 'cells'} like ${esc(T.nickname)} (${(100 * n / W.n).toFixed(n / W.n < 0.001 ? 3 : 1)}% of all microbes). Each one came from 1 mL of ${esc(W.sample.name)} water.`;
     $('cardSize').textContent = `Real size: about ${T.realLen} µm long${T.morph === 'colony' || T.morph === 'filament' ? ' (a whole group of cells)' : ''}.${World.CARTOON > 1 ? ` In this game microbes are drawn ${World.CARTOON}× bigger so you can see them.` : ' Shown at true size.'}`;
-    $('cardFacts').innerHTML = T.facts.map(f => `<li>${esc(f)}</li>`).join('') + (T.genomeMb ? `<li>Its genome is about <b>${T.genomeMb} million</b> DNA letters long.</li>` : '');
-    $('cardTraits').innerHTML = T.traits.map(t => `<span class="chip">${esc(t)}</span>`).join('');
+    $('cardFacts').innerHTML = (T.geneFacts || []).map(f => `<li class="gene">🧬 ${esc(f)}</li>`).join('') + T.facts.map(f => `<li>${esc(f)}</li>`).join('') + (T.genomeMb ? `<li>Its genome is about <b>${T.genomeMb} million</b> DNA letters long.</li>` : '');
+    $('cardTraits').innerHTML = T.genes ? T.genes.map(t => `<span class="chip gene" title="Found in this microbe's genome">${esc(t)}</span>`).join('')
+      : T.traits.map(t => `<span class="chip">${esc(t)}</span>`).join('');
     $('cardMag').textContent = T.mag ? `Genome: ${T.mag} · GTDB: ${T.lineage.replace(/;s__$/, '').split(';').map(x => x.slice(3)).filter(Boolean).join(' › ')}` : '';
     $('chatBtn').textContent = `💬 Chat with ${T.nickname}`;
     $('followBtn').classList.toggle('on', F.follow);
@@ -207,7 +238,7 @@
 
 Facts about you (stay consistent with these):
 ${T.facts.map(f => '- ' + f).join('\n')}${T.genomeMb ? `\n- Your genome is about ${T.genomeMb} million DNA letters long.` : ''}
-Traits: ${T.traits.join(', ')}. You are about ${T.realLen} micrometres long.${T.mag ? `
+Traits: ${(T.genes || T.traits).map(x => x.replace(/^\W+\s*/u, '')).join(', ')}.${T.geneFacts ? ` What your genome says: ${T.geneFacts.join(' ')}` : ''} You are about ${T.realLen} micrometres long.${T.mag ? `
 You are a real genome (MAG ${T.mag}) that scientists assembled from DNA sequenced from Manitoba water samples. GTDB classification: ${T.lineage}. Your look and movement in this game are educated guesses from your family, not measured.` : ''}
 On this slide there are about ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLocaleString('en-US')} microbes in 1 mL. Your neighbours include ${neighbours}.
 Your cartoon personality: ${T.mood}.
@@ -284,6 +315,7 @@ How to talk:
     $('pauseBtn').onclick = pause;
     addEventListener('keydown', e => { if (e.key === ' ' && !e.target.closest('input,textarea,button')) { e.preventDefault(); pause(); } });
     $('helpBtn').onclick = () => $('intro').showModal();
+    $('mapBtn').onclick = openMap;
     $('settingsBtn').onclick = () => { $('orKey').value = store.get('orKey', ''); $('orModel').value = store.get('orModel', DEFAULT_MODEL); $('settings').showModal(); };
     $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); };
     $('resetLog').onclick = () => { found = {}; store.set('found', found); renderLog(); };
@@ -302,6 +334,7 @@ How to talk:
     if (h.debug) setInterval(() => { const p = F.sel >= 0 ? World.pos(W, F.sel, F.t, {}) : {}; console.log('[mm-debug]', JSON.stringify({ sel: F.sel, follow: F.follow, t: +F.t.toFixed(2), cam: F.cam, tgt: F.tgt, cell: p })); }, 1000);
     if (h.log) $('log').classList.add('open');
     if (h.tray) setTimeout(openTray, 150);
+    if (h.map) setTimeout(openMap, 150);
     if (h.meet) setTimeout(() => { const k = W.taxa.findIndex(T => T.id === h.meet); if (k >= 0) { findOne(k, true); markFound(W.taxa[k]); } }, 100);
   }
   addEventListener('DOMContentLoaded', init);

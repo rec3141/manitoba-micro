@@ -205,13 +205,40 @@
     c.closePath(); c.fill();
   }
 
+  // Genome-driven extras. Pili: short twitchy hairs round the body.
+  function pili(c, L, W, ph, t, k) {
+    c.strokeStyle = 'rgba(42,27,92,0.55)'; c.lineWidth = Math.max(1 / k, 0.04); c.lineCap = 'round';
+    c.beginPath();
+    for (let j = 0; j < 10; j++) {
+      const th = j / 10 * TAU + ph * 3, ex = Math.cos(th) * L * 0.5, ey = Math.sin(th) * W * 0.5;
+      const len = W * (0.35 + 0.25 * Math.sin(t * 1.7 + j * 2.3 + ph * 9));
+      c.moveTo(ex, ey); c.lineTo(ex + Math.cos(th) * len, ey + Math.sin(th) * len * 1.6);
+    }
+    c.stroke();
+  }
+  // Gas vesicles (little air balloons) and light-catching pigment specks inside the cell.
+  function insides(c, T, f, ph, k) {
+    const r = f.r, g = lcg(ph + 0.37);
+    if (T.photo) {
+      c.fillStyle = T.photo === 'oxy' ? 'rgba(40,150,60,0.55)' : 'rgba(150,50,170,0.55)';
+      for (let j = 0; j < 5; j++) { const th = g() * TAU, rr = r * (0.35 + 0.35 * g()); c.beginPath(); c.arc(f.x + Math.cos(th) * rr, f.y + Math.sin(th) * rr, r * 0.12, 0, TAU); c.fill(); }
+    }
+    if (T.gas) {
+      c.fillStyle = 'rgba(255,255,255,0.85)'; c.strokeStyle = 'rgba(42,27,92,0.5)'; c.lineWidth = Math.max(0.8 / k, 0.03);
+      for (let j = 0; j < 4; j++) { const th = g() * TAU, rr = r * 0.5 * g(); c.beginPath(); c.ellipse(f.x + Math.cos(th) * rr, f.y + Math.sin(th) * rr, r * 0.2, r * 0.11, th, 0, TAU); c.fill(); c.stroke(); }
+    }
+  }
+
   // Draw one cell centred at screen (x,y), heading a, k = px per µm.
   function drawCell(c, T, x, y, a, ph, t, k, opts) {
     const Lpx = T.len * k;
     const detail = Lpx < 9 ? 0 : Lpx < 16 ? 1 : 2;
     c.save(); c.translate(x, y); c.rotate(a); c.scale(k, k);
     if (detail && Lpx > 16 && T.flagella !== 'none' && !(T.morph === 'stalked' && ph < 0.5)) flagella(c, T, T.len, T.wid, ph, t, k, colors(T), opts && opts.tumble);
+    const small = T.morph === 'filament' || T.morph === 'colony';
+    if (detail === 2 && T.pili && !small) pili(c, T.len, T.wid, ph, t, k);
     const f = shape(c, T, ph, t, k, detail);
+    if (detail === 2 && f && (T.gas || T.photo)) insides(c, T, f, ph, k);
     c.restore();
     const fr = f ? f.r * k : 0;
     if (f && fr >= 4.5 && !(opts && opts.noFace)) {

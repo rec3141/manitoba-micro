@@ -136,3 +136,15 @@ dialog label input { display: block; width: 100%; font: inherit; padding: 8px 12
   #mini { width: 84px; height: 84px; bottom: 90px; right: 8px; }
   .counter span { display: none; }
 }
+
+/* map of sampling sites */
+dialog.wide { max-width: min(900px, 94vw); width: 900px; }
+#mapBox { height: min(56vh, 520px); border: 3px solid var(--ink); border-radius: 16px; overflow: hidden; background: #cfe8f5; }
+#mapLegend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+#mapLegend .legend { font: inherit; font-weight: 800; font-size: 14px; background: #fff; color: var(--ink); border: 2.5px solid var(--ink); border-radius: 999px; padding: 4px 12px 4px 6px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+#mapLegend .legend.current { box-shadow: 0 3px 0 var(--ink); background: #e6fff4; }
+#mapLegend .dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--ink); display: inline-block; }
+.leaflet-tooltip { font-family: var(--font); color: var(--ink); border: 2px solid var(--ink); border-radius: 10px; }
+/* genome-based traits */
+.chip.gene { background: #e9fbe9; }
+#cardFacts li.gene { list-style: none; margin-left: -1.1em; }

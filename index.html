@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#3d2c7d">
 <title>Manitoba Micro · a drop of lake water</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+<link rel="stylesheet" href="js/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,6 +16,7 @@
   <div class="brand"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></div>
   <button id="slideBtn" class="pill"><span id="slideDrop" class="drop"></span><span id="slideName">…</span><span class="small">Switch slide ▾</span></button>
   <div class="spacer"></div>
+  <button id="mapBtn" class="round" title="Map: where the water came from">🗺️</button>
   <button id="logBtn" class="pill">📒 <span class="logword">Microbe Log</span> <b id="foundCount">0/0</b></button>
   <button id="pauseBtn" class="round" title="Pause">⏸</button>
   <button id="helpBtn" class="round" title="How to play">?</button>
@@ -71,6 +73,14 @@
   <form method="dialog"><button class="big alt">Close</button></form>
 </dialog>
 
+<dialog id="mapDlg" class="wide">
+  <h2>🗺️ Where the water came from</h2>
+  <p>Each dot is a place where we collected water and read the DNA of its microbes. Samples with similar microbes make one slide. <b>Click a dot</b> to look at that slide.</p>
+  <div id="mapBox"></div>
+  <div id="mapLegend"></div>
+  <form method="dialog"><button class="big alt">Close</button></form>
+</dialog>
+
 <dialog id="intro">
   <h2>Welcome to Manitoba Micro! 🔬</h2>
   <p>You just put <b>one drop (1 mL) of lake water</b> on a microscope slide. Hiding in it are about <b>1,000,000 microbes</b>!</p>
@@ -93,6 +103,7 @@
   <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button><button id="settingsSave" class="big">Save</button></div></form>
 </dialog>
 
+<script src="js/vendor/leaflet/leaflet.js"></script>
 <script src="js/data.js"></script>
 <script src="js/data-real.js"></script>
 <script src="js/world.js"></script>

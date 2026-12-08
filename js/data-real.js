@@ -27,7 +27,15 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "shy"
+   "mood": "shy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-maxbin_001": {
    "name": "Fontibacterium",
@@ -51,11 +59,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_5988": {
    "like": "polynuc",
@@ -66,7 +80,14 @@ window.MM_REAL = {
    "mag": "dastool-metabat_5988",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Polynucleobacter;s__Polynucleobacter sp002292975",
    "genomeMb": 1.6,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 88% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 88% complete).",
+   "flagella": "none",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1070": {
    "name": "\"SHUY01\"",
@@ -95,7 +116,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_167": {
    "like": "nanopel",
@@ -106,7 +135,14 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_167",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__Nanopelagicus;s__Nanopelagicus abundans",
    "genomeMb": 0.9,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 78% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 78% complete).",
+   "flagella": "none",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-lorbin_181": {
    "like": "flavo",
@@ -117,7 +153,21 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_181",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp046155325",
    "genomeMb": 2.7,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 90% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 90% complete).",
+   "flagella": "none",
+   "amp": 6,
+   "speed": 0.45,
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-lorbin_247": {
    "name": "Sediminibacterium",
@@ -145,7 +195,19 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_783": {
    "name": "Luteolibacter",
@@ -172,7 +234,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-vamb_3861": {
    "like": "nanopel",
@@ -183,7 +254,16 @@ window.MM_REAL = {
    "mag": "dastool-vamb_3861",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__UBA7398;s__UBA7398 sp002470135",
    "genomeMb": 1.4,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 87% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 87% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_4741": {
    "name": "\"Casp-actino8\"",
@@ -212,7 +292,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-vamb_108": {
    "like": "polynuc",
@@ -223,7 +311,20 @@ window.MM_REAL = {
    "mag": "dastool-vamb_108",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Polynucleobacter;s__Polynucleobacter sp903871735",
    "genomeMb": 2.6,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 96% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 96% complete).",
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_054": {
    "name": "Aurantibacillus",
@@ -251,7 +352,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_8338": {
    "name": "\"UBA967\"",
@@ -275,11 +385,22 @@ window.MM_REAL = {
    "morph": "coccus",
    "len": 1.01,
    "wid": 1.01,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_687": {
    "name": "Daejeonella",
@@ -307,7 +428,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_4216": {
    "name": "\"M0103\"",
@@ -336,7 +466,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6626": {
    "like": "nanopel",
@@ -347,7 +486,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_6626",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__Planktophila;s__Planktophila sp044354225",
    "genomeMb": 1.6,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 84% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 84% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-vamb_595": {
    "name": "\"VFJL01\"",
@@ -372,11 +520,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.13,
    "wid": 0.48,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\u267b\ufe0f ammonia eater",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I get my energy by turning ammonia into nitrite or nitrate."
+   ]
   },
   "dastool-metabat_10640": {
    "name": "\"CAILUF01\"",
@@ -401,11 +556,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.13,
    "wid": 0.48,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_083": {
    "like": "nanopel",
@@ -416,7 +578,16 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_083",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__MAG-120802;s__MAG-120802 sp937883945",
    "genomeMb": 1.4,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 97% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 97% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_315_sub": {
    "name": "\"BACL27\"",
@@ -445,7 +616,13 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_4228": {
    "like": "polynuc",
@@ -456,7 +633,20 @@ window.MM_REAL = {
    "mag": "dastool-comebin_4228",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Polynucleobacter;s__Polynucleobacter sp037139315",
    "genomeMb": 2.5,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 100% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 100% complete).",
+   "flagella": "none",
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_3630": {
    "name": "Nitrotoga",
@@ -480,11 +670,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.09,
    "wid": 0.47,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-lorbin_140": {
    "name": "Methylopumilus",
@@ -508,11 +705,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_186_sub": {
    "name": "\"UBA955\"",
@@ -537,11 +742,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.96,
    "wid": 0.49,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6313": {
    "name": "Pollutibacter",
@@ -569,7 +782,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6335": {
    "name": "\"SYFI01\"",
@@ -598,7 +820,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1186": {
    "name": "Luteolibacter",
@@ -625,7 +855,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_004": {
    "name": "\"M2408\"",
@@ -654,7 +893,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6405": {
    "name": "\"JABMMZ01\"",
@@ -679,11 +927,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.04,
    "wid": 0.51,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_7335": {
    "name": "Ferruginibacter",
@@ -711,7 +967,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-vamb_617": {
    "name": "Methylobacter",
@@ -735,11 +1000,20 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.3,
    "wid": 0.56,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\u267b\ufe0f ammonia eater"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "I get my energy by turning ammonia into nitrite or nitrate."
+   ]
   },
   "dastool-comebin_5793": {
    "name": "\"UBA961\"",
@@ -764,11 +1038,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.01,
    "wid": 0.5,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6693": {
    "name": "Pollutibacter",
@@ -796,7 +1078,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_1991": {
    "name": "\"UBA2093\"",
@@ -825,7 +1116,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-vamb_546": {
    "name": "\"TMED14\"",
@@ -854,7 +1153,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6458": {
    "name": "\"F1-60-MAGs027\"",
@@ -883,7 +1188,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_6270": {
    "name": "\"JJ008\"",
@@ -912,7 +1225,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_028": {
    "name": "Pernthalerella",
@@ -940,7 +1262,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_074": {
    "name": "\"CAIRTT01\"",
@@ -967,7 +1298,14 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "shy"
+   "mood": "shy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_057": {
    "name": "\"OMII01\"",
@@ -995,7 +1333,16 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_5984": {
    "name": "Luteolibacter",
@@ -1022,7 +1369,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-vamb_045": {
    "name": "Fimbriimonas",
@@ -1044,11 +1398,22 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.48,
    "wid": 0.56,
-   "move": "drift",
-   "amp": 0.5,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "shy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "shy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_276_sub": {
    "name": "Ferruginibacter",
@@ -1072,11 +1437,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.16,
    "wid": 0.54,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1281": {
    "name": "\"M0103\"",
@@ -1105,7 +1478,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_1414": {
    "name": "Pernthalerella",
@@ -1133,7 +1515,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_022": {
    "name": "Ferruginibacter",
@@ -1161,7 +1552,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_337": {
    "name": "Rhodoferax",
@@ -1189,7 +1589,20 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_5024": {
    "like": "nanopel",
@@ -1200,7 +1613,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_5024",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__GCA-2737595;s__",
    "genomeMb": 1.9,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 94% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 94% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_272": {
    "name": "\"AcAMD-2\"",
@@ -1229,7 +1651,17 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_028": {
    "name": "\"REEB421\"",
@@ -1257,7 +1689,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1755": {
    "name": "\"M2408\"",
@@ -1286,7 +1727,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_1054": {
    "name": "\"QWOQ01\"",
@@ -1314,7 +1764,19 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1395": {
    "name": "Lacunisphaera",
@@ -1341,7 +1803,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_041": {
    "name": "\"JAIPAN01\"",
@@ -1370,7 +1839,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_389": {
    "like": "limnocyl",
@@ -1381,7 +1859,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_389",
    "lineage": "d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__Limnocylindraceae;g__Limnocylindrus;s__Limnocylindrus sp903864185",
    "genomeMb": 1.2,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 77% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 77% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6383": {
    "name": "Ferruginibacter",
@@ -1409,7 +1896,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_471": {
    "name": "\"F1-60-MAGs149\"",
@@ -1438,7 +1934,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_069": {
    "name": "\"SXXK01\"",
@@ -1462,11 +1966,23 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.15,
    "wid": 1.55,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_6431": {
    "name": "\"UBA952\"",
@@ -1495,7 +2011,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6181": {
    "name": "\"JALRAP01\"",
@@ -1524,7 +2049,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_8465": {
    "name": "\"JABWCE01\"",
@@ -1549,11 +2083,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.14,
    "wid": 0.54,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_3336": {
    "name": "\"UBA952\"",
@@ -1578,11 +2120,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.08,
    "wid": 0.52,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_9360": {
    "name": "Lacustribacter",
@@ -1606,11 +2156,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.15,
    "wid": 0.49,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_6291": {
    "name": "\"QWPT01\"",
@@ -1634,11 +2190,20 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 1.75,
    "wid": 1.27,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_225": {
    "name": "\"UBA969\"",
@@ -1666,7 +2231,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1314": {
    "name": "\"CAIKLP01\"",
@@ -1695,7 +2269,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-vamb_295_sub": {
    "name": "\"UBA953\"",
@@ -1723,7 +2306,13 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-lorbin_129": {
    "name": "\"Casp-actino8\"",
@@ -1752,7 +2341,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-semibin_114": {
    "name": "\"F1-60-MAGs163\"",
@@ -1781,7 +2378,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6498": {
    "name": "\"Ga0077536\"",
@@ -1810,7 +2415,19 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\u267b\ufe0f ammonia eater"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_261": {
    "like": "nanopel",
@@ -1821,7 +2438,16 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_261",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__Planktophila;s__",
    "genomeMb": 1.3,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 64% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 64% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_621": {
    "name": "Phenylobacterium",
@@ -1849,7 +2475,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_6148": {
    "name": "\"QWPT01\"",
@@ -1873,11 +2505,24 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 1.84,
    "wid": 1.33,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-semibin_089": {
    "name": "\"BAIKAL-G1-2R\"",
@@ -1905,7 +2550,19 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_034": {
    "name": "\"F1-60-MAGs104\"",
@@ -1933,7 +2590,17 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_4165": {
    "name": "\"UBA3006\"",
@@ -1962,7 +2629,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_300": {
    "like": "nanopel",
@@ -1973,7 +2648,16 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_300",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__AAA044-D11;s__",
    "genomeMb": 0.8,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 62% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 62% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_2643": {
    "name": "\"CAMDKS01\"",
@@ -2001,7 +2685,18 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_145": {
    "name": "Aquirufa",
@@ -2029,7 +2724,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_216": {
    "name": "\"JJ008\"",
@@ -2058,7 +2762,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_3731": {
    "name": "\"UBA10438\"",
@@ -2083,11 +2796,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.96,
    "wid": 0.49,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6443": {
    "name": "\"SXXZ01\"",
@@ -2111,11 +2832,20 @@ window.MM_REAL = {
    "morph": "coccus",
    "len": 1.19,
    "wid": 1.19,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_199": {
    "name": "\"UBA3006\"",
@@ -2144,7 +2874,13 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_083": {
    "name": "\"UBA6894\"",
@@ -2172,7 +2908,20 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_087": {
    "like": "nanopel",
@@ -2183,7 +2932,16 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_087",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__UBA3012;s__UBA3012 sp044351765",
    "genomeMb": 1.5,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 87% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 87% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_330": {
    "like": "nanopel",
@@ -2194,7 +2952,14 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_330",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__Planktophila;s__Planktophila sp044341305",
    "genomeMb": 0.8,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 52% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 52% complete).",
+   "flagella": "none",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_3710": {
    "name": "\"CAIUPE01\"",
@@ -2223,7 +2988,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc8a makes vitamin B12"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can make vitamin B12, which many of my neighbours need but cannot make."
+   ]
   },
   "dastool-comebin_458": {
    "name": "Terripilifer",
@@ -2251,7 +3027,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_3782": {
    "name": "Stagnihabitans",
@@ -2275,11 +3060,23 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.38,
    "wid": 0.59,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83d\udc43 smells food",
+    "\ud83d\udc8a makes vitamin B12",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can make vitamin B12, which many of my neighbours need but cannot make."
+   ]
   },
   "dastool-comebin_6457": {
    "name": "\"CAIMNF01\"",
@@ -2307,7 +3104,20 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_6634": {
    "name": "\"Ga0077527\"",
@@ -2336,7 +3146,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_6674_sub": {
    "like": "nanopel",
@@ -2347,7 +3166,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_6674_sub",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__Planktophila;s__Planktophila sp044341305",
    "genomeMb": 1.0,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 52% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 52% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_072": {
    "name": "\"JBKCUI01\"",
@@ -2371,11 +3199,27 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.19,
    "wid": 1.58,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "gas": true,
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf88 gas bubbles",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_1274": {
    "name": "\"JBKCUI01\"",
@@ -2399,11 +3243,24 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.09,
    "wid": 1.51,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-lorbin_148": {
    "name": "\"JBKCUI01\"",
@@ -2427,11 +3284,26 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.02,
    "wid": 1.46,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "gas": true,
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf88 gas bubbles",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_3982": {
    "name": "\"AcAMD-5\"",
@@ -2460,7 +3332,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6621_sub": {
    "name": "Ferruginibacter",
@@ -2488,7 +3368,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_10997_sub": {
    "name": "\"CAIKXD01\"",
@@ -2513,11 +3402,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.14,
    "wid": 0.54,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6225": {
    "like": "synecho",
@@ -2528,7 +3425,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_6225",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Cyanobium;s__Cyanobium sp044235655",
    "genomeMb": 2.7,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 73% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 73% complete).",
+   "flagella": "none",
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen."
+   ]
   },
   "dastool-comebin_2991": {
    "name": "Capilliphycus",
@@ -2556,7 +3462,23 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "gas": true,
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf2c\ufe0f nitrogen fixer",
+    "\ud83c\udf88 gas bubbles",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I have nitrogenase genes, so I can turn nitrogen gas from the air into food.",
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light."
+   ]
   },
   "dastool-semibin_030": {
    "name": "\"JAIBBG01\"",
@@ -2585,7 +3507,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_5317": {
    "name": "Pollutibacter",
@@ -2613,7 +3544,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_084": {
    "name": "\"UBA955\"",
@@ -2638,11 +3578,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.94,
    "wid": 0.48,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_5536": {
    "like": "plancto",
@@ -2653,7 +3601,19 @@ window.MM_REAL = {
    "mag": "dastool-metabat_5536",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__Planctopirus;s__Planctopirus ephydatiae",
    "genomeMb": 4.5,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 82% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 82% complete).",
+   "flagella": "polar",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_998": {
    "like": "synecho",
@@ -2664,7 +3624,18 @@ window.MM_REAL = {
    "mag": "dastool-comebin_998",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Synechococcus_D;s__Synechococcus_D lacustris",
    "genomeMb": 2.5,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 97% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 97% complete).",
+   "flagella": "none",
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_231": {
    "name": "\"JBKCUI01\"",
@@ -2692,7 +3663,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_6401": {
    "name": "\"JBKCUI01\"",
@@ -2720,7 +3700,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_122": {
    "name": "\"JBKCUI01\"",
@@ -2748,7 +3735,17 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_787": {
    "name": "\"CAIUSP01\"",
@@ -2777,7 +3774,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_4125_sub": {
    "name": "\"UBA2093\"",
@@ -2806,7 +3811,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6223": {
    "name": "\"JBKCUI01\"",
@@ -2834,7 +3847,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_413": {
    "name": "Aquirickettsiella",
@@ -2858,11 +3880,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.09,
    "wid": 0.47,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_4480": {
    "name": "\"JBGSIP01\"",
@@ -2886,11 +3914,24 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 1.97,
    "wid": 1.42,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_3523": {
    "name": "\"UBA6821\"",
@@ -2918,7 +3959,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_117": {
    "name": "Rhodoluna",
@@ -2946,7 +3996,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_2536": {
    "name": "\"JAIYDQ01\"",
@@ -2970,11 +4028,23 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 1.99,
    "wid": 1.44,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_026": {
    "name": "\"JJ008\"",
@@ -3003,7 +4073,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-vamb_534": {
    "name": "Planktothrix",
@@ -3034,7 +4113,23 @@ window.MM_REAL = {
    "speed": 0.12,
    "flagella": "none",
    "mood": "cool",
-   "noHet": true
+   "noHet": true,
+   "gas": true,
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf88 gas bubbles",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83d\udc8a makes vitamin B12",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_4284": {
    "name": "\"CAIWHF01\"",
@@ -3063,7 +4158,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_075": {
    "name": "\"SXXK01\"",
@@ -3091,7 +4195,18 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_5817": {
    "name": "\"JAFMIT01\"",
@@ -3120,7 +4235,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6520": {
    "name": "Ferruginibacter",
@@ -3148,7 +4271,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_902": {
    "name": "\"UBA956\"",
@@ -3176,7 +4308,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_021": {
    "name": "Megaera",
@@ -3200,11 +4339,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1368": {
    "name": "Phnomibacter",
@@ -3232,7 +4377,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_2308": {
    "name": "Aureliella",
@@ -3255,11 +4409,22 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.18,
    "wid": 1.57,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_110": {
    "name": "\"CANGYM01\"",
@@ -3288,7 +4453,15 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_832": {
    "name": "\"QWQI01\"",
@@ -3316,7 +4489,19 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-vamb_616": {
    "name": "\"CAMCXT01\"",
@@ -3345,7 +4530,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_769": {
    "name": "Rhodoluna",
@@ -3373,7 +4567,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_101_sub": {
    "name": "Hahnella",
@@ -3401,7 +4603,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_103": {
    "name": "\"F1-60-MAGs027\"",
@@ -3430,7 +4641,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1306": {
    "name": "\"CAIYHK01\"",
@@ -3459,7 +4678,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_796": {
    "name": "\"CAIKAF01\"",
@@ -3484,11 +4711,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.04,
    "wid": 0.51,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6142": {
    "name": "\"UBA5976\"",
@@ -3517,7 +4752,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_2570": {
    "name": "\"OMIW01\"",
@@ -3545,7 +4788,18 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_5557": {
    "name": "Pollutibacter",
@@ -3573,7 +4827,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_817": {
    "name": "Luteolibacter",
@@ -3600,7 +4863,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_4029_sub": {
    "like": "limno",
@@ -3611,7 +4881,20 @@ window.MM_REAL = {
    "mag": "dastool-comebin_4029_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Limnohabitans;s__Limnohabitans simekii",
    "genomeMb": 2.6,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 80% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 80% complete).",
+   "flagella": "polar",
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1399": {
    "name": "\"CALRBF01\"",
@@ -3640,7 +4923,17 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_253": {
    "name": "Rhodoluna",
@@ -3668,7 +4961,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1033": {
    "name": "\"OMII01\"",
@@ -3696,7 +4997,20 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_1561_sub": {
    "name": "Verrucolacustris",
@@ -3723,7 +5037,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_738": {
    "name": "Patiriisocius",
@@ -3751,7 +5072,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_296": {
    "name": "Verrucolacustris",
@@ -3778,7 +5105,13 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_6412": {
    "like": "synecho",
@@ -3789,7 +5122,18 @@ window.MM_REAL = {
    "mag": "dastool-comebin_6412",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Cyanobium_A;s__Cyanobium_A usitatum",
    "genomeMb": 2.8,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 76% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 76% complete).",
+   "flagella": "none",
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_039": {
    "name": "Hahnella",
@@ -3817,7 +5161,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_079": {
    "name": "Hydrogenophaga",
@@ -3845,7 +5198,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_738": {
    "name": "\"BJ22\"",
@@ -3869,11 +5228,23 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 1.9,
    "wid": 1.37,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_046": {
    "name": "Fimbriimonas",
@@ -3895,11 +5266,24 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.5,
    "wid": 0.56,
-   "move": "drift",
-   "amp": 0.5,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "shy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "shy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-lorbin_328_sub": {
    "name": "\"OMII01\"",
@@ -3927,7 +5311,13 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_412": {
    "name": "Pollutibacter",
@@ -3955,7 +5345,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_146": {
    "name": "Gloeocapsa",
@@ -3983,7 +5382,17 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83e\uddec CRISPR virus defense",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-metabat_8400_sub": {
    "name": "\"OMII01\"",
@@ -4011,7 +5420,16 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_4689": {
    "name": "\"JJ008\"",
@@ -4040,7 +5458,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_7721": {
    "name": "Hahnella",
@@ -4068,7 +5495,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-vamb_691": {
    "name": "Hahnella",
@@ -4096,7 +5534,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_4473": {
    "name": "\"UKL13-2\"",
@@ -4125,7 +5572,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_6552": {
    "name": "\"JAGRPD01\"",
@@ -4153,7 +5611,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_9881": {
    "name": "\"RUG11792\" order",
@@ -4178,11 +5643,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1194": {
    "name": "\"JALQUO01\"",
@@ -4211,7 +5682,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_3341": {
    "name": "\"CALRBF01\"",
@@ -4240,7 +5717,17 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_10163": {
    "name": "\"M0103\"",
@@ -4269,7 +5756,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6207": {
    "name": "\"OMII01\"",
@@ -4297,7 +5793,16 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_092": {
    "name": "\"SXXK01\"",
@@ -4325,7 +5830,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_706": {
    "name": "\"JAJTHA01\"",
@@ -4350,11 +5864,19 @@ window.MM_REAL = {
    "morph": "coccus",
    "len": 1.01,
    "wid": 1.01,
-   "move": "drift",
-   "amp": 0.5,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "sparkle"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_6288": {
    "name": "Pollutibacter",
@@ -4382,7 +5904,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_3730": {
    "name": "\"UBA952\"",
@@ -4411,7 +5942,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_117": {
    "name": "\"JBBRCC01\"",
@@ -4440,7 +5980,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_057": {
    "name": "Aquiluna",
@@ -4468,7 +6017,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_167": {
    "name": "Allorhodoferax",
@@ -4496,7 +6053,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_6518_sub": {
    "name": "Aquiluna",
@@ -4524,7 +6087,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1016": {
    "name": "Pernthalerella",
@@ -4552,7 +6123,19 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_5288": {
    "name": "\"JALQUO01\"",
@@ -4577,11 +6160,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-lorbin_135": {
    "name": "Pollutibacter",
@@ -4609,7 +6198,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_757": {
    "like": "nanopel",
@@ -4620,7 +6218,16 @@ window.MM_REAL = {
    "mag": "dastool-metabat_757",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__MAG-120802;s__MAG-120802 sp041159565",
    "genomeMb": 1.3,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 97% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 97% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_224": {
    "name": "Prosthecobacter",
@@ -4647,7 +6254,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_6882": {
    "name": "\"SXXK01\"",
@@ -4675,7 +6289,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_2481": {
    "name": "\"JBDNHS01\"",
@@ -4700,11 +6323,22 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.16,
    "wid": 0.54,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
-   "flagella": "none",
-   "mood": "cool"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-metabat_749": {
    "name": "\"JAACPR01\" family",
@@ -4733,7 +6367,14 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1484": {
    "name": "\"UBA2093\"",
@@ -4762,7 +6403,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_4808": {
    "name": "\"JAGRPD01\"",
@@ -4790,7 +6439,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_4223_sub": {
    "like": "nanopel",
@@ -4801,7 +6459,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_4223_sub",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__MAG-120802;s__MAG-120802 sp041161815",
    "genomeMb": 1.3,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 90% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 90% complete).",
+   "flagella": "none",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_403": {
    "name": "Methylopumilus",
@@ -4825,11 +6492,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1113": {
    "name": "\"JAFLCP01\"",
@@ -4853,11 +6526,22 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.14,
    "wid": 1.54,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-lorbin_123": {
    "name": "Methylocystis",
@@ -4881,11 +6565,24 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.38,
    "wid": 0.59,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\u267b\ufe0f ammonia eater",
+    "\ud83d\udc8a makes vitamin B12",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I get my energy by turning ammonia into nitrite or nitrate."
+   ]
   },
   "dastool-comebin_6677": {
    "name": "Oligoflexus",
@@ -4912,7 +6609,19 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_443": {
    "name": "\"CAIYXB01\"",
@@ -4937,11 +6646,17 @@ window.MM_REAL = {
    "morph": "coccus",
    "len": 1.06,
    "wid": 1.06,
-   "move": "drift",
-   "amp": 0.5,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "sparkle"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_168": {
    "name": "\"TMED14\"",
@@ -4970,7 +6685,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_1249": {
    "name": "\"JANWKQ01\"",
@@ -4995,11 +6719,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.22,
    "wid": 0.55,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-vamb_6479": {
    "name": "Pollutibacter",
@@ -5027,7 +6757,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_2251": {
    "name": "\"UBA6163\"",
@@ -5055,7 +6794,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_3841": {
    "name": "\"JABMMZ01\"",
@@ -5080,11 +6826,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.01,
    "wid": 0.5,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1622": {
    "name": "Geojedonia",
@@ -5112,7 +6866,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_2243_sub": {
    "name": "Mycobacterium",
@@ -5140,7 +6900,17 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc8a makes vitamin B12",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can make vitamin B12, which many of my neighbours need but cannot make."
+   ]
   },
   "dastool-comebin_6258": {
    "name": "\"UBA964\"",
@@ -5169,7 +6939,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_2573": {
    "name": "\"Arctic95D-9\"",
@@ -5197,7 +6973,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1127": {
    "name": "Lutibacter",
@@ -5225,7 +7008,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_5111": {
    "name": "\"GCA-2747695\"",
@@ -5254,7 +7043,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_7060": {
    "name": "\"TH5893\"",
@@ -5281,7 +7076,13 @@ window.MM_REAL = {
    "amp": 0.4,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_4911": {
    "name": "\"UBA2653\"",
@@ -5306,11 +7107,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.2,
    "wid": 0.51,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1820": {
    "name": "\"UBA965\"",
@@ -5337,7 +7144,15 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sleepy"
+   "mood": "sleepy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6350": {
    "name": "\"SZUA-36\"",
@@ -5362,11 +7177,20 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.31,
    "wid": 0.56,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\udd5a breathes sulfate"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "I can breathe sulfate instead of oxygen, which makes a rotten-egg smell."
+   ]
   },
   "dastool-vamb_526": {
    "name": "Aliarcobacter",
@@ -5392,7 +7216,13 @@ window.MM_REAL = {
    "amp": 16,
    "speed": 1.2,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_484": {
    "name": "\"QWQI01\"",
@@ -5420,7 +7250,16 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-semibin_449": {
    "name": "\"TH1177\"",
@@ -5447,7 +7286,14 @@ window.MM_REAL = {
    "amp": 0.4,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\u267b\ufe0f ammonia eater",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I get my energy by turning ammonia into nitrite or nitrate."
+   ]
   },
   "dastool-semibin_071": {
    "name": "\"CAJBME01\"",
@@ -5475,7 +7321,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_325": {
    "name": "Megaera",
@@ -5503,7 +7356,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_6523": {
    "name": "\"JBKHVV01\"",
@@ -5532,7 +7391,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_174": {
    "name": "Arenimonas",
@@ -5556,11 +7421,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.22,
    "wid": 0.52,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_6681": {
    "name": "\"JJ008\"",
@@ -5589,7 +7460,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_726": {
    "name": "\"CAYLNC01\"",
@@ -5618,7 +7498,13 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_303": {
    "like": "nitrospira",
@@ -5629,7 +7515,23 @@ window.MM_REAL = {
    "mag": "dastool-comebin_303",
    "lineage": "d__Bacteria;p__Nitrospirota;c__Nitrospiria;o__Nitrospirales;f__Nitrospiraceae;g__Nitrospira_D;s__Nitrospira_D sp001464735",
    "genomeMb": 3.0,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 89% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 89% complete).",
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\u267b\ufe0f ammonia eater"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_047": {
    "name": "\"UBA3064\"",
@@ -5658,7 +7560,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_5303": {
    "name": "\"CAYPEC01\"",
@@ -5687,7 +7598,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6538": {
    "name": "\"UBA967\"",
@@ -5711,11 +7628,22 @@ window.MM_REAL = {
    "morph": "coccus",
    "len": 1.04,
    "wid": 1.04,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_6162": {
    "name": "\"VMCP01\"",
@@ -5740,11 +7668,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.99,
    "wid": 0.5,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-maxbin_368": {
    "name": "\"CAMTWZ01\"",
@@ -5769,11 +7705,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.1,
    "wid": 0.53,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_2588": {
    "name": "\"JABMMZ01\"",
@@ -5798,11 +7740,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.1,
    "wid": 0.53,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_243_sub": {
    "name": "Hahnella",
@@ -5830,7 +7778,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_224": {
    "name": "\"UBA953\"",
@@ -5858,7 +7815,14 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_180": {
    "name": "\"UBA967\"",
@@ -5882,11 +7846,22 @@ window.MM_REAL = {
    "morph": "coccus",
    "len": 0.94,
    "wid": 0.94,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_3184": {
    "name": "\"M0103\"",
@@ -5915,7 +7890,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_7240": {
    "name": "Pollutibacter",
@@ -5943,7 +7927,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_444": {
    "name": "\"CAYZPE01\"",
@@ -5972,7 +7965,13 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-lorbin_032": {
    "like": "microcystis",
@@ -5983,7 +7982,23 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_032",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcystaceae;g__Microcystis;s__Microcystis sp002282935",
    "genomeMb": 5.4,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 94% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 94% complete).",
+   "flagella": "none",
+   "gas": true,
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf88 gas bubbles",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-metabat_11499": {
    "name": "\"JAIETH01\"",
@@ -6012,7 +8027,13 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_5806": {
    "name": "\"CAISGS01\"",
@@ -6041,7 +8062,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_6463": {
    "name": "\"UBA6163\"",
@@ -6069,7 +8101,19 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1095": {
    "name": "Pseudohongiella",
@@ -6097,7 +8141,16 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_090": {
    "name": "\"JJ008\"",
@@ -6126,7 +8179,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_301": {
    "name": "\"MWH-TA3\"",
@@ -6155,7 +8217,13 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_992": {
    "name": "\"CANJXG01\"",
@@ -6180,11 +8248,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1100": {
    "name": "\"UBA5518\"",
@@ -6213,7 +8287,21 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-lorbin_141": {
    "name": "\"JABMMZ01\"",
@@ -6238,11 +8326,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.99,
    "wid": 0.5,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_3045": {
    "name": "\"JAGXTF01\"",
@@ -6267,11 +8363,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.06,
    "wid": 0.51,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_238": {
    "name": "\"UBA2093\"",
@@ -6300,7 +8404,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_183": {
    "name": "\"JAIXWP01\"",
@@ -6329,7 +8441,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_246": {
    "name": "Sphingorhabdus",
@@ -6353,11 +8474,21 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.25,
    "wid": 0.54,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_5962": {
    "name": "Rubrivivax",
@@ -6385,7 +8516,20 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_362": {
    "name": "Terripilifer",
@@ -6409,11 +8553,21 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.49,
    "wid": 0.64,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_160": {
    "name": "Aurantimicrobium",
@@ -6441,7 +8595,13 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1015": {
    "name": "\"ELB16-189\"",
@@ -6470,7 +8630,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-semibin_090": {
    "name": "Methylotenera",
@@ -6494,11 +8660,20 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.22,
    "wid": 0.52,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili",
+    "\ud83d\udca8 breathes nitrate"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
+   ]
   },
   "dastool-comebin_5176": {
    "name": "Pernthalerella",
@@ -6522,11 +8697,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.23,
    "wid": 0.53,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_2504": {
    "name": "\"SYHX01\"",
@@ -6551,11 +8733,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.91,
    "wid": 0.48,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-maxbin_673_sub": {
    "name": "\"CAMDTE01\"",
@@ -6580,11 +8770,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.77,
    "wid": 0.44,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_2085": {
    "name": "Holosporaceae family",
@@ -6608,11 +8804,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-lorbin_143": {
    "name": "\"BJGN01\"",
@@ -6637,11 +8839,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.31,
    "wid": 0.58,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-metabat_862_sub": {
    "name": "\"UBA11426\"",
@@ -6666,11 +8876,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.06,
    "wid": 0.51,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_5857": {
    "name": "\"DASUFP01\"",
@@ -6699,7 +8915,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_5692_sub": {
    "name": "\"CAMDGN01\"",
@@ -6728,7 +8950,15 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_038": {
    "name": "\"PBB1\"",
@@ -6757,7 +8987,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-lorbin_080": {
    "name": "\"UBA961\"",
@@ -6782,11 +9023,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.96,
    "wid": 0.49,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-lorbin_118": {
    "name": "\"SXXK01\"",
@@ -6810,11 +9057,24 @@ window.MM_REAL = {
    "morph": "budding",
    "len": 2.23,
    "wid": 1.61,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.3,
-   "flagella": "none",
-   "mood": "happy"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-comebin_6658": {
    "name": "Marimicrobium",
@@ -6838,11 +9098,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.4,
    "wid": 0.6,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_5057": {
    "name": "Nitrososphaera",
@@ -6868,7 +9135,13 @@ window.MM_REAL = {
    "amp": 0.4,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-semibin_126": {
    "name": "Sediminibacterium",
@@ -6896,7 +9169,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6505": {
    "name": "\"JAEYZM01\"",
@@ -6925,7 +9207,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_6999": {
    "name": "Pontimonas",
@@ -6953,7 +9241,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_153": {
    "like": "limno",
@@ -6964,7 +9260,14 @@ window.MM_REAL = {
    "mag": "dastool-lorbin_153",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Limnohabitans;s__",
    "genomeMb": 1.9,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 72% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 72% complete).",
+   "flagella": "polar",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_449": {
    "name": "\"CAMDTE01\"",
@@ -6993,7 +9296,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_639": {
    "name": "\"M0103\"",
@@ -7022,7 +9334,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_6681": {
    "name": "\"OLB9\"",
@@ -7051,7 +9369,18 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-metabat_10050": {
    "name": "Exiguobacterium",
@@ -7078,7 +9407,18 @@ window.MM_REAL = {
    "amp": 12,
    "speed": 0.8,
    "flagella": "peri",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-metabat_810_sub": {
    "name": "Cloacibacterium",
@@ -7106,7 +9446,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_1381": {
    "like": "flavo",
@@ -7117,7 +9463,21 @@ window.MM_REAL = {
    "mag": "dastool-comebin_1381",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp044368625",
    "genomeMb": 4.2,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 99% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 99% complete).",
+   "flagella": "none",
+   "amp": 6,
+   "speed": 0.45,
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-lorbin_246_sub": {
    "name": "Polaromonas",
@@ -7141,11 +9501,25 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.42,
    "wid": 0.61,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "photo": "anoxy",
+   "genes": [
+    "\ud83d\udfe3 purple light catcher",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili",
+    "\ud83d\udc8a makes vitamin B12"
+   ],
+   "geneFacts": [
+    "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_6265": {
    "name": "Acinetobacter",
@@ -7169,11 +9543,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.42,
    "wid": 0.61,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_2091": {
    "like": "flavo",
@@ -7184,7 +9565,19 @@ window.MM_REAL = {
    "mag": "dastool-comebin_2091",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 3.2,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 91% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 91% complete).",
+   "flagella": "none",
+   "amp": 6,
+   "speed": 0.45,
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_7979": {
    "like": "flavo",
@@ -7195,7 +9588,19 @@ window.MM_REAL = {
    "mag": "dastool-metabat_7979",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp964566045",
    "genomeMb": 3.4,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 87% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 87% complete).",
+   "flagella": "none",
+   "amp": 6,
+   "speed": 0.45,
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_768": {
    "name": "Phormidesmis",
@@ -7223,7 +9628,25 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "gas": true,
+   "rhodo": true,
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf88 gas bubbles",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83d\udc8a makes vitamin B12",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_049": {
    "name": "Pollutibacter",
@@ -7251,7 +9674,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_3565": {
    "like": "synecho",
@@ -7262,7 +9691,16 @@ window.MM_REAL = {
    "mag": "dastool-comebin_3565",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Cyanobium;s__Cyanobium sp947458155",
    "genomeMb": 2.3,
-   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 56% complete)."
+   "magFact": "Scientists rebuilt its genome from lake-water DNA (a MAG, about 56% complete).",
+   "flagella": "none",
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen."
+   ]
   },
   "dastool-comebin_1282": {
    "name": "Namhaeicola",
@@ -7290,7 +9728,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_666": {
    "name": "Pinibacter",
@@ -7318,7 +9762,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-lorbin_271": {
    "name": "\"JAAFJM01\"",
@@ -7347,7 +9800,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_9990": {
    "name": "Spirosoma",
@@ -7375,7 +9837,18 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_555": {
    "name": "\"UKL13-2\"",
@@ -7400,11 +9873,22 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.43,
    "wid": 0.61,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-comebin_3913": {
    "name": "Pseudopedobacter",
@@ -7432,7 +9916,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_2659": {
    "name": "Ferruginibacter",
@@ -7460,7 +9953,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_541": {
    "name": "\"1604HC\" family",
@@ -7485,11 +9984,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.05,
    "wid": 0.45,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_10516": {
    "name": "Lacisediminihabitans",
@@ -7513,11 +10018,23 @@ window.MM_REAL = {
    "morph": "vibrio",
    "len": 0.88,
    "wid": 0.39,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.5,
-   "flagella": "none",
-   "mood": "sparkle"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "sparkle",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_10963": {
    "name": "Arcicella",
@@ -7545,7 +10062,18 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-metabat_10796": {
    "name": "\"JAAFJT01\"",
@@ -7574,7 +10102,18 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-metabat_8124": {
    "name": "\"JAAFJU01\"",
@@ -7603,7 +10142,21 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "gas": true,
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83c\udf88 gas bubbles",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_045": {
    "name": "\"CAYOFF01\"",
@@ -7632,7 +10185,13 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_9361": {
    "name": "\"JAYSSF01\"",
@@ -7661,7 +10220,13 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1416": {
    "name": "Rudanella",
@@ -7685,11 +10250,25 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.55,
    "wid": 0.64,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
-   "flagella": "none",
-   "mood": "cool"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "cool",
+   "gas": true,
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf88 gas bubbles",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-comebin_6209": {
    "name": "\"JBBRNH01\"",
@@ -7714,11 +10293,23 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.46,
    "wid": 0.62,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
-   "flagella": "none",
-   "mood": "cool"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_509": {
    "name": "Parasediminibacterium",
@@ -7746,7 +10337,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_2226": {
    "name": "Ferruginibacter",
@@ -7774,7 +10374,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6672": {
    "name": "Sediminibacterium",
@@ -7802,7 +10408,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_513": {
    "name": "Fibrella",
@@ -7826,11 +10441,23 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.31,
    "wid": 0.58,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
-   "flagella": "none",
-   "mood": "cool"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_3451": {
    "name": "Sphingomicrobium",
@@ -7854,11 +10481,23 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.27,
    "wid": 0.54,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-vamb_6201": {
    "name": "Leadbetterella",
@@ -7886,7 +10525,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_3692": {
    "name": "\"JACMRA01\"",
@@ -7915,7 +10560,15 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_1994": {
    "name": "\"OLB9\"",
@@ -7944,7 +10597,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_5707": {
    "name": "Sphingorhabdus",
@@ -7968,11 +10630,21 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.23,
    "wid": 0.53,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_5974": {
    "name": "\"JBBRLW01\"",
@@ -7997,11 +10669,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.04,
    "wid": 0.51,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6590": {
    "name": "\"JAQUDN01\"",
@@ -8030,7 +10710,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_019": {
    "name": "\"JANLQX01\"",
@@ -8055,11 +10746,22 @@ window.MM_REAL = {
    "morph": "vibrio",
    "len": 0.87,
    "wid": 0.39,
-   "move": "drift",
-   "amp": 0.6,
-   "speed": 0.5,
-   "flagella": "none",
-   "mood": "sparkle"
+   "move": "swim",
+   "amp": 14,
+   "speed": 0.9,
+   "flagella": "polar",
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-vamb_750": {
    "name": "\"JBBROH01\"",
@@ -8086,7 +10788,17 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sleepy"
+   "mood": "sleepy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\uddec CRISPR virus defense",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-metabat_9523": {
    "name": "Ferruginibacter",
@@ -8114,7 +10826,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_723": {
    "name": "\"JBDLSO01\"",
@@ -8143,7 +10864,13 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_5169": {
    "name": "\"JACMOA01\"",
@@ -8170,7 +10897,17 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "shy"
+   "mood": "shy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-metabat_7417": {
    "name": "Sphingomonas",
@@ -8194,11 +10931,21 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.15,
    "wid": 0.49,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 smells food",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
+   ]
   },
   "dastool-metabat_4891": {
    "name": "\"GCA-2737665\"",
@@ -8223,11 +10970,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.14,
    "wid": 0.54,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_6145": {
    "name": "\"CANHHI01\"",
@@ -8252,11 +11005,18 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.65,
    "wid": 0.41,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83e\uddec CRISPR virus defense",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   },
   "dastool-maxbin_217_sub": {
    "name": "\"JAIYDB01\"",
@@ -8281,11 +11041,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 2.2,
    "wid": 0.55,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_1048_sub": {
    "name": "Saccharimonadales order",
@@ -8313,7 +11079,15 @@ window.MM_REAL = {
    "amp": 0,
    "speed": 1.0,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6686": {
    "name": "\"UBA4657\"",
@@ -8342,7 +11116,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_1579_sub": {
    "name": "Microcoleus",
@@ -8370,7 +11155,20 @@ window.MM_REAL = {
    "amp": 0.5,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "pili": true,
+   "photo": "oxy",
+   "genes": [
+    "\ud83c\udf3f makes oxygen",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_008": {
    "name": "Peredibacter",
@@ -8397,7 +11195,16 @@ window.MM_REAL = {
    "amp": 40,
    "speed": 3.0,
    "flagella": "polar",
-   "mood": "fierce"
+   "mood": "fierce",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_3994": {
    "name": "\"OLB11\"",
@@ -8426,7 +11233,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_6205_sub": {
    "name": "\"VGCI01\"",
@@ -8451,11 +11264,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.22,
    "wid": 0.52,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_281": {
    "name": "\"SCGC-AAA076-P13\"",
@@ -8480,11 +11299,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.06,
    "wid": 0.46,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_9265": {
    "name": "\"UBA9320\"",
@@ -8513,7 +11338,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_9234": {
    "name": "Polaribacter",
@@ -8541,7 +11375,13 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "genes": [
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_6941": {
    "name": "Pelagibacter",
@@ -8569,7 +11409,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.4,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-vamb_1373_sub": {
    "name": "Njordibacter",
@@ -8593,11 +11441,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.13,
    "wid": 0.48,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_258": {
    "name": "\"MAG-121220-bin8\"",
@@ -8622,11 +11476,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.74,
    "wid": 0.43,
-   "move": "glide",
-   "amp": 6,
-   "speed": 0.45,
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_229": {
    "name": "Marinomonas",
@@ -8654,7 +11516,17 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83d\udc8a makes vitamin B12"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can make vitamin B12, which many of my neighbours need but cannot make."
+   ]
   },
   "dastool-comebin_1427": {
    "name": "\"UBA10364\"",
@@ -8683,7 +11555,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-metabat_10771": {
    "name": "\"MAG-120531\"",
@@ -8712,7 +11593,16 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along."
+   ]
   },
   "dastool-comebin_4001": {
    "name": "\"CAJJBL01\"",
@@ -8741,7 +11631,13 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller."
+   ]
   },
   "dastool-lorbin_240": {
    "name": "\"D2472\"",
@@ -8766,11 +11662,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.11,
    "wid": 0.47,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-metabat_7163": {
    "name": "Aliivibrio",
@@ -8798,7 +11700,18 @@ window.MM_REAL = {
    "amp": 14,
    "speed": 1.0,
    "flagella": "polar",
-   "mood": "happy"
+   "mood": "happy",
+   "pili": true,
+   "genes": [
+    "\ud83c\udf00 swims with a flagellum",
+    "\ud83d\udc43 smells food",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
+    "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-vamb_782_sub": {
    "name": "\"SYAC01\"",
@@ -8826,7 +11739,17 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-comebin_2082": {
    "name": "Planktomarina",
@@ -8850,11 +11773,19 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.18,
    "wid": 0.51,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_6525": {
    "name": "Aquiluna",
@@ -8882,7 +11813,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-comebin_765": {
    "name": "Ascidiaceihabitans",
@@ -8906,11 +11845,17 @@ window.MM_REAL = {
    "morph": "rod",
    "len": 1.36,
    "wid": 0.58,
-   "move": "swim",
-   "amp": 14,
-   "speed": 1.0,
-   "flagella": "polar",
-   "mood": "happy"
+   "move": "drift",
+   "amp": 0.6,
+   "speed": 0.3,
+   "flagella": "none",
+   "mood": "happy",
+   "genes": [
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
+   ]
   },
   "dastool-comebin_271": {
    "name": "\"IMCC26256\"",
@@ -8939,7 +11884,15 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.5,
    "flagella": "none",
-   "mood": "sparkle"
+   "mood": "sparkle",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83c\udf43 drifter"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
+   ]
   },
   "dastool-lorbin_165": {
    "name": "\"UBA966\"",
@@ -8967,7 +11920,17 @@ window.MM_REAL = {
    "amp": 0.6,
    "speed": 0.3,
    "flagella": "none",
-   "mood": "happy"
+   "mood": "happy",
+   "rhodo": true,
+   "pili": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\ude9d grabby pili"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
+   ]
   },
   "dastool-vamb_118": {
    "name": "Sediminibacterium",
@@ -8995,17 +11958,28 @@ window.MM_REAL = {
    "amp": 6,
    "speed": 0.45,
    "flagella": "none",
-   "mood": "cool"
+   "mood": "cool",
+   "rhodo": true,
+   "genes": [
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udef7 glider",
+    "\ud83e\uddec CRISPR virus defense"
+   ],
+   "geneFacts": [
+    "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
+    "I have gliding genes: tiny conveyor belts on my surface pull me along.",
+    "My genome has CRISPR, a memory system that helps me fight off viruses."
+   ]
   }
  },
  "samples": [
   {
    "id": "group-a",
-   "name": "Acid-Lover Lake",
+   "name": "Lake Winnipeg",
    "tag": "REAL",
    "habitat": "freshwater",
-   "where": "46 freshwater samples (LWW) with a similar mix",
-   "blurb": "Acidobacteria and Fontibacterium rule here, with tiny acI drifters everywhere.",
+   "where": "46 samples, mostly from Lake Winnipeg (open-lake stations, surface and deep, and beaches), plus a few northern lakes",
+   "blurb": "Acid-loving Acidobacteria and Fontibacterium rule here, with tiny acI drifters everywhere.",
    "color": "#6ec6ff",
    "seed": 101,
    "nSamples": 46,
@@ -9015,6 +11989,200 @@ window.MM_REAL = {
    "projects": {
     "LWW": 46
    },
+   "sites": [
+    {
+     "lat": 56.16,
+     "lon": -96.24,
+     "n": 1,
+     "name": "Old Fish Camp Narrow"
+    },
+    {
+     "lat": 54.68,
+     "lon": -97.75,
+     "n": 1,
+     "name": "North End"
+    },
+    {
+     "lat": 54.62,
+     "lon": -97.79,
+     "n": 1,
+     "name": "Wapak"
+    },
+    {
+     "lat": 54.62,
+     "lon": -97.78,
+     "n": 1,
+     "name": "Beach Band Hall"
+    },
+    {
+     "lat": 54.63,
+     "lon": -97.79,
+     "n": 1,
+     "name": "Island Park"
+    },
+    {
+     "lat": 54.6,
+     "lon": -97.77,
+     "n": 1,
+     "name": "Mission Point"
+    },
+    {
+     "lat": 54.66,
+     "lon": -97.77,
+     "n": 1,
+     "name": "Saggitiwak"
+    },
+    {
+     "lat": 50.69,
+     "lon": -96.52,
+     "n": 1,
+     "name": "Victoria Beach (East) / Albert Beach"
+    },
+    {
+     "lat": 50.65,
+     "lon": -96.38,
+     "n": 2,
+     "name": "Station 7 / Station S7_SFC"
+    },
+    {
+     "lat": 50.7,
+     "lon": -96.79,
+     "n": 4,
+     "name": "S59_5m / Station S59_SFC"
+    },
+    {
+     "lat": 51.02,
+     "lon": -96.58,
+     "n": 4,
+     "name": "W9_9m / W9_5m"
+    },
+    {
+     "lat": 50.52,
+     "lon": -96.83,
+     "n": 1,
+     "name": "Station W12_SFC"
+    },
+    {
+     "lat": 50.85,
+     "lon": -96.77,
+     "n": 2,
+     "name": "W10_5m / W10_Sfc"
+    },
+    {
+     "lat": 50.85,
+     "lon": -96.48,
+     "n": 2,
+     "name": "CS_5m / CS_Sfc_A"
+    },
+    {
+     "lat": 50.26,
+     "lon": -96.06,
+     "n": 1,
+     "name": "Lac Du Bonnet"
+    },
+    {
+     "lat": 52.43,
+     "lon": -97.34,
+     "n": 1,
+     "name": "Station W7"
+    },
+    {
+     "lat": 52.27,
+     "lon": -97.19,
+     "n": 1,
+     "name": "Station W14"
+    },
+    {
+     "lat": 52.64,
+     "lon": -97.73,
+     "n": 1,
+     "name": "Station W6"
+    },
+    {
+     "lat": 53.41,
+     "lon": -97.91,
+     "n": 1,
+     "name": "Station 21"
+    },
+    {
+     "lat": 51.12,
+     "lon": -96.66,
+     "n": 1,
+     "name": "Station 6NS"
+    },
+    {
+     "lat": 51.17,
+     "lon": -96.38,
+     "n": 1,
+     "name": "Station 7NS"
+    },
+    {
+     "lat": 53.08,
+     "lon": -98.2,
+     "n": 1,
+     "name": "Station 39"
+    },
+    {
+     "lat": 53.26,
+     "lon": -99.02,
+     "n": 2,
+     "name": "Station W2"
+    },
+    {
+     "lat": 52.0,
+     "lon": -97.04,
+     "n": 1,
+     "name": "Station 54"
+    },
+    {
+     "lat": 51.78,
+     "lon": -96.86,
+     "n": 1,
+     "name": "Station W8"
+    },
+    {
+     "lat": 53.66,
+     "lon": -98.48,
+     "n": 1,
+     "name": "Station 34S"
+    },
+    {
+     "lat": 53.21,
+     "lon": -99.23,
+     "n": 1,
+     "name": "Station 28"
+    },
+    {
+     "lat": 51.14,
+     "lon": -96.42,
+     "n": 1,
+     "name": "Station 46S"
+    },
+    {
+     "lat": 53.17,
+     "lon": -97.84,
+     "n": 1,
+     "name": "Station W3"
+    },
+    {
+     "lat": 53.8,
+     "lon": -98.04,
+     "n": 1,
+     "name": "2 mile out"
+    },
+    {
+     "lat": 52.8,
+     "lon": -97.56,
+     "n": 1,
+     "name": "Station W5"
+    },
+    {
+     "lat": 51.14,
+     "lon": -96.62,
+     "n": 1,
+     "name": "Station 12B"
+    }
+   ],
    "mix": {
     "dastool-semibin_040": 0.134388,
     "dastool-maxbin_001": 0.127329,
@@ -9111,10 +12279,10 @@ window.MM_REAL = {
   },
   {
    "id": "group-b",
-   "name": "Open Lake Water",
+   "name": "Manitoba Lakes",
    "tag": "REAL",
    "habitat": "freshwater",
-   "where": "41 freshwater samples with a similar mix",
+   "where": "41 samples from lakes across Manitoba, from Ebb & Flow Lake to Split Lake and Assean Lake",
    "blurb": "Classic lake water: swarms of tiny Nanopelagicus, Polynucleobacter and Fontibacterium.",
    "color": "#7ed957",
    "seed": 102,
@@ -9129,6 +12297,146 @@ window.MM_REAL = {
     "?": 1,
     "GENICE": 1
    },
+   "sites": [
+    {
+     "lat": 56.11,
+     "lon": -96.47,
+     "n": 1,
+     "name": "Hole in the Rock Bay"
+    },
+    {
+     "lat": 50.64,
+     "lon": -96.98,
+     "n": 1,
+     "name": "Gimli Beach"
+    },
+    {
+     "lat": 56.28,
+     "lon": -95.92,
+     "n": 1,
+     "name": "Clark Lake"
+    },
+    {
+     "lat": 56.23,
+     "lon": -96.42,
+     "n": 1,
+     "name": "Assean Lake (west)"
+    },
+    {
+     "lat": 56.28,
+     "lon": -95.95,
+     "n": 1,
+     "name": "Split Clark Narrow"
+    },
+    {
+     "lat": 56.04,
+     "lon": -96.56,
+     "n": 1,
+     "name": "Grassy River"
+    },
+    {
+     "lat": 51.13,
+     "lon": -99.02,
+     "n": 3,
+     "name": "Ebb & Flow Lake / EbbFlow_Malcolm - 1"
+    },
+    {
+     "lat": 51.12,
+     "lon": -99.01,
+     "n": 3,
+     "name": "Ebb & Flow Lake / EbbFlow_Malcolm - 2"
+    },
+    {
+     "lat": 51.11,
+     "lon": -99.01,
+     "n": 3,
+     "name": "Ebb & Flow Lake / EbbFlow_Koe -1"
+    },
+    {
+     "lat": 51.12,
+     "lon": -99.03,
+     "n": 3,
+     "name": "Ebb & Flow Lake / EbbFlow_Koe - 2"
+    },
+    {
+     "lat": 51.65,
+     "lon": -99.92,
+     "n": 2,
+     "name": "Station WINRI"
+    },
+    {
+     "lat": 51.13,
+     "lon": -99.8,
+     "n": 2,
+     "name": "Station DALA"
+    },
+    {
+     "lat": 52.17,
+     "lon": -97.85,
+     "n": 1,
+     "name": "Station 65"
+    },
+    {
+     "lat": 52.1,
+     "lon": -97.42,
+     "n": 2,
+     "name": "Station 68"
+    },
+    {
+     "lat": 52.64,
+     "lon": -97.73,
+     "n": 1,
+     "name": "Station W6"
+    },
+    {
+     "lat": 51.52,
+     "lon": -99.55,
+     "n": 5,
+     "name": "Station LAMB"
+    },
+    {
+     "lat": 53.98,
+     "lon": -101.19,
+     "n": 1,
+     "name": "Station CWLA"
+    },
+    {
+     "lat": 54.57,
+     "lon": -101.39,
+     "n": 1,
+     "name": "Station ATPLA"
+    },
+    {
+     "lat": 54.59,
+     "lon": -101.36,
+     "n": 1,
+     "name": "Station FCRBLA"
+    },
+    {
+     "lat": 53.83,
+     "lon": -101.26,
+     "n": 2,
+     "name": "Station SARI"
+    },
+    {
+     "lat": 52.64,
+     "lon": -98.32,
+     "n": 1,
+     "name": "Station 45"
+    },
+    {
+     "lat": 52.89,
+     "lon": -97.39,
+     "n": 1,
+     "name": "Station 1NS"
+    },
+    {
+     "lat": 58.66,
+     "lon": -94.17,
+     "n": 1,
+     "name": "Station CMO"
+    }
+   ],
    "mix": {
     "dastool-maxbin_001": 0.272662,
     "dastool-lorbin_167": 0.102161,
@@ -9254,10 +12562,10 @@ window.MM_REAL = {
   },
   {
    "id": "group-c",
-   "name": "Thread-Bloom Lake",
+   "name": "Winnipeg Rivers",
    "tag": "REAL",
    "habitat": "freshwater",
-   "where": "25 freshwater samples with a similar mix",
+   "where": "25 samples from the Red and Assiniboine rivers in Winnipeg, The Forks and Fort Whyte",
    "blurb": "The most diverse slide! Look for long Planktothrix threads.",
    "color": "#ffb23f",
    "seed": 103,
@@ -9269,6 +12577,62 @@ window.MM_REAL = {
    "projects": {
     "LWW": 25
    },
+   "sites": [
+    {
+     "lat": 50.39,
+     "lon": -96.81,
+     "n": 1,
+     "name": "Station 1"
+    },
+    {
+     "lat": 50.43,
+     "lon": -96.83,
+     "n": 1,
+     "name": "Station 2"
+    },
+    {
+     "lat": 49.89,
+     "lon": -97.13,
+     "n": 7,
+     "name": "Station FORK / The Forks"
+    },
+    {
+     "lat": 49.82,
+     "lon": -97.22,
+     "n": 1,
+     "name": "Fort Whyte Lake Muir"
+    },
+    {
+     "lat": 49.87,
+     "lon": -97.13,
+     "n": 4,
+     "name": "Churchill Drive/ Manitoba Canoe & Kayak Center"
+    },
+    {
+     "lat": 49.83,
+     "lon": -97.22,
+     "n": 1,
+     "name": "Fort Whyte Lake Cargill"
+    },
+    {
+     "lat": 49.75,
+     "lon": -97.14,
+     "n": 5,
+     "name": "Station SNCB / St. Norbert / Courchaine Bridge"
+    },
+    {
+     "lat": 50.09,
+     "lon": -96.51,
+     "n": 1,
+     "name": "Selkirk Park"
+    },
+    {
+     "lat": 49.9,
+     "lon": -97.11,
+     "n": 2,
+     "name": "Station SBLP"
+    }
+   ],
    "mix": {
     "dastool-vamb_534": 0.064708,
     "dastool-lorbin_084": 0.048861,
@@ -9410,10 +12774,10 @@ window.MM_REAL = {
   },
   {
    "id": "group-d",
-   "name": "Green Bloom Water",
+   "name": "Prairie Bloom Lakes",
    "tag": "REAL",
    "habitat": "cyano",
-   "where": "16 samples, most taken from cyanobacteria blooms",
+   "where": "16 samples, most from lakes with cyanobacteria blooms",
    "blurb": "Bloom water full of recyclers like Flavobacterium, plus Microcystis colonies.",
    "color": "#ff7eb6",
    "seed": 104,
@@ -9426,6 +12790,32 @@ window.MM_REAL = {
     "LWW": 12,
     "QEI": 4
    },
+   "sites": [
+    {
+     "lat": 50.7,
+     "lon": -96.56,
+     "n": 1,
+     "name": "Victoria Beach (West)"
+    },
+    {
+     "lat": 49.4,
+     "lon": -99.63,
+     "n": 5,
+     "name": "Station PELA"
+    },
+    {
+     "lat": 50.96,
+     "lon": -101.41,
+     "n": 4,
+     "name": "Station LOTP"
+    },
+    {
+     "lat": 52.9,
+     "lon": -99.5,
+     "n": 2,
+     "name": "Station KWKLA"
+    }
+   ],
    "mix": {
     "dastool-metabat_6681": 0.123155,
     "dastool-metabat_10050": 0.084661,
@@ -9507,11 +12897,11 @@ window.MM_REAL = {
   },
   {
    "id": "group-e",
-   "name": "Northern Waters",
+   "name": "Churchill, Hudson Bay",
    "tag": "REAL",
    "habitat": "freshwater",
-   "where": "9 freshwater samples (GENICE) with a similar mix",
-   "blurb": "Ocean-style microbes like Pelagibacter (SAR11) and Polaribacter show up here.",
+   "where": "9 samples from the Churchill Marine Observatory on Hudson Bay, December 2024",
+   "blurb": "Ocean microbes like Pelagibacter (SAR11) and Polaribacter live here.",
    "color": "#a77bff",
    "seed": 105,
    "nSamples": 9,
@@ -9521,6 +12911,20 @@ window.MM_REAL = {
    "projects": {
     "GENICE": 9
    },
+   "sites": [
+    {
+     "lat": 58.79,
+     "lon": -94.19,
+     "n": 5,
+     "name": "Station CMO"
+    },
+    {
+     "lat": 58.78,
+     "lon": -94.2,
+     "n": 4,
+     "name": "Station CMO"
+    }
+   ],
    "mix": {
     "dastool-maxbin_001": 0.301548,
     "dastool-metabat_281": 0.054414,
