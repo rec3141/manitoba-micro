@@ -326,27 +326,30 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
 - If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji.`;
   }
   const webOn = () => store.get('orWeb', true);
+  // shared chat relay (tools: relay/chat.php); same folder when the game is served from cryomics.org
+  const RELAY = location.hostname.endsWith('cryomics.org') ? 'chat.php' : 'https://cryomics.org/manitoba-micro/chat.php';
+  const RELAY_MODELS = ['anthropic/claude-haiku-5.5', 'qwen/qwen4-35b-a3b', 'deepseek/deepseek-v4.1-flash', 'openai/gpt-6-luna'];
   async function send(text) {
     const T = W.taxa[W.tax[cardCell]], key = chatKey(), msgs = chats[key] || (chats[key] = []);
     msgs.push({ role: 'user', content: text });
     const reply = { role: 'assistant', content: '' }; msgs.push(reply); renderChat();
     const box = $('chatLog'), bubble = box.lastElementChild; bubble.classList.add('typing'); bubble.textContent = '…';
-    const apiKey = store.get('orKey', '');
-    if (!apiKey) {
-      reply.content = `My chat line isn't plugged in yet! A grown-up can add an OpenRouter key with the ⚙️ button. Until then, here's a fact: ${T.facts[Math.floor(Math.random() * T.facts.length)]}`;
-      bubble.classList.remove('typing'); bubble.textContent = reply.content; return;
-    }
+    // with a key: straight to OpenRouter, any model. Without: the shared relay on cryomics.org (cheap models, rate-limited)
+    const apiKey = store.get('orKey', ''), model = store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL;
     try {
-      const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+      const res = await fetch(apiKey ? 'https://openrouter.ai/api/v1/chat/completions' : RELAY, {
         method: 'POST',
-        headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' },
-        body: JSON.stringify({
+        headers: apiKey ? { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' } : { 'Content-Type': 'application/json' },
+        body: JSON.stringify(!apiKey ? {
+          model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: { k4: 200, g58: 350, g912: 700 }[band],
+          messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
+        } : {
           model: store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL, stream: true, max_tokens: { k4: 200, g58: 350, g912: 700 }[band],
           ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}),
           messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
         })
       });
-      if (!res.ok) throw new Error(`OpenRouter said ${res.status}: ${(await res.text()).slice(0, 200)}`);
+      if (!res.ok) { let t = await res.text(); try { t = JSON.parse(t).error?.message || JSON.parse(t).error || t; } catch { } throw new Error(String(t).slice(0, 200)); }
       const rd = res.body.getReader(), dec = new TextDecoder(), srcs = []; let buf = '';
       bubble.classList.remove('typing'); bubble.textContent = '';
       for (; ;) {
@@ -368,7 +371,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       bubble.textContent = reply.content;
       if (srcs.length) { reply.sources = srcs.slice(0, 4); appendSources(bubble, reply.sources); }
     } catch (err) {
-      reply.content = '📡 Oops, my signal got lost. ' + err.message;
+      reply.content = '📡 Oops, my signal got lost. ' + err.message + ` Meanwhile, here's a fact: ${T.facts[Math.floor(Math.random() * T.facts.length)]}`;
       bubble.classList.remove('typing'); bubble.textContent = reply.content;
     }
   }

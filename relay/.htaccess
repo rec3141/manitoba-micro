@@ -1,0 +1,2 @@
+# no gzip on the streamed chat replies
+SetEnvIfNoCase Request_URI chat\.php$ no-gzip=1

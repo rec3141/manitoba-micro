@@ -49,3 +49,11 @@ The old hand-made demo slides are gone; every slide is real. Next:
 3. **Interactions.** Add an agent layer for the cells near the view: predators (Bdellovibrio), epibionts and parasites, phage infection, chemotaxis toward algae and detritus.
 4. **More diversity:** protists, algae, rotifers and viruses from the eukaryotic and MGE bins.
 5. **A chat proxy for classroom deployments**, so no key sits in a browser.
+
+## Shared chat relay
+
+Students can chat without their own key: `relay/chat.php` runs on DreamHost at
+https://cryomics.org/manitoba-micro/chat.php and adds a server-side OpenRouter key (kept in
+`~/.config/manitoba-micro/openrouter.key` on the server, never in this repo). It allows only the $ models,
+caps reply length, and rate-limits each visitor (40 per hour, 150 per day, 4,000 per day overall) using salted
+IP hashes; chats are not stored. A key pasted in ⚙️ Settings bypasses the relay. Deploy with `tools/deploy-cryomics.sh`.
