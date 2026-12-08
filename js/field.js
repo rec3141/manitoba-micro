@@ -205,7 +205,7 @@
       n.vis = [x0, y0, x1, y1];
       return Math.min((x1 - x0) * 0.86 / n.tw, (y1 - y0) * 0.45);
     };
-    const label = n => n.k == null ? n.name : (F.known && F.known.has(W.taxa[n.k].id) ? n.name : '???');
+    const label = n => n.name; // the taxonomy map always shows names (found or not)
     ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
     const heads = [];
     (function walk(list) {
@@ -219,7 +219,7 @@
         const room = kids.length && (f >= cap * 0.8 || (vx1 - vx0 > 0.6 * Wc && vy1 - vy0 > 0.6 * Hc)) && Math.max(...kids.map(c => c.name ? fit(c) : 0)) >= Math.min(30, Wc / 16);
         const covers = vx1 - vx0 >= Wc - 1 && vy1 - vy0 >= Hc - 1; // the whole view is inside this box
         if (room || covers || f > cap * 4) { heads.push(n); walk(kids); continue; } // header mode
-        const txt = label(n), hush = txt === '???', fs = Math.min(f, hush ? 30 : cap), [x0, y0, x1, y1] = n.vis; // not-yet-found microbes stay quiet
+        const txt = label(n), hush = false, fs = Math.min(f, hush ? 30 : cap), [x0, y0, x1, y1] = n.vis; // not-yet-found microbes stay quiet
         if ((y0 + y1) / 2 < TOP - 10) continue; // a sliver hidden behind the top bar
         ctx.globalAlpha = (n.level === 1 ? 0.85 : 0.75) * (0.4 + 0.6 * dA) * (hush ? 0.55 : 1);
         ctx.font = font(900, fs); ctx.lineWidth = Math.max(2, fs * 0.14); ctx.strokeStyle = 'rgba(255,255,255,0.85)';

@@ -14,14 +14,13 @@
 
 <header class="top">
   <div class="brand"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></div>
-  <button id="slideBtn" class="pill"><span id="slideDrop" class="drop"></span><span id="slideName">…</span><span class="small">Switch slide ▾</span></button>
+  <button id="slideBtn" class="pill"><span id="slideDrop" class="drop"></span><span id="slideName">…</span><span class="small">▾</span></button>
+  <button id="mapBtn" class="round" title="Map: where the water came from" aria-label="Map">🗺️</button>
   <div class="spacer"></div>
   <button id="bandBtn" class="pill" title="Level: changes how much detail microbes give">🎒 <b id="bandName">Intermediate</b></button>
-  <button id="mapBtn" class="round" title="Map: where the water came from" aria-label="Map">🗺️</button>
   <button id="logBtn" class="pill">📒 <span class="logword">Microbe Log</span> <b id="foundCount">0/0</b></button>
   <button id="pauseBtn" class="round" title="Pause">⏸</button>
-  <button id="helpBtn" class="round" title="How to play">?</button>
-  <button id="settingsBtn" class="round" title="Settings">⚙️</button>
+  <button id="helpBtn" class="round" title="How to play and settings" aria-label="How to play and settings">?</button>
 </header>
 
 <div class="zoombox">
@@ -92,15 +91,12 @@
     <li>👆 <b>Tap</b> a microbe to meet it, and chat with it</li>
     <li>⏸ <b>Pause</b> (or press space) to freeze the microbes for a closer look</li>
     <li>📒 Collect them all in your <b>Microbe Log</b>. Some are super rare!</li>
-    <li>🎒 Pick a <b>level</b>: <b>Basic</b> (made for kindergarten to grade 4), <b>Intermediate</b> (grades 5 to 8) or <b>Advanced</b> (grades 9 to 12). It changes how much detail the microbes give.</li>
+    <li>🎒 Pick a <b>level</b>: <b>Basic</b> (made for kindergarten to grade 4), <b>Intermediate</b> (grades 5 to 8) or <b>Advanced</b> (grades 9 to 12) or <b>Professional</b> (university and beyond: the full genome data and technical words). It changes how much detail the microbes give.</li>
     <li>🗺️ The <b>map</b> shows where each slide's water came from.</li>
-    <li>🧩 Turn on the <b>taxonomy map</b> in ⚙️ Settings to sort the microbes into boxes by family, sized by how many there are.</li>
+    <li>🧩 Turn on the <b>taxonomy map</b> in ⚙️ Settings below to sort the microbes into boxes by family, sized by how many there are.</li>
   </ul>
-  <form method="dialog"><button class="big">Let's explore!</button></form>
-</dialog>
-
-<dialog id="settings">
-  <h2>⚙️ Settings (for grown-ups)</h2>
+  <details id="settingsBox" class="settings">
+  <summary>⚙️ Settings (for grown-ups): chat model, your own key, taxonomy map</summary>
   <p>Microbe chat works right away through a shared connection that uses the $ models (with daily limits). To use any model, paste your own <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> key. It stays in this browser only.</p>
   <form method="dialog" class="col">
   <label>OpenRouter API key<input id="orKey" type="password" placeholder="sk-or-…" autocomplete="off"></label>
@@ -118,7 +114,10 @@
   <label class="check"><input id="treeMap" type="checkbox"> 🧩 Taxonomy map: sort the microbes into boxes by family tree (phylum, class, family), each box sized by how many cells it holds</label>
   <label class="check"><input id="orWeb" type="checkbox"> Let microbes look things up on the web (adds a small search cost per message)</label>
   <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button><button id="settingsSave" class="big">Save</button></div></form>
+  </details>
+  <form method="dialog"><button class="big">Let's explore!</button></form>
 </dialog>
+
 
 <script src="js/vendor/leaflet/leaflet.js"></script>
 <script src="js/data.js"></script>

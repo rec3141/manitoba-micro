@@ -232,7 +232,7 @@
       : T.genes && !T.ownText ? T.genes.map(t => `<span class="chip gene" title="Found in this microbe's genome">${esc(t)}</span>`).join('')
       : T.traits.map(t => `<span class="chip">${esc(t)}</span>`).join('');
     const tree = T.mag ? T.lineage.replace(/;s__$/, '').split(';').map(x => x.slice(3)).filter(Boolean).join(' › ') : '';
-    $('cardMag').textContent = !T.mag || band === 'k4' ? '' : band === 'g58' ? `Family tree: ${tree}`
+    $('cardMag').textContent = !T.mag || band === 'k4' || band === 'pro' ? '' : band === 'g58' ? `Family tree: ${tree}`
       : `Genome ${T.mag}${T.genomeMb ? ` · ${T.genomeMb} Mb` : ''} · GTDB: ${tree}`;
     if (T.mag && !magInfo(T)) loadMagInfo(T, () => { if (cardCell === i) openCard(i); });
     $('chatBtn').textContent = `💬 Chat with ${T.nickname}`;
@@ -241,11 +241,11 @@
     renderChat();
   }
   // ---------- grade bands and per-MAG dossiers (js/mags/<mag>.js, loaded on demand) ----------
-  const BANDS = { k4: 'Basic', g58: 'Intermediate', g912: 'Advanced' }, BAND_AGE = { k4: 'aged about 5 to 9 (kindergarten to grade 4)', g58: 'aged about 10 to 13 (grades 5 to 8)', g912: 'aged about 14 to 18 (grades 9 to 12)' };
+  const BANDS = { k4: 'Basic', g58: 'Intermediate', g912: 'Advanced', pro: 'Professional' }, BAND_AGE = { k4: 'aged about 5 to 9 (kindergarten to grade 4)', g58: 'aged about 10 to 13 (grades 5 to 8)', g912: 'aged about 14 to 18 (grades 9 to 12)', pro: 'who is a university student, teacher or professional scientist' };
   let band = store.get('band', 'g58'); if (!BANDS[band]) band = 'g58';
   window.MM_MAGINFO = window.MM_MAGINFO || {};
   const magInfo = T => T.mag && MM_MAGINFO[T.mag];
-  const bandInfo = T => { const I = magInfo(T); return I && I.bands && I.bands[band]; };
+  const bandInfo = T => { const I = magInfo(T); return I && I.bands && (I.bands[band] || (band === 'pro' && I.bands.g912)); };
   const loading = {};
   function loadMagInfo(T, cb) {
     if (loading[T.mag]) return; loading[T.mag] = 1;
@@ -337,14 +337,14 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
 # How to talk
 - LENGTH: ${LENGTH[band]} This is a hard limit, even for big questions: pick the one most interesting thing and offer to say more.
 - Speak in the first person as this microbe: warm, playful and a little funny.
-- Match the student's level: ${band === 'k4' ? 'everyday words a 6-year-old knows, no numbers bigger than 100, no science jargon.' : band === 'g58' ? 'explain any science word you use, simple numbers are fine.' : 'proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.'}
+- Match the student's level: ${band === 'k4' ? 'everyday words a 6-year-old knows, no numbers bigger than 100, no science jargon.' : band === 'g58' ? 'explain any science word you use, simple numbers are fine.' : band === 'g912' ? 'proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.' : 'full technical vocabulary, no need to define standard terms: gene and protein names, KEGG modules and KOs, Pfam domains, CAZy families, antiSMASH classes, numbers with units. Stay in character but put precision first. Always weigh the evidence: MAG completeness and contamination, a gene not found is not proof of absence, single genes versus complete pathways, and what is inferred from relatives.'}${band === 'pro' && B.facts ? '\n\n# Technical fact sheet (from your genome annotation)\n' + B.hello + '\n' + B.facts.map(f => '- ' + f).join('\n') : ''}
 - Be scientifically accurate. Separate what your genome shows from what is known about relatives, and say plainly when scientists don't know. Never invent facts, numbers or studies.
 - Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate. Do not say that you are searching; just answer. Never put links or URLs in your reply: the sources are shown to the student separately.' : ''}
 - If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji. Write plain text only: no Markdown, asterisks, headings or bullet lists.
 - Remember the LENGTH limit: ${LENGTH[band]}`;
   }
   const webOn = () => store.get('orWeb', true);
-  const LENGTH = { k4: 'at most 2 short sentences, under 30 words.', g58: 'at most 4 sentences, under 80 words.', g912: 'at most 6 sentences, under 150 words.' };
+  const LENGTH = { k4: 'at most 2 short sentences, under 30 words.', g58: 'at most 4 sentences, under 80 words.', g912: 'at most 6 sentences, under 150 words.', pro: 'at most 2 short paragraphs, under 220 words.' };
   // tidy a model reply for the plain-text bubble: inline links become sources, Markdown goes, glued sentences get a space
   function tidy(text, srcs, cut) {
     let t = text.replace(/\(?\[([^\]]+)\]\((https?:[^)\s]+)\)\)?/g, (m, label, url) => {
@@ -370,7 +370,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     // with a key: straight to OpenRouter, any model. Without: the shared relay on cryomics.org (cheap models, rate-limited)
     const apiKey = store.get('orKey', '').trim().replace(/^["']|["']$/g, ''), model = store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL;
     const history = [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))];
-    const maxTok = { k4: 250, g58: 450, g912: 800 }[band];
+    const maxTok = { k4: 250, g58: 450, g912: 800, pro: 1100 }[band];
     const viaRelay = () => fetch(RELAY, { method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: maxTok, messages: history }) });
     // thinking off keeps replies quick and cheap; models that insist on it (e.g. Claude Opus 5.5) get low effort,
@@ -446,13 +446,12 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     const pause = () => { F.paused = !F.paused; $('pauseBtn').textContent = F.paused ? '▶' : '⏸'; $('pauseBtn').title = F.paused ? 'Play' : 'Pause'; $('pauseBtn').classList.toggle('on', F.paused); };
     $('pauseBtn').onclick = pause;
     addEventListener('keydown', e => { if (e.key === ' ' && !e.target.closest('input,textarea,button')) { e.preventDefault(); pause(); } });
-    $('helpBtn').onclick = () => $('intro').showModal();
     $('mapBtn').onclick = openMap;
     $('bandName').textContent = BANDS[band];
     $('bandBtn').onclick = () => { const ks = Object.keys(BANDS); setBand(ks[(ks.indexOf(band) + 1) % ks.length]); toast(`🎒 Level: <b>${BANDS[band]}</b>`); };
-    $('settingsBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
+    $('helpBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
       if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
-      sel.value = mv; $('treeMap').checked = World.LAYOUT === 'tree'; $('settings').showModal(); };
+      sel.value = mv; $('treeMap').checked = World.LAYOUT === 'tree'; $('intro').showModal(); };
     $('treeMap').onchange = () => { const lay = $('treeMap').checked ? 'tree' : 'mix'; store.set('layout', lay); setLayout(lay); };
     $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
     $('resetLog').onclick = () => { found = {}; store.set('found', found); renderLog(); };
@@ -462,9 +461,10 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     World.LAYOUT = h.layout === 'tree' || h.layout === 'mix' ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);
-    const opts = h.x ? { x: +h.x, y: +h.y, mag: +h.mag } : h.mag ? { mag: +h.mag } : null;
+    const num = v => Number.isFinite(+v) && v !== '' && v != null ? +v : undefined; // partial links must not give the camera NaN
+    const opts = num(h.x) != null ? { x: num(h.x), y: num(h.y) || 0, ...(num(h.mag) ? { mag: num(h.mag) } : {}) } : num(h.mag) ? { mag: num(h.mag) } : null;
     loadSample(Math.max(0, D.samples.findIndex(s => s.id === want)), opts);
-    if (!store.get('seenIntro', false) && !h.x) { $('intro').showModal(); store.set('seenIntro', true); }
+    if (!store.get('seenIntro', false) && !h.x) { $('helpBtn').onclick(); store.set('seenIntro', true); }
     if (h.bench) setTimeout(() => { // synchronous render timing: #...&bench=1
       const t0 = performance.now(); for (let j = 0; j < 20; j++) F.renderOnce();
       console.log('[manitoba-micro] bench', ((performance.now() - t0) / 20).toFixed(1), 'ms/frame at ×' + Math.round(F.mag()), F.cellsInView(), 'cells in view');
