@@ -1,0 +1,998 @@
+{
+ "dastool-comebin_004": {
+  "new": "Kori",
+  "old": "Nib"
+ },
+ "dastool-comebin_008": {
+  "new": "Pima",
+  "old": "Perry"
+ },
+ "dastool-comebin_019": {
+  "new": "Lubo",
+  "old": "Bean"
+ },
+ "dastool-comebin_034": {
+  "new": "Teno",
+  "old": "Mochi"
+ },
+ "dastool-comebin_038": {
+  "new": "Hako",
+  "old": "Dot"
+ },
+ "dastool-comebin_045": {
+  "new": "Rife",
+  "old": "Tuli"
+ },
+ "dastool-comebin_083": {
+  "new": "Sparky",
+  "old": "Fizz"
+ },
+ "dastool-comebin_090": {
+  "new": "Feha",
+  "old": "Dot"
+ },
+ "dastool-comebin_1015": {
+  "new": "Luro",
+  "old": "Bean"
+ },
+ "dastool-comebin_1016": {
+  "new": "Piri",
+  "old": "Perry"
+ },
+ "dastool-comebin_1033": {
+  "new": "Nota",
+  "old": "Momo"
+ },
+ "dastool-comebin_1054": {
+  "new": "Ripi",
+  "old": "Kiki"
+ },
+ "dastool-comebin_1095": {
+  "new": "Bopa",
+  "old": "Pseudi"
+ },
+ "dastool-comebin_110": {
+  "new": "Bopi",
+  "old": "Lumi"
+ },
+ "dastool-comebin_1100": {
+  "new": "Rivi",
+  "old": "Tiko"
+ },
+ "dastool-comebin_1113": {
+  "new": "Button",
+  "old": "Kiki"
+ },
+ "dastool-comebin_1127": {
+  "new": "Zaro",
+  "old": "Lutty"
+ },
+ "dastool-comebin_117": {
+  "new": "Zavi",
+  "old": "Boba"
+ },
+ "dastool-comebin_1186": {
+  "new": "Mife",
+  "old": "Lutty"
+ },
+ "dastool-comebin_1194": {
+  "new": "Kote",
+  "old": "Nori"
+ },
+ "dastool-comebin_1249": {
+  "new": "Glimmer",
+  "old": "Boba"
+ },
+ "dastool-comebin_1274": {
+  "new": "Snickers",
+  "old": "Pip"
+ },
+ "dastool-comebin_1281": {
+  "new": "Piha",
+  "old": "Tuli"
+ },
+ "dastool-comebin_1306": {
+  "new": "Riko",
+  "old": "Peppy"
+ },
+ "dastool-comebin_1314": {
+  "new": "Femi",
+  "old": "Fizz"
+ },
+ "dastool-comebin_1395": {
+  "new": "Boko",
+  "old": "Laccy"
+ },
+ "dastool-comebin_1399": {
+  "new": "Jumi",
+  "old": "Kiki"
+ },
+ "dastool-comebin_1414": {
+  "new": "Dewdrop",
+  "old": "Perry"
+ },
+ "dastool-comebin_1484": {
+  "new": "Peanut",
+  "old": "Lumi"
+ },
+ "dastool-comebin_1561_sub": {
+  "new": "Kono",
+  "old": "Verry"
+ },
+ "dastool-comebin_167": {
+  "new": "Suri",
+  "old": "Ally"
+ },
+ "dastool-comebin_1755": {
+  "new": "Hata",
+  "old": "Tiko"
+ },
+ "dastool-comebin_1820": {
+  "new": "Ropi",
+  "old": "Dot"
+ },
+ "dastool-comebin_183": {
+  "new": "Teta",
+  "old": "Bean"
+ },
+ "dastool-comebin_1991": {
+  "new": "Paki",
+  "old": "Jelly"
+ },
+ "dastool-comebin_1994": {
+  "new": "Tefe",
+  "old": "Nori"
+ },
+ "dastool-comebin_2082": {
+  "new": "Saffron",
+  "old": "Plani"
+ },
+ "dastool-comebin_2091": {
+  "new": "Gizmo",
+  "old": "Flavi"
+ },
+ "dastool-comebin_2226": {
+  "new": "Ripa",
+  "old": "Ferry"
+ },
+ "dastool-comebin_2251": {
+  "new": "Chickpea",
+  "old": "Wisp"
+ },
+ "dastool-comebin_2308": {
+  "new": "Pami",
+  "old": "Aurry"
+ },
+ "dastool-comebin_243_sub": {
+  "new": "Felu",
+  "old": "Hahhy"
+ },
+ "dastool-comebin_246": {
+  "new": "Pigo",
+  "old": "Sphini"
+ },
+ "dastool-comebin_2504": {
+  "new": "Paro",
+  "old": "Sprout"
+ },
+ "dastool-comebin_253": {
+  "new": "Tevi",
+  "old": "Rhodi"
+ },
+ "dastool-comebin_2536": {
+  "new": "Luki",
+  "old": "Wisp"
+ },
+ "dastool-comebin_2570": {
+  "new": "Bofe",
+  "old": "Nib"
+ },
+ "dastool-comebin_2573": {
+  "new": "Nopa",
+  "old": "Jelly"
+ },
+ "dastool-comebin_2588": {
+  "new": "Tepi",
+  "old": "Tiko"
+ },
+ "dastool-comebin_2643": {
+  "new": "Viza",
+  "old": "Dot"
+ },
+ "dastool-comebin_271": {
+  "new": "Hafe",
+  "old": "Sprout"
+ },
+ "dastool-comebin_3045": {
+  "new": "Novi",
+  "old": "Jelly"
+ },
+ "dastool-comebin_3184": {
+  "new": "Tepa",
+  "old": "Taro"
+ },
+ "dastool-comebin_325": {
+  "new": "Tafe",
+  "old": "Meggy"
+ },
+ "dastool-comebin_3336": {
+  "new": "Miko",
+  "old": "Peppy"
+ },
+ "dastool-comebin_3341": {
+  "new": "Bori",
+  "old": "Pip"
+ },
+ "dastool-comebin_337": {
+  "new": "Mivi",
+  "old": "Rhodi"
+ },
+ "dastool-comebin_3523": {
+  "new": "Pibo",
+  "old": "Tuli"
+ },
+ "dastool-comebin_362": {
+  "new": "Febo",
+  "old": "Terry"
+ },
+ "dastool-comebin_3692": {
+  "new": "Kife",
+  "old": "Peppy"
+ },
+ "dastool-comebin_3710": {
+  "new": "Tapa",
+  "old": "Nori"
+ },
+ "dastool-comebin_3730": {
+  "new": "Gomi",
+  "old": "Pebble"
+ },
+ "dastool-comebin_3731": {
+  "new": "Viha",
+  "old": "Puff"
+ },
+ "dastool-comebin_3841": {
+  "new": "Teri",
+  "old": "Mochi"
+ },
+ "dastool-comebin_3982": {
+  "new": "Zephyr",
+  "old": "Pip"
+ },
+ "dastool-comebin_3994": {
+  "new": "Pama",
+  "old": "Peppy"
+ },
+ "dastool-comebin_4125_sub": {
+  "new": "Sprinkle",
+  "old": "Puff"
+ },
+ "dastool-comebin_413": {
+  "new": "Risu",
+  "old": "Aqqy"
+ },
+ "dastool-comebin_4216": {
+  "new": "Domino",
+  "old": "Jelly"
+ },
+ "dastool-comebin_4223_sub": {
+  "new": "Moss",
+  "old": "Nano"
+ },
+ "dastool-comebin_4228": {
+  "new": "Toffee",
+  "old": "Polly"
+ },
+ "dastool-comebin_4284": {
+  "new": "Nopi",
+  "old": "Lumi"
+ },
+ "dastool-comebin_444": {
+  "new": "Noko",
+  "old": "Nib"
+ },
+ "dastool-comebin_4473": {
+  "new": "Mate",
+  "old": "Puff"
+ },
+ "dastool-comebin_449": {
+  "new": "Zaki",
+  "old": "Tiko"
+ },
+ "dastool-comebin_4689": {
+  "new": "Zaju",
+  "old": "Kiki"
+ },
+ "dastool-comebin_471": {
+  "new": "Viju",
+  "old": "Bean"
+ },
+ "dastool-comebin_484": {
+  "new": "Hari",
+  "old": "Bean"
+ },
+ "dastool-comebin_4911": {
+  "new": "Ropa",
+  "old": "Nib"
+ },
+ "dastool-comebin_5024": {
+  "new": "Pilu",
+  "old": "Nano"
+ },
+ "dastool-comebin_5057": {
+  "new": "Rite",
+  "old": "Nitty"
+ },
+ "dastool-comebin_5111": {
+  "new": "Mipi",
+  "old": "Nori"
+ },
+ "dastool-comebin_5176": {
+  "new": "Feki",
+  "old": "Perry"
+ },
+ "dastool-comebin_5288": {
+  "new": "Haki",
+  "old": "Wisp"
+ },
+ "dastool-comebin_5303": {
+  "new": "Zama",
+  "old": "Peppy"
+ },
+ "dastool-comebin_5317": {
+  "new": "Twig",
+  "old": "Polly"
+ },
+ "dastool-comebin_541": {
+  "new": "Mango",
+  "old": "Nib"
+ },
+ "dastool-comebin_555": {
+  "new": "Pudding",
+  "old": "Bloop"
+ },
+ "dastool-comebin_5557": {
+  "new": "Piza",
+  "old": "Polly"
+ },
+ "dastool-comebin_5692_sub": {
+  "new": "Piro",
+  "old": "Pip"
+ },
+ "dastool-comebin_5806": {
+  "new": "Suza",
+  "old": "Dot"
+ },
+ "dastool-comebin_5817": {
+  "new": "Goko",
+  "old": "Lumi"
+ },
+ "dastool-comebin_5857": {
+  "new": "Juma",
+  "old": "Fizz"
+ },
+ "dastool-comebin_5974": {
+  "new": "Rosu",
+  "old": "Boba"
+ },
+ "dastool-comebin_5984": {
+  "new": "Piju",
+  "old": "Lutty"
+ },
+ "dastool-comebin_6145": {
+  "new": "Zago",
+  "old": "Taro"
+ },
+ "dastool-comebin_6148": {
+  "new": "Fero",
+  "old": "Tuli"
+ },
+ "dastool-comebin_6162": {
+  "new": "Pabo",
+  "old": "Peppy"
+ },
+ "dastool-comebin_6181": {
+  "new": "Paza",
+  "old": "Jelly"
+ },
+ "dastool-comebin_6205_sub": {
+  "new": "Mako",
+  "old": "Pip"
+ },
+ "dastool-comebin_6207": {
+  "new": "Gopi",
+  "old": "Sprout"
+ },
+ "dastool-comebin_6209": {
+  "new": "Gote",
+  "old": "Wisp"
+ },
+ "dastool-comebin_6223": {
+  "new": "Bota",
+  "old": "Nori"
+ },
+ "dastool-comebin_6225": {
+  "new": "Kisu",
+  "old": "Syn"
+ },
+ "dastool-comebin_6258": {
+  "new": "Kino",
+  "old": "Pip"
+ },
+ "dastool-comebin_6265": {
+  "new": "Tumble",
+  "old": "Accy"
+ },
+ "dastool-comebin_6288": {
+  "new": "Tapi",
+  "old": "Polly"
+ },
+ "dastool-comebin_6291": {
+  "new": "Lugo",
+  "old": "Pip"
+ },
+ "dastool-comebin_6313": {
+  "new": "Sesame",
+  "old": "Polly"
+ },
+ "dastool-comebin_6335": {
+  "new": "Quill",
+  "old": "Sprout"
+ },
+ "dastool-comebin_6350": {
+  "new": "Mapi",
+  "old": "Pebble"
+ },
+ "dastool-comebin_6383": {
+  "new": "Tesu",
+  "old": "Ferry"
+ },
+ "dastool-comebin_639": {
+  "new": "Hano",
+  "old": "Ziggy"
+ },
+ "dastool-comebin_6401": {
+  "new": "Kofe",
+  "old": "Zuzu"
+ },
+ "dastool-comebin_6405": {
+  "new": "Hasu",
+  "old": "Nib"
+ },
+ "dastool-comebin_6412": {
+  "new": "Juro",
+  "old": "Syn"
+ },
+ "dastool-comebin_6431": {
+  "new": "Mavi",
+  "old": "Pip"
+ },
+ "dastool-comebin_6443": {
+  "new": "Gofe",
+  "old": "Zuzu"
+ },
+ "dastool-comebin_6457": {
+  "new": "Jugo",
+  "old": "Zuzu"
+ },
+ "dastool-comebin_6458": {
+  "new": "Juha",
+  "old": "Nib"
+ },
+ "dastool-comebin_6463": {
+  "new": "Zabo",
+  "old": "Fizz"
+ },
+ "dastool-comebin_6498": {
+  "new": "Kota",
+  "old": "Bean"
+ },
+ "dastool-comebin_6505": {
+  "new": "Rita",
+  "old": "Pebble"
+ },
+ "dastool-comebin_6518_sub": {
+  "new": "Sulu",
+  "old": "Aqqy"
+ },
+ "dastool-comebin_6520": {
+  "new": "Kipa",
+  "old": "Ferry"
+ },
+ "dastool-comebin_6523": {
+  "new": "Hapa",
+  "old": "Nib"
+ },
+ "dastool-comebin_6538": {
+  "new": "Mino",
+  "old": "Zuzu"
+ },
+ "dastool-comebin_6552": {
+  "new": "Bosu",
+  "old": "Zuzu"
+ },
+ "dastool-comebin_6590": {
+  "new": "Mari",
+  "old": "Puff"
+ },
+ "dastool-comebin_6621_sub": {
+  "new": "Tano",
+  "old": "Ferry"
+ },
+ "dastool-comebin_6626": {
+  "new": "Rascal",
+  "old": "Nano"
+ },
+ "dastool-comebin_6634": {
+  "new": "Mata",
+  "old": "Momo"
+ },
+ "dastool-comebin_6658": {
+  "new": "Gopa",
+  "old": "Marry"
+ },
+ "dastool-comebin_6672": {
+  "new": "Nofe",
+  "old": "Seddy"
+ },
+ "dastool-comebin_6674_sub": {
+  "new": "Waffle",
+  "old": "Nano"
+ },
+ "dastool-comebin_6686": {
+  "new": "Gosu",
+  "old": "Bean"
+ },
+ "dastool-comebin_6693": {
+  "new": "Maple",
+  "old": "Polly"
+ },
+ "dastool-comebin_706": {
+  "new": "Vigo",
+  "old": "Zuzu"
+ },
+ "dastool-comebin_723": {
+  "new": "Kipi",
+  "old": "Ziggy"
+ },
+ "dastool-comebin_738": {
+  "new": "Feju",
+  "old": "Nori"
+ },
+ "dastool-comebin_832": {
+  "new": "Flicker",
+  "old": "Sprout"
+ },
+ "dastool-comebin_992": {
+  "new": "Pimi",
+  "old": "Fizz"
+ },
+ "dastool-comebin_998": {
+  "new": "Lumen",
+  "old": "Syn"
+ },
+ "dastool-lorbin_046": {
+  "new": "Note",
+  "old": "Fimmy"
+ },
+ "dastool-lorbin_047": {
+  "new": "Zalu",
+  "old": "Boba"
+ },
+ "dastool-lorbin_049": {
+  "new": "Echo",
+  "old": "Polly"
+ },
+ "dastool-lorbin_057": {
+  "new": "Miri",
+  "old": "Aqqy"
+ },
+ "dastool-lorbin_069": {
+  "new": "Cricket",
+  "old": "Zuzu"
+ },
+ "dastool-lorbin_074": {
+  "new": "Piki",
+  "old": "Bubbles"
+ },
+ "dastool-lorbin_075": {
+  "new": "Feza",
+  "old": "Mochi"
+ },
+ "dastool-lorbin_080": {
+  "new": "Julu",
+  "old": "Fizz"
+ },
+ "dastool-lorbin_083": {
+  "new": "Juniper",
+  "old": "Nano"
+ },
+ "dastool-lorbin_087": {
+  "new": "Paha",
+  "old": "Nano"
+ },
+ "dastool-lorbin_092": {
+  "new": "Zaha",
+  "old": "Kiki"
+ },
+ "dastool-lorbin_101_sub": {
+  "new": "Pago",
+  "old": "Hahhy"
+ },
+ "dastool-lorbin_103": {
+  "new": "Kita",
+  "old": "Peppy"
+ },
+ "dastool-lorbin_118": {
+  "new": "Wiggles",
+  "old": "Lumi"
+ },
+ "dastool-lorbin_122": {
+  "new": "Tasu",
+  "old": "Tuli"
+ },
+ "dastool-lorbin_123": {
+  "new": "Hopper",
+  "old": "Metty"
+ },
+ "dastool-lorbin_129": {
+  "new": "Kite",
+  "old": "Jelly"
+ },
+ "dastool-lorbin_135": {
+  "new": "Luno",
+  "old": "Polly"
+ },
+ "dastool-lorbin_141": {
+  "new": "Sumi",
+  "old": "Sprout"
+ },
+ "dastool-lorbin_143": {
+  "new": "Suro",
+  "old": "Jelly"
+ },
+ "dastool-lorbin_145": {
+  "new": "Juza",
+  "old": "Aqqy"
+ },
+ "dastool-lorbin_153": {
+  "new": "Havi",
+  "old": "Limmy"
+ },
+ "dastool-lorbin_160": {
+  "new": "Tavi",
+  "old": "Aurry"
+ },
+ "dastool-lorbin_165": {
+  "new": "Viro",
+  "old": "Bubbles"
+ },
+ "dastool-lorbin_168": {
+  "new": "Bramble",
+  "old": "Bloop"
+ },
+ "dastool-lorbin_174": {
+  "new": "Rofe",
+  "old": "Arry"
+ },
+ "dastool-lorbin_180": {
+  "new": "Nosu",
+  "old": "Ziggy"
+ },
+ "dastool-lorbin_181": {
+  "new": "Noodle",
+  "old": "Flavi"
+ },
+ "dastool-lorbin_186_sub": {
+  "new": "Willow",
+  "old": "Puff"
+ },
+ "dastool-lorbin_224": {
+  "new": "Kopa",
+  "old": "Peppy"
+ },
+ "dastool-lorbin_225": {
+  "new": "Mapa",
+  "old": "Bloop"
+ },
+ "dastool-lorbin_231": {
+  "new": "Fern",
+  "old": "Bloop"
+ },
+ "dastool-lorbin_238": {
+  "new": "Tate",
+  "old": "Ziggy"
+ },
+ "dastool-lorbin_246_sub": {
+  "new": "Pickle",
+  "old": "Polly"
+ },
+ "dastool-lorbin_261": {
+  "new": "Luju",
+  "old": "Nano"
+ },
+ "dastool-lorbin_271": {
+  "new": "Ember",
+  "old": "Ziggy"
+ },
+ "dastool-lorbin_276_sub": {
+  "new": "Bovi",
+  "old": "Ferry"
+ },
+ "dastool-lorbin_300": {
+  "new": "Gori",
+  "old": "Nano"
+ },
+ "dastool-lorbin_301": {
+  "new": "Luma",
+  "old": "Boba"
+ },
+ "dastool-lorbin_315_sub": {
+  "new": "Tango",
+  "old": "Dot"
+ },
+ "dastool-lorbin_328_sub": {
+  "new": "Teko",
+  "old": "Lumi"
+ },
+ "dastool-lorbin_330": {
+  "new": "Sunny",
+  "old": "Nano"
+ },
+ "dastool-lorbin_412": {
+  "new": "Kiko",
+  "old": "Polly"
+ },
+ "dastool-maxbin_217_sub": {
+  "new": "Suha",
+  "old": "Fizz"
+ },
+ "dastool-maxbin_368": {
+  "new": "Misu",
+  "old": "Tuli"
+ },
+ "dastool-maxbin_673_sub": {
+  "new": "Kivi",
+  "old": "Tiko"
+ },
+ "dastool-metabat_10163": {
+  "new": "Mita",
+  "old": "Mochi"
+ },
+ "dastool-metabat_10516": {
+  "new": "Vibo",
+  "old": "Laccy"
+ },
+ "dastool-metabat_10640": {
+  "new": "Truffle",
+  "old": "Kiki"
+ },
+ "dastool-metabat_10771": {
+  "new": "Ripple",
+  "old": "Boba"
+ },
+ "dastool-metabat_10796": {
+  "new": "Kiri",
+  "old": "Puff"
+ },
+ "dastool-metabat_10997_sub": {
+  "new": "Jubo",
+  "old": "Jelly"
+ },
+ "dastool-metabat_11499": {
+  "new": "Gono",
+  "old": "Boba"
+ },
+ "dastool-metabat_403": {
+  "new": "Kernel",
+  "old": "Metty"
+ },
+ "dastool-metabat_4480": {
+  "new": "Masu",
+  "old": "Pip"
+ },
+ "dastool-metabat_4891": {
+  "new": "Viki",
+  "old": "Puff"
+ },
+ "dastool-metabat_5169": {
+  "new": "Luha",
+  "old": "Peppy"
+ },
+ "dastool-metabat_5707": {
+  "new": "Mano",
+  "old": "Sphini"
+ },
+ "dastool-metabat_6270": {
+  "new": "Fego",
+  "old": "Bean"
+ },
+ "dastool-metabat_6882": {
+  "new": "Nugget",
+  "old": "Zuzu"
+ },
+ "dastool-metabat_7060": {
+  "new": "Suju",
+  "old": "Sprout"
+ },
+ "dastool-metabat_7240": {
+  "new": "Puddle",
+  "old": "Polly"
+ },
+ "dastool-metabat_726": {
+  "new": "Bote",
+  "old": "Tuli"
+ },
+ "dastool-metabat_7335": {
+  "new": "Suki",
+  "old": "Ferry"
+ },
+ "dastool-metabat_7417": {
+  "new": "Juki",
+  "old": "Sphini"
+ },
+ "dastool-metabat_757": {
+  "new": "Pixel",
+  "old": "Nano"
+ },
+ "dastool-metabat_769": {
+  "new": "Rovi",
+  "old": "Rhodi"
+ },
+ "dastool-metabat_7721": {
+  "new": "Bono",
+  "old": "Hahhy"
+ },
+ "dastool-metabat_787": {
+  "new": "Rino",
+  "old": "Kiki"
+ },
+ "dastool-metabat_796": {
+  "new": "Suma",
+  "old": "Wisp"
+ },
+ "dastool-metabat_7979": {
+  "new": "Marble",
+  "old": "Flavi"
+ },
+ "dastool-metabat_8124": {
+  "new": "Tari",
+  "old": "Tuli"
+ },
+ "dastool-metabat_817": {
+  "new": "Vilu",
+  "old": "Lutty"
+ },
+ "dastool-metabat_8338": {
+  "new": "Jellybean",
+  "old": "Kiki"
+ },
+ "dastool-metabat_8400_sub": {
+  "new": "Rota",
+  "old": "Zuzu"
+ },
+ "dastool-metabat_8465": {
+  "new": "Luza",
+  "old": "Mochi"
+ },
+ "dastool-metabat_862_sub": {
+  "new": "Vimi",
+  "old": "Nori"
+ },
+ "dastool-metabat_902": {
+  "new": "Hate",
+  "old": "Momo"
+ },
+ "dastool-metabat_9234": {
+  "new": "Biscuit",
+  "old": "Polly"
+ },
+ "dastool-metabat_9361": {
+  "new": "Kosu",
+  "old": "Pip"
+ },
+ "dastool-metabat_9523": {
+  "new": "Hapi",
+  "old": "Ferry"
+ },
+ "dastool-metabat_9881": {
+  "new": "Mite",
+  "old": "Bubbles"
+ },
+ "dastool-semibin_022": {
+  "new": "Fema",
+  "old": "Ferry"
+ },
+ "dastool-semibin_026": {
+  "new": "Kopi",
+  "old": "Fizz"
+ },
+ "dastool-semibin_028": {
+  "new": "Poppy",
+  "old": "Boba"
+ },
+ "dastool-semibin_030": {
+  "new": "Mafe",
+  "old": "Pebble"
+ },
+ "dastool-semibin_041": {
+  "new": "Zami",
+  "old": "Peppy"
+ },
+ "dastool-semibin_057": {
+  "new": "Govi",
+  "old": "Tuli"
+ },
+ "dastool-semibin_089": {
+  "new": "Kovi",
+  "old": "Bloop"
+ },
+ "dastool-semibin_090": {
+  "new": "Vima",
+  "old": "Metty"
+ },
+ "dastool-semibin_114": {
+  "new": "Sugo",
+  "old": "Mochi"
+ },
+ "dastool-semibin_126": {
+  "new": "Rote",
+  "old": "Seddy"
+ },
+ "dastool-semibin_449": {
+  "new": "Subo",
+  "old": "Bloop"
+ },
+ "dastool-vamb_108": {
+  "new": "Clover",
+  "old": "Polly"
+ },
+ "dastool-vamb_118": {
+  "new": "Roko",
+  "old": "Seddy"
+ },
+ "dastool-vamb_295_sub": {
+  "new": "Rono",
+  "old": "Pip"
+ },
+ "dastool-vamb_3861": {
+  "new": "Comet",
+  "old": "Nano"
+ },
+ "dastool-vamb_526": {
+  "new": "Paju",
+  "old": "Ally"
+ },
+ "dastool-vamb_546": {
+  "new": "Gota",
+  "old": "Tuli"
+ },
+ "dastool-vamb_595": {
+  "new": "Basil",
+  "old": "Nori"
+ },
+ "dastool-vamb_616": {
+  "new": "Palu",
+  "old": "Sprout"
+ },
+ "dastool-vamb_617": {
+  "new": "Mipa",
+  "old": "Metty"
+ },
+ "dastool-vamb_6479": {
+  "new": "Tadpole",
+  "old": "Polly"
+ },
+ "dastool-vamb_691": {
+  "new": "Tako",
+  "old": "Hahhy"
+ },
+ "dastool-vamb_750": {
+  "new": "Rori",
+  "old": "Nib"
+ },
+ "dastool-vamb_782_sub": {
+  "new": "Cosmo",
+  "old": "Nib"
+ }
+}

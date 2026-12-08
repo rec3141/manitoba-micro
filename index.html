@@ -16,6 +16,7 @@
   <div class="brand"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></div>
   <button id="slideBtn" class="pill"><span id="slideDrop" class="drop"></span><span id="slideName">…</span><span class="small">Switch slide ▾</span></button>
   <div class="spacer"></div>
+  <button id="bandBtn" class="pill" title="Level: changes how much detail microbes give">🎒 <b id="bandName">Intermediate</b></button>
   <button id="mapBtn" class="round" title="Map: where the water came from">🗺️</button>
   <button id="logBtn" class="pill">📒 <span class="logword">Microbe Log</span> <b id="foundCount">0/0</b></button>
   <button id="pauseBtn" class="round" title="Pause">⏸</button>
@@ -52,12 +53,12 @@
     <blockquote id="cardHello"></blockquote>
     <div id="cardTraits" class="chips"></div>
     <p id="cardCount" class="count"></p>
-    <p id="cardSize" class="size"></p>
     <p id="cardMag" class="size"></p>
     <ul id="cardFacts"></ul>
     <div class="actions"><button id="chatBtn" class="big">💬 Chat</button><button id="followBtn" class="big alt">🎥 Follow</button></div>
     <div id="chat">
       <div id="chatLog"></div>
+      <div id="chatStarters" class="chips"></div>
       <form id="chatForm"><input id="chatInput" maxlength="300" placeholder="Ask me anything…" autocomplete="off"><button class="big">Send</button></form>
     </div>
   </div>
@@ -68,7 +69,7 @@
 
 <dialog id="tray">
   <h2>🧪 Pick a slide</h2>
-  <p>Each slide holds 1 mL of water. <b>REAL</b> slides are built from DNA we sequenced from Manitoba waters: each one is the typical mix of a group of similar samples. <b>DEMO</b> slides are made-up mixes.</p>
+  <p>Each slide holds 1 mL of water, built from DNA we sequenced from Manitoba waters: each one is the typical mix of a group of similar samples.</p>
   <div id="trayCards"></div>
   <form method="dialog"><button class="big alt">Close</button></form>
 </dialog>
@@ -90,6 +91,8 @@
     <li>👆 <b>Tap</b> a microbe to meet it, and chat with it</li>
     <li>⏸ <b>Pause</b> (or press space) to freeze the microbes for a closer look</li>
     <li>📒 Collect them all in your <b>Microbe Log</b>. Some are super rare!</li>
+    <li>🎒 Pick a <b>level</b>: <b>Basic</b> (made for kindergarten to grade 4), <b>Intermediate</b> (grades 5 to 8) or <b>Advanced</b> (grades 9 to 12). It changes how much detail the microbes give.</li>
+    <li>🗺️ The <b>map</b> shows where each slide's water came from.</li>
   </ul>
   <form method="dialog"><button class="big">Let's explore!</button></form>
 </dialog>
@@ -99,7 +102,18 @@
   <p>Microbe chat uses <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a>. Paste a key to switch it on. The key stays in this browser only.</p>
   <form method="dialog" class="col">
   <label>OpenRouter API key<input id="orKey" type="password" placeholder="sk-or-…" autocomplete="off"></label>
-  <label>Model<input id="orModel" placeholder="anthropic/claude-haiku-5.5"></label>
+  <label>Model (cheapest first; $ = under $1, $$ = under $6, $$$ = more per million words out)<select id="orModel">
+    <option value="qwen/qwen4-35b-a3b" title="$0.06/0.36 per million tokens (in/out)">$ Qwen 4 35B</option>
+    <option value="deepseek/deepseek-v4.1-flash" title="$0.05/0.48 per million tokens (in/out)">$ DeepSeek V4.1 Flash</option>
+    <option value="anthropic/claude-haiku-5.5" title="$0.10/0.50 per million tokens (in/out)">$ Claude Haiku 5.5 (default)</option>
+    <option value="openai/gpt-6-luna" title="$0.10/0.50 per million tokens (in/out)">$ GPT-6 Luna</option>
+    <option value="mistralai/mistral-large-4-0" title="$0.70/2.10 per million tokens (in/out)">$$ Mistral Large 4</option>
+    <option value="google/gemini-3.8-flash" title="$0.83/4.12 per million tokens (in/out)">$$ Gemini 3.8 Flash</option>
+    <option value="openai/gpt-6.1-terra" title="$1/5 per million tokens (in/out)">$$ GPT-6.1 Terra</option>
+    <option value="anthropic/claude-sonnet-5.5" title="$2/10 per million tokens (in/out)">$$$ Claude Sonnet 5.5</option>
+    <option value="anthropic/claude-opus-5.5" title="$4/20 per million tokens (in/out)">$$$ Claude Opus 5.5</option>
+  </select></label>
+  <label class="check"><input id="orWeb" type="checkbox"> Let microbes look things up on the web (adds a small search cost per message)</label>
   <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button><button id="settingsSave" class="big">Save</button></div></form>
 </dialog>
 

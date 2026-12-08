@@ -148,3 +148,19 @@ dialog.wide { max-width: min(900px, 94vw); width: 900px; }
 /* genome-based traits */
 .chip.gene { background: #e9fbe9; }
 #cardFacts li.gene { list-style: none; margin-left: -1.1em; }
+
+#bandBtn b { color: var(--ink); }
+#chatStarters { margin: 6px 0; }
+.chip.ask { cursor: pointer; font: inherit; font-size: 12px; font-weight: 800; color: var(--ink); background: #fff7d6; }
+.chip.ask:hover { background: #ffe98a; }
+.msg .sources { font-size: 11px; margin-top: 4px; opacity: .85; }
+.msg .sources a { color: inherit; }
+dialog label.check { display: flex; gap: 8px; align-items: center; font-weight: 600; }
+dialog label.check input { display: inline; width: auto; margin: 0; }
+dialog label select { display: block; width: 100%; font: inherit; padding: 8px 12px; border-radius: 12px; border: 3px solid var(--ink); margin-top: 4px; background: #fff; color: var(--ink); }
+
+.loggroup { margin: 4px 0 8px; }
+.loggroup > summary { cursor: pointer; list-style: none; padding: 6px 10px; border: 2.5px solid var(--ink); border-radius: 14px; background: #efe9ff; font-size: 14px; }
+.loggroup > summary::before { content: '▸ '; }
+.loggroup[open] > summary::before { content: '▾ '; }
+.loggroup .gcount { font-size: 12px; font-weight: 600; opacity: .8; }

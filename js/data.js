@@ -1,10 +1,7 @@
 // Manitoba Micro data: a catalogue of microbes (one entry per MAG or genus) and the
 // slides (water samples) that mix them.
 //
-// DEMO DATA. The three slides below are illustrative mixes, loosely weighted by the
-// phylum totals of the freshwater co-assembly GTDB screen (gtdb_screen/summary_by_phylum.tsv).
-// Real slides will be generated from per-sample MAG abundance tables: one sample entry
-// per water sample, with `mix` keyed by MAG id and `abundance` = relative cell abundance.
+// The catalogue gives real MAGs (js/data-real.js) a hand-drawn cartoon look via their `like` field.
 //
 // Taxon fields
 //   name, nickname, group (phylum, kid-readable), domain
@@ -295,39 +292,6 @@ window.MM_DATA = {
     }
   },
 
-  // Demo slides. abundance = relative cell abundance (normalised on load).
-  samples: [
-    {
-      id: 'demo-clear', name: 'Clear Lake', tag: 'DEMO', habitat: 'freshwater',
-      where: 'A cool, clear lake in early summer', color: '#6ec6ff', seed: 7,
-      blurb: 'Clear water with lots of tiny drifters and speedy swimmers.',
-      mix: {
-        limno: 16, polynuc: 12, nanopel: 18, flavo: 9, fluvi: 6, caulo: 2.5, verruco: 4,
-        plancto: 4, synecho: 6, microcystis: 0.4, dolicho: 0.35, bacillus: 1.5, desulfo: 0.4,
-        limnocyl: 1.2, nitrospira: 0.5, bdello: 0.25, patesci: 0.6, chlamy: 0.06, spiro: 0.02,
-        omni: 0.008, archie: 0.004
-      }
-    },
-    {
-      id: 'demo-bloom', name: 'Green Bloom Pond', tag: 'DEMO', habitat: 'cyano',
-      where: 'A warm pond in late summer with a cyanobacteria bloom', color: '#7ed957', seed: 21,
-      blurb: 'Pea-soup green! Colonies and bead-chains of cyanobacteria everywhere.',
-      mix: {
-        microcystis: 4, dolicho: 3, synecho: 18, limno: 10, polynuc: 6, nanopel: 8, flavo: 14,
-        fluvi: 12, caulo: 1, verruco: 6, plancto: 5, bacillus: 1, desulfo: 0.3, limnocyl: 0.1,
-        nitrospira: 0.3, bdello: 0.6, patesci: 0.4, chlamy: 0.1, spiro: 0.01, omni: 0.003,
-        archie: 0.002
-      }
-    },
-    {
-      id: 'demo-mud', name: 'Muddy Shallows', tag: 'DEMO', habitat: 'freshwater',
-      where: 'Water scooped just above the mud at the edge of a marsh', color: '#c9a227', seed: 99,
-      blurb: 'Low oxygen down here. Look for sulfur breathers, corkscrews and compasses!',
-      mix: {
-        desulfo: 8, bacillus: 7, nitrospira: 5, spiro: 0.8, omni: 0.4, archie: 0.3, chlamy: 0.5,
-        limno: 8, polynuc: 5, nanopel: 6, flavo: 12, fluvi: 5, caulo: 4, verruco: 6, plancto: 7,
-        synecho: 2, microcystis: 0.05, dolicho: 0.1, limnocyl: 0.3, bdello: 1.2, patesci: 1.5
-      }
-    }
-  ]
+  // Slides come from data-real.js (tools/build_slides.py); this catalogue only supplies cartoon looks.
+  samples: []
 };

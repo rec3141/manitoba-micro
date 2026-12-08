@@ -111,7 +111,16 @@ P = {
     facts=['Archaea are a whole separate domain of life from bacteria.']),
 }
 # genus-level fixes where the phylum template would be wrong (true, kid-level facts)
+THREAD = dict(morph='filament', noHet=True, len=14, wid=1.6, move='drift', amp=1.5, speed=0.12, flagella='none', mood='cool',
+              traits=['long thread of cells', 'makes food from sunlight'],
+              facts=['It grows as a thread of cells joined end to end.', 'Like plants, it uses sunlight to make food and gives off oxygen.'])
+FAMILY_MORPH = {f: THREAD for f in ('Microcoleaceae', 'Nostocaceae', 'Phormidiaceae', 'Oscillatoriaceae', 'Leptolyngbyaceae',
+                                    'Pseudanabaenaceae', 'Coleofasciculaceae', 'Aphanizomenonaceae', 'Geitlerinemaceae')}
+ORDER_MORPH = {o: THREAD for o in ('Leptolyngbyales', 'Pseudanabaenales', 'Oscillatoriales')}
+CLASS_MORPH = {'Phycisphaerae': dict(morph='coccus', len=1.4, wid=1.4)}
 GENUS = {
+ 'Prosthecobacter': dict(morph='stalked', len=2.2, wid=0.7, move='drift', amp=0.8, speed=0.3, flagella='none',
+    traits=['has a stalk'], facts=['Prosthecobacter grows a thin stalk, a stretched-out part of its own cell.']),
  'Planktothrix': dict(morph='filament', noHet=True, len=16, wid=1.8, move='drift', amp=1.5, speed=0.12, flagella='none', mood='cool',
     traits=['long thread', 'floats with gas bubbles', 'bloom maker'],
     facts=['Planktothrix grows as long threads of cells.', 'It uses gas vesicles to float at the depth it likes best.',
@@ -174,6 +183,9 @@ def microbe(mag, info, idx, total, G=None):
     phy_key = next((k for k in P if phy.startswith(k)), None)
     T = dict(P.get(phy_key, DEFAULT))
     genus, fam = clean(L.get('g', '')), clean(L.get('f', ''))
+    for rank_key, table in (('c', CLASS_MORPH), ('o', ORDER_MORPH), ('f', FAMILY_MORPH)):
+        if clean(L.get(rank_key, '')) in table:
+            T.update(table[clean(L.get(rank_key, ''))])
     if genus in GENUS:
         T.update(GENUS[genus])
     best = next((n for n in (genus, fam, clean(L.get('o', '')), clean(L.get('c', ''))) if n), phy or 'Bacteria')
@@ -189,20 +201,17 @@ def microbe(mag, info, idx, total, G=None):
     facts = list(T['facts'])
     if not named:
         facts.insert(0, f'It is so new to science that it only has a code name: {best}.')
-    if genome_mb:
-        facts.append(f'Scientists rebuilt its genome from lake-water DNA (a MAG, about {float(comp):.0f}% complete).'
-                     if comp not in ('NA', '') else 'Scientists rebuilt its genome from lake-water DNA (a MAG).')
     rank_word = {'g': '', 'f': ' family', 'o': ' order', 'c': ' class'}[rank]
     who = f"a {display}{rank_word} microbe" if rank != 'g' else f"a {display}"
     e = dict(name=display + ('' if rank == 'g' else rank_word), nickname=nick, group=phy or 'unknown', domain=domain,
              color=color(idx, total), mag=mag, lineage=row.get('classification', 'NA'),
              hello=(f"Hi, I'm {nick}! I'm {who} from the {phy or 'microbe'} group. "
-                    + ("Scientists don't even have a proper name for me yet!" if not named else "My genome was pieced together from lake-water DNA.")),
+                    + ("Scientists don't even have a proper name for me yet!" if not named else "")).strip(),
              facts=facts, traits=list(T['traits']), genomeMb=genome_mb)
-    genes = genotype(mag, phy, *G) if G else []
+    genes = genotype(mag, phy, *G, lineage=row.get('classification', '')) if G else []
     if like:  # a catalogue microbe: keep its hand-written story, add this MAG's identity and genes
         L0 = dict(like=like, name=e['name'], group=e['group'], domain=domain, color=e['color'], mag=mag,
-                  lineage=e['lineage'], genomeMb=genome_mb, magFact=facts[-1] if genome_mb else None,
+                  lineage=e['lineage'], genomeMb=genome_mb,
                   move=LIKE_MOVE.get(like, 'drift'))
         out = apply_genotype(L0, genes, phy, LIKE_MORPH.get(like, ''))
         if out['move'] == LIKE_MOVE.get(like):
@@ -261,7 +270,12 @@ def load_genes():
         k = json.load(open(f))
         for m, row in zip(k['mag_ids'], k['matrix']):
             mods[m] = dict(zip(k['module_ids'], row))
-    return bakta, ko, mods
+    prods = {}
+    f = os.path.join(D, 'mag_dossier_extra.json.gz')
+    if os.path.exists(f):
+        import gzip
+        prods = {m: x.get('products', []) for m, x in json.load(gzip.open(f)).items()}
+    return bakta, ko, mods, prods
 
 
 # kid-level wording for each gene-based trait: (chip, fact)
@@ -281,22 +295,32 @@ GENE_TEXT = {
     'sulfate': ('🥚 breathes sulfate', 'I can breathe sulfate instead of oxygen, which makes a rotten-egg smell.'),
     'denitrification': ('💨 breathes nitrate', 'When oxygen runs out I can breathe nitrate and turn it into nitrogen gas.'),
     'methanotroph': ('🔥 eats methane', 'I eat methane, a greenhouse gas, before it can escape into the air.'),
+    'helio': ('🔦 mystery light protein', 'I have a heliorhodopsin, a light-catching protein whose job scientists are still trying to figure out.'),
+    'sulfur_ox': ('🟡 sulfur eater', 'I get energy by turning sulfur compounds like thiosulfate into sulfate.'),
     'methanogen': ('🫧 makes methane', 'I make methane gas as I get my energy.'),
     'b12': ('💊 makes vitamin B12', 'I can make vitamin B12, which many of my neighbours need but cannot make.'),
     'drifter': ('🍃 drifter', 'My genome shows no swimming or gliding genes, so I drift wherever the water takes me.'),
 }
-GENE_ORDER = ['oxygenic', 'anoxygenic', 'nif', 'gas', 'rhodopsin', 'flagellum', 'gliding', 'chemotaxis', 'pili', 'spores',
-              'methanotroph', 'methanogen', 'nitrification', 'sulfate', 'denitrification', 'b12', 'crispr', 'drifter']
+GENE_ORDER = ['oxygenic', 'anoxygenic', 'nif', 'gas', 'rhodopsin', 'helio', 'flagellum', 'gliding', 'chemotaxis', 'pili', 'spores',
+              'methanotroph', 'methanogen', 'nitrification', 'sulfate', 'sulfur_ox', 'denitrification', 'b12', 'crispr', 'drifter']
 
 
-def genotype(mag, phylum, bakta, ko, mods):
+METHANOTROPH = re.compile(r'o__Methylococcales|f__Methylocystaceae|g__Methylo(cella|capsa|ferula)|c__Methylomirabilia|o__Methylacidiphilales')
+AMMONIA_OX = re.compile(r'f__Nitrosomonadaceae|c__Nitrososphaeria|g__Nitrospira|g__Nitrosococcus')
+SULFATE_REDUCER = re.compile(r'p__Desulfobacterota|g__Desulfotomaculum|g__Desulfosporosinus|c__Thermodesulfovibrionia')
+
+
+def genotype(mag, phylum, bakta, ko, mods, prods=None, lineage=''):
     b, k, m = bakta.get(mag, {}), ko.get(mag, {}), mods.get(mag, {})
+    P = (prods or {}).get(mag, [])
+    has = lambda rx: sum(1 for x in P if re.search(rx, x, re.I))
+    bacteroid = phylum.startswith('Bacteroidota')
     bi = lambda c: int(b.get(c, 0) or 0)
     kn = lambda c: int((k.get(c) or '0/1').split('/')[0])
     mc = lambda c: float(m.get(c, 0) or 0)
     g = set()
-    if kn('flagellum') >= 6 or (bi('flagellar') >= 6 and (bi('flagellin') or bi('motor') or kn('motor'))):
-        g.add('flagellum')
+    if kn('flagellum') >= (8 if bacteroid else 6) or (not bacteroid and bi('flagellar') >= 6 and (bi('flagellin') or bi('motor') or kn('motor'))):
+        g.add('flagellum')  # Bacteroidota glide; stray flagellin annotations there are not enough
     if kn('chemotaxis') >= 4 or bi('chemotaxis') >= 4:
         g.add('chemotaxis')
     if kn('pili') >= 3 or bi('pili') >= 6:
@@ -305,30 +329,44 @@ def genotype(mag, phylum, bakta, ko, mods):
         g.add('gliding')
     if bi('gas_vesicle') >= 3:
         g.add('gas')
-    if bi('rhodopsin') >= 1 or kn('rhodopsin') >= 1:
+    # pump rhodopsins (proteo-, xantho-, actino-, bacterio-); heliorhodopsins are not pumps
+    if kn('rhodopsin') >= 1 or has(r'^(?!.*helio).*rhodopsin'):
         g.add('rhodopsin')
+    elif has(r'heliorhodopsin'):
+        g.add('helio')
     if mc('M00161') >= 0.5 or bi('photosystem') >= 5 or kn('photosystem2') >= 1:
         g.add('oxygenic')
     elif kn('anoxygenic_photo') >= 2 or bi('reaction_center') >= 2:
         g.add('anoxygenic')
-    if kn('nitrogen_fixation') >= 2 or mc('M00175') >= 0.66:
+    # nitrogenase needs the structural genes (nifH + nifD/K), not lone look-alikes (ChlL/BchL, NifW...)
+    nif_parts = sum(1 for rx in (r'nitrogenase iron protein', r'nitrogenase molybdenum-iron protein alpha',
+                                  r'nitrogenase molybdenum-iron protein beta') if has(rx))
+    if nif_parts >= 2 or kn('nitrogen_fixation') >= 3:
         g.add('nif')
     if phylum.startswith('Bacillota') and (bi('sporulation') >= 15 or kn('sporulation') >= 3):
         g.add('spores')
     if bi('crispr') >= 2:
         g.add('crispr')
-    if mc('M00528') >= 0.5 or kn('ammonia_oxidation') >= 2:
+    # amoABC and pmoABC share KEGG KOs: decide by lineage and Bakta product names
+    mono = kn('ammonia_oxidation') >= 2 or mc('M00528') >= 0.5 or mc('M00174') >= 0.66
+    if mono and (AMMONIA_OX.search(lineage) or has(r'^ammonia monooxygenase') >= 2):
         g.add('nitrification')
-    if mc('M00596') >= 0.66 or kn('sulfate_reduction') >= 2:
+    elif mono and (METHANOTROPH.search(lineage) or has(r'particulate methane monooxygenase')):
+        g.add('methanotroph')
+    # Dsr runs backwards in sulfur oxidisers: only known sulfate-reducing lineages "breathe sulfate"
+    dsr = mc('M00596') >= 0.66 or kn('sulfate_reduction') >= 2
+    if dsr and SULFATE_REDUCER.search(lineage):
         g.add('sulfate')
+    elif mc('M00595') >= 0.66 or dsr:
+        g.add('sulfur_ox')
     if mc('M00529') >= 0.75:
         g.add('denitrification')
-    if mc('M00174') >= 0.66:
-        g.add('methanotroph')
     if mc('M00567') >= 0.66:
         g.add('methanogen')
     if mc('M00120') >= 0.75:
         g.add('b12')
+    if 'gliding' in g and bacteroid:
+        g.discard('flagellum')
     if not g & {'flagellum', 'gliding', 'pili'}:
         g.add('drifter')
     return [x for x in GENE_ORDER if x in g]
@@ -352,18 +390,76 @@ def apply_genotype(e, genes, phylum, morph):
     if morph == 'spore' and 'spores' not in genes:
         e['morph'] = 'rod'
     if morph == 'filament' or e.get('like') == 'dolicho':
-        e['noHet'] = 'nif' not in genes
+        # heterocysts (nitrogen-fixing cells in a thread) are a Nostocales speciality
+        e['noHet'] = 'nif' not in genes or not re.search(r'o__Nostocales|f__Nostocaceae|f__Aphanizomenonaceae', e.get('lineage', ''))
     if 'gas' in genes: e['gas'] = True
     if 'rhodopsin' in genes: e['rhodo'] = True
     if 'pili' in genes: e['pili'] = True
     if 'oxygenic' in genes: e['photo'] = 'oxy'
     elif 'anoxygenic' in genes: e['photo'] = 'anoxy'
     e['genes'] = [GENE_TEXT[x][0] for x in genes]
+    if 'hello' in e and genes and genes[0] != 'drifter':  # make the fallback greeting about this genome
+        e['hello'] += ' ' + GENE_TEXT[genes[0]][1]
     e['geneFacts'] = [GENE_TEXT[x][1] for x in genes if x != 'drifter'][:3] or [GENE_TEXT['drifter'][1]]
     return e
 
 
 SLIDE_COLORS = ['#6ec6ff', '#7ed957', '#ffb23f', '#ff7eb6', '#a77bff', '#2fd3c4', '#ff8a65', '#ffe14d']
+
+
+SPARE_NICKS = ['Juniper', 'Biscuit', 'Waffle', 'Sprout', 'Comet', 'Noodle', 'Pickle', 'Maple', 'Sunny', 'Bubbles', 'Ziggy',
+               'Poppy', 'Clover', 'Pixel', 'Tumble', 'Rascal', 'Twig', 'Ripple', 'Puddle', 'Gizmo', 'Marble', 'Cricket', 'Nugget',
+               'Sparky', 'Willow', 'Domino', 'Peanut', 'Jellybean', 'Moss', 'Echo', 'Kernel', 'Sprinkle', 'Button', 'Hopper',
+               'Truffle', 'Basil', 'Cosmo', 'Flicker', 'Wiggles', 'Toffee', 'Saffron', 'Dewdrop', 'Snickers', 'Ember', 'Fern',
+               'Tango', 'Quill', 'Bramble', 'Pudding', 'Zephyr', 'Lumen', 'Glimmer', 'Sesame', 'Tadpole', 'Chickpea', 'Mango']
+
+
+def dedupe_nicknames(taxa, slides):
+    """Give every real microbe a unique nickname across all slides; the most abundant keeps the shared name.
+    Renames are saved to tools/nick_renames.json so build_mag_js.py can update the agent-written chat text."""
+    cat = open(os.path.join(ROOT, 'js', 'data.js')).read()
+    cat_nick = dict(re.findall(r"\n\s*(\w+):\s*\{[^{}]*?nickname:\s*'([^']+)'", cat))
+    total = collections.Counter()
+    for sl in slides:
+        tot = sum(sl['mix'].values())
+        for m, v in sl['mix'].items():
+            total[m] += v / tot
+    # spare names: the hand-picked list, then generated two-syllable names (Boki, Lumo, ...)
+    syl = ['Bo', 'Ki', 'Lu', 'Mi', 'No', 'Pa', 'Ri', 'Su', 'Te', 'Vi', 'Za', 'Fe', 'Go', 'Ha', 'Ju', 'Ko', 'Ma', 'Pi', 'Ro', 'Ta']
+    gen = [a + b.lower() for a in syl for b in syl if a != b]
+    gen.sort(key=lambda n: zlib.crc32(n.encode()))
+    seen, renames, spare = set(), {}, iter(SPARE_NICKS + gen)
+    taken = {e.get('nickname') or cat_nick.get(e.get('like'), '') for e in taxa.values()}
+    for m in sorted(taxa, key=lambda x: -total[x]):
+        e = taxa[m]; nick = e.get('nickname') or cat_nick.get(e.get('like'), '')
+        if nick and nick in seen:
+            new = next(n for n in spare if n not in taken)
+            taken.add(new); renames[m] = {'old': nick, 'new': new}; nick = new
+            e['nickname'] = new
+            if e.get('hello'):
+                e['hello'] = re.sub(r'\b' + re.escape(renames[m]['old']) + r'\b', new, e['hello'])
+        seen.add(nick)
+    json.dump(renames, open(os.path.join(ROOT, 'tools', 'nick_renames.json'), 'w'), indent=1, sort_keys=True)
+    print(f'nicknames: {len(renames)} renamed to keep them unique', file=sys.stderr)
+
+
+def use_chat_text(taxa):
+    """Replace catalogue/template hello, traits and facts with the microbe's own agent-written Intermediate text
+    (tools/chat/<mag>.json), so fallback text never repeats generic genus claims this genome doesn't support."""
+    renames = json.load(open(os.path.join(ROOT, 'tools', 'nick_renames.json')))
+    n = 0
+    for m, e in taxa.items():
+        f = os.path.join(ROOT, 'tools', 'chat', m + '.json')
+        if not os.path.exists(f):
+            continue
+        B = json.load(open(f))['bands']['g58']
+        fix = (lambda x: re.sub(r'\b' + re.escape(renames[m]['old']) + r'\b', renames[m]['new'], x)) if m in renames else (lambda x: x)
+        e['hello'] = fix(B['hello'])
+        e['traits'] = [fix(c) for c in B['chips']]
+        e['facts'] = [fix(x) for x in B['facts']]
+        e['ownText'] = True
+        n += 1
+    print(f'own text for {n} of {len(taxa)} microbes', file=sys.stderr)
 
 
 def main():
@@ -403,6 +499,8 @@ def main():
         members.append((letter, [S[i] for i in idx]))
     G = load_genes()
     taxa = {m: microbe(m, info, i, len(used), G) for m, i in used.items()}
+    dedupe_nicknames(taxa, slides)
+    use_chat_text(taxa)
     with open(os.path.join(ROOT, 'js', 'data-real.js'), 'w') as o:
         o.write('// GENERATED by tools/build_slides.py from mag_freshwater per-MAG depths. Do not edit by hand.\n')
         o.write(f'// {len(slides)} slides = clusters of water samples (Ward on Hellinger abundance, k={k});\n')

@@ -25,7 +25,7 @@ A science-outreach microscope game for K–12. Pick a wet-mount slide made from 
 | `js/field.js` | camera, smooth zoom, dot/cartoon rendering, picking, pointer and touch input |
 | `js/ui.js` | slide tray, Microbe Log, info card, chat, settings, deep links |
 
-Deep links (handy for teachers and testing): `#slide=demo-bloom&mag=1000&x=3000&y=3000`, `#meet=bdello` (fly to one and open its card), `#log=1`, `#tray=1`, `#bench=1` (logs render ms/frame), `#size=3` (cartoon-sized cells).
+Deep links (handy for teachers and testing): `#slide=group-c&mag=1000&x=3000&y=3000`, `#meet=dastool-vamb_534` (fly to one and open its card), `#log=1`, `#tray=1`, `#bench=1` (logs render ms/frame), `#size=3` (cartoon-sized cells).
 
 ## Real slides
 
@@ -42,7 +42,7 @@ Raw tables live in `tools/data/`, which is git-ignored: they are unpublished dat
 
 ## Status and next steps
 
-The three DEMO slides (Clear Lake, Green Bloom Pond, Muddy Shallows) are illustrative mixes. Next:
+The old hand-made demo slides are gone; every slide is real. Next:
 
 1. Per-sample slides, and real site names and seasons once sample metadata is attached.
 2. **Genotype-driven phenotypes.** Derive `morph`, `flagella`, `move`, pigments and `traits` from MAG annotations: flagellar and chemotaxis genes, gliding machinery, rhodopsins, photosystems, gas vesicles, magnetosome genes, sporulation, genome size and CRISPR.

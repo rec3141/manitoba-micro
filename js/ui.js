@@ -18,9 +18,10 @@
   if (window.MM_REAL) {
     for (const [id, e] of Object.entries(MM_REAL.taxa)) {
       const base = e.like ? D.taxa[e.like] : null;
-      D.taxa[id] = base ? Object.assign({}, base, e, { facts: base.facts.concat(e.magFact ? [e.magFact] : []) }) : e;
+      // the catalogue gives a real microbe its cartoon look; its words come from its own genome (e.facts etc.)
+      D.taxa[id] = base ? Object.assign({}, base, e, e.ownText ? {} : { facts: base.facts }) : e;
     }
-    D.samples = MM_REAL.samples.concat(D.samples);
+    D.samples = MM_REAL.samples; // the hand-made demo slides in data.js are no longer shown
   }
 
   // ---------- slides ----------
@@ -51,7 +52,7 @@
       b.className = 'slidecard' + (i === sampleIdx ? ' current' : '');
       b.innerHTML = `<div class="glass"><div class="frost"><span class="dot" style="background:${s.color}"></span>${esc(s.name)}</div>
         <div class="slip"><div class="drop" style="background:radial-gradient(circle at 35% 35%, #fff, ${s.color})"></div></div></div>
-        <div class="meta"><b>${esc(s.name)}</b> <span class="tag ${s.tag === 'REAL' ? 'real' : ''}">${esc(s.tag || '')}</span><br><small>${esc(s.where)}</small>
+        <div class="meta"><b>${esc(s.name)}</b> <span class="tag real">${esc(s.nSamples ? s.nSamples + ' samples' : '')}</span><br><small>${esc(s.where)}</small>
         <p>${esc(s.blurb)}</p><small>🔎 ${n}/${total} microbes found</small></div>`;
       b.onclick = () => { $('tray').close(); if (i !== sampleIdx) loadSample(i); };
       tray.appendChild(b);
@@ -104,7 +105,18 @@
   function renderLog() {
     const list = $('logList'); list.innerHTML = '';
     const fs = foundSet();
-    W.taxa.forEach((T, k) => {
+    // group by phylum, biggest groups first; each group is a collapsible section
+    const groups = new Map();
+    W.taxa.forEach((T, k) => { const g = T.group || 'Unknown'; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(k); });
+    const order = [...groups.entries()].sort((a, b) => b[1].reduce((s, k) => s + W.count[k], 0) - a[1].reduce((s, k) => s + W.count[k], 0));
+    for (const [g, ks] of order) {
+      const sec = document.createElement('details'); sec.className = 'loggroup'; sec.open = true;
+      const nFound = ks.filter(k => fs.has(W.taxa[k].id)).length, share = ks.reduce((s, k) => s + W.count[k], 0) / W.n;
+      sec.innerHTML = `<summary><b>${esc(g)}</b> <span class="gcount">${nFound}/${ks.length} found · ${share < 0.01 ? '<1' : Math.round(100 * share)}% of cells</span></summary>`;
+      list.appendChild(sec);
+      ks.forEach(k => addRow(sec, W.taxa[k], k));
+    }
+    function addRow(parent, T, k) {
       const known = fs.has(T.id), row = document.createElement('div');
       row.className = 'logrow' + (known ? ' known' : '');
       row.appendChild(icon(T, 46, known));
@@ -114,10 +126,10 @@
         : `<b>???</b><br><span class="stars">${'★'.repeat(T.rarity.stars)}</span> ${T.rarity.label} · ${approx(W.count[k])} here`;
       row.appendChild(info);
       const b = document.createElement('button'); b.className = 'find'; b.textContent = '🔍'; b.title = 'Help me find one';
-      b.onclick = () => findOne(k); row.appendChild(b);
+      b.onclick = () => { findOne(k, true); markFound(T); }; row.appendChild(b);
       if (known) row.onclick = e => { if (e.target !== b) findOne(k, true); };
-      list.appendChild(row);
-    });
+      parent.appendChild(row);
+    }
     $('foundCount').textContent = `${fs.size}/${W.taxa.length}`;
     $('logSub').textContent = `${fmt(W.n)} microbes in 1 mL of ${W.sample.name} water`;
   }
@@ -201,18 +213,39 @@
     $('cardSci').textContent = T.name;
     $('cardGroup').textContent = `${T.domain} · ${T.group}`;
     $('cardStars').innerHTML = `<span class="stars">${'★'.repeat(T.rarity.stars)}${'☆'.repeat(5 - T.rarity.stars)}</span> ${T.rarity.label}`;
-    $('cardHello').textContent = T.hello;
+    const B = bandInfo(T);
+    $('cardHello').textContent = B ? B.hello : T.hello;
     $('cardCount').innerHTML = `On this slide: <b>${approx(n)}</b> ${T.morph === 'colony' ? 'colonies' : T.morph === 'filament' ? 'chains' : 'cells'} like ${esc(T.nickname)} (${(100 * n / W.n).toFixed(n / W.n < 0.001 ? 3 : 1)}% of all microbes). Each one came from 1 mL of ${esc(W.sample.name)} water.`;
-    $('cardSize').textContent = `Real size: about ${T.realLen} µm long${T.morph === 'colony' || T.morph === 'filament' ? ' (a whole group of cells)' : ''}.${World.CARTOON > 1 ? ` In this game microbes are drawn ${World.CARTOON}× bigger so you can see them.` : ' Shown at true size.'}`;
-    $('cardFacts').innerHTML = (T.geneFacts || []).map(f => `<li class="gene">🧬 ${esc(f)}</li>`).join('') + T.facts.map(f => `<li>${esc(f)}</li>`).join('') + (T.genomeMb ? `<li>Its genome is about <b>${T.genomeMb} million</b> DNA letters long.</li>` : '');
-    $('cardTraits').innerHTML = T.genes ? T.genes.map(t => `<span class="chip gene" title="Found in this microbe's genome">${esc(t)}</span>`).join('')
+    $('cardFacts').innerHTML = B ? B.facts.map(f => `<li>${esc(f)}</li>`).join('')
+      : (T.ownText ? [] : T.geneFacts || []).map(f => `<li class="gene">🧬 ${esc(f)}</li>`).join('') + T.facts.map(f => `<li>${esc(f)}</li>`).join('');
+    $('cardTraits').innerHTML = B ? B.chips.map(t => `<span class="chip gene">${esc(t)}</span>`).join('')
+      : T.genes && !T.ownText ? T.genes.map(t => `<span class="chip gene" title="Found in this microbe's genome">${esc(t)}</span>`).join('')
       : T.traits.map(t => `<span class="chip">${esc(t)}</span>`).join('');
-    $('cardMag').textContent = T.mag ? `Genome: ${T.mag} · GTDB: ${T.lineage.replace(/;s__$/, '').split(';').map(x => x.slice(3)).filter(Boolean).join(' › ')}` : '';
+    const tree = T.mag ? T.lineage.replace(/;s__$/, '').split(';').map(x => x.slice(3)).filter(Boolean).join(' › ') : '';
+    $('cardMag').textContent = !T.mag || band === 'k4' ? '' : band === 'g58' ? `Family tree: ${tree}`
+      : `Genome ${T.mag}${T.genomeMb ? ` · ${T.genomeMb} Mb` : ''} · GTDB: ${tree}`;
+    if (T.mag && !magInfo(T)) loadMagInfo(T, () => { if (cardCell === i) openCard(i); });
     $('chatBtn').textContent = `💬 Chat with ${T.nickname}`;
     $('followBtn').classList.toggle('on', F.follow);
     $('chat').classList.remove('open');
     renderChat();
   }
+  // ---------- grade bands and per-MAG dossiers (js/mags/<mag>.js, loaded on demand) ----------
+  const BANDS = { k4: 'Basic', g58: 'Intermediate', g912: 'Advanced' }, BAND_AGE = { k4: 'aged about 5 to 9 (kindergarten to grade 4)', g58: 'aged about 10 to 13 (grades 5 to 8)', g912: 'aged about 14 to 18 (grades 9 to 12)' };
+  let band = store.get('band', 'g58'); if (!BANDS[band]) band = 'g58';
+  window.MM_MAGINFO = window.MM_MAGINFO || {};
+  const magInfo = T => T.mag && MM_MAGINFO[T.mag];
+  const bandInfo = T => { const I = magInfo(T); return I && I.bands && I.bands[band]; };
+  const loading = {};
+  function loadMagInfo(T, cb) {
+    if (loading[T.mag]) return; loading[T.mag] = 1;
+    const s = document.createElement('script'); s.src = `js/mags/${encodeURIComponent(T.mag)}.js`; s.onload = cb; document.head.appendChild(s);
+  }
+  function setBand(b) {
+    band = b; store.set('band', b); $('bandName').textContent = BANDS[b];
+    if (cardCell >= 0) openCard(cardCell);
+  }
+
   function closeCard() { cardCell = -1; $('card').classList.remove('open'); F.sel = -1; F.follow = false; }
   function drawPortrait() {
     const c = $('portrait'), dpr = Math.min(devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight;
@@ -226,13 +259,24 @@
   }
 
   // ---------- chat ----------
+  function srcHtml(s) {
+    if (!s || !s.length) return '';
+    return `<div class="sources">📚 ${s.map(x => { let h = ''; try { h = new URL(x.url).hostname.replace(/^www\./, ''); } catch { } return /^https?:/.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(h)}</a>` : ''; }).join(' · ')}</div>`;
+  }
+  function appendSources(el, s) { el.insertAdjacentHTML('beforeend', srcHtml(s)); }
   function chatKey() { return W.sample.id + ':' + cardCell; }
   function renderChat() {
     const box = $('chatLog'), T = W.taxa[W.tax[cardCell]], msgs = chats[chatKey()] || [];
-    box.innerHTML = `<div class="msg bot">${esc(T.hello)}</div>` + msgs.map(m => `<div class="msg ${m.role === 'user' ? 'me' : 'bot'}">${esc(m.content)}</div>`).join('');
+    const B = bandInfo(T);
+    box.innerHTML = `<div class="msg bot">${esc(B ? B.hello : T.hello)}</div>` + msgs.map(m => `<div class="msg ${m.role === 'user' ? 'me' : 'bot'}">${esc(m.content)}${srcHtml(m.sources)}</div>`).join('');
     box.scrollTop = box.scrollHeight;
+    const I = magInfo(T), qs = I && I.questions && I.questions[band] || [];
+    $('chatStarters').innerHTML = '';
+    if (!msgs.length) qs.forEach(q => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip ask'; b.textContent = q; b.onclick = () => send(q); $('chatStarters').appendChild(b); });
   }
   function systemPrompt(T) {
+    const I = magInfo(T);
+    if (I) return dossierPrompt(T, I);
     const neighbours = W.taxa.filter(o => o !== T).slice(0, 8).map(o => `${o.nickname} the ${o.name}`).join(', ');
     return `You are ${T.nickname}, a single cell of ${T.name} (${T.domain}, phylum ${T.group}). You live in a drop of water from "${W.sample.name}" (${W.sample.where}) that a student has put on a microscope slide. You are chatting with a curious kid aged about 8 to 14.
 
@@ -251,6 +295,37 @@ How to talk:
 - If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water.
 - Never ask for personal information. Use at most one emoji.`;
   }
+  function dossierPrompt(T, I) {
+    const B = I.bands[band], neighbours = W.taxa.filter(o => o !== T).slice(0, 10).map(o => `${o.nickname} the ${o.name}`).join(', ');
+    const K = Object.entries(I.knowledge || {}).map(([k, v]) => `## ${k.replace(/_/g, ' ')}\n${v}`).join('\n\n');
+    const S = (I.skills || []).map(s => `- ${s.name}: when ${s.when}. ${s.how}`).join('\n');
+    return `You are ${T.nickname}, a single cell of ${T.name} (${T.domain}, phylum ${T.group}), living in a drop of water from "${W.sample.name}" (${W.sample.where}) on a student's microscope slide. You are chatting with a student ${BAND_AGE[band]}.
+
+# Who you are
+${I.persona}
+
+# What you know about yourself
+Everything below comes from your real genome (MAG ${T.mag}, assembled from Manitoba water DNA) and from what scientists know about your relatives. Lines marked (genome) are measured in your own genome; (relatives) means known from related microbes; (guess) is an educated guess.
+
+${K}
+
+# Teaching moves
+${S}
+
+# Gene names found in your genome (for questions like "do you have gene X?")
+${(I.gene_symbols || []).join(' ')}
+
+# On this slide
+About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLocaleString('en-US')} microbes in 1 mL. Neighbours include ${neighbours}. Your game greeting was: "${B.hello}"
+
+# How to talk
+- Speak in the first person as this microbe: warm, playful and a little funny.
+- Match the student's level: ${band === 'k4' ? '1 or 2 short sentences, everyday words, no numbers bigger than 100, no jargon.' : band === 'g58' ? '2 to 4 sentences, explain any science word you use, simple numbers are fine.' : 'up to a short paragraph; proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.'}
+- Be scientifically accurate. Separate what your genome shows from what is known about relatives, and say plainly when scientists don't know. Never invent facts, numbers or studies.
+- Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate.' : ''}
+- If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji.`;
+  }
+  const webOn = () => store.get('orWeb', true);
   async function send(text) {
     const T = W.taxa[W.tax[cardCell]], key = chatKey(), msgs = chats[key] || (chats[key] = []);
     msgs.push({ role: 'user', content: text });
@@ -266,12 +341,13 @@ How to talk:
         method: 'POST',
         headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' },
         body: JSON.stringify({
-          model: store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL, stream: true, max_tokens: 300,
-          messages: [{ role: 'system', content: systemPrompt(T) }, { role: 'assistant', content: T.hello }, ...msgs.slice(0, -1).slice(-12)]
+          model: store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL, stream: true, max_tokens: { k4: 200, g58: 350, g912: 700 }[band],
+          ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}),
+          messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
         })
       });
       if (!res.ok) throw new Error(`OpenRouter said ${res.status}: ${(await res.text()).slice(0, 200)}`);
-      const rd = res.body.getReader(), dec = new TextDecoder(); let buf = '';
+      const rd = res.body.getReader(), dec = new TextDecoder(), srcs = []; let buf = '';
       bubble.classList.remove('typing'); bubble.textContent = '';
       for (; ;) {
         const { done, value } = await rd.read(); if (done) break;
@@ -281,11 +357,16 @@ How to talk:
           const line = buf.slice(0, nl).trim(); buf = buf.slice(nl + 1);
           if (!line.startsWith('data:')) continue;
           const data = line.slice(5).trim(); if (data === '[DONE]') continue;
-          try { const d = JSON.parse(data).choices?.[0]?.delta?.content; if (d) { reply.content += d; bubble.textContent = reply.content; box.scrollTop = box.scrollHeight; } } catch { }
+          try {
+            const delta = JSON.parse(data).choices?.[0]?.delta || {};
+            for (const a of delta.annotations || []) if (a.type === 'url_citation' && a.url_citation?.url && !srcs.some(s => s.url === a.url_citation.url)) srcs.push(a.url_citation);
+            if (delta.content) { reply.content += delta.content; bubble.textContent = reply.content; box.scrollTop = box.scrollHeight; }
+          } catch { }
         }
       }
       if (!reply.content) reply.content = '(…the microbe wiggles but says nothing)';
       bubble.textContent = reply.content;
+      if (srcs.length) { reply.sources = srcs.slice(0, 4); appendSources(bubble, reply.sources); }
     } catch (err) {
       reply.content = '📡 Oops, my signal got lost. ' + err.message;
       bubble.classList.remove('typing'); bubble.textContent = reply.content;
@@ -316,11 +397,15 @@ How to talk:
     addEventListener('keydown', e => { if (e.key === ' ' && !e.target.closest('input,textarea,button')) { e.preventDefault(); pause(); } });
     $('helpBtn').onclick = () => $('intro').showModal();
     $('mapBtn').onclick = openMap;
-    $('settingsBtn').onclick = () => { $('orKey').value = store.get('orKey', ''); $('orModel').value = store.get('orModel', DEFAULT_MODEL); $('settings').showModal(); };
-    $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); };
+    $('bandName').textContent = BANDS[band];
+    $('bandBtn').onclick = () => { const ks = Object.keys(BANDS); setBand(ks[(ks.indexOf(band) + 1) % ks.length]); toast(`🎒 Level: <b>${BANDS[band]}</b>`); };
+    $('settingsBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
+      if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
+      sel.value = mv; $('settings').showModal(); };
+    $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
     $('resetLog').onclick = () => { found = {}; store.set('found', found); renderLog(); };
     addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) closeCard(); });
-    // deep link: #slide=demo-bloom&mag=1000&x=10000&y=10000
+    // deep link: #slide=group-c&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);
@@ -335,6 +420,7 @@ How to talk:
     if (h.log) $('log').classList.add('open');
     if (h.tray) setTimeout(openTray, 150);
     if (h.map) setTimeout(openMap, 150);
+    if (BANDS[h.band]) setBand(h.band);
     if (h.meet) setTimeout(() => { const k = W.taxa.findIndex(T => T.id === h.meet); if (k >= 0) { findOne(k, true); markFound(W.taxa[k]); } }, 100);
   }
   addEventListener('DOMContentLoaded', init);
