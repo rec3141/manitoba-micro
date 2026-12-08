@@ -6,8 +6,45 @@ KEYS = ['identity', 'body_and_movement', 'energy_and_food', 'nutrient_cycles', '
         'special_genes', 'manitoba_story', 'relatives_and_evolution', 'people_and_water_quality', 'unknowns']
 BANNED = re.compile(r'pieced together|lake-water DNA|µm long|micrometres? long', re.I)
 JARGON = re.compile(r'\b\d+(\.\d+)? ?Mb\b|% (complete|GC)|\bGC\b|type-I|\bSox\b|C-P lyase|\bmodule\b|cluster|CAZy|\bGH\d+|\bKEGG|antiSMASH|\bMAG\b')
+# --vocab: grade-level word checks from the graded vocabulary (docs/vocab, rec3141/science-vocab-by-grade)
+VOCAB = '--vocab' in sys.argv
+if VOCAB:
+    import os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'vocab', 'scripts'))
+    from vocab_lookup import Lookup, flag  # noqa: E402
+    LK = Lookup()
+VB = {'k4': 'basic', 'g58': 'intermediate', 'g912': 'advanced'}
+# curriculum science words a level may use (defined at first use) even though tests grade them higher
+ALLOW = {'k4': {'microbe', 'microbes'},
+         'g58': {'microbe', 'microbes', 'gene', 'genes', 'genome', 'genomes', 'enzyme', 'enzymes', 'bacterium', 'bacteria',
+                 'nitrate', 'nitrates', 'flagellum', 'flagella', 'cyanobacteria', 'cyanobacterium', 'algae', 'alga', 'archaea',
+                 'archaeon', 'photosynthesis', 'protein', 'proteins', 'molecule', 'molecules', 'nutrient', 'nutrients', 'dna', 'DNA'},
+         'g912': set()}
+SENT = re.compile(r'(?<=[.!?])\s+')
+
+
+def vocab_problems(b, texts):
+    out = []
+    for t in texts:
+        for sent in SENT.split(t):
+            hits = [(w, g) for w, g in flag(sent, VB[b], LK) if w.lower() not in ALLOW[b]]
+            if b == 'k4' and hits:
+                out.append(f"k4 words above grade 4: {', '.join(w for w, _ in hits[:5])}  in: {sent[:70]}")
+            elif b == 'g58':
+                hard = [w for w, g in hits if g is None or g >= 13]
+                if hard:
+                    out.append(f"g58 post-secondary/ungraded words: {', '.join(hard[:5])}  in: {sent[:70]}")
+                elif len(hits) > 1:
+                    out.append(f"g58 more than one word above grade 8 in a sentence: {', '.join(w for w, _ in hits[:5])}  in: {sent[:70]}")
+            elif b == 'g912':
+                hard = [w for w, g in hits if g is None or g >= 13]
+                if len(hard) > 1:
+                    out.append(f"g912 more than one post-secondary/ungraded word in a sentence: {', '.join(hard[:5])}  in: {sent[:70]}")
+    return out
+
+
 bad = 0
-for f in sys.argv[1:]:
+for f in [a for a in sys.argv[1:] if not a.startswith('--')]:
     p = []
     try:
         d = json.load(open(f))
@@ -27,6 +64,8 @@ for f in sys.argv[1:]:
         p += [f'{b} chip too long: {c}' for c in ch if len(c) > cw + 4]
         if not fmin <= len(B.get('facts', [])) <= fmax: p.append(f'{b}: {fmin}–{fmax} facts')
         if len(d.get('questions', {}).get(b, [])) != 3: p.append(f'questions.{b}: need 3')
+        if VOCAB:
+            p += vocab_problems(b, [B.get('hello', '')] + B.get('chips', []) + B.get('facts', []) + d.get('questions', {}).get(b, []))
     K = d.get('knowledge', {})
     p += [f'knowledge.{k} missing' for k in KEYS if not K.get(k)]
     untagged = [k for k in KEYS if K.get(k) and not re.search(r'\((genome|relatives|guess)\)', K[k])]

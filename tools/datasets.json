@@ -18,10 +18,9 @@
   "microscape_slug": "marine-coassembly-flye",
   "id_prefix": "sea-",
   "slide_prefix": "sea",
-  "k": null,
+  "k": 7,
   "exclude_habitats": [
    "soil"
-  ],
-  "k_chosen": 7
+  ]
  }
 }

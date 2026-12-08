@@ -22,6 +22,32 @@ Curriculum: `docs/curriculum-mb.md`, Manitoba's K–12 science outcomes. Read th
 facts to those topics: living things and their needs, habitats and food webs, water quality, cells and microscopes (Gr 5–8),
 photosynthesis, decomposers and nutrient cycles (Gr 7, Gr 10), DNA and genomes (Gr 9), Bacteria vs Archaea (Biology 12).
 
+## Marine microbes (MAG ids starting `sea-`)
+Some microbes come from salt water: the outdoor sea-ice tanks at the Churchill Marine Observatory on Hudson Bay (where
+scientists ran small, controlled oil-spill experiments under the ice, with clean "control" tanks for comparison), the
+Hudson Bay coast near Churchill and Chesterfield Inlet, and a 2025 research cruise in the High Arctic between Ellesmere
+Island and Greenland (sea ice, surface water, the subsurface "green layer" where algae gather, and deep water to 200 m).
+The dossier's `slides` say which. Use that setting: ice, cold, salt, darkness in winter, oil and the microbes that eat
+it, and the food web of the Arctic Ocean. The knowledge key `manitoba_story` holds this microbe's place story (Churchill
+is in Manitoba; the Arctic cruise samples are from Nunavut and nearby waters, so say so).
+
+## Reading level (checked by `check_chat.py --vocab`)
+Every word is graded with the school grade at which students know it (docs/vocab). Check any sentence with
+`python3 -I docs/vocab/scripts/vocab_lookup.py <basic|intermediate|advanced> "text"`. Names (capitalised words, gene-style
+tokens) are ignored.
+- **All levels:** one idea per sentence; say what a thing does instead of naming it. Never use enzyme, gene or molecule
+  names in the card text (words ending in -ase, -ose, gene symbols): "a protein that cuts sugars", not "a xylanase".
+- **k4 (Basic):** only words graded 4 or lower (aim for grade 3). The only science word allowed is "microbe". No "cell",
+  "bacteria", "oxygen", "protein", "gene". Swaps: bacterium → "tiny living thing"; algae → "tiny green plant-like things";
+  oxygen → "the air animals breathe"; chemicals → "stuff"; drift → "float". At most 10 words a sentence, numbers under 100.
+- **g58 (Intermediate):** words up to grade 8, aim for grade 6. At most one word above grade 8 in a sentence, and it must be
+  a curriculum word (gene, genome, enzyme, bacteria, nitrate, flagellum, cyanobacteria, algae, protein, photosynthesis)
+  defined in that same sentence. No post-secondary words at all: rhodopsin → "a light-catching protein"; pili → "tiny
+  hairs"; chemotaxis → "swimming toward food"; vesicles → "bubbles". At most 15 words a sentence; chips ≤ 4 words.
+- **g912 (Advanced):** words up to grade 12, aim for grade 10. At most one post-secondary term in a sentence, defined
+  ("carotenoids, orange pigments"). At most 20 words a sentence.
+- The `knowledge`, `persona` and `skills` fields are for the chat model, so they stay adult-level and are not checked.
+
 ## Rules for content
 - **Accuracy first.** Use the dossier as evidence about *this* genome and your own knowledge for its relatives
   (genus/family biology, ecology, history). Tag every knowledge sentence with its basis: `(genome)` if the dossier shows
@@ -68,5 +94,5 @@ photosynthesis, decomposers and nutrient cycles (Gr 7, Gr 10), DNA and genomes (
 
 ## Process
 For each MAG in your list: read its dossier, write `tools/chat/<mag>.json`, then run
-`python3 tools/check_chat.py tools/chat/<mag>.json` and fix anything it reports. Work through the whole list; skip any
+`python3 tools/check_chat.py --vocab tools/chat/<mag>.json` and fix anything it reports. Work through the whole list; skip any
 file that already exists and passes the check (so a rerun resumes). Do not edit any other files.

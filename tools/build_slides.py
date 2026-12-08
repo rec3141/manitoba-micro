@@ -434,6 +434,12 @@ def dedupe_nicknames(taxa, slides):
     syl = ['Bo', 'Ki', 'Lu', 'Mi', 'No', 'Pa', 'Ri', 'Su', 'Te', 'Vi', 'Za', 'Fe', 'Go', 'Ha', 'Ju', 'Ko', 'Ma', 'Pi', 'Ro', 'Ta']
     gen = [a + b.lower() for a in syl for b in syl if a != b]
     gen.sort(key=lambda n: zlib.crc32(n.encode()))
+    # more names, appended after the original pool so earlier picks stay put: consonant-vowel syllable pairs
+    cv = [c + v for c in 'bdfghjklmnprstvwz' for v in 'aeiou']
+    more = [(a + b).capitalize() for a in cv for b in cv if a != b]
+    more = [n for n in more if n not in set(gen)]
+    more.sort(key=lambda n: zlib.crc32(n.encode()))
+    gen += more
     seen, renames, spare = set(), {}, iter(n for n in SPARE_NICKS + gen if not bad_nick(n))
     taken = {e.get('nickname') or cat_nick.get(e.get('like'), '') for e in taxa.values()}
     # renames are sticky: a microbe keeps the name it was given before, unless that name is now blocked or taken

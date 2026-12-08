@@ -58,6 +58,22 @@ The four extractors in `tools/` (`mag_sample_depths.py`, `mag_ko_traits.py`, `ma
 ssh -o BatchMode=yes concentration 'ssh -o BatchMode=yes grex "cd ~/scratch/project_nanopore/manitoba_micro && /opt/slurm/bin/sbatch run-dataset-grex.sh <dataset>"'
 ```
 
+**If the MAGs are dereplicated representatives (Binette / MAGScoT / DAS Tool winners)**, danaSeq's metabolism stage
+has per-MAG tables only for the original binner bins, so most representatives would lack KEGG-Decoder scores and module
+completeness. Run the metabolism scripts on the representatives first, then the extraction job (it picks up
+`out_<dataset>/reps/per_mag` automatically):
+
+```bash
+ssh -o BatchMode=yes concentration 'ssh -o BatchMode=yes grex "cd ~/scratch/project_nanopore/manitoba_micro && /opt/slurm/bin/sbatch run-reps-metabolism-grex.sh <dataset>"'
+# when it has finished:
+ssh -o BatchMode=yes concentration 'ssh -o BatchMode=yes grex "cd ~/scratch/project_nanopore/manitoba_micro && /opt/slurm/bin/sbatch run-dataset-grex.sh <dataset>"'
+```
+
+It reruns danaSeq's `map_annotations_to_bins.py`, `kegg_module_completeness.py`, `prepare_keggdecoder_input.py` and
+KEGG-Decoder inside the danaSeq container. Apptainer needs `/opt/singularity-ce-4.4.1/bin` on `PATH`, and the binds must
+use real paths (`/home/rec3141/GENICE` is a symlink). For the marine data this raised KEGG-Decoder coverage from 106 to
+800 of 821 MAGs.
+
 It writes `manitoba_micro/out_<dataset>/`:
 
 | file | contents |
@@ -124,7 +140,7 @@ Then send one Opus agent per batch (they run in parallel, ~40 microbes each):
 > You are writing chat dossiers for microbes in an educational game. Working directory: /data/project_reid/manitoba-micro.
 > Read tools/chat_brief.md first and follow it exactly. Your MAG list is the JSON array in tools/data/chat_batch_N.json.
 > For each MAG: read tools/data/dossiers/<mag>.json, write tools/chat/<mag>.json, run
-> `python3 tools/check_chat.py tools/chat/<mag>.json` and fix any problems. Skip MAGs whose output already exists and
+> `python3 tools/check_chat.py --vocab tools/chat/<mag>.json` and fix any problems. Skip MAGs whose output already exists and
 > passes. Do not modify any other files, and do not run git. Final message: number written/passing, and any MAGs where
 > the evidence was confusing (one line each), under 150 words.
 
@@ -134,7 +150,7 @@ chips and facts, starter questions, an 11-part knowledge base with every sentenc
 vocabulary limits (`docs/vocab/`). When all pass:
 
 ```bash
-python3 tools/check_chat.py tools/chat/*.json
+python3 tools/check_chat.py --vocab tools/chat/*.json
 python3 tools/build_slides.py      # again: card text now comes from the chat files
 python3 tools/build_mag_js.py      # js/mags/<id>.js, lazy-loaded by the card and chat
 ```
@@ -153,6 +169,7 @@ python3 tools/build_mag_js.py      # js/mags/<id>.js, lazy-loaded by the card an
 |---|---|
 | `tools/datasets.json` | dataset registry |
 | `tools/run-dataset-grex.sh` | Grex extraction job |
+| `tools/run-reps-metabolism-grex.sh` | Grex job: danaSeq metabolism tables for dereplicated representatives |
 | `tools/fetch_dataset.py` | copy inputs into `tools/data/<dataset>/` |
 | `tools/cluster_samples.py`, `tools/build_slides.py` | slides and phenotypes |
 | `tools/make_dossiers.py`, `tools/chat_brief*.md`, `tools/check_chat.py`, `tools/build_mag_js.py` | chat text |
