@@ -1,0 +1,267 @@
+#!/usr/bin/env python3
+"""Build real slides for Manitoba Micro from MAG abundances.
+
+Usage: build_slides.py <k>     (k = number of sample clusters, see cluster_samples.py)
+
+For each cluster of water samples (Ward linkage on Hellinger-transformed abundance) the slide holds the
+cluster's mean relative abundance profile, cut to the most abundant MAGs that together
+make up 95% of cells and renormalised. Every MAG becomes a microbe: its look and
+movement come from its GTDB lineage (a hand-written catalogue genus when we have one,
+otherwise a per-phylum template) until genotype-driven phenotypes replace them.
+
+Writes js/data-real.js (window.MM_REAL) and tools/data/slides.tsv.
+"""
+import sys, os, re, json, csv, colorsys, zlib
+import numpy as np
+from scipy.cluster.hierarchy import linkage, fcluster
+from scipy.spatial.distance import pdist
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cluster_samples import load, MIN_DEPTH, MIN_CLUSTER, D  # noqa: E402
+
+TOP = 0.95
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# GTDB genus -> hand-written catalogue entry in js/data.js
+LIKE_GENUS = {
+    'Limnohabitans': 'limno', 'Polynucleobacter': 'polynuc', 'Caulobacter': 'caulo', 'Flavobacterium': 'flavo',
+    'Fluviicola': 'fluvi', 'Nanopelagicus': 'nanopel', 'Planktophila': 'nanopel', 'Verrucomicrobium': 'verruco',
+    'Planctopirus': 'plancto', 'Synechococcus': 'synecho', 'Cyanobium': 'synecho', 'Microcystis': 'microcystis',
+    'Dolichospermum': 'dolicho', 'Aphanizomenon': 'dolicho', 'Bacillus': 'bacillus', 'Desulfovibrio': 'desulfo',
+    'Limnocylindrus': 'limnocyl', 'Nitrospira': 'nitrospira', 'Bdellovibrio': 'bdello', 'Spirochaeta': 'spiro',
+    'Omnitrophus': 'omni', 'Nitrosarchaeum': 'archie',
+}
+LIKE_FAMILY = {'Nanopelagicaceae': 'nanopel', 'Nostocaceae': 'dolicho', 'Microcystaceae': 'microcystis',
+               'Cyanobiaceae': 'synecho', 'Bdellovibrionaceae': 'bdello', 'Nitrosopumilaceae': 'archie'}
+
+# phylum templates: body, movement and a few true, kid-level facts
+P = {
+ 'Pseudomonadota': dict(morph='rod', len=1.4, wid=0.6, move='swim', amp=14, speed=1.0, flagella='polar', mood='happy',
+    traits=['swimmer', 'big family'], nick='Proteo',
+    facts=['Pseudomonadota (proteobacteria) is the biggest group of bacteria, full of busy swimmers.',
+           'Many members break down sugars and other food dissolved in lake water.']),
+ 'Bacteroidota': dict(morph='rod', len=2.2, wid=0.55, move='glide', amp=6, speed=0.45, flagella='none', mood='cool',
+    traits=['glider', 'recycler'], nick='Bacto',
+    facts=['Bacteroidota are expert recyclers that break down big molecules from dead algae.',
+           'Many of them glide over surfaces instead of swimming.']),
+ 'Actinomycetota': dict(morph='vibrio', len=0.9, wid=0.4, move='drift', amp=0.6, speed=0.5, flagella='none', mood='sparkle',
+    traits=['tiny', 'super common'], nick='Acti',
+    facts=['Actinomycetota include some of the tiniest and most common bacteria in lakes.',
+           'Their relatives in soil make many of the antibiotics we use as medicines.']),
+ 'Verrucomicrobiota': dict(morph='coccus', len=1.1, wid=1.1, move='drift', amp=0.6, speed=0.3, flagella='none', mood='happy',
+    traits=['sugar specialist'], nick='Verru',
+    facts=['Verrucomicrobiota means "warty microbes".', 'Many eat complex sugars that algae make.']),
+ 'Planctomycetota': dict(morph='budding', len=1.8, wid=1.3, move='drift', amp=0.6, speed=0.3, flagella='none', mood='happy',
+    traits=['buds instead of splitting'], nick='Plancto',
+    facts=['Planctomycetes reproduce by budding instead of splitting in two.',
+           'Some relatives can eat ammonium without any oxygen.']),
+ 'Cyanobacteriota': dict(morph='coccus', len=1.2, wid=1.2, move='drift', amp=0.5, speed=0.3, flagella='none', mood='sparkle',
+    traits=['sunlight powered', 'makes oxygen'], nick='Cyano',
+    facts=['Cyanobacteria make their own food from sunlight and give off oxygen.',
+           'They were the first living things to fill Earth\'s air with oxygen.']),
+ 'Bacillota': dict(morph='spore', len=2.4, wid=0.8, move='swim', amp=12, speed=0.8, flagella='peri', mood='cool',
+    traits=['survivor spores'], nick='Firmi',
+    facts=['Many Bacillota can make tough spores that survive drying and boiling.']),
+ 'Desulfobacterota': dict(morph='vibrio', len=1.8, wid=0.6, move='swim', amp=20, speed=1.4, flagella='polar', mood='fierce',
+    traits=['breathes sulfate', 'no oxygen please'], nick='Sulfy',
+    facts=['Desulfobacterota breathe sulfate instead of oxygen.',
+           'They make the rotten-egg smell in lake mud.']),
+ 'Chloroflexota': dict(morph='rod', len=2.6, wid=0.8, move='drift', amp=0.5, speed=0.3, flagella='none', mood='sleepy',
+    traits=['deep water lover'], nick='Flexi',
+    facts=['Some Chloroflexota grow as long chains; others like deep, cold lake water.']),
+ 'Nitrospirota': dict(morph='vibrio', len=1.7, wid=0.5, move='drift', amp=0.5, speed=0.3, flagella='none', mood='cool',
+    traits=['nitrogen recycler'], nick='Nitro',
+    facts=['Nitrospirota turn nitrogen waste into nitrate that algae and plants can use.']),
+ 'Bdellovibrionota': dict(morph='vibrio', len=1.0, wid=0.4, move='dart', amp=40, speed=3.0, flagella='polar', mood='fierce',
+    traits=['predator', 'super fast'], nick='Bdelly',
+    facts=['Bdellovibrionota include predators that hunt and eat other bacteria.']),
+ 'Patescibacteriota': dict(morph='tiny', len=0.45, wid=0.45, move='hitch', amp=0, speed=1.0, flagella='none', mood='sparkle',
+    traits=['ultra-small', 'rides on a host'], nick='Patty',
+    facts=['Patescibacteria are some of the smallest cells known.',
+           'Many live stuck to other bacteria and borrow what they need.']),
+ 'Acidobacteriota': dict(morph='rod', len=1.4, wid=0.6, move='drift', amp=0.5, speed=0.3, flagella='none', mood='shy',
+    traits=['slow and steady'], nick='Acido',
+    facts=['Acidobacteriota grow slowly and are very common in soil and sediment.']),
+ 'Gemmatimonadota': dict(morph='budding', len=1.4, wid=1.0, move='drift', amp=0.5, speed=0.3, flagella='none', mood='shy',
+    traits=['buds'], nick='Gemma',
+    facts=['Gemmatimonadota can divide by budding, a bit like yeast.']),
+ 'Armatimonadota': dict(morph='rod', len=1.6, wid=0.6, move='drift', amp=0.5, speed=0.3, flagella='none', mood='shy',
+    traits=['mysterious'], nick='Armi',
+    facts=['Armatimonadota were only discovered recently and are still poorly understood.']),
+ 'Spirochaetota': dict(morph='spiral', len=8, wid=0.5, move='corkscrew', amp=18, speed=0.9, flagella='inside', mood='happy',
+    traits=['corkscrew body'], nick='Corky',
+    facts=['Spirochetes have their flagella inside the cell and spin like a corkscrew.']),
+ 'Chlamydiota': dict(morph='double', len=0.7, wid=0.7, move='drift', amp=0.4, speed=0.3, flagella='none', mood='shy',
+    traits=['lives inside other cells'], nick='Clammy',
+    facts=['Chlamydiota live inside other cells, such as amoebae.']),
+ 'Omnitrophota': dict(morph='magneto', len=2.0, wid=1.5, move='north', amp=16, speed=0.6, flagella='tuft', mood='sparkle',
+    traits=['built-in compass'], nick='Compass',
+    facts=['Some Omnitrophota carry chains of magnet crystals and line up with Earth\'s magnetic field.']),
+ 'Campylobacterota': dict(morph='spiral', len=3, wid=0.5, move='swim', amp=16, speed=1.2, flagella='polar', mood='fierce',
+    traits=['spiral swimmer'], nick='Campy',
+    facts=['Campylobacterota are spiral-shaped and swim fast with a flagellum at each end.']),
+ 'Thermoproteota': dict(morph='squircle', len=1.0, wid=0.8, move='drift', amp=0.4, speed=0.3, flagella='none', mood='sparkle',
+    traits=['not a bacterium!'], nick='Archie',
+    facts=['Archaea are a whole separate domain of life from bacteria.']),
+}
+# genus-level fixes where the phylum template would be wrong (true, kid-level facts)
+GENUS = {
+ 'Planktothrix': dict(morph='filament', noHet=True, len=16, wid=1.8, move='drift', amp=1.5, speed=0.12, flagella='none', mood='cool',
+    traits=['long thread', 'floats with gas bubbles', 'bloom maker'],
+    facts=['Planktothrix grows as long threads of cells.', 'It uses gas vesicles to float at the depth it likes best.',
+           'In blooms some strains make toxins, so very green water can be unsafe.']),
+ 'Pelagibacter': dict(morph='vibrio', len=0.8, wid=0.25, move='drift', amp=0.6, speed=0.4, flagella='none', mood='sparkle',
+    traits=['tiny', 'ocean superstar'],
+    facts=['Pelagibacter (SAR11) may be the most common kind of cell in the ocean.',
+           'Its genome is one of the smallest of any free-living cell.']),
+ 'Exiguobacterium': dict(morph='rod', len=1.6, wid=0.8, move='swim', amp=12, speed=0.8, flagella='peri', mood='cool',
+    traits=['tough', 'lives almost anywhere'],
+    facts=['Relatives of Exiguobacterium live everywhere from permafrost to hot springs.']),
+}
+for g in ('Pseudanabaena', 'Limnothrix', 'Planktolyngbya'):
+    GENUS[g] = dict(GENUS['Planktothrix'], facts=[f'{g} grows as threads of cells and makes its food from sunlight.'])
+DEFAULT = dict(morph='rod', len=1.2, wid=0.6, move='drift', amp=0.5, speed=0.3, flagella='none', mood='shy',
+               traits=['mystery microbe'], nick='Mystery',
+               facts=['This group is so little studied that scientists know it mostly from its DNA.'])
+CODE_NICKS = ['Mochi', 'Pip', 'Zuzu', 'Bloop', 'Taro', 'Kiki', 'Nori', 'Bean', 'Fizz', 'Tuli', 'Wisp', 'Dot', 'Pebble',
+              'Sprout', 'Bubbles', 'Ziggy', 'Momo', 'Jelly', 'Puff', 'Nib', 'Lumi', 'Peppy', 'Tiko', 'Boba']
+
+
+def lineage(c):
+    out = {}
+    for part in c.split(';'):
+        if '__' in part:
+            r, n = part.split('__', 1)
+            out[r] = n
+    return out
+
+
+def clean(n):
+    return re.sub(r'_[A-Z]+$', '', n or '')
+
+
+def is_code(n):  # GTDB placeholder names such as JAAUUE01, UBA2361, SXYR01
+    return not n or bool(re.search(r'\d', n)) or n.isupper()
+
+
+def nickname(base, mag):
+    if is_code(base):
+        return CODE_NICKS[zlib.crc32(mag.encode()) % len(CODE_NICKS)]
+    m = re.match(r'([^aeiouy]*[aeiouy]+[^aeiouy]?)', base.lower())
+    syl = (m.group(1) if m else base[:3]).capitalize()
+    if syl[-1] in 'aeiouy':
+        return syl + 'bo' if len(syl) < 3 else syl
+    return syl + (syl[-1] + 'y' if len(syl) <= 3 else 'i')
+
+
+def color(i, n):
+    h = (i * 0.618033988749895) % 1.0
+    l, s = (0.66, 0.8) if i % 3 else (0.6, 0.9)
+    r, g, b = colorsys.hls_to_rgb(h, l, s)
+    return '#%02x%02x%02x' % (int(r * 255), int(g * 255), int(b * 255))
+
+
+def microbe(mag, info, idx, total):
+    row = info.get(mag, {})
+    L = lineage(row.get('classification', ''))
+    phy = clean(L.get('p', ''))
+    phy_key = next((k for k in P if phy.startswith(k)), None)
+    T = dict(P.get(phy_key, DEFAULT))
+    genus, fam = clean(L.get('g', '')), clean(L.get('f', ''))
+    if genus in GENUS:
+        T.update(GENUS[genus])
+    best = next((n for n in (genus, fam, clean(L.get('o', '')), clean(L.get('c', ''))) if n), phy or 'Bacteria')
+    named = not is_code(best)
+    display = best if named else f'"{best}"'
+    rank = 'g' if best == genus else 'f' if best == fam else 'o' if best == clean(L.get('o', '')) else 'c'
+    like = LIKE_GENUS.get(genus) or LIKE_FAMILY.get(fam)
+    nick = nickname(best if named else '', mag)
+    domain = 'Archaea' if L.get('d') == 'Archaea' else 'Bacteria'
+    gs = row.get('genome_size', 'NA')
+    genome_mb = round(float(gs) / 1e6, 1) if gs not in ('NA', '') else None
+    comp = row.get('completeness', 'NA')
+    facts = list(T['facts'])
+    if not named:
+        facts.insert(0, f'It is so new to science that it only has a code name: {best}.')
+    if genome_mb:
+        facts.append(f'Scientists rebuilt its genome from lake-water DNA (a MAG, about {float(comp):.0f}% complete).'
+                     if comp not in ('NA', '') else 'Scientists rebuilt its genome from lake-water DNA (a MAG).')
+    rank_word = {'g': '', 'f': ' family', 'o': ' order', 'c': ' class'}[rank]
+    who = f"a {display}{rank_word} microbe" if rank != 'g' else f"a {display}"
+    e = dict(name=display + ('' if rank == 'g' else rank_word), nickname=nick, group=phy or 'unknown', domain=domain,
+             color=color(idx, total), mag=mag, lineage=row.get('classification', 'NA'),
+             hello=(f"Hi, I'm {nick}! I'm {who} from the {phy or 'microbe'} group. "
+                    + ("Scientists don't even have a proper name for me yet!" if not named else "My genome was pieced together from lake-water DNA.")),
+             facts=facts, traits=list(T['traits']), genomeMb=genome_mb)
+    if like:  # a catalogue microbe: keep its hand-written story, add this MAG's identity
+        return dict(like=like, name=e['name'], group=e['group'], domain=domain, color=e['color'], mag=mag,
+                    lineage=e['lineage'], genomeMb=genome_mb, magFact=facts[-1] if genome_mb else None)
+    else:
+        for k in ('morph', 'len', 'wid', 'move', 'amp', 'speed', 'flagella', 'mood', 'noHet'):
+            if k in T:
+                e[k] = T[k]
+        if genome_mb and T['morph'] in ('rod', 'coccus', 'vibrio', 'spore', 'budding'):
+            f = max(0.75, min(1.4, (genome_mb / 3.5) ** 0.3))  # bigger genomes, slightly bigger cells
+            e['len'], e['wid'] = round(T['len'] * f, 2), round(T['wid'] * f, 2)
+    return e
+
+
+SLIDE_COLORS = ['#6ec6ff', '#7ed957', '#ffb23f', '#ff7eb6', '#a77bff', '#2fd3c4', '#ff8a65', '#ffe14d']
+
+
+def main():
+    k = int(sys.argv[1])
+    names = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}
+    samples, mags, X, info, meta = load()
+    keep = [i for i, s in enumerate(samples)
+            if meta.get(s, {}).get('habitat', '?') != 'soil' and X[i].sum() >= MIN_DEPTH]
+    S = [samples[i] for i in keep]
+    R = X[keep] / X[keep].sum(1, keepdims=True)
+    lab = fcluster(linkage(np.sqrt(R), 'ward'), k, 'maxclust')
+    clusters = [c for c in sorted(set(lab), key=lambda c: -(lab == c).sum()) if (lab == c).sum() >= MIN_CLUSTER]
+
+    slides, used, members = [], {}, []
+    for n, c in enumerate(clusters):
+        idx = np.where(lab == c)[0]
+        prof = R[idx].mean(0)
+        order = np.argsort(-prof)
+        n95 = int(np.searchsorted(np.cumsum(prof[order]), TOP) + 1)
+        top = order[:n95]
+        mix = {mags[j]: round(float(prof[j] / prof[top].sum()), 6) for j in top}
+        for j in top:
+            used.setdefault(mags[j], len(used))
+        hab, proj = {}, {}
+        for i in idx:
+            m = meta.get(S[i], {})
+            hab[m.get('habitat', '?')] = hab.get(m.get('habitat', '?'), 0) + 1
+            proj[m.get('project', '?')] = proj.get(m.get('project', '?'), 0) + 1
+        letter = 'ABCDEFGH'[n]
+        nm = names.get(letter, {})
+        slides.append(dict(id=f'group-{letter.lower()}', name=nm.get('name', f'Group {letter}'), tag='REAL', habitat=max(hab, key=hab.get),
+                           where=nm.get('where', f'{len(idx)} water samples with a similar mix of microbes'),
+                           blurb=nm.get('blurb', ''), color=SLIDE_COLORS[n % len(SLIDE_COLORS)], seed=101 + n,
+                           nSamples=int(len(idx)), habitats=hab, projects=proj, mix=mix))
+        members.append((letter, [S[i] for i in idx]))
+    taxa = {m: microbe(m, info, i, len(used)) for m, i in used.items()}
+    with open(os.path.join(ROOT, 'js', 'data-real.js'), 'w') as o:
+        o.write('// GENERATED by tools/build_slides.py from mag_freshwater per-MAG depths. Do not edit by hand.\n')
+        o.write(f'// {len(slides)} slides = clusters of water samples (Ward on Hellinger abundance, k={k});\n')
+        o.write(f'// each slide is the cluster mean profile cut to the top {TOP:.0%} of relative abundance.\n')
+        o.write('window.MM_REAL = ' + json.dumps({'taxa': taxa, 'samples': slides}, indent=1) + ';\n')
+    with open(os.path.join(D, 'slides.tsv'), 'w') as o:
+        o.write('slide\tmag\trel_abundance\tnickname\tname\tphylum\tlike\n')
+        for s in slides:
+            for m, v in s['mix'].items():
+                t = taxa[m]
+                o.write(f"{s['id']}\t{m}\t{v}\t{t.get('nickname', '(catalogue)')}\t{t['name']}\t{t['group']}\t{t.get('like', '')}\n")
+    with open(os.path.join(D, 'slide_members.tsv'), 'w') as o:  # local only: which samples made each slide
+        o.write('slide\tsample\n')
+        for letter, ss in members:
+            for x in ss:
+                o.write(f'group-{letter.lower()}\t{x}\n')
+    for s in slides:
+        print(s['id'], s['nSamples'], 'samples', len(s['mix']), 'MAGs', s['habitats'])
+
+
+if __name__ == '__main__':
+    main()

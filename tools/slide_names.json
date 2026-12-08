@@ -1,0 +1,7 @@
+{
+ "A": {"name": "Acid-Lover Lake", "where": "46 freshwater samples (LWW) with a similar mix", "blurb": "Acidobacteria and Fontibacterium rule here, with tiny acI drifters everywhere."},
+ "B": {"name": "Open Lake Water", "where": "41 freshwater samples with a similar mix", "blurb": "Classic lake water: swarms of tiny Nanopelagicus, Polynucleobacter and Fontibacterium."},
+ "C": {"name": "Thread-Bloom Lake", "where": "25 freshwater samples with a similar mix", "blurb": "The most diverse slide! Look for long Planktothrix threads."},
+ "D": {"name": "Green Bloom Water", "where": "16 samples, most taken from cyanobacteria blooms", "blurb": "Bloom water full of recyclers like Flavobacterium, plus Microcystis colonies."},
+ "E": {"name": "Northern Waters", "where": "9 freshwater samples (GENICE) with a similar mix", "blurb": "Ocean-style microbes like Pelagibacter (SAR11) and Polaribacter show up here."}
+}

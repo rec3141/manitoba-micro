@@ -84,6 +84,8 @@
     ids.sort((a, b) => sample.mix[b] - sample.mix[a]);
     const sum = ids.reduce((s, id) => s + sample.mix[id], 0);
     const taxa = ids.map((id, k) => Object.assign({ id, k, frac: sample.mix[id] / sum }, catalogue[id]));
+    const nick = {}; // the same nickname twice on one slide (two Polynucleobacter MAGs…) gets a number
+    taxa.forEach(t => { const n = (nick[t.nickname] = (nick[t.nickname] || 0) + 1); if (n > 1) t.nickname += ' ' + n; });
     // Cartoon scale: bodies are drawn CARTOON× their real size so kids can see them at
     // ordinary magnifications. realLen/realWid keep the true size for the info card.
     taxa.forEach(t => {

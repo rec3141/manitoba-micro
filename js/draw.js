@@ -111,7 +111,7 @@
         const n = Math.max(6, Math.round(L / W) - 2 + Math.floor(ph * 4)), sp = W * 0.92, x0 = -(n - 1) * sp / 2, het = Math.floor(ph * 5);
         let face = null;
         for (let i = 0; i < n; i++) {
-          const bx = x0 + i * sp, by = Math.sin(i * 0.55 + t * 0.6 + ph * TAU) * W * 0.55, isHet = i > 0 && (i + het) % 6 === 0;
+          const bx = x0 + i * sp, by = Math.sin(i * 0.55 + t * 0.6 + ph * TAU) * W * 0.55, isHet = !T.noHet && i > 0 && (i + het) % 6 === 0;
           const r = isHet ? W * 0.58 : W * 0.5;
           c.beginPath(); c.arc(bx, by, r, 0, TAU);
           if (isHet) { c.fillStyle = '#fff3a6'; c.fill(); if (detail > 0) { c.lineWidth = lw; c.strokeStyle = col.ink; c.stroke(); } }

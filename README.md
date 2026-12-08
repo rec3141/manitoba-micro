@@ -27,11 +27,24 @@ A science-outreach microscope game for K–12. Pick a wet-mount slide made from 
 
 Deep links (handy for teachers and testing): `#slide=demo-bloom&mag=1000&x=3000&y=3000`, `#meet=bdello` (fly to one and open its card), `#log=1`, `#tray=1`, `#bench=1` (logs render ms/frame), `#size=3` (cartoon-sized cells).
 
+## Real slides
+
+The **REAL** slides come from the freshwater nanopore co-assembly (`grex:~/scratch/project_nanopore/mag_freshwater`, danaSeq `mag_analysis`; also browsable on microscape.app). They are listed first in the slide tray.
+
+1. `tools/run-mag-depths-grex.sh` runs `tools/mag_sample_depths.py` on Grex. It writes per-sample mean depth for the 490 dereplicated representative MAGs, weighted by contig length, plus GTDB taxonomy and CheckM2 quality. These depths agree with microscape's coverage (r = 0.98).
+2. **Relative cell abundance** of a MAG in a sample is its depth divided by the summed depth of all MAGs in that sample, assuming one genome per cell. Unbinned DNA is ignored.
+3. **Samples kept:** soil samples, and samples whose MAGs total less than 5× depth, are dropped, leaving 137 of 232.
+4. **Clustering:** `tools/cluster_samples.py` groups the kept samples by Ward linkage on Hellinger (square-root) abundance. Five groups give 46, 41, 25, 16 and 9 samples. Silhouette is about 0.18, so the communities form a continuum and each slide shows a typical mix.
+5. **Slides:** `tools/build_slides.py 5 "$(cat tools/slide_names.json)"` averages each group's profile and keeps the most abundant MAGs that together make up 95% of cells (49–136 MAGs per slide). It renormalises them and writes `js/data-real.js`.
+6. **Looks:** each MAG's look and movement come from its GTDB lineage. If its genus matches a hand-written catalogue microbe it reuses that one, if the genus has a specific fix (for example *Planktothrix* threads) it uses that, and otherwise it uses a per-phylum template. These are placeholders until the phenotypes come from the genomes themselves.
+
+Raw tables live in `tools/data/`, which is git-ignored: they are unpublished data. Slide names are provisional and stored in `tools/slide_names.json`.
+
 ## Status and next steps
 
-The three slides (Clear Lake, Green Bloom Pond, Muddy Shallows) are **illustrative demo mixes**. Their phylum weights loosely follow the GTDB screen of the freshwater co-assembly. Next:
+The three DEMO slides (Clear Lake, Green Bloom Pond, Muddy Shallows) are illustrative mixes. Next:
 
-1. **Real samples.** Generate `samples` entries from the per-sample MAG abundance tables of the freshwater `mag_analysis` runs: one slide per water sample, with `mix` keyed by MAG id.
+1. Per-sample slides, and real site names and seasons once sample metadata is attached.
 2. **Genotype-driven phenotypes.** Derive `morph`, `flagella`, `move`, pigments and `traits` from MAG annotations: flagellar and chemotaxis genes, gliding machinery, rhodopsins, photosystems, gas vesicles, magnetosome genes, sporulation, genome size and CRISPR.
 3. **Interactions.** Add an agent layer for the cells near the view: predators (Bdellovibrio), epibionts and parasites, phage infection, chemotaxis toward algae and detritus.
 4. **More diversity:** protists, algae, rotifers and viruses from the eukaryotic and MGE bins.

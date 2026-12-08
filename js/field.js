@@ -190,7 +190,7 @@
       return;
     }
     // hundreds of thousands of still specks: write pixels, and reuse while the camera rests
-    const live = F.cellsInView() < 200000; // still show swimming, refreshed 5×/s, so nothing jumps at the switch
+    const live = F.cellsInView() < 120000; // still show swimming, refreshed 5×/s, so nothing jumps at the switch
     const key = [F.cam.x, F.cam.y, s, W.sample.id, dotCv.width, live ? Math.floor(F.t * 5) : 0].join();
     if (key !== dotKey) {
       dotKey = key; dotBuf.fill(0);

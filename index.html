@@ -51,6 +51,7 @@
     <div id="cardTraits" class="chips"></div>
     <p id="cardCount" class="count"></p>
     <p id="cardSize" class="size"></p>
+    <p id="cardMag" class="size"></p>
     <ul id="cardFacts"></ul>
     <div class="actions"><button id="chatBtn" class="big">💬 Chat</button><button id="followBtn" class="big alt">🎥 Follow</button></div>
     <div id="chat">
@@ -65,7 +66,7 @@
 
 <dialog id="tray">
   <h2>🧪 Pick a slide</h2>
-  <p>Each slide holds 1 mL of water from a different place. These demo slides are made-up mixes. Real samples from our Manitoba lake collection are coming soon!</p>
+  <p>Each slide holds 1 mL of water. <b>REAL</b> slides are built from DNA we sequenced from Manitoba waters: each one is the typical mix of a group of similar samples. <b>DEMO</b> slides are made-up mixes.</p>
   <div id="trayCards"></div>
   <form method="dialog"><button class="big alt">Close</button></form>
 </dialog>
@@ -93,6 +94,7 @@
 </dialog>
 
 <script src="js/data.js"></script>
+<script src="js/data-real.js"></script>
 <script src="js/world.js"></script>
 <script src="js/draw.js"></script>
 <script src="js/field.js"></script>
