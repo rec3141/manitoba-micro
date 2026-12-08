@@ -2,7 +2,7 @@
 (function () {
   const { SIZE, TILE, NT } = World;
   const SLIDE = { x0: -27500, x1: 47500, y0: -2500, y1: 22500 }; // 75 × 25 mm glass slide
-  const S_MAX = 80;            // px per µm at the most magic zoom
+  const sMax = () => 240 / World.CARTOON; // px per µm at the most magic zoom (same on-screen cell size at any cartoon scale)
   const FOV_1000 = 180;        // µm across the view at ×1000
   const DOT_FULL = 1.1, SHAPE_FULL = 2.2; // crossfade between dot and cartoon rendering
   const MARGIN = 100;          // µm: covers the longest wander + body
@@ -37,10 +37,10 @@
     F.tgt.s = clampS(F.tgt.s);
   }
   F.sMin = () => Math.min(Wc / (SLIDE.x1 - SLIDE.x0) * 0.92, Hc / (SLIDE.y1 - SLIDE.y0) * 0.8);
-  const clampS = s => Math.max(F.sMin(), Math.min(S_MAX, s));
+  const clampS = s => Math.max(F.sMin(), Math.min(sMax(), s));
   F.mag = s => 1000 * FOV_1000 * (s ?? F.cam.s) / Math.min(Wc, Hc);
   F.sForMag = m => clampS(m * Math.min(Wc, Hc) / (1000 * FOV_1000));
-  F.magRange = () => [F.mag(F.sMin()), F.mag(S_MAX)];
+  F.magRange = () => [F.mag(F.sMin()), F.mag(sMax())];
   F.size = () => [Wc, Hc];
 
   function clampTarget() {
@@ -67,7 +67,8 @@
       F.cam.x = a.wx - (a.mx - Wc / 2) / F.cam.s; F.cam.y = a.wy - (a.my - Hc / 2) / F.cam.s;
       if (Math.abs(F.cam.s / F.tgt.s - 1) < 0.002) F.anchor = null;
     } else {
-      F.cam.x += (F.tgt.x - F.cam.x) * k; F.cam.y += (F.tgt.y - F.cam.y) * k;
+      const kp = F.follow ? 1 - Math.exp(-dt * 25) : k; // lock on tightly when following a swimmer
+      F.cam.x += (F.tgt.x - F.cam.x) * kp; F.cam.y += (F.tgt.y - F.cam.y) * kp;
     }
     F.confetti = F.confetti.filter(p => (p.life -= dt) > 0);
     for (const p of F.confetti) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 420 * dt; p.r += p.vr * dt; }

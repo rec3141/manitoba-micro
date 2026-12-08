@@ -84,7 +84,7 @@
   function findOne(k, select) {
     const ex = W.examples[k]; if (!ex.length) return;
     const i = ex[Math.floor(Math.random() * ex.length)], p = World.pos(W, i, F.t, {});
-    const T = W.taxa[k], mag = Math.min(6000, Math.max(1200, 9000 / T.len));
+    const T = W.taxa[k], mag = Math.max(1200, 27000 / T.len);
     F.flyTo(p.x, p.y, F.sForMag(mag)); F.hint = i; F.hintUntil = performance.now() + 6000;
     if (select) { F.sel = i; F.follow = true; openCard(i); }
     if (innerWidth < 800) $('log').classList.remove('open');
@@ -145,7 +145,8 @@
     if (document.activeElement !== zoom) zoom.value = magToSlider(m);
     const b = niceBar(120); $('barLine').style.width = b.px + 'px'; $('barLabel').textContent = b.label;
     const n = F.cellsInView();
-    $('inView').textContent = n ? `${approx(n)} microbe${n === 1 ? '' : 's'} in view` : 'No microbes here: try the coverslip!';
+    const onSlip = F.cam.x > 0 && F.cam.y > 0 && F.cam.x < World.SIZE && F.cam.y < World.SIZE;
+    $('inView').textContent = n ? `${approx(n)} microbe${n === 1 ? '' : 's'} in view` : onSlip ? 'Just water here: keep exploring!' : 'No microbes here: try the coverslip!';
     $('hint').textContent = F.cam.s < 1.1 ? 'Every speck is a microbe. Zoom in to meet them!' : 'Tap a microbe to say hi 👋';
     updateMini();
     if (cardCell >= 0) drawPortrait();
@@ -162,7 +163,7 @@
     $('cardStars').innerHTML = `<span class="stars">${'★'.repeat(T.rarity.stars)}${'☆'.repeat(5 - T.rarity.stars)}</span> ${T.rarity.label}`;
     $('cardHello').textContent = T.hello;
     $('cardCount').innerHTML = `On this slide: <b>${approx(n)}</b> ${T.morph === 'colony' ? 'colonies' : T.morph === 'filament' ? 'chains' : 'cells'} like ${esc(T.nickname)} (${(100 * n / W.n).toFixed(n / W.n < 0.001 ? 3 : 1)}% of all microbes). Each one came from 1 mL of ${esc(W.sample.name)} water.`;
-    $('cardSize').textContent = `Real size: about ${T.realLen} µm long${T.morph === 'colony' || T.morph === 'filament' ? ' (a whole group of cells)' : ''}. In this game microbes are drawn ${World.CARTOON}× bigger so you can see them.`;
+    $('cardSize').textContent = `Real size: about ${T.realLen} µm long${T.morph === 'colony' || T.morph === 'filament' ? ' (a whole group of cells)' : ''}.${World.CARTOON > 1 ? ` In this game microbes are drawn ${World.CARTOON}× bigger so you can see them.` : ' Shown at true size.'}`;
     $('cardFacts').innerHTML = T.facts.map(f => `<li>${esc(f)}</li>`).join('') + (T.genomeMb ? `<li>Its genome is about <b>${T.genomeMb} million</b> DNA letters long.</li>` : '');
     $('cardTraits').innerHTML = T.traits.map(t => `<span class="chip">${esc(t)}</span>`).join('');
     $('chatBtn').textContent = `💬 Chat with ${T.nickname}`;
@@ -274,6 +275,7 @@ How to talk:
     addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) closeCard(); });
     // deep link: #slide=demo-bloom&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
+    if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);
     const opts = h.x ? { x: +h.x, y: +h.y, mag: +h.mag } : h.mag ? { mag: +h.mag } : null;
     loadSample(Math.max(0, D.samples.findIndex(s => s.id === want)), opts);
@@ -282,6 +284,7 @@ How to talk:
       const t0 = performance.now(); for (let j = 0; j < 20; j++) F.renderOnce();
       console.log('[manitoba-micro] bench', ((performance.now() - t0) / 20).toFixed(1), 'ms/frame at ×' + Math.round(F.mag()), F.cellsInView(), 'cells in view');
     }, 200);
+    if (h.debug) setInterval(() => { const p = F.sel >= 0 ? World.pos(W, F.sel, F.t, {}) : {}; console.log('[mm-debug]', JSON.stringify({ sel: F.sel, follow: F.follow, t: +F.t.toFixed(2), cam: F.cam, tgt: F.tgt, cell: p })); }, 1000);
     if (h.log) $('log').classList.add('open');
     if (h.tray) setTimeout(openTray, 150);
     if (h.meet) setTimeout(() => { const k = W.taxa.findIndex(T => T.id === h.meet); if (k >= 0) { findOne(k, true); markFound(W.taxa[k]); } }, 100);

@@ -48,7 +48,8 @@
     // ordinary magnifications. realLen/realWid keep the true size for the info card.
     taxa.forEach(t => {
       t.moveCode = MOVE[t.move] ?? 0; t.rarity = rarityOf(t.frac);
-      t.realLen = t.len; t.realWid = t.wid; t.len *= CARTOON; t.wid *= CARTOON; t.amp *= 1.5;
+      const C = window.World.CARTOON;
+      t.realLen = t.len; t.realWid = t.wid; t.len *= C; t.wid *= C; t.amp *= 1.5;
     });
     const cum = new Float64Array(taxa.length);
     let acc = 0; taxa.forEach((t, k) => { acc += t.frac; cum[k] = acc; });

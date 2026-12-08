@@ -24,7 +24,7 @@ A science-outreach microscope game for K–12. Pick a wet-mount slide made from 
 | `js/field.js` | camera, smooth zoom, dot/cartoon rendering, picking, pointer and touch input |
 | `js/ui.js` | slide tray, Microbe Log, info card, chat, settings, deep links |
 
-Deep links (handy for teachers and testing): `#slide=demo-bloom&mag=1000&x=10000&y=10000`, `#meet=bdello` (fly to one and open its card), `#log=1`, `#tray=1`, `#bench=1` (logs render ms/frame).
+Deep links (handy for teachers and testing): `#slide=demo-bloom&mag=1000&x=10000&y=10000`, `#meet=bdello` (fly to one and open its card), `#log=1`, `#tray=1`, `#bench=1` (logs render ms/frame), `#size=real` (true-size cells; `#size=2` etc. for other cartoon scales; max zoom scales with it).
 
 ## Status and next steps
 
