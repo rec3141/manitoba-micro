@@ -242,7 +242,7 @@ dialog label select { display: block; width: 100%; font: inherit; padding: 8px 1
   #bandBtn { order: 2; }
   .spacer { order: 3; flex: 0 0 100%; height: 0; }
   #mapBtn { order: 1; }
-  #logBtn, #pauseBtn, #helpBtn { order: 4; }
+  #logBtn, #treeBtn, #pauseBtn, #helpBtn { order: 4; }
   #logBtn { gap: 6px; padding: 6px 10px; }
   .track { height: min(30vh, 260px); }
   body:has(#card.open) .zoombox, body:has(#card.open) #mini, body:has(#card.open) .bottom { visibility: hidden; }
@@ -277,7 +277,10 @@ dialog label select { display: block; width: 100%; font: inherit; padding: 8px 1
   .howto { line-height: 1.4; }
 }
 
-/* help dialog: settings tucked into a collapsible section */
-details.settings { margin: 14px 0 6px; border-top: 1px solid rgba(0,0,0,.12); padding-top: 10px; }
-details.settings > summary { cursor: pointer; font-weight: 700; padding: 8px 0; min-height: 44px; display: flex; align-items: center; }
-details.settings[open] > summary { margin-bottom: 6px; }
+/* help dialog: settings section below the how-to */
+section.settings { margin: 16px 0 4px; border-top: 1px solid rgba(0,0,0,.12); padding-top: 12px; }
+section.settings h2 { font-size: 20px; margin: 0 0 6px; }
+/* ✕ in the top-right corner of every dialog, staying put while it scrolls */
+form.xform { position: sticky; top: 0; height: 0; z-index: 3; display: flex; justify-content: flex-end; }
+form.xform .dlgx { transform: translate(10px, -6px); }
+dialog > h2:first-of-type { padding-right: 48px; }

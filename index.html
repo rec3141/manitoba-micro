@@ -19,6 +19,7 @@
   <div class="spacer"></div>
   <button id="bandBtn" class="pill" title="Level: changes how much detail microbes give">🎒 <b id="bandName">Intermediate</b></button>
   <button id="logBtn" class="pill">📒 <span class="logword">Microbe Log</span> <b id="foundCount">0/0</b></button>
+  <button id="treeBtn" class="round" title="Taxonomy map: sort the microbes into boxes by family tree" aria-label="Taxonomy map" aria-pressed="false">🧩</button>
   <button id="pauseBtn" class="round" title="Pause">⏸</button>
   <button id="helpBtn" class="round" title="How to play and settings" aria-label="How to play and settings">?</button>
 </header>
@@ -68,21 +69,22 @@
 <div id="loading"><div class="spinner">🧫</div>Preparing your slide…</div>
 
 <dialog id="tray">
+  <form method="dialog" class="xform"><button class="round dlgx" title="Close" aria-label="Close">✕</button></form>
   <h2>🧪 Pick a slide</h2>
   <p>Each slide holds 1 mL of water, built from DNA we sequenced from Manitoba waters: each one is the typical mix of a group of similar samples.</p>
   <div id="trayCards"></div>
-  <form method="dialog"><button class="big alt">Close</button></form>
 </dialog>
 
 <dialog id="mapDlg" class="wide">
+  <form method="dialog" class="xform"><button class="round dlgx" title="Close" aria-label="Close">✕</button></form>
   <h2>🗺️ Where the water came from</h2>
   <p>Each dot is a place where we collected water and read the DNA of its microbes. Samples with similar microbes make one slide. <b>Click a dot</b> to look at that slide.</p>
   <div id="mapBox"></div>
   <div id="mapLegend"></div>
-  <form method="dialog"><button class="big alt">Close</button></form>
 </dialog>
 
 <dialog id="intro">
+  <form method="dialog" class="xform"><button class="round dlgx" title="Close" aria-label="Close">✕</button></form>
   <h2>Welcome to Manitoba Micro! 🔬</h2>
   <p>You just put <b>one drop (1 mL) of lake water</b> on a microscope slide. Hiding in it are about <b>1,000,000 microbes</b>!</p>
   <ul class="howto">
@@ -93,12 +95,12 @@
     <li>📒 Collect them all in your <b>Microbe Log</b>. Some are super rare!</li>
     <li>🎒 Pick a <b>level</b>: <b>Basic</b> (made for kindergarten to grade 4), <b>Intermediate</b> (grades 5 to 8) or <b>Advanced</b> (grades 9 to 12) or <b>Professional</b> (university and beyond: the full genome data and technical words). It changes how much detail the microbes give.</li>
     <li>🗺️ The <b>map</b> shows where each slide's water came from.</li>
-    <li>🧩 Turn on the <b>taxonomy map</b> in ⚙️ Settings below to sort the microbes into boxes by family, sized by how many there are.</li>
+    <li>🧩 Press 🧩 for the <b>taxonomy map</b>: it sorts the microbes into boxes by family, sized by how many there are. Press it again to go back.</li>
   </ul>
-  <details id="settingsBox" class="settings">
-  <summary>⚙️ Settings (for grown-ups): chat model, your own key, taxonomy map</summary>
+  <section id="settingsBox" class="settings">
+  <h2>⚙️ Settings (for grown-ups)</h2>
   <p>Microbe chat works right away through a shared connection that uses the $ models (with daily limits). To use any model, paste your own <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> key. It stays in this browser only.</p>
-  <form method="dialog" class="col">
+  <form class="col" onsubmit="return false">
   <label>OpenRouter API key<input id="orKey" type="password" placeholder="sk-or-…" autocomplete="off"></label>
   <label>Model (cheapest first; $ = under $1, $$ = under $6, $$$ = more per million words out)<select id="orModel">
     <option value="qwen/qwen4-35b-a3b" title="$0.06/0.36 per million tokens (in/out)">$ Qwen 4 35B</option>
@@ -111,11 +113,9 @@
     <option value="anthropic/claude-sonnet-5.5" title="$2/10 per million tokens (in/out)">$$$ Claude Sonnet 5.5</option>
     <option value="anthropic/claude-opus-5.5" title="$4/20 per million tokens (in/out)">$$$ Claude Opus 5.5</option>
   </select></label>
-  <label class="check"><input id="treeMap" type="checkbox"> 🧩 Taxonomy map: sort the microbes into boxes by family tree (phylum, class, family), each box sized by how many cells it holds</label>
   <label class="check"><input id="orWeb" type="checkbox"> Let microbes look things up on the web (adds a small search cost per message)</label>
-  <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button><button id="settingsSave" class="big">Save</button></div></form>
-  </details>
-  <form method="dialog"><button class="big">Let's explore!</button></form>
+  <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button></div></form>
+  </section>
 </dialog>
 
 

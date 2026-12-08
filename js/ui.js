@@ -451,14 +451,21 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('bandBtn').onclick = () => { const ks = Object.keys(BANDS); setBand(ks[(ks.indexOf(band) + 1) % ks.length]); toast(`🎒 Level: <b>${BANDS[band]}</b>`); };
     $('helpBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
       if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
-      sel.value = mv; $('treeMap').checked = World.LAYOUT === 'tree'; $('intro').showModal(); };
-    $('treeMap').onchange = () => { const lay = $('treeMap').checked ? 'tree' : 'mix'; store.set('layout', lay); setLayout(lay); };
-    $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
+      sel.value = mv; $('intro').showModal(); };
+    const treeUI = () => { const on = World.LAYOUT === 'tree'; $('treeBtn').classList.toggle('on', on); $('treeBtn').setAttribute('aria-pressed', on); };
+    $('treeBtn').onclick = () => { const lay = World.LAYOUT === 'tree' ? 'mix' : 'tree'; store.set('layout', lay); setLayout(lay); treeUI();
+      toast(lay === 'tree' ? '🧩 Taxonomy map: microbes sorted by family tree' : '🔬 Back to the mixed-up drop'); };
+    const saveSettings = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
+    ['orKey', 'orModel', 'orWeb'].forEach(id => $(id).addEventListener('change', saveSettings));
+    // every dialog closes from its ✕ or a click on the dim backdrop around it
+    document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target !== d) return; const r = d.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }));
     $('resetLog').onclick = () => { found = {}; store.set('found', found); renderLog(); };
     addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) closeCard(); });
     // deep link: #slide=group-c&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
     World.LAYOUT = h.layout === 'tree' || h.layout === 'mix' ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map
+    treeUI();
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);
     const num = v => Number.isFinite(+v) && v !== '' && v != null ? +v : undefined; // partial links must not give the camera NaN
