@@ -341,10 +341,10 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
         method: 'POST',
         headers: apiKey ? { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' } : { 'Content-Type': 'application/json' },
         body: JSON.stringify(!apiKey ? {
-          model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: { k4: 200, g58: 350, g912: 700 }[band],
+          model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: { k4: 250, g58: 450, g912: 800 }[band], reasoning: { enabled: false },
           messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
         } : {
-          model: store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL, stream: true, max_tokens: { k4: 200, g58: 350, g912: 700 }[band],
+          model: store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL, stream: true, max_tokens: { k4: 250, g58: 450, g912: 800 }[band], reasoning: { enabled: false },
           ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}),
           messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
         })

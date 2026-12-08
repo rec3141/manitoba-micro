@@ -11,7 +11,9 @@ const DEFAULT_MODEL = 'anthropic/claude-haiku-5.5';
 const MAX_TOKENS = 800, MAX_MESSAGES = 14, MAX_CHARS = 90000;
 const PER_HOUR = 40, PER_DAY = 150, ALL_PER_DAY = 4000;
 
-$conf = getenv('HOME') . '/.config/manitoba-micro';
+// PHP-FPM on DreamHost has no HOME: chat.php sits in ~/<site>/manitoba-micro/, so home is two levels up
+$home = getenv('HOME') ?: (function_exists('posix_getpwuid') ? posix_getpwuid(posix_geteuid())['dir'] : dirname(__DIR__, 2));
+$conf = "$home/.config/manitoba-micro";
 
 function fail($code, $msg) {
   http_response_code($code);
@@ -52,6 +54,8 @@ $body = [
   'messages' => array_map(fn($m) => ['role' => $m['role'], 'content' => $m['content']], $msgs),
   'max_tokens' => min(MAX_TOKENS, max(50, (int)($in['max_tokens'] ?? 400))),
   'stream' => true,
+  // no hidden thinking: it would eat the short reply budget and leave students with empty answers
+  'reasoning' => ['enabled' => false],
 ];
 if (!empty($in['web'])) $body['plugins'] = [['id' => 'web', 'max_results' => 3]];
 
