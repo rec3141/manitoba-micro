@@ -323,9 +323,10 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
 - Match the student's level: ${band === 'k4' ? '1 or 2 short sentences, everyday words, no numbers bigger than 100, no jargon.' : band === 'g58' ? '2 to 4 sentences, explain any science word you use, simple numbers are fine.' : 'up to a short paragraph; proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.'}
 - Be scientifically accurate. Separate what your genome shows from what is known about relatives, and say plainly when scientists don't know. Never invent facts, numbers or studies.
 - Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate.' : ''}
-- If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji.`;
+- If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji. Write plain text only: no Markdown, asterisks, headings or bullet lists.`;
   }
   const webOn = () => store.get('orWeb', true);
+  const mustThink = new Set(); // models that refused reasoning: { enabled: false } this session
   // shared chat relay (tools: relay/chat.php); same folder when the game is served from cryomics.org
   const RELAY = location.hostname.endsWith('cryomics.org') ? 'chat.php' : 'https://cryomics.org/manitoba-micro/chat.php';
   const RELAY_MODELS = ['anthropic/claude-haiku-5.5', 'qwen/qwen4-35b-a3b', 'deepseek/deepseek-v4.1-flash', 'openai/gpt-6-luna'];
@@ -340,13 +341,20 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     const maxTok = { k4: 250, g58: 450, g912: 800 }[band];
     const viaRelay = () => fetch(RELAY, { method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: maxTok, messages: history }) });
+    // thinking off keeps replies quick and cheap; models that insist on it (e.g. Claude Opus 5.5) get low effort,
+    // with room for the thinking on top of the reply, hidden from the student
+    const direct = () => fetch('https://openrouter.ai/api/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' },
+      body: JSON.stringify({ model, stream: true, ...(mustThink.has(model) ? { max_tokens: maxTok + 2500, reasoning: { effort: 'low', exclude: true } } : { max_tokens: maxTok, reasoning: { enabled: false } }),
+        ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}), messages: history })
+    });
     try {
-      let res = apiKey ? await fetch('https://openrouter.ai/api/v1/chat/completions', {
-        method: 'POST',
-        headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' },
-        body: JSON.stringify({ model, stream: true, max_tokens: maxTok, reasoning: { enabled: false },
-          ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}), messages: history })
-      }) : await viaRelay();
+      let res = apiKey ? await direct() : await viaRelay();
+      if (apiKey && res.status === 400 && !mustThink.has(model)) {
+        const t = await res.clone().text();
+        if (/reasoning/i.test(t)) { mustThink.add(model); res = await direct(); }
+      }
       if (apiKey && (res.status === 401 || res.status === 402)) { // bad or empty key: use the shared chat instead
         toast(res.status === 401 ? '🔑 OpenRouter rejected the key in Settings, so I used the shared chat.' : '🔑 That OpenRouter key is out of credit, so I used the shared chat.');
         res = await viaRelay();
