@@ -53,12 +53,12 @@
   function flagella(c, T, L, W, ph, t, k, col, tb) {
     const lw = Math.max(1.3 / k, 0.06), ph2 = t * (T.speed * 9 + 4) + ph * 20, a = 'rgba(42,27,92,0.75)';
     tb = tb || 0; // tumbling: the bundle flies apart
-    if (T.flagella === 'polar') wave(c, -L / 2 + W * 0.1, 0, Math.PI + Math.sin(t * 9) * 0.6 * tb, L * 1.4 + 1.5, W * (0.45 + 0.6 * tb), ph2, lw, a);
+    if (T.flagella === 'polar') wave(c, -L / 2 + W * 0.1, 0, Math.PI + Math.sin(t * 3) * 0.7 * tb, L * 1.4 + 1.5, W * (0.45 + 0.6 * tb), ph2, lw, a);
     else if (T.flagella === 'tuft') for (const d of [-0.35, 0, 0.35]) wave(c, -L / 2 + W * 0.15, d * W, Math.PI + d * (1 + 2.5 * tb), L * 1.1 + 1, W * 0.3, ph2 + d * 3, lw, a);
     else if (T.flagella === 'peri') {
       for (let i = 0; i < 6; i++) {
         const side = i % 2 ? 1 : -1, ax = -L / 2 + W / 2 + (i >> 1) * (L - W) / 2;
-        wave(c, ax, side * W * 0.45, Math.PI - side * (0.25 + 0.65 * tb + 0.4 * tb * Math.sin(t * 7 + i)), L * 0.9 + 0.8, W * 0.25, ph2 + i, lw, a);
+        wave(c, ax, side * W * 0.45, Math.PI - side * (0.25 + 0.65 * tb + 0.3 * tb * Math.sin(t * 2.5 + i)), L * 0.9 + 0.8, W * 0.25, ph2 + i, lw, a);
       }
     }
   }

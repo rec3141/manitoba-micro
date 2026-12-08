@@ -29,7 +29,10 @@
     do { k++; p *= rnd(); } while (p > L);
     return k - 1;
   }
-  const RUN_SPEED = 25, TUMBLE = 0.3; // µm/s per unit of taxon speed; minimum tumble (s)
+  const RUN_SPEED = 25;            // µm/s per unit of taxon speed
+  const TUMBLE = 0.8;              // s: run-and-tumble reorientation (slowed from ~0.1 s for comfort)
+  const STOP = 0.25, FLICK = 0.7;  // s: run-reverse-flick pause before reversing, and the flick turn
+  const turn = (a, b) => { const d = b - a; return Math.atan2(Math.sin(d), Math.cos(d)); };
   const wp0 = { x: 0, y: 0 }, wp1 = { x: 0, y: 0 }, wp2 = { x: 0, y: 0 };
   function hash1(n) { const s = Math.sin(n * 12.9898 + 4.1414) * 43758.5453; return s - Math.floor(s); }
   // k-th waypoint of a swimmer: spread around the home spot by a jittered golden angle,
@@ -38,6 +41,32 @@
     const h1 = hash1(p0 * 1000 + k * 1.618), h2 = hash1(p0 * 777 + k * 2.718);
     const th = k * 2.39996 + (h1 - 0.5) * 0.9 + p0 * 6.283, r = R * (0.85 + 0.15 * h2);
     o.x = bx + Math.cos(th) * r; o.y = by + Math.sin(th) * r; return o;
+  }
+  // Run, reverse, flick (single polar flagellum, as in Vibrio). Each cycle j: swim forward
+  // from near home out to B_j, stop, back up toward home (the cell keeps facing outward),
+  // then the flagellum flicks and the cell turns about 90° to a random side before the
+  // next run. B_j's direction is ψ_j = 103°·(j + 2·b_j) with b_j a coin flip, so each flick
+  // turns ~75–130° either way and runs don't lock to a grid; a pure function of (cell, j).
+  function runReverseFlick(bx, by, R, v, t, p0, p, out) {
+    const fwdT = R / v, revT = R / (v * 0.8), period = fwdT + STOP + revT + FLICK;
+    const tt = t + p0 * 37, j = Math.floor(tt / period); let tau = tt - j * period;
+    const home = (n, o) => { o.x = bx + (hash1(p0 * 331 + n * 3.3) - 0.5) * R * 0.3; o.y = by + (hash1(p0 * 519 + n * 4.7) - 0.5) * R * 0.3; return o; };
+    const psi = n => (Math.PI / 2 + 0.22) * (n + 2 * (hash1(p0 * 913 + n * 7.7) < 0.5 ? 0 : 1)) + (hash1(p0 * 97 + n * 1.9) - 0.5) * 0.5 + p0 * 6.283;
+    home(j - 1, wp0); home(j, wp2);
+    const r = R * (0.8 + 0.2 * hash1(p0 * 61 + j * 5.1)), ps = psi(j);
+    wp1.x = bx + Math.cos(ps) * r; wp1.y = by + Math.sin(ps) * r;
+    const out1 = Math.atan2(wp1.y - wp0.y, wp1.x - wp0.x);               // forward heading
+    const back = Math.atan2(wp1.y - wp2.y, wp1.x - wp2.x);               // facing while reversing
+    if (tau < fwdT) { const f = tau / fwdT; out.x = wp0.x + (wp1.x - wp0.x) * f; out.y = wp0.y + (wp1.y - wp0.y) * f; out.a = out1; return out; }
+    tau -= fwdT;
+    if (tau < STOP) { const u = tau / STOP; out.x = wp1.x; out.y = wp1.y; out.a = out1 + turn(out1, back) * u; out.tb = 0.25 * Math.sin(u * Math.PI); return out; }
+    tau -= STOP;
+    if (tau < revT) { const f = tau / revT; out.x = wp1.x + (wp2.x - wp1.x) * f; out.y = wp1.y + (wp2.y - wp1.y) * f; out.a = back; out.rev = 1; return out; }
+    tau -= revT; // flick: swing round to the next run's heading with a soft overshoot
+    const nb = psi(j + 1), nr = R * (0.8 + 0.2 * hash1(p0 * 61 + (j + 1) * 5.1));
+    const next = Math.atan2(by + Math.sin(nb) * nr - wp2.y, bx + Math.cos(nb) * nr - wp2.x);
+    const u = tau / FLICK, sm = u * u * (3 - 2 * u), e = sm * (1 + 0.12 * Math.sin(Math.PI * sm)); // gentle, small overshoot
+    out.x = wp2.x; out.y = wp2.y; out.a = back + turn(back, next) * e; out.tb = Math.sin(u * Math.PI); return out;
   }
   const MOVE = { drift: 0, swim: 1, dart: 2, glide: 3, north: 4, corkscrew: 5, hitch: 6 };
 
@@ -114,28 +143,27 @@
     if (T.morph === 'stalked' && p0 < 0.5) code = 0; // stalked Caulobacter stays put
     const A = T.amp, f = T.speed * 0.35 * (0.8 + 0.4 * p0);
     let bx = W.x[i], by = W.y[i];
-    out.tb = 0; // tumble intensity 0..1 (flagella splay)
+    out.tb = 0; out.rev = 0; // tumble/flick intensity 0..1 (flagella splay); swimming backwards
     switch (code) {
-      case 1: case 2: { // flagellar swimmers: run and tumble
-        // Waypoints W_k circle the cell's home spot; run k is a straight line from
-        // W_k to W_k+1 at constant speed, and the time left in the cycle is a tumble:
-        // the cell flails in place and comes out pointing the new way. Each waypoint
-        // is a pure function of (cell, k), so any moment costs O(1).
+      case 1: case 2: { // flagellar swimmers
         const v = T.speed * RUN_SPEED * (0.8 + 0.4 * p0);   // typical run speed, µm/s
-        const runT = 1.8 * A / v, period = runT + TUMBLE;   // every run lasts runT, then a tumble
+        if (T.flagella === 'polar') return runReverseFlick(bx, by, A, v, t, p0, p, out);
+        // Run and tumble (peritrichous). Waypoints W_k circle the cell's home spot; run k
+        // is a straight line from W_k to W_k+1, then the cell tumbles in place and comes
+        // out pointing the new way. Each waypoint is a pure function of (cell, k), so any
+        // moment costs O(1).
+        const runT = 1.8 * A / v, period = runT + TUMBLE;
         const tt = t + p0 * 37, k = Math.floor(tt / period), tau = tt - k * period;
         waypoint(bx, by, A, p0, k, wp0); waypoint(bx, by, A, p0, k + 1, wp1);
-        const dx = wp1.x - wp0.x, dy = wp1.y - wp0.y, run = runT;
-        const head = Math.atan2(dy, dx);
-        if (tau < run) { const f = tau / run; out.x = wp0.x + dx * f; out.y = wp0.y + dy * f; out.a = head; out.tb = 0; return out; }
-        // tumble: spin from this heading to the next run's heading, with a flail
+        const dx = wp1.x - wp0.x, dy = wp1.y - wp0.y, head = Math.atan2(dy, dx);
+        if (tau < runT) { const f = tau / runT; out.x = wp0.x + dx * f; out.y = wp0.y + dy * f; out.a = head; return out; }
+        // tumble: a slow, wobbly turn from this heading to the next run's heading
         waypoint(bx, by, A, p0, k + 2, wp2);
-        let next = Math.atan2(wp2.y - wp1.y, wp2.x - wp1.x) - head;
-        next = Math.atan2(Math.sin(next), Math.cos(next));
-        const u = Math.min(1, (tau - run) / Math.max(0.05, period - run)), e = u * u * (3 - 2 * u);
-        out.x = wp1.x + Math.sin(u * 23 + p) * 0.15; out.y = wp1.y + Math.cos(u * 19 + q) * 0.15;
-        out.a = head + next * e + Math.sin(u * Math.PI * 3) * 0.9 * Math.sin(u * Math.PI);
-        out.tb = Math.sin(u * Math.PI); return out;
+        const next = turn(head, Math.atan2(wp2.y - wp1.y, wp2.x - wp1.x));
+        const u = (tau - runT) / TUMBLE, e = u * u * (3 - 2 * u), bump = Math.sin(u * Math.PI);
+        out.x = wp1.x + Math.sin(u * 5 + p) * 0.12 * bump; out.y = wp1.y + Math.cos(u * 4 + p) * 0.12 * bump;
+        out.a = head + next * e + Math.sin(u * Math.PI * 2) * 0.3 * bump;
+        out.tb = bump; return out;
       }
       case 5: { // corkscrew: smooth wander loops
         const ff = f;
