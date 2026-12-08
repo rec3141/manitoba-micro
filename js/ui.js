@@ -319,13 +319,29 @@ ${(I.gene_symbols || []).join(' ')}
 About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLocaleString('en-US')} microbes in 1 mL. Neighbours include ${neighbours}. Your game greeting was: "${B.hello}"
 
 # How to talk
+- LENGTH: ${LENGTH[band]} This is a hard limit, even for big questions: pick the one most interesting thing and offer to say more.
 - Speak in the first person as this microbe: warm, playful and a little funny.
-- Match the student's level: ${band === 'k4' ? '1 or 2 short sentences, everyday words, no numbers bigger than 100, no jargon.' : band === 'g58' ? '2 to 4 sentences, explain any science word you use, simple numbers are fine.' : 'up to a short paragraph; proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.'}
+- Match the student's level: ${band === 'k4' ? 'everyday words a 6-year-old knows, no numbers bigger than 100, no science jargon.' : band === 'g58' ? 'explain any science word you use, simple numbers are fine.' : 'proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.'}
 - Be scientifically accurate. Separate what your genome shows from what is known about relatives, and say plainly when scientists don't know. Never invent facts, numbers or studies.
-- Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate.' : ''}
-- If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji. Write plain text only: no Markdown, asterisks, headings or bullet lists.`;
+- Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate. Do not say that you are searching; just answer. Never put links or URLs in your reply: the sources are shown to the student separately.' : ''}
+- If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji. Write plain text only: no Markdown, asterisks, headings or bullet lists.
+- Remember the LENGTH limit: ${LENGTH[band]}`;
   }
   const webOn = () => store.get('orWeb', true);
+  const LENGTH = { k4: 'at most 2 short sentences, under 30 words.', g58: 'at most 4 sentences, under 80 words.', g912: 'at most 6 sentences, under 150 words.' };
+  // tidy a model reply for the plain-text bubble: inline links become sources, Markdown goes, glued sentences get a space
+  function tidy(text, srcs, cut) {
+    let t = text.replace(/\(?\[([^\]]+)\]\((https?:[^)\s]+)\)\)?/g, (m, label, url) => {
+      url = url.replace(/[?&]utm_[^&]+/g, '');
+      if (!srcs.some(s => s.url === url)) srcs.push({ url, title: label });
+      return /^[\w.-]+\.[a-z]{2,}$/i.test(label) ? '' : label; // ([site.org](url)) citations vanish, [words](url) keep the words
+    });
+    t = t.replace(/^\s*(?:I'll|I will|Let me|I'm going to)\s+(?:look|search|check|find|dig)[^.!?\n]*[.!?:]\s*/i, ''); // "Let me look that up."
+    t = t.replace(/\*\*|__|`/g, '').replace(/^#{1,6}\s*/gm, '').replace(/^\s*[-*•]\s+/gm, '').replace(/^\s*\d+\.\s+/gm, '')
+      .replace(/([a-z][.!?])([A-Z][a-z])/g, '$1 $2').replace(/[ \t]+([.,!?])/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
+    if (cut) { const i = Math.max(t.lastIndexOf('. '), t.lastIndexOf('! '), t.lastIndexOf('? '), t.lastIndexOf('.\n')); if (i > t.length * 0.4) t = t.slice(0, i + 1); }
+    return t;
+  }
   const mustThink = new Set(); // models that refused reasoning: { enabled: false } this session
   // shared chat relay (tools: relay/chat.php); same folder when the game is served from cryomics.org
   const RELAY = location.hostname.endsWith('cryomics.org') ? 'chat.php' : 'https://cryomics.org/manitoba-micro/chat.php';
@@ -360,7 +376,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
         res = await viaRelay();
       }
       if (!res.ok) { let t = await res.text(); try { t = JSON.parse(t).error?.message || JSON.parse(t).error || t; } catch { } throw new Error(String(t).slice(0, 200)); }
-      const rd = res.body.getReader(), dec = new TextDecoder(), srcs = []; let buf = '';
+      const rd = res.body.getReader(), dec = new TextDecoder(), srcs = []; let buf = '', finish = '';
       bubble.classList.remove('typing'); bubble.textContent = '';
       for (; ;) {
         const { done, value } = await rd.read(); if (done) break;
@@ -371,12 +387,14 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
           if (!line.startsWith('data:')) continue;
           const data = line.slice(5).trim(); if (data === '[DONE]') continue;
           try {
-            const delta = JSON.parse(data).choices?.[0]?.delta || {};
+            const ch0 = JSON.parse(data).choices?.[0] || {}, delta = ch0.delta || {};
+            if (ch0.finish_reason) finish = ch0.finish_reason;
             for (const a of delta.annotations || []) if (a.type === 'url_citation' && a.url_citation?.url && !srcs.some(s => s.url === a.url_citation.url)) srcs.push(a.url_citation);
             if (delta.content) { reply.content += delta.content; bubble.textContent = reply.content; box.scrollTop = box.scrollHeight; }
           } catch { }
         }
       }
+      reply.content = tidy(reply.content, srcs, finish === 'length');
       if (!reply.content) reply.content = '(…the microbe wiggles but says nothing)';
       bubble.textContent = reply.content;
       if (srcs.length) { reply.sources = srcs.slice(0, 4); appendSources(bubble, reply.sources); }
