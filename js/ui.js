@@ -28,7 +28,7 @@
       renderLog(); drawMini();
       $('loading').classList.remove('show');
       // start on the whole slide, then swoop down to the coverslip
-      F.jump(World.SIZE / 2 - 6000, World.SIZE / 2, F.sMin());
+      F.jump(World.SIZE / 2 - 12000, World.SIZE / 2, F.sMin());
       if (opts && opts.x != null) { F.jump(opts.x, opts.y, F.sForMag(opts.mag || 400)); return; }
       setTimeout(() => F.flyTo(World.SIZE / 2, World.SIZE / 2, F.sForMag(opts && opts.mag || 60)), 700);
     }, 30);
@@ -268,6 +268,9 @@ How to talk:
     $('zin').onclick = () => F.zoomAt(innerWidth / 2, innerHeight / 2, 1.8);
     $('zout').onclick = () => F.zoomAt(innerWidth / 2, innerHeight / 2, 1 / 1.8);
     $('mini').onclick = e => { const r = e.target.getBoundingClientRect(); F.follow = false; F.flyTo((e.clientX - r.left) / r.width * World.SIZE, (e.clientY - r.top) / r.height * World.SIZE); };
+    const pause = () => { F.paused = !F.paused; $('pauseBtn').textContent = F.paused ? '▶' : '⏸'; $('pauseBtn').title = F.paused ? 'Play' : 'Pause'; $('pauseBtn').classList.toggle('on', F.paused); };
+    $('pauseBtn').onclick = pause;
+    addEventListener('keydown', e => { if (e.key === ' ' && !e.target.closest('input,textarea,button')) { e.preventDefault(); pause(); } });
     $('helpBtn').onclick = () => $('intro').showModal();
     $('settingsBtn').onclick = () => { $('orKey').value = store.get('orKey', ''); $('orModel').value = store.get('orModel', DEFAULT_MODEL); $('settings').showModal(); };
     $('settingsSave').onclick = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); };

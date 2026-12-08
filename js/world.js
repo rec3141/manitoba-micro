@@ -1,15 +1,16 @@
 // World: places every cell of a slide (cellsPerMl × mountedMl of them) once, at load,
 // on a deterministic seed, and answers "where is cell i at time t".
 //
-// Geometry (µm): the coverslip is a SIZE × SIZE square at [0,SIZE]². It is cut into
+// Geometry (µm): the coverslip is a SIZE × SIZE square at [0,SIZE]². It is small (6 mm)
+// so a million true-size cells sit ~6 µm apart and every field of view is busy. It is cut into
 // TILE-sized tiles; cells are stored sorted by tile so rendering only touches tiles in
 // view. Motion is a closed-form function of time (no state), so a million cells cost
 // nothing until they are on screen. Interactions between cells (hunting, infection,
 // chemotaxis…) will later run as an agent simulation for cells near the view, on top
 // of this layer.
 (function () {
-  const SIZE = 20000, TILE = 100, NT = SIZE / TILE;
-  const TAU = Math.PI * 2, CARTOON = 3;
+  const SIZE = 6000, NT = 200, TILE = SIZE / NT;
+  const TAU = Math.PI * 2, CARTOON = 1; // >1 draws bodies bigger than life (#size=2)
 
   function mulberry32(a) {
     return function () {

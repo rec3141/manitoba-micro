@@ -1,14 +1,15 @@
 // The microscope field: camera, smooth zoom, rendering and pointer input.
 (function () {
   const { SIZE, TILE, NT } = World;
-  const SLIDE = { x0: -27500, x1: 47500, y0: -2500, y1: 22500 }; // 75 × 25 mm glass slide
+  const SLIDE = { x0: SIZE / 2 - 37500, x1: SIZE / 2 + 37500, y0: SIZE / 2 - 12500, y1: SIZE / 2 + 12500 }; // 75 × 25 mm glass slide
   const sMax = () => 240 / World.CARTOON; // px per µm at the most magic zoom (same on-screen cell size at any cartoon scale)
   const FOV_1000 = 180;        // µm across the view at ×1000
-  const DOT_FULL = 1.1, SHAPE_FULL = 2.2; // crossfade between dot and cartoon rendering
+  // crossfade between dot and cartoon rendering, at the zoom where a typical cell is ~3–6 px
+  const dotFull = () => 3.3 / World.CARTOON, shapeFull = () => 6 / World.CARTOON;
   const MARGIN = 100;          // µm: covers the longest wander + body
 
   const F = {
-    W: null, t: 0, sel: -1, follow: false, hint: -1, hintUntil: 0,
+    W: null, t: 0, paused: false, sel: -1, follow: false, hint: -1, hintUntil: 0,
     cam: { x: SIZE / 2, y: SIZE / 2, s: 0.02 }, tgt: { x: SIZE / 2, y: SIZE / 2, s: 0.02 }, anchor: null,
     onPick: null, onFrame: null, confetti: [], stats: { ms: 0 }
   };
@@ -24,7 +25,7 @@
     let last = performance.now();
     const loop = now => {
       const dt = Math.min(0.05, (now - last) / 1000); last = now;
-      F.t += dt; step(dt); const r0 = performance.now(); render(); F.stats.ms = F.stats.ms * 0.9 + (performance.now() - r0) * 0.1; F.onFrame && F.onFrame(dt);
+      if (!F.paused) F.t += dt; step(dt); const r0 = performance.now(); render(); F.stats.ms = F.stats.ms * 0.9 + (performance.now() - r0) * 0.1; F.onFrame && F.onFrame(dt);
       requestAnimationFrame(loop);
     };
     requestAnimationFrame(loop);
@@ -96,7 +97,7 @@
     const s = F.cam.s;
     drawStage();
     if (!F.W) return;
-    const dA = Math.max(0, Math.min(1, (SHAPE_FULL - s) / (SHAPE_FULL - DOT_FULL)));
+    const DF = dotFull(), SF = shapeFull(), dA = Math.max(0, Math.min(1, (SF - s) / (SF - DF)));
     if (dA > 0.02) drawDots(dA, s);
     if (dA < 0.98) drawShapes(1 - dA, s);
     drawEyepiece(s);
@@ -142,13 +143,13 @@
     ctx.fillStyle = g; ctx.fillRect(cx, cy, cw, cw);
     ctx.strokeStyle = 'rgba(120,170,230,0.9)'; ctx.lineWidth = 2; ctx.strokeRect(cx, cy, cw, cw);
     // soft pastel light pools give the bright field some life when zoomed in
-    if (s > 0.3) {
-      const v = F.view(), step = 260;
+    if (s > 1) {
+      const v = F.view(), step = 120;
       for (let gy2 = Math.floor(v.y0 / step) * step; gy2 < v.y1 + step; gy2 += step)
         for (let gx2 = Math.floor(v.x0 / step) * step; gx2 < v.x1 + step; gx2 += step) {
           if (gx2 < 0 || gy2 < 0 || gx2 > SIZE || gy2 > SIZE) continue;
           const h = hash(gx2 * 7 + gy2 * 13);
-          const px = sx(gx2 + h * step), py = sy(gy2 + ((h * 97) % 1) * step), r = (60 + 80 * ((h * 31) % 1)) * s;
+          const px = sx(gx2 + h * step), py = sy(gy2 + ((h * 97) % 1) * step), r = (30 + 40 * ((h * 31) % 1)) * s;
           const rg = ctx.createRadialGradient(px, py, 0, px, py, r);
           const hue = Math.floor(((h * 53) % 1) * 360);
           rg.addColorStop(0, `hsla(${hue},100%,85%,0.35)`); rg.addColorStop(1, `hsla(${hue},100%,85%,0)`);
@@ -169,7 +170,7 @@
   }
 
   function drawDots(alpha, s) {
-    const W = F.W, v = F.view(), moving = s > 0.25;
+    const W = F.W, v = F.view(), moving = F.cellsInView() < 40000;
     if (moving) { // few thousand cells: one batched path per microbe type
       const paths = W.taxa.map(() => new Path2D());
       const sizes = W.taxa.map(T => Math.max(1, Math.min(5, T.len * s * (T.morph === 'colony' || T.morph === 'filament' ? 0.4 : 0.7))));
@@ -189,7 +190,8 @@
       return;
     }
     // hundreds of thousands of still specks: write pixels, and reuse while the camera rests
-    const key = [F.cam.x, F.cam.y, s, W.sample.id, dotCv.width].join();
+    const live = F.cellsInView() < 200000; // still show swimming, refreshed 5×/s, so nothing jumps at the switch
+    const key = [F.cam.x, F.cam.y, s, W.sample.id, dotCv.width, live ? Math.floor(F.t * 5) : 0].join();
     if (key !== dotKey) {
       dotKey = key; dotBuf.fill(0);
       const bw = dotCv.width, bh = dotCv.height, sd = s * dpr, ox = (Wc / 2) * dpr - F.cam.x * sd, oy = (Hc / 2) * dpr - F.cam.y * sd;
@@ -199,7 +201,9 @@
       for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
         const tile = ty * NT + tx;
         for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
-          const k = W.tax[i], d = sizes[k], px = Math.round(W.x[i] * sd + ox - d / 2), py = Math.round(W.y[i] * sd + oy - d / 2);
+          let wx = W.x[i], wy = W.y[i];
+          if (live) { World.pos(W, i, F.t, tmp); wx = tmp.x; wy = tmp.y; }
+          const k = W.tax[i], d = sizes[k], px = Math.round(wx * sd + ox - d / 2), py = Math.round(wy * sd + oy - d / 2);
           if (px < 0 || py < 0 || px + d > bw || py + d > bh) continue;
           const col = packed[k];
           for (let yy = 0; yy < d; yy++) { const row = (py + yy) * bw + px; for (let xx = 0; xx < d; xx++) dotBuf[row + xx] = col; }
@@ -217,7 +221,7 @@
     // detritus: bits of non-living stuff floating in the water
     for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
       const h = hash(ty * NT + tx + 0.5);
-      if (h > 0.45) continue;
+      if (h > 0.06) continue;
       const dx = sx(tx * TILE + ((h * 71) % 1) * TILE), dy = sy(ty * TILE + ((h * 37) % 1) * TILE), r = (1.5 + 4 * ((h * 13) % 1)) * s;
       if (dx < -r || dy < -r || dx > Wc + r || dy > Hc + r) continue;
       ctx.fillStyle = `hsla(${30 + 40 * ((h * 19) % 1)},45%,60%,0.28)`; ctx.beginPath();
@@ -273,7 +277,7 @@
   // ---------- picking ----------
   F.pick = function (mx, my) {
     const W = F.W, s = F.cam.s;
-    if (!W || s < DOT_FULL) return -1;
+    if (!W || s < dotFull()) return -1;
     const [wx, wy] = F.toWorld(mx, my), pad = 9 / s;
     const [tx0, tx1, ty0, ty1] = tileRange({ x0: wx, x1: wx, y0: wy, y1: wy }, MARGIN);
     let best = -1, bestScore = Infinity;
@@ -347,7 +351,7 @@
   function tap(mx, my) {
     const i = F.pick(mx, my);
     if (i >= 0) { F.onPick && F.onPick(i, mx, my); return; }
-    if (F.cam.s < DOT_FULL) F.zoomAt(mx, my, 3); // tapping specks zooms toward them
+    if (F.cam.s < dotFull()) F.zoomAt(mx, my, 3); // tapping specks zooms toward them
     else F.onPick && F.onPick(-1);
   }
 
