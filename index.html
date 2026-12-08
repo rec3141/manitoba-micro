@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#3d2c7d">
+<title>Manitoba Micro · a drop of lake water</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="field" aria-label="Microscope view of a wet-mount slide. Drag to move, scroll or pinch to zoom, tap a microbe to meet it."></canvas>
+
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></div>
+  <button id="slideBtn" class="pill"><span id="slideDrop" class="drop"></span><span id="slideName">…</span><span class="small">Switch slide ▾</span></button>
+  <div class="spacer"></div>
+  <button id="logBtn" class="pill">📒 <span class="logword">Microbe Log</span> <b id="foundCount">0/0</b></button>
+  <button id="helpBtn" class="round" title="How to play">?</button>
+  <button id="settingsBtn" class="round" title="Settings">⚙️</button>
+</header>
+
+<div class="zoombox">
+  <div id="mag" class="mag">×40</div>
+  <button id="zin" class="round" title="Zoom in">+</button>
+  <div class="track"><input id="zoom" type="range" min="0" max="1000" step="1" aria-label="Magnification"><div id="ticks"></div></div>
+  <button id="zout" class="round" title="Zoom out">−</button>
+</div>
+
+<div class="bottom">
+  <div class="scalebar"><div id="barLine"></div><span id="barLabel"></span></div>
+  <div class="counter"><b id="inView"></b><span id="hint"></span></div>
+</div>
+<canvas id="mini" width="150" height="150" title="Map of the coverslip: tap to jump"></canvas>
+
+<aside id="log" class="panel">
+  <div class="panelhead"><div><h2>📒 Microbe Log</h2><small id="logSub"></small></div><button id="logClose" class="round">✕</button></div>
+  <div id="logList"></div>
+  <p class="note">Find every microbe on each slide. Stars show how rare it is. 🔍 points you to one.</p>
+</aside>
+
+<section id="card" class="card" aria-live="polite">
+  <button id="cardClose" class="round close">✕</button>
+  <canvas id="portrait"></canvas>
+  <div class="cardbody">
+    <div id="cardStars" class="rarity"></div>
+    <h2 id="cardName"></h2>
+    <div><i id="cardSci"></i> · <span id="cardGroup"></span></div>
+    <blockquote id="cardHello"></blockquote>
+    <div id="cardTraits" class="chips"></div>
+    <p id="cardCount" class="count"></p>
+    <p id="cardSize" class="size"></p>
+    <ul id="cardFacts"></ul>
+    <div class="actions"><button id="chatBtn" class="big">💬 Chat</button><button id="followBtn" class="big alt">🎥 Follow</button></div>
+    <div id="chat">
+      <div id="chatLog"></div>
+      <form id="chatForm"><input id="chatInput" maxlength="300" placeholder="Ask me anything…" autocomplete="off"><button class="big">Send</button></form>
+    </div>
+  </div>
+</section>
+
+<div id="toast"></div>
+<div id="loading"><div class="spinner">🧫</div>Preparing your slide…</div>
+
+<dialog id="tray">
+  <h2>🧪 Pick a slide</h2>
+  <p>Each slide holds 1 mL of water from a different place. These demo slides are made-up mixes. Real samples from our Manitoba lake collection are coming soon!</p>
+  <div id="trayCards"></div>
+  <form method="dialog"><button class="big alt">Close</button></form>
+</dialog>
+
+<dialog id="intro">
+  <h2>Welcome to Manitoba Micro! 🔬</h2>
+  <p>You just put <b>one drop (1 mL) of lake water</b> on a microscope slide. Hiding in it are about <b>1,000,000 microbes</b>!</p>
+  <ul class="howto">
+    <li>🖱️ <b>Drag</b> to move around the slide</li>
+    <li>🔍 <b>Scroll, pinch</b> or use the zoom slider to magnify</li>
+    <li>👆 <b>Tap</b> a microbe to meet it, and chat with it</li>
+    <li>📒 Collect them all in your <b>Microbe Log</b>. Some are super rare!</li>
+  </ul>
+  <form method="dialog"><button class="big">Let's explore!</button></form>
+</dialog>
+
+<dialog id="settings">
+  <h2>⚙️ Settings (for grown-ups)</h2>
+  <p>Microbe chat uses <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a>. Paste a key to switch it on. The key stays in this browser only.</p>
+  <form method="dialog" class="col">
+  <label>OpenRouter API key<input id="orKey" type="password" placeholder="sk-or-…" autocomplete="off"></label>
+  <label>Model<input id="orModel" placeholder="anthropic/claude-haiku-5.5"></label>
+  <div class="row"><button id="resetLog" type="button" class="big alt">Reset Microbe Log</button><button id="settingsSave" class="big">Save</button></div></form>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/field.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

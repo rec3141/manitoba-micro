@@ -1,0 +1,355 @@
+// The microscope field: camera, smooth zoom, rendering and pointer input.
+(function () {
+  const { SIZE, TILE, NT } = World;
+  const SLIDE = { x0: -27500, x1: 47500, y0: -2500, y1: 22500 }; // 75 × 25 mm glass slide
+  const S_MAX = 80;            // px per µm at the most magic zoom
+  const FOV_1000 = 180;        // µm across the view at ×1000
+  const DOT_FULL = 1.1, SHAPE_FULL = 2.2; // crossfade between dot and cartoon rendering
+  const MARGIN = 100;          // µm: covers the longest wander + body
+
+  const F = {
+    W: null, t: 0, sel: -1, follow: false, hint: -1, hintUntil: 0,
+    cam: { x: SIZE / 2, y: SIZE / 2, s: 0.02 }, tgt: { x: SIZE / 2, y: SIZE / 2, s: 0.02 }, anchor: null,
+    onPick: null, onFrame: null, confetti: [], stats: { ms: 0 }
+  };
+  let cv, ctx, dpr = 1, Wc = 0, Hc = 0;
+  let dotCv, dotCtx, dotImg, dotBuf, dotKey = '';
+  const tmp = { x: 0, y: 0, a: 0 };
+
+  F.init = function (canvas) {
+    cv = canvas; ctx = cv.getContext('2d');
+    dotCv = document.createElement('canvas'); dotCtx = dotCv.getContext('2d');
+    addEventListener('resize', resize); resize();
+    bindInput();
+    let last = performance.now();
+    const loop = now => {
+      const dt = Math.min(0.05, (now - last) / 1000); last = now;
+      F.t += dt; step(dt); const r0 = performance.now(); render(); F.stats.ms = F.stats.ms * 0.9 + (performance.now() - r0) * 0.1; F.onFrame && F.onFrame(dt);
+      requestAnimationFrame(loop);
+    };
+    requestAnimationFrame(loop);
+  };
+  function resize() {
+    dpr = Math.min(devicePixelRatio || 1, 2); Wc = innerWidth; Hc = innerHeight;
+    cv.width = Math.round(Wc * dpr); cv.height = Math.round(Hc * dpr);
+    dotCv.width = cv.width; dotCv.height = cv.height;
+    dotImg = dotCtx.createImageData(dotCv.width, dotCv.height); dotBuf = new Uint32Array(dotImg.data.buffer); dotKey = '';
+    F.tgt.s = clampS(F.tgt.s);
+  }
+  F.sMin = () => Math.min(Wc / (SLIDE.x1 - SLIDE.x0) * 0.92, Hc / (SLIDE.y1 - SLIDE.y0) * 0.8);
+  const clampS = s => Math.max(F.sMin(), Math.min(S_MAX, s));
+  F.mag = s => 1000 * FOV_1000 * (s ?? F.cam.s) / Math.min(Wc, Hc);
+  F.sForMag = m => clampS(m * Math.min(Wc, Hc) / (1000 * FOV_1000));
+  F.magRange = () => [F.mag(F.sMin()), F.mag(S_MAX)];
+  F.size = () => [Wc, Hc];
+
+  function clampTarget() {
+    F.tgt.s = clampS(F.tgt.s);
+    F.tgt.x = Math.max(SLIDE.x0, Math.min(SLIDE.x1, F.tgt.x));
+    F.tgt.y = Math.max(SLIDE.y0, Math.min(SLIDE.y1, F.tgt.y));
+  }
+  F.flyTo = function (x, y, s) { F.anchor = null; F.tgt.x = x; F.tgt.y = y; if (s) F.tgt.s = s; clampTarget(); };
+  F.jump = function (x, y, s) { F.flyTo(x, y, s); Object.assign(F.cam, F.tgt); };
+  F.zoomAt = function (mx, my, factor) {
+    const wx = F.cam.x + (mx - Wc / 2) / F.cam.s, wy = F.cam.y + (my - Hc / 2) / F.cam.s;
+    F.tgt.s = clampS(F.tgt.s * factor);
+    F.anchor = { mx, my, wx, wy };
+    F.tgt.x = wx - (mx - Wc / 2) / F.tgt.s; F.tgt.y = wy - (my - Hc / 2) / F.tgt.s; clampTarget();
+  };
+  F.setMag = function (m) { F.zoomAt(Wc / 2, Hc / 2, F.sForMag(m) / F.tgt.s); };
+
+  function step(dt) {
+    const k = 1 - Math.exp(-dt * 9);
+    if (F.follow && F.sel >= 0 && F.W) { World.pos(F.W, F.sel, F.t, tmp); F.tgt.x = tmp.x; F.tgt.y = tmp.y; F.anchor = null; }
+    F.cam.s = Math.exp(Math.log(F.cam.s) + (Math.log(F.tgt.s) - Math.log(F.cam.s)) * k);
+    if (F.anchor) {
+      const a = F.anchor;
+      F.cam.x = a.wx - (a.mx - Wc / 2) / F.cam.s; F.cam.y = a.wy - (a.my - Hc / 2) / F.cam.s;
+      if (Math.abs(F.cam.s / F.tgt.s - 1) < 0.002) F.anchor = null;
+    } else {
+      F.cam.x += (F.tgt.x - F.cam.x) * k; F.cam.y += (F.tgt.y - F.cam.y) * k;
+    }
+    F.confetti = F.confetti.filter(p => (p.life -= dt) > 0);
+    for (const p of F.confetti) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 420 * dt; p.r += p.vr * dt; }
+  }
+
+  const sx = wx => (wx - F.cam.x) * F.cam.s + Wc / 2, sy = wy => (wy - F.cam.y) * F.cam.s + Hc / 2;
+  F.toWorld = (mx, my) => [F.cam.x + (mx - Wc / 2) / F.cam.s, F.cam.y + (my - Hc / 2) / F.cam.s];
+  F.view = function () {
+    const s = F.cam.s;
+    return { x0: F.cam.x - Wc / 2 / s, x1: F.cam.x + Wc / 2 / s, y0: F.cam.y - Hc / 2 / s, y1: F.cam.y + Hc / 2 / s };
+  };
+  F.cellsInView = function () {
+    if (!F.W) return 0;
+    const v = F.view(), w = Math.max(0, Math.min(SIZE, v.x1) - Math.max(0, v.x0)), h = Math.max(0, Math.min(SIZE, v.y1) - Math.max(0, v.y0));
+    return Math.round(w * h / (SIZE * SIZE) * F.W.n);
+  };
+  function tileRange(v, m) {
+    return [Math.max(0, Math.floor((v.x0 - m) / TILE)), Math.min(NT - 1, Math.floor((v.x1 + m) / TILE)),
+            Math.max(0, Math.floor((v.y0 - m) / TILE)), Math.min(NT - 1, Math.floor((v.y1 + m) / TILE))];
+  }
+
+  // ---------- rendering ----------
+  function render() {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const s = F.cam.s;
+    drawStage();
+    if (!F.W) return;
+    const dA = Math.max(0, Math.min(1, (SHAPE_FULL - s) / (SHAPE_FULL - DOT_FULL)));
+    if (dA > 0.02) drawDots(dA, s);
+    if (dA < 0.98) drawShapes(1 - dA, s);
+    drawEyepiece(s);
+    drawMarkers(s);
+    for (const p of F.confetti) {
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.globalAlpha = Math.min(1, p.life * 2);
+      ctx.fillStyle = p.c; ctx.fillRect(-p.w / 2, -p.w / 4, p.w, p.w / 2); ctx.restore();
+    }
+  }
+
+  function drawStage() {
+    const s = F.cam.s, W = F.W;
+    ctx.fillStyle = '#3d2c7d'; ctx.fillRect(0, 0, Wc, Hc);
+    // lab bench polka dots
+    if (s < 0.2) {
+      ctx.fillStyle = 'rgba(255,255,255,0.06)';
+      for (let y = 0; y < Hc + 40; y += 40) for (let x = (y / 40 % 2) * 20; x < Wc + 40; x += 40) { ctx.beginPath(); ctx.arc(x, y, 4, 0, 7); ctx.fill(); }
+    }
+    // glass slide
+    const gx = sx(SLIDE.x0), gy = sy(SLIDE.y0), gw = (SLIDE.x1 - SLIDE.x0) * s, gh = (SLIDE.y1 - SLIDE.y0) * s, rr = Math.min(1500 * s, 30);
+    ctx.fillStyle = 'rgba(0,0,0,0.25)'; roundRect(gx + 8, gy + 10, gw, gh, rr); ctx.fill();
+    ctx.fillStyle = '#d9f1ff'; roundRect(gx, gy, gw, gh, rr); ctx.fill();
+    ctx.lineWidth = 3; ctx.strokeStyle = '#ffffff'; ctx.stroke();
+    // frosted label end
+    const lx = sx(SLIDE.x0 + 1500), lw = 17000 * s;
+    if (lw > 4) {
+      ctx.fillStyle = '#f7f4ff'; roundRect(lx, sy(SLIDE.y0 + 1500), lw, 22000 * s, Math.min(800 * s, 14)); ctx.fill();
+      if (W && lw > 60) {
+        ctx.fillStyle = W.sample.color; ctx.beginPath(); ctx.arc(lx + lw / 2, sy(SLIDE.y0 + 7500), 3500 * s, 0, 7); ctx.fill();
+        ctx.strokeStyle = Draw.INK; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = Draw.INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        const fs = Math.max(8, 2200 * s);
+        ctx.font = `800 ${fs}px ui-rounded, "Nunito", system-ui, sans-serif`;
+        wrapText(W.sample.name, lx + lw / 2, sy(SLIDE.y0 + 15000), lw * 0.9, fs * 1.1);
+        ctx.font = `700 ${fs * 0.6}px ui-rounded, "Nunito", system-ui, sans-serif`;
+        ctx.fillText('1 mL · ' + (W.sample.tag || ''), lx + lw / 2, sy(SLIDE.y0 + 20500));
+      }
+    }
+    // coverslip with water
+    const cx = sx(0), cy = sy(0), cw = SIZE * s;
+    const g = ctx.createRadialGradient(sx(SIZE / 2), sy(SIZE / 2), 0, sx(SIZE / 2), sy(SIZE / 2), cw * 0.75);
+    g.addColorStop(0, '#fbfdff'); g.addColorStop(1, '#e3f3ff');
+    ctx.fillStyle = g; ctx.fillRect(cx, cy, cw, cw);
+    ctx.strokeStyle = 'rgba(120,170,230,0.9)'; ctx.lineWidth = 2; ctx.strokeRect(cx, cy, cw, cw);
+    // soft pastel light pools give the bright field some life when zoomed in
+    if (s > 0.3) {
+      const v = F.view(), step = 260;
+      for (let gy2 = Math.floor(v.y0 / step) * step; gy2 < v.y1 + step; gy2 += step)
+        for (let gx2 = Math.floor(v.x0 / step) * step; gx2 < v.x1 + step; gx2 += step) {
+          if (gx2 < 0 || gy2 < 0 || gx2 > SIZE || gy2 > SIZE) continue;
+          const h = hash(gx2 * 7 + gy2 * 13);
+          const px = sx(gx2 + h * step), py = sy(gy2 + ((h * 97) % 1) * step), r = (60 + 80 * ((h * 31) % 1)) * s;
+          const rg = ctx.createRadialGradient(px, py, 0, px, py, r);
+          const hue = Math.floor(((h * 53) % 1) * 360);
+          rg.addColorStop(0, `hsla(${hue},100%,85%,0.35)`); rg.addColorStop(1, `hsla(${hue},100%,85%,0)`);
+          ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(px, py, r, 0, 7); ctx.fill();
+        }
+    }
+  }
+  function hash(n) { const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); }
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function wrapText(text, x, y, maxW, lh) {
+    const words = text.split(' '), lines = []; let line = '';
+    for (const w of words) { const tst = line ? line + ' ' + w : w; if (ctx.measureText(tst).width > maxW && line) { lines.push(line); line = w; } else line = tst; }
+    lines.push(line);
+    lines.forEach((l, i) => ctx.fillText(l, x, y + (i - (lines.length - 1) / 2) * lh));
+  }
+
+  function drawDots(alpha, s) {
+    const W = F.W, v = F.view(), moving = s > 0.25;
+    if (moving) { // few thousand cells: one batched path per microbe type
+      const paths = W.taxa.map(() => new Path2D());
+      const sizes = W.taxa.map(T => Math.max(1, Math.min(5, T.len * s * (T.morph === 'colony' || T.morph === 'filament' ? 0.4 : 0.7))));
+      const [tx0, tx1, ty0, ty1] = tileRange(v, MARGIN);
+      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+        const tile = ty * NT + tx;
+        for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+          World.pos(W, i, F.t, tmp);
+          const k = W.tax[i], d = sizes[k], X = sx(tmp.x), Y = sy(tmp.y);
+          if (X < -d || Y < -d || X > Wc + d || Y > Hc + d) continue;
+          if (d < 2.5) paths[k].rect(X - d / 2, Y - d / 2, d, d); else { paths[k].moveTo(X + d / 2, Y); paths[k].arc(X, Y, d / 2, 0, 6.2832); }
+        }
+      }
+      ctx.save(); ctx.globalAlpha = alpha;
+      W.taxa.forEach((T, k) => { ctx.fillStyle = T.color; ctx.fill(paths[k]); });
+      ctx.restore();
+      return;
+    }
+    // hundreds of thousands of still specks: write pixels, and reuse while the camera rests
+    const key = [F.cam.x, F.cam.y, s, W.sample.id, dotCv.width].join();
+    if (key !== dotKey) {
+      dotKey = key; dotBuf.fill(0);
+      const bw = dotCv.width, bh = dotCv.height, sd = s * dpr, ox = (Wc / 2) * dpr - F.cam.x * sd, oy = (Hc / 2) * dpr - F.cam.y * sd;
+      const sizes = W.taxa.map(T => Math.max(1, Math.min(5, Math.round(T.len * sd * (T.morph === 'colony' || T.morph === 'filament' ? 0.5 : 1)))));
+      const packed = W.taxa.map(T => { const [r, g, b] = World.hexRgb(T.color); return (255 << 24 | b << 16 | g << 8 | r) >>> 0; });
+      const [tx0, tx1, ty0, ty1] = tileRange(v, 0);
+      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+        const tile = ty * NT + tx;
+        for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+          const k = W.tax[i], d = sizes[k], px = Math.round(W.x[i] * sd + ox - d / 2), py = Math.round(W.y[i] * sd + oy - d / 2);
+          if (px < 0 || py < 0 || px + d > bw || py + d > bh) continue;
+          const col = packed[k];
+          for (let yy = 0; yy < d; yy++) { const row = (py + yy) * bw + px; for (let xx = 0; xx < d; xx++) dotBuf[row + xx] = col; }
+        }
+      }
+      dotCtx.putImageData(dotImg, 0, 0);
+    }
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = alpha; ctx.drawImage(dotCv, 0, 0); ctx.restore();
+  }
+
+  function drawShapes(alpha, s) {
+    const W = F.W, v = F.view(), t = F.t;
+    const [tx0, tx1, ty0, ty1] = tileRange(v, MARGIN);
+    ctx.save(); ctx.globalAlpha = alpha;
+    // detritus: bits of non-living stuff floating in the water
+    for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+      const h = hash(ty * NT + tx + 0.5);
+      if (h > 0.45) continue;
+      const dx = sx(tx * TILE + ((h * 71) % 1) * TILE), dy = sy(ty * TILE + ((h * 37) % 1) * TILE), r = (1.5 + 4 * ((h * 13) % 1)) * s;
+      if (dx < -r || dy < -r || dx > Wc + r || dy > Hc + r) continue;
+      ctx.fillStyle = `hsla(${30 + 40 * ((h * 19) % 1)},45%,60%,0.28)`; ctx.beginPath();
+      for (let j = 0; j <= 8; j++) { const th = j / 8 * 6.283, rr = r * (0.75 + 0.35 * hash(h * 100 + j)); j ? ctx.lineTo(dx + Math.cos(th) * rr, dy + Math.sin(th) * rr) : ctx.moveTo(dx + Math.cos(th) * rr, dy + Math.sin(th) * rr); }
+      ctx.fill();
+    }
+    for (let pass = 0; pass < 2; pass++)
+      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+        const tile = ty * NT + tx;
+        for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+          const T = W.taxa[W.tax[i]];
+          if ((T.move === 'hitch') !== (pass === 1)) continue;
+          World.pos(W, i, t, tmp);
+          const X = sx(tmp.x), Y = sy(tmp.y), R = T.len * s * 1.6 + 6;
+          if (X < -R || Y < -R || X > Wc + R || Y > Hc + R) continue;
+          Draw.drawCell(ctx, T, X, Y, tmp.a, W.ph[i], t, s);
+        }
+      }
+    ctx.restore();
+  }
+
+  function drawEyepiece(s) {
+    const a = Math.max(0, Math.min(1, (s - 0.25) / 1.0));
+    if (a <= 0) return;
+    const r = Math.hypot(Wc, Hc) / 2, g = ctx.createRadialGradient(Wc / 2, Hc / 2, r * 0.55, Wc / 2, Hc / 2, r);
+    g.addColorStop(0, 'rgba(40,20,90,0)'); g.addColorStop(1, `rgba(40,20,90,${0.45 * a})`);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, Wc, Hc);
+  }
+
+  function drawMarkers(s) {
+    const W = F.W, t = F.t;
+    if (F.hint >= 0 && F.hint !== F.sel && performance.now() < F.hintUntil) {
+      World.pos(W, F.hint, t, tmp);
+      const X = sx(tmp.x), Y = sy(tmp.y), T = W.taxa[W.tax[F.hint]], R = Math.max(T.len * s / 2 + 14, 22), b = Math.sin(t * 6) * 6;
+      ctx.fillStyle = '#ffde3b'; ctx.strokeStyle = Draw.INK; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(X, Y - R - 4 + b); ctx.lineTo(X - 14, Y - R - 26 + b); ctx.lineTo(X - 6, Y - R - 26 + b); ctx.lineTo(X - 6, Y - R - 44 + b);
+      ctx.lineTo(X + 6, Y - R - 44 + b); ctx.lineTo(X + 6, Y - R - 26 + b); ctx.lineTo(X + 14, Y - R - 26 + b); ctx.closePath(); ctx.fill(); ctx.stroke();
+    }
+    if (F.sel >= 0) {
+      World.pos(W, F.sel, t, tmp);
+      const T = W.taxa[W.tax[F.sel]], X = sx(tmp.x), Y = sy(tmp.y), R = Math.max(T.len * s * 0.6 + 10, 16);
+      ctx.save(); ctx.translate(X, Y); ctx.rotate(t * 0.8);
+      ctx.setLineDash([10, 7]); ctx.lineWidth = 5; ctx.strokeStyle = Draw.INK; ctx.beginPath(); ctx.arc(0, 0, R, 0, 7); ctx.stroke();
+      ctx.lineWidth = 3; ctx.strokeStyle = '#fff'; ctx.stroke(); ctx.restore();
+      ctx.font = '800 14px ui-rounded, "Nunito", system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+      const label = T.nickname, w = ctx.measureText(label).width + 16;
+      ctx.fillStyle = '#fff'; ctx.strokeStyle = Draw.INK; ctx.lineWidth = 2.5;
+      roundRect(X - w / 2, Y - R - 30, w, 24, 12); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = Draw.INK; ctx.fillText(label, X, Y - R - 10);
+    }
+  }
+
+  // ---------- picking ----------
+  F.pick = function (mx, my) {
+    const W = F.W, s = F.cam.s;
+    if (!W || s < DOT_FULL) return -1;
+    const [wx, wy] = F.toWorld(mx, my), pad = 9 / s;
+    const [tx0, tx1, ty0, ty1] = tileRange({ x0: wx, x1: wx, y0: wy, y1: wy }, MARGIN);
+    let best = -1, bestScore = Infinity;
+    for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+      const tile = ty * NT + tx;
+      for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+        const T = W.taxa[W.tax[i]];
+        World.pos(W, i, F.t, tmp);
+        const dx = wx - tmp.x, dy = wy - tmp.y, ca = Math.cos(tmp.a), sa = Math.sin(tmp.a);
+        const lx = dx * ca + dy * sa, ly = -dx * sa + dy * ca;
+        const hy = T.morph === 'spiral' ? T.wid * 2 : T.morph === 'star' ? T.wid : T.morph === 'colony' ? T.len / 2 : T.morph === 'filament' ? T.wid * 1.2 : T.wid / 2;
+        const hx = T.morph === 'filament' ? T.len * 0.55 : T.len / 2;
+        if (Math.abs(lx) > hx + pad || Math.abs(ly) > hy + pad) continue;
+        const score = T.len * 10 + Math.hypot(lx, ly);
+        if (score < bestScore) { bestScore = score; best = i; }
+      }
+    }
+    return best;
+  };
+
+  F.burst = function (x, y) {
+    const cols = ['#ff5fa2', '#ffde3b', '#4fb6ff', '#5ee0a0', '#a77bff', '#ff8a65'];
+    for (let j = 0; j < 90; j++) {
+      const th = Math.random() * 6.283, v = 150 + Math.random() * 380;
+      F.confetti.push({ x, y, vx: Math.cos(th) * v, vy: Math.sin(th) * v - 250, r: 0, vr: (Math.random() - 0.5) * 12, c: cols[j % cols.length], w: 8 + Math.random() * 8, life: 1.2 + Math.random() });
+    }
+  };
+
+  // ---------- input ----------
+  function bindInput() {
+    const pts = new Map(); let down = null, pinch = null;
+    cv.addEventListener('wheel', e => { e.preventDefault(); F.follow = false; F.zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0016))); }, { passive: false });
+    cv.addEventListener('pointerdown', e => {
+      cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pts.size === 1) down = { x: e.clientX, y: e.clientY, time: performance.now(), moved: 0 };
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) }; down = null; }
+    });
+    cv.addEventListener('pointermove', e => {
+      const p = pts.get(e.pointerId); if (!p) return;
+      const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY;
+      if (pts.size === 1) {
+        if (down) down.moved += Math.abs(dx) + Math.abs(dy);
+        if (down && down.moved < 5) return;
+        F.follow = false; F.anchor = null;
+        F.cam.x -= dx / F.cam.s; F.cam.y -= dy / F.cam.s; F.tgt.x = F.cam.x; F.tgt.y = F.cam.y; clampTarget();
+        cv.style.cursor = 'grabbing';
+      } else if (pts.size === 2 && pinch) {
+        const [a, b] = [...pts.values()], d = Math.hypot(a.x - b.x, a.y - b.y);
+        F.zoomAt((a.x + b.x) / 2, (a.y + b.y) / 2, d / pinch.d); F.cam.s = F.tgt.s; pinch.d = d;
+      }
+    });
+    const up = e => {
+      pts.delete(e.pointerId); cv.style.cursor = '';
+      if (pts.size < 2) pinch = null;
+      if (down && pts.size === 0 && down.moved < 6 && performance.now() - down.time < 600) tap(e.clientX, e.clientY);
+      down = null;
+    };
+    cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+    cv.addEventListener('dblclick', e => F.zoomAt(e.clientX, e.clientY, 3));
+    addEventListener('keydown', e => {
+      if (e.target.closest && e.target.closest('input,textarea')) return;
+      const pan = 120 / F.cam.s;
+      if (e.key === '+' || e.key === '=') F.zoomAt(Wc / 2, Hc / 2, 1.6);
+      else if (e.key === '-' || e.key === '_') F.zoomAt(Wc / 2, Hc / 2, 1 / 1.6);
+      else if (e.key === 'ArrowLeft') F.flyTo(F.tgt.x - pan, F.tgt.y);
+      else if (e.key === 'ArrowRight') F.flyTo(F.tgt.x + pan, F.tgt.y);
+      else if (e.key === 'ArrowUp') F.flyTo(F.tgt.x, F.tgt.y - pan);
+      else if (e.key === 'ArrowDown') F.flyTo(F.tgt.x, F.tgt.y + pan);
+    });
+  }
+  function tap(mx, my) {
+    const i = F.pick(mx, my);
+    if (i >= 0) { F.onPick && F.onPick(i, mx, my); return; }
+    if (F.cam.s < DOT_FULL) F.zoomAt(mx, my, 3); // tapping specks zooms toward them
+    else F.onPick && F.onPick(-1);
+  }
+
+  F.renderOnce = () => { F.t += 1 / 60; render(); };
+  window.Field = F;
+})();

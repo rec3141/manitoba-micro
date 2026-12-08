@@ -1,0 +1,144 @@
+// World: places every cell of a slide (cellsPerMl × mountedMl of them) once, at load,
+// on a deterministic seed, and answers "where is cell i at time t".
+//
+// Geometry (µm): the coverslip is a SIZE × SIZE square at [0,SIZE]². It is cut into
+// TILE-sized tiles; cells are stored sorted by tile so rendering only touches tiles in
+// view. Motion is a closed-form function of time (no state), so a million cells cost
+// nothing until they are on screen. Interactions between cells (hunting, infection,
+// chemotaxis…) will later run as an agent simulation for cells near the view, on top
+// of this layer.
+(function () {
+  const SIZE = 20000, TILE = 100, NT = SIZE / TILE;
+  const TAU = Math.PI * 2, CARTOON = 3;
+
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function poisson(lambda, rnd) {
+    if (lambda > 60) { // normal approximation
+      const u = 1 - rnd(), v = rnd();
+      return Math.max(0, Math.round(lambda + Math.sqrt(lambda) * Math.sqrt(-2 * Math.log(u)) * Math.cos(TAU * v)));
+    }
+    const L = Math.exp(-lambda); let k = 0, p = 1;
+    do { k++; p *= rnd(); } while (p > L);
+    return k - 1;
+  }
+  const MOVE = { drift: 0, swim: 1, dart: 2, glide: 3, north: 4, corkscrew: 5, hitch: 6 };
+
+  function rarityOf(p) {
+    if (p >= 0.05) return { stars: 1, label: 'Common' };
+    if (p >= 0.01) return { stars: 2, label: 'Uncommon' };
+    if (p >= 0.001) return { stars: 3, label: 'Rare' };
+    if (p >= 0.0001) return { stars: 4, label: 'Very rare' };
+    return { stars: 5, label: 'Legendary' };
+  }
+
+  function build(sample, catalogue, opts) {
+    const total = Math.round(opts.cellsPerMl * opts.mountedMl);
+    const ids = Object.keys(sample.mix).filter(id => catalogue[id] && sample.mix[id] > 0);
+    ids.sort((a, b) => sample.mix[b] - sample.mix[a]);
+    const sum = ids.reduce((s, id) => s + sample.mix[id], 0);
+    const taxa = ids.map((id, k) => Object.assign({ id, k, frac: sample.mix[id] / sum }, catalogue[id]));
+    // Cartoon scale: bodies are drawn CARTOON× their real size so kids can see them at
+    // ordinary magnifications. realLen/realWid keep the true size for the info card.
+    taxa.forEach(t => {
+      t.moveCode = MOVE[t.move] ?? 0; t.rarity = rarityOf(t.frac);
+      t.realLen = t.len; t.realWid = t.wid; t.len *= CARTOON; t.wid *= CARTOON; t.amp *= 1.5;
+    });
+    const cum = new Float64Array(taxa.length);
+    let acc = 0; taxa.forEach((t, k) => { acc += t.frac; cum[k] = acc; });
+    const hitchK = taxa.findIndex(t => t.move === 'hitch');
+
+    const rnd = mulberry32(sample.seed || 1);
+    const lambda = total / (NT * NT);
+    const tileStart = new Uint32Array(NT * NT + 1);
+    for (let i = 0; i < NT * NT; i++) tileStart[i + 1] = tileStart[i] + poisson(lambda, rnd);
+    const n = tileStart[NT * NT];
+
+    const x = new Float32Array(n), y = new Float32Array(n), ph = new Float32Array(n), ang = new Float32Array(n);
+    const tax = new Uint8Array(n), host = new Int32Array(n).fill(-1);
+    const count = new Uint32Array(taxa.length);
+    const examples = taxa.map(() => []);
+    const MINI = 200, mini = new Float32Array(MINI * MINI * 4); // minimap colour accumulator
+    const rgb = taxa.map(t => hexRgb(t.color));
+
+    for (let tile = 0; tile < NT * NT; tile++) {
+      const tx0 = (tile % NT) * TILE, ty0 = Math.floor(tile / NT) * TILE;
+      const a = tileStart[tile], b = tileStart[tile + 1];
+      for (let i = a; i < b; i++) {
+        const u = rnd();
+        let lo = 0, hi = taxa.length - 1;
+        while (lo < hi) { const m = (lo + hi) >> 1; if (cum[m] < u) lo = m + 1; else hi = m; }
+        tax[i] = lo; x[i] = tx0 + rnd() * TILE; y[i] = ty0 + rnd() * TILE;
+        ph[i] = rnd(); ang[i] = rnd() * TAU;
+        const c = count[lo]++;
+        if (c < 64) examples[lo].push(i); else if (rnd() < 64 / (c + 1)) examples[lo][Math.floor(rnd() * 64)] = i;
+        const mi = (Math.floor(y[i] / SIZE * MINI) * MINI + Math.floor(x[i] / SIZE * MINI)) * 4, col = rgb[lo];
+        mini[mi] += col[0]; mini[mi + 1] += col[1]; mini[mi + 2] += col[2]; mini[mi + 3]++;
+      }
+      if (hitchK >= 0) { // tiny epibionts ride on a neighbour in the same tile
+        for (let i = a; i < b; i++) {
+          if (tax[i] !== hitchK) continue;
+          const pool = []; for (let j = a; j < b; j++) if (tax[j] !== hitchK) pool.push(j);
+          if (pool.length) host[i] = pool[Math.floor(rnd() * pool.length)];
+        }
+      }
+    }
+    return { sample, taxa, n, x, y, ph, ang, tax, host, count, examples, tileStart, mini, MINI, total };
+  }
+
+  function hexRgb(h) { const v = parseInt(h.slice(1), 16); return [v >> 16, (v >> 8) & 255, v & 255]; }
+
+  // Position and heading of cell i at time t → out = {x, y, a}
+  function pos(W, i, t, out) {
+    const T = W.taxa[W.tax[i]], p0 = W.ph[i];
+    const p = p0 * TAU, q = ((p0 * 7.13) % 1) * TAU, r = ((p0 * 13.7) % 1) * TAU;
+    let code = T.moveCode;
+    if (T.morph === 'stalked' && p0 < 0.5) code = 0; // stalked Caulobacter stays put
+    const A = T.amp, f = T.speed * 0.35 * (0.8 + 0.4 * p0);
+    let bx = W.x[i], by = W.y[i];
+    switch (code) {
+      case 1: case 2: case 5: { // swim / dart / corkscrew: smooth wander loops
+        const ff = code === 2 ? f * 1.6 : f;
+        const dx = A * (Math.sin(ff * t + p) + 0.5 * Math.sin(1.7 * ff * t + q));
+        const dy = A * (Math.sin(1.3 * ff * t + r) + 0.5 * Math.sin(0.8 * ff * t + p * 1.3));
+        const vx = Math.cos(ff * t + p) + 0.85 * Math.cos(1.7 * ff * t + q);
+        const vy = 1.3 * Math.cos(1.3 * ff * t + r) + 0.4 * Math.cos(0.8 * ff * t + p * 1.3);
+        out.x = bx + dx; out.y = by + dy; out.a = Math.atan2(vy, vx); return out;
+      }
+      case 3: { // glide back and forth along the long axis
+        const d = W.ang[i], s = A * Math.sin(f * t + p);
+        out.x = bx + Math.cos(d) * s; out.y = by + Math.sin(d) * s;
+        out.a = d + 0.04 * Math.sin(0.9 * t + q); return out;
+      }
+      case 4: { // magnetotactic: points north, bobs up and down
+        out.x = bx + A * 0.25 * Math.sin(f * 0.7 * t + q);
+        out.y = by - A * Math.sin(f * 0.6 * t + p);
+        out.a = -Math.PI / 2 + 0.12 * Math.sin(1.3 * t + p); return out;
+      }
+      case 6: { // hitch a ride on the host's surface
+        const h = W.host[i];
+        if (h >= 0) {
+          pos(W, h, t, out);
+          const H = W.taxa[W.tax[h]];
+          const th = p + 0.25 * t * (p0 > 0.5 ? 1 : -1);
+          const rx = H.len / 2 + T.len * 0.35, ry = H.wid / 2 + T.len * 0.35;
+          const lx = Math.cos(th) * rx, ly = Math.sin(th) * ry, ca = Math.cos(out.a), sa = Math.sin(out.a);
+          out.x += lx * ca - ly * sa; out.y += lx * sa + ly * ca; out.a = th + out.a;
+          return out;
+        }
+      } // falls through to drift
+      default: {
+        out.x = bx + A * Math.sin(0.7 * t + p) * 0.8; out.y = by + A * Math.sin(0.55 * t + q) * 0.8;
+        out.a = W.ang[i] + 0.25 * Math.sin(0.15 * t + r); return out;
+      }
+    }
+  }
+
+  window.World = { CARTOON, SIZE, TILE, NT, build, pos, rarityOf, hexRgb, mulberry32 };
+})();
