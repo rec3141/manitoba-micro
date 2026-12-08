@@ -335,20 +335,22 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     const reply = { role: 'assistant', content: '' }; msgs.push(reply); renderChat();
     const box = $('chatLog'), bubble = box.lastElementChild; bubble.classList.add('typing'); bubble.textContent = '…';
     // with a key: straight to OpenRouter, any model. Without: the shared relay on cryomics.org (cheap models, rate-limited)
-    const apiKey = store.get('orKey', ''), model = store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL;
+    const apiKey = store.get('orKey', '').trim().replace(/^["']|["']$/g, ''), model = store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL;
+    const history = [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))];
+    const maxTok = { k4: 250, g58: 450, g912: 800 }[band];
+    const viaRelay = () => fetch(RELAY, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: maxTok, messages: history }) });
     try {
-      const res = await fetch(apiKey ? 'https://openrouter.ai/api/v1/chat/completions' : RELAY, {
+      let res = apiKey ? await fetch('https://openrouter.ai/api/v1/chat/completions', {
         method: 'POST',
-        headers: apiKey ? { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' } : { 'Content-Type': 'application/json' },
-        body: JSON.stringify(!apiKey ? {
-          model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: { k4: 250, g58: 450, g912: 800 }[band], reasoning: { enabled: false },
-          messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
-        } : {
-          model: store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL, stream: true, max_tokens: { k4: 250, g58: 450, g912: 800 }[band], reasoning: { enabled: false },
-          ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}),
-          messages: [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))]
-        })
-      });
+        headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json', 'X-Title': 'Manitoba Micro' },
+        body: JSON.stringify({ model, stream: true, max_tokens: maxTok, reasoning: { enabled: false },
+          ...(webOn() ? { plugins: [{ id: 'web', max_results: 3 }] } : {}), messages: history })
+      }) : await viaRelay();
+      if (apiKey && (res.status === 401 || res.status === 402)) { // bad or empty key: use the shared chat instead
+        toast(res.status === 401 ? '🔑 OpenRouter rejected the key in Settings, so I used the shared chat.' : '🔑 That OpenRouter key is out of credit, so I used the shared chat.');
+        res = await viaRelay();
+      }
       if (!res.ok) { let t = await res.text(); try { t = JSON.parse(t).error?.message || JSON.parse(t).error || t; } catch { } throw new Error(String(t).slice(0, 200)); }
       const rd = res.body.getReader(), dec = new TextDecoder(), srcs = []; let buf = '';
       bubble.classList.remove('typing'); bubble.textContent = '';
