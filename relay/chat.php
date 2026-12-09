@@ -9,7 +9,7 @@ const ALLOWED_ORIGINS = ['https://cryomics.org', 'https://www.cryomics.org', 'ht
 const MODELS = ['anthropic/claude-haiku-5.5', 'qwen/qwen4-35b-a3b', 'deepseek/deepseek-v4.1-flash', 'openai/gpt-6-luna'];
 const DEFAULT_MODEL = 'anthropic/claude-haiku-5.5';
 const MAX_TOKENS = 1200, MAX_MESSAGES = 14, MAX_CHARS = 90000;
-const PER_HOUR = 40, PER_DAY = 150, ALL_PER_DAY = 4000;
+const PER_HOUR = 400, PER_DAY = 1500, ALL_PER_DAY = 4000; // per visitor IP: a whole classroom often shares one school address
 
 // PHP-FPM on DreamHost has no HOME: chat.php sits in ~/<site>/manitoba-micro/, so home is two levels up
 $home = getenv('HOME') ?: (function_exists('posix_getpwuid') ? posix_getpwuid(posix_geteuid())['dir'] : dirname(__DIR__, 2));

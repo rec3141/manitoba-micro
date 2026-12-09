@@ -1,59 +1,76 @@
 # Manitoba Micro
 
-A science-outreach microscope game for K–12. Pick a wet-mount slide made from a water sample, then zoom from the whole glass slide down to individual microbes. Tap a microbe to meet it, read its story, and chat with it.
+A science-outreach microscope game for K–12, built from real microbes in Manitoba's lakes, rivers, Hudson Bay and the Arctic. Pick a wet-mount slide made from real water samples, then zoom from the whole glass slide down to individual microbes. Tap a microbe to meet it, read its story and chat with it.
 
-**Play:** https://rec3141.github.io/manitoba-micro/ (or open `index.html` in any browser; there is no build step and no dependencies).
+**Play: https://cryomics.org/manitoba-micro/**
+**Textbook: https://cryomics.org/manitoba-micro/textbook/**
 
-## How it works
+A mirror runs on GitHub Pages (https://rec3141.github.io/manitoba-micro/), and `index.html` also opens straight from disk: there is no build step and no runtime dependencies. The site can be installed as an app (📲 in the ? dialog, or Add to Home Screen) and then works offline, apart from chat and map tiles.
 
-- **One slide = 1 mL of water at 10⁶ cells/mL**, so every slide holds about a million cells. They are all placed once at load (about 70 ms) from a fixed seed, so the same slide always looks the same. The mount is a single focal plane under a small 6 × 6 mm coverslip, so the true-size cells sit about 6 µm apart and every field of view is busy.
-- **Smooth zoom** runs from the whole 75 × 25 mm slide (×4) to past ×1000 into a "magic" zone (to about ×20 000). The readout uses ×1000 = a 180 µm field of view.
-- **Level of detail:** when zoomed out, the cells are coloured specks written straight into pixels. Zooming in fades them into cartoon cells with outlines and gloss, then flagella, then anime faces that blink and look where they swim.
-- **True size:** cells are drawn at their real size by default. `#size=3` draws them bigger than life (`World.CARTOON`); max zoom and the detail thresholds scale with it.
-- **Pause** (⏸ or the space bar) freezes the microbes; you can still pan, zoom and tap.
-- **Motion** is a closed-form function of time per cell, so only cells on screen cost anything. Swimming follows the flagella. **Polar flagellates run, reverse and flick**: they swim out from home, stop, back up along the same line while still facing outward, then the flagellum flicks and the cell turns about 95° (roughly 50–120°) to a new run. **Peritrichous cells run and tumble**: straight runs between waypoints around home, then a wobbly turn while their flagella splay apart. Speeds are 20–40 µm/s (Bdellovibrio about 75 µm/s). Tumbles (0.8 s) and flicks (0.7 s) are slowed well below real life (about 0.1 s) so the view isn't dizzying. Other modes: gliding, drifting, corkscrewing, north-seeking (magnetotactic) and riding on a host (Patescibacteria).
-- **Microbe Log:** a collection book for each slide. Unfound microbes are silhouettes. Rarity stars come from each microbe's share of cells, and the rarest have only a few dozen cells in the whole million. 🔍 flies you to one. Progress is saved in `localStorage`.
-- **Chat with a microbe** calls OpenRouter straight from the browser (`anthropic/claude-haiku-5.5` by default). A grown-up pastes a key in ⚙️, and it is stored only in that browser. The system prompt holds the microbe's facts, traits, cell counts and neighbours, and keeps replies short, accurate and kid-safe. With no key, the microbe answers with a fact instead.
+## In the game
+
+- **One slide = 1 mL of water at 10⁶ cells/mL.** About a million cells are placed at load (about 70 ms) from a fixed seed, so a slide always looks the same. They sit in one focal plane under a 6 × 6 mm coverslip, at true size, about 6 µm apart.
+- **Smooth zoom** from the whole 75 × 25 mm slide to past ×1000 and into a "magic" zone (about ×50 000). The readout uses ×1000 = a 180 µm field of view, and the scale bar always shows a real distance.
+- **Level of detail:** zoomed out, cells are coloured specks written straight into pixels; zooming in fades them into cartoon cells, then flagella, then faces that blink and look where they swim. Pigmented microbes are drawn in their pigment's colour.
+- **Motion** is a closed-form function of time per cell, so only cells on screen cost anything. Polar flagellates run, reverse and flick; peritrichous cells run and tumble; others glide, drift, corkscrew, follow magnetic north or ride on a host. Turns are slowed below real life so the view isn't dizzying. ⏸ or the space bar pauses.
+- **Slide label map:** the frosted end of each slide is a real map (OpenStreetMap tiles) of where its water came from. Zooming into it works like a map, and the scale bar then reads in map distance too.
+- **📏 Compare sizes:** drag a dime, a ladybug, a grain of rice, a snowflake, sand, salt, a tardigrade, a hair, a diatom, pollen, a red blood cell, a bacterium or a virus onto the slide or anywhere around it. Each lands at true size, with texture detail at every zoom, and the view flies in on it. Drop as many as you like; ✕ on a label removes one.
+- **📒 Microbe Log:** a collection book per slide, with rarity stars from each microbe's share of cells. 🔍 flies to one. Progress is saved in `localStorage`.
+- **🧩 Taxonomy map** sorts the slide's microbes into boxes by family tree.
+- **🎒 Level** (Kindergarten–Grade 4, Grades 5–8, 9–12, university) changes how much detail cards and chats give.
+- **Chat with a microbe:** each microbe answers in character from its own genome dossier, at the chosen level, with sources when it searches the web. Every reply ends with three tap-to-ask follow-up questions written by the model. Chat goes through the shared relay (below), or straight to OpenRouter with a key pasted in ⚙️ Settings, kept only in that browser.
+
+Deep links (handy for teachers and testing): `#slide=group-c&mag=1000&x=3000&y=3000`, `#meet=dastool-vamb_534` (fly to a microbe and open its card), `#band=k4|g58|g912|pro`, `#log=1`, `#tray=1`, `#layout=tree`, `#size=3` (cells drawn 3× life size), `#bench=1` (logs ms per frame).
+
+## Textbook
+
+`textbook/` is an aquatic microbiology textbook written four times, one per level, linked to Manitoba science curriculum outcomes and to microbes in the game, with typeset PDFs. Basic and Intermediate include colouring pages. Professional cites primary literature; the other levels link to Wikipedia and Simple English Wikipedia.
+
+- Sources are Markdown in `textbook/src/<level>/`, with figures in `textbook/src/figures/` and colouring pages in `textbook/src/coloring/`.
+- `python3 tools/build_textbook.py` builds the HTML and PDFs (`--no-pdf` for HTML only). `tools/check_textbook.py` checks reading level and vocabulary.
+- Written by Claude Opus 5.5, reviewed by GPT-6.2 Astra and Gemini 4 Neon, supervised by Dr. R. Eric Collins (Department of Environment and Geography, University of Manitoba).
 
 ## Files
 
 | file | role |
 |---|---|
-| `js/data.js` | catalogue of microbes (look, motion, traits, facts) and the slides (sample → relative abundance) |
+| `index.html`, `style.css` | the game page |
+| `js/data-real.js` | slides (sample groups → relative abundance) and their microbes, generated by `tools/build_slides.py` |
+| `js/mags/` | one file per microbe: card text, chat dossier and starter questions, generated by `tools/build_mag_js.py` |
 | `js/world.js` | builds the million-cell slide, census, rarity, and the motion function `World.pos` |
 | `js/draw.js` | cartoon renderer shared by the field, log icons and portrait |
-| `js/field.js` | camera, smooth zoom, dot/cartoon rendering, picking, pointer and touch input |
-| `js/ui.js` | slide tray, Microbe Log, info card, chat, settings, deep links |
+| `js/field.js` | camera, zoom, dot and cartoon rendering, the slide and its label map, picking, pointer and touch input |
+| `js/sizes.js` | the 📏 familiar objects: shapes, textures, labels |
+| `js/basemap.js` | Natural Earth outline under the map tiles, generated by `tools/make_basemap.py` |
+| `js/ui.js` | slide tray, Microbe Log, info card, chat, settings, size tray, deep links |
+| `manifest.webmanifest`, `sw.js`, `icons/` | installable app and offline cache |
+| `relay/chat.php` | shared chat relay (runs on cryomics.org) |
+| `textbook/` | the textbook: built HTML, PDFs, fonts, figures and sources |
 
-Deep links (handy for teachers and testing): `#slide=group-c&mag=1000&x=3000&y=3000`, `#meet=dastool-vamb_534` (fly to one and open its card), `#log=1`, `#tray=1`, `#bench=1` (logs render ms/frame), `#size=3` (cartoon-sized cells).
+## Where the slides come from
 
-## Real slides
+Slides come from nanopore metagenome co-assemblies of freshwater and marine samples, binned into metagenome-assembled genomes (MAGs) with the danaSeq `mag_analysis` pipeline.
 
-The **REAL** slides come from the freshwater nanopore co-assembly (`grex:~/scratch/project_nanopore/mag_freshwater`, danaSeq `mag_analysis`; also browsable on microscape.app). They are listed first in the slide tray.
-
-1. `tools/run-mag-depths-grex.sh` runs `tools/mag_sample_depths.py` on Grex. It writes per-sample mean depth for the 490 dereplicated representative MAGs, weighted by contig length, plus GTDB taxonomy and CheckM2 quality. These depths agree with microscape's coverage (r = 0.98).
+1. `tools/mag_sample_depths.py` (run on the cluster) writes each representative MAG's mean depth per sample, weighted by contig length, with GTDB taxonomy and CheckM2 quality.
 2. **Relative cell abundance** of a MAG in a sample is its depth divided by the summed depth of all MAGs in that sample, assuming one genome per cell. Unbinned DNA is ignored.
-3. **Samples kept:** soil samples, and samples whose MAGs total less than 5× depth, are dropped, leaving 137 of 232.
-4. **Clustering:** `tools/cluster_samples.py` groups the kept samples by Ward linkage on Hellinger (square-root) abundance. Five groups give 46, 41, 25, 16 and 9 samples. Silhouette is about 0.18, so the communities form a continuum and each slide shows a typical mix.
-5. **Slides:** `tools/build_slides.py 5 "$(cat tools/slide_names.json)"` averages each group's profile and keeps the most abundant MAGs that together make up 95% of cells (49–136 MAGs per slide). It renormalises them and writes `js/data-real.js`.
-6. **Looks:** each MAG's look and movement come from its GTDB lineage. If its genus matches a hand-written catalogue microbe it reuses that one, if the genus has a specific fix (for example *Planktothrix* threads) it uses that, and otherwise it uses a per-phylum template. These are placeholders until the phenotypes come from the genomes themselves.
+3. Samples with too little binned depth, and soil samples, are dropped. `tools/cluster_samples.py` groups the rest by Ward linkage on Hellinger abundance; each group becomes one slide.
+4. `tools/build_slides.py` averages each group, keeps the most abundant MAGs that together make up 95% of cells, and writes `js/data-real.js`. Slide names are in `tools/slide_names_*.json`.
+5. **Looks and behaviour** come from each genome: shape and motility from lineage and from flagellar, chemotaxis and gliding genes; gas vesicles, rhodopsins, photosystems and magnetosomes from the annotations; colour from pigments named in the cards (`tools/pigments.py`).
+6. **Cards and chat dossiers** (`tools/chat/*.json`) are written per microbe and level from the genome annotations (`tools/make_dossiers.py`) and checked with `tools/check_chat.py`. Rerun `build_slides.py` and then `build_mag_js.py` after editing them.
 
-Raw tables live in `tools/data/`, which is git-ignored: they are unpublished data. Slide names are provisional and stored in `tools/slide_names.json`.
-
-## Status and next steps
-
-The old hand-made demo slides are gone; every slide is real. Next:
-
-1. Per-sample slides, and real site names and seasons once sample metadata is attached.
-2. **Genotype-driven phenotypes.** Derive `morph`, `flagella`, `move`, pigments and `traits` from MAG annotations: flagellar and chemotaxis genes, gliding machinery, rhodopsins, photosystems, gas vesicles, magnetosome genes, sporulation, genome size and CRISPR.
-3. **Interactions.** Add an agent layer for the cells near the view: predators (Bdellovibrio), epibionts and parasites, phage infection, chemotaxis toward algae and detritus.
-4. **More diversity:** protists, algae, rotifers and viruses from the eukaryotic and MGE bins.
-5. **A chat proxy for classroom deployments**, so no key sits in a browser.
+Raw tables live in `tools/data/`, which is git-ignored: they are unpublished data.
 
 ## Shared chat relay
 
-Students can chat without their own key: `relay/chat.php` runs on DreamHost at
-https://cryomics.org/manitoba-micro/chat.php and adds a server-side OpenRouter key (kept in
-`~/.config/manitoba-micro/openrouter.key` on the server, never in this repo). It allows only the $ models,
-caps reply length, and rate-limits each visitor (40 per hour, 150 per day, 4,000 per day overall) using salted
-IP hashes; chats are not stored. A key pasted in ⚙️ Settings bypasses the relay. Deploy with `tools/deploy-cryomics.sh`.
+Students can chat without their own key. `relay/chat.php` runs at https://cryomics.org/manitoba-micro/chat.php and adds a server-side OpenRouter key, kept in `~/.config/manitoba-micro/openrouter.key` on the server and never in this repo. It:
+
+- allows only a few inexpensive models (`anthropic/claude-haiku-5.5` by default) and caps reply length;
+- answers only the game's own pages;
+- rate-limits each visitor IP (400 per hour, 1,500 per day; a whole classroom often shares one school address) and the whole site (4,000 per day), using salted IP hashes;
+- stores no chats.
+
+A key pasted in ⚙️ Settings goes straight to OpenRouter instead.
+
+## Deploying
+
+`tools/deploy-cryomics.sh` copies the game, textbook and app files to https://cryomics.org/manitoba-micro/ and installs the relay; textbook sources and reviews are not deployed. Pushing `main` updates the GitHub Pages mirror.
