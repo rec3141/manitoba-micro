@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="inherit" font-size="13">
+  <title>From a bottle of water to a microbe in the game</title>
+  <rect x="0" y="0" width="760" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">From a bottle of water to a game microbe</text>
+  <g stroke="#222" stroke-width="1.5">
+    <rect x="20" y="50" width="160" height="70" rx="8" fill="#e6eefc"/>
+    <rect x="205" y="50" width="160" height="70" rx="8" fill="#e6eefc"/>
+    <rect x="390" y="50" width="160" height="70" rx="8" fill="#e6eefc"/>
+    <rect x="575" y="50" width="165" height="70" rx="8" fill="#e6eefc"/>
+    <rect x="575" y="170" width="165" height="70" rx="8" fill="#e3f4e3"/>
+    <rect x="390" y="170" width="160" height="70" rx="8" fill="#e3f4e3"/>
+    <rect x="205" y="170" width="160" height="70" rx="8" fill="#e3f4e3"/>
+    <rect x="20" y="170" width="160" height="70" rx="8" fill="#e3f4e3"/>
+    <rect x="20" y="290" width="160" height="70" rx="8" fill="#fff4d6"/>
+    <rect x="205" y="290" width="160" height="70" rx="8" fill="#fff4d6"/>
+    <rect x="390" y="290" width="160" height="70" rx="8" fill="#fff4d6"/>
+    <rect x="575" y="290" width="165" height="70" rx="8" fill="#fff4d6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="100" y="78" font-weight="bold">1. Sample</text><text x="100" y="98" font-size="12">filter lake or sea water</text>
+    <text x="285" y="78" font-weight="bold">2. Extract DNA</text><text x="285" y="98" font-size="12">all cells at once</text>
+    <text x="470" y="78" font-weight="bold">3. Sequence</text><text x="470" y="98" font-size="12">nanopore long reads</text>
+    <text x="657" y="78" font-weight="bold">4. Assemble</text><text x="657" y="98" font-size="12">reads → contigs (Flye)</text>
+    <text x="657" y="198" font-weight="bold">5. Map reads</text><text x="657" y="218" font-size="12">depth in each sample</text>
+    <text x="470" y="198" font-weight="bold">6. Bin</text><text x="470" y="218" font-size="12">group contigs into genomes</text>
+    <text x="285" y="198" font-weight="bold">7. Pick the best</text><text x="285" y="218" font-size="12">DAS Tool, Binette</text>
+    <text x="100" y="198" font-weight="bold">8. Check quality</text><text x="100" y="218" font-size="12">CheckM2</text>
+    <text x="100" y="318" font-weight="bold">9. Name it</text><text x="100" y="338" font-size="12">GTDB-Tk</text>
+    <text x="285" y="318" font-weight="bold">10. Annotate</text><text x="285" y="338" font-size="12">Bakta, KofamScan, more</text>
+    <text x="470" y="318" font-weight="bold">11. Group samples</text><text x="470" y="338" font-size="12">clusters become slides</text>
+    <text x="657" y="318" font-weight="bold">12. Game card</text><text x="657" y="338" font-size="12">shape, traits, chat</text>
+  </g>
+  <g stroke="#222" stroke-width="2" fill="none" marker-end="url(#a7)">
+    <path d="M180 85 L201 85"/><path d="M365 85 L386 85"/><path d="M550 85 L571 85"/>
+    <path d="M657 120 L657 166"/>
+    <path d="M575 205 L554 205"/><path d="M390 205 L369 205"/><path d="M205 205 L184 205"/>
+    <path d="M100 240 L100 286"/>
+    <path d="M180 325 L201 325"/><path d="M365 325 L386 325"/><path d="M550 325 L571 325"/>
+  </g>
+  <text x="380" y="395" text-anchor="middle" font-size="12">Top row: in the lab. Middle row: building genomes on a supercomputer. Bottom row: learning what each genome can do.</text>
+</svg>

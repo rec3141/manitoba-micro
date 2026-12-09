@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="inherit" role="img" aria-labelledby="t d">
+  <title id="t">Three hydrocarbon-associated MAGs on the Churchill tank slides</title>
+  <desc id="d">Grouped bars of percent of cells on the cluster-mean slide profile. Mostly clean tanks: Sulfurimonas 0.16, Colwellia 1.87, Cycloclasticus 0 (not drawn). Oil tanks 2024: 9.12, 3.57, 2.92. Oil tanks 2025: 39.34, 0.52, 0 (not drawn).</desc>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#fff"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#333" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="340" fill="#fff"/>
+  <g stroke="#bbb" stroke-width="1">
+    <line x1="70" y1="270" x2="610" y2="270" stroke="#333"/>
+    <line x1="70" y1="220" x2="610" y2="220"/>
+    <line x1="70" y1="170" x2="610" y2="170"/>
+    <line x1="70" y1="120" x2="610" y2="120"/>
+    <line x1="70" y1="70" x2="610" y2="70"/>
+    <line x1="70" y1="70" x2="70" y2="270" stroke="#333"/>
+  </g>
+  <g font-size="12" fill="#333" text-anchor="end">
+    <text x="62" y="274">0</text><text x="62" y="224">10</text><text x="62" y="174">20</text><text x="62" y="124">30</text><text x="62" y="74">40</text>
+  </g>
+  <text x="20" y="170" font-size="12" fill="#333" transform="rotate(-90 20 170)" text-anchor="middle">% of cells on slide</text>
+  <!-- scale: 5 px per percent -->
+  <!-- sea-a -->
+  <rect x="100" y="269.2" width="36" height="0.8" fill="#222"/>
+  <rect x="140" y="260.65" width="36" height="9.35" fill="#999" stroke="#333"/>
+  <text x="194" y="266" font-size="10" fill="#333" text-anchor="middle">0</text>
+  <!-- sea-b -->
+  <rect x="280" y="224.4" width="36" height="45.6" fill="#222"/>
+  <rect x="320" y="252.15" width="36" height="17.85" fill="#999" stroke="#333"/>
+  <rect x="360" y="255.4" width="36" height="14.6" fill="url(#hatch)" stroke="#333"/>
+  <!-- sea-g -->
+  <rect x="460" y="73.3" width="36" height="196.7" fill="#222"/>
+  <rect x="500" y="267.4" width="36" height="2.6" fill="#999" stroke="#333"/>
+  <text x="554" y="266" font-size="10" fill="#333" text-anchor="middle">0</text>
+  <g font-size="11" fill="#111" text-anchor="middle">
+    <text x="118" y="262">0.2</text><text x="158" y="255">1.9</text>
+    <text x="298" y="218">9.1</text><text x="338" y="246">3.6</text><text x="378" y="249">2.9</text>
+    <text x="478" y="67">39.3</text><text x="518" y="261">0.5</text>
+  </g>
+  <g font-size="12" fill="#111" text-anchor="middle">
+    <text x="158" y="290">Sea-Ice Tanks</text><text x="158" y="304">(mostly clean)</text>
+    <text x="338" y="290">Oil Spill Tanks</text><text x="338" y="304">2024</text>
+    <text x="518" y="290">Oil Spill Tanks</text><text x="518" y="304">2025</text>
+  </g>
+  <g font-size="12" fill="#111">
+    <rect x="100" y="22" width="14" height="14" fill="#222"/><text x="120" y="34">Sulfurimonas (Sully)</text>
+    <rect x="270" y="22" width="14" height="14" fill="#999" stroke="#333"/><text x="290" y="34">Colwellia (Colly)</text>
+    <rect x="420" y="22" width="14" height="14" fill="url(#hatch)" stroke="#333"/><text x="440" y="34">Cycloclasticus (Cyccy)</text>
+  </g>
+  <text x="340" y="328" font-size="11" fill="#555" text-anchor="middle">Cluster-mean relative abundance; 0 = not among the microbes drawn on that slide.</text>
+</svg>

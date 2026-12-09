@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="inherit" font-size="13">
+  <title>Where microbes get energy and carbon, with game examples</title>
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">Two questions sort most microbes</text>
+  <text x="440" y="56" text-anchor="middle" font-weight="bold">Where does the carbon come from?</text>
+  <text x="310" y="80" text-anchor="middle">CO₂ (makes its own food)</text>
+  <text x="590" y="80" text-anchor="middle">Organic food (eats)</text>
+  <text x="40" y="205" font-weight="bold" transform="rotate(-90 40 205)" text-anchor="middle">Where does the energy come from?</text>
+  <text x="110" y="150" text-anchor="middle">Light</text>
+  <text x="110" y="260" text-anchor="middle">Chemicals</text>
+  <g stroke="#222" stroke-width="1.5">
+    <rect x="170" y="90" width="280" height="110" fill="#e3f4e3"/>
+    <rect x="450" y="90" width="280" height="110" fill="#fff4d6"/>
+    <rect x="170" y="200" width="280" height="110" fill="#e6eefc"/>
+    <rect x="450" y="200" width="280" height="110" fill="#f1f1f1"/>
+  </g>
+  <g font-size="12">
+    <text x="180" y="112" font-weight="bold">Photoautotrophs</text>
+    <text x="180" y="134">Plani, Microcystis: make oxygen</text>
+    <text x="180" y="154">Cappy: also fixes nitrogen gas</text>
+    <text x="460" y="112" font-weight="bold">Light helps, but they still eat</text>
+    <text x="460" y="134">Accy, Luri, Mabo: light-driven pumps</text>
+    <text x="460" y="154">Terry: light without making oxygen</text>
+    <text x="180" y="222" font-weight="bold">Chemolithoautotrophs</text>
+    <text x="180" y="244">Basil: ammonia as fuel</text>
+    <text x="180" y="264">Vife: nitrite as fuel</text>
+    <text x="180" y="284">Sully: sulfide and hydrogen</text>
+    <text x="460" y="222" font-weight="bold">Chemoheterotrophs</text>
+    <text x="460" y="244">Fonny: sips tiny dissolved molecules</text>
+    <text x="460" y="264">Puff, Sprocket: bloom decomposers</text>
+    <text x="460" y="284">Cyccy: eats ring-shaped oil compounds</text>
+  </g>
+</svg>

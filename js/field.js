@@ -143,6 +143,62 @@
     }
   }
 
+  // ---- site map on the slide label: Natural Earth outlines (js/basemap.js) and the slide's sample sites ----
+  const siteMaps = new Map();
+  function siteMapView(smp) {
+    if (siteMaps.has(smp)) return siteMaps.get(smp);
+    const B = window.MM_BASEMAP, st = smp.sites || [];
+    let v = null;
+    if (B && st.length) {
+      const la = st.map(p => p.lat), lo = st.map(p => p.lon);
+      const lat0 = Math.min(...la), lat1 = Math.max(...la), lon0 = Math.min(...lo), lon1 = Math.max(...lo);
+      const latc = (lat0 + lat1) / 2, lonc = (lon0 + lon1) / 2, k = Math.cos(latc * Math.PI / 180);
+      const A = 1.5;                        // label map box is about 1.5 wide per 1 tall
+      v = { latc, lonc, k, latSpan: Math.max(1.4 * A * (lat1 - lat0), 1.4 * (lon1 - lon0) * k, 5 * A) };
+      v.lonSpan = v.latSpan / k;          // a square view; the box aspect is applied when drawing
+      const P = (ring, path) => {
+        let x = 0, y = 0, first = true, inView = false;
+        const pts = [];
+        for (let i = 0; i < ring.length; i += 2) {
+          x += ring[i]; y += ring[i + 1];
+          const lon = B.lon0 + x * B.q, lat = B.lat0 + y * B.q;
+          const u = (lon - lonc) / v.lonSpan + 0.5, w = 0.5 - (lat - latc) / v.latSpan;
+          if (u > -0.6 && u < 1.6 && w > -0.6 && w < 1.6) inView = true;
+          pts.push(u, w);
+        }
+        if (!inView) return;
+        for (let i = 0; i < pts.length; i += 2) { if (first) { path.moveTo(pts[i], pts[i + 1]); first = false; } else path.lineTo(pts[i], pts[i + 1]); }
+        path.closePath();
+      };
+      v.land = new Path2D(); B.land.forEach(r => P(r, v.land));
+      v.lakes = new Path2D(); B.lakes.forEach(r => P(r, v.lakes));
+      v.pts = st.map(p => ({ u: (p.lon - lonc) / v.lonSpan + 0.5, w: 0.5 - (p.lat - latc) / v.latSpan, n: p.n || 1 }));
+    }
+    siteMaps.set(smp, v);
+    return v;
+  }
+  function drawSiteMap(smp, x, y, w, h, dotR) {
+    const v = siteMapView(smp);
+    if (!v) return false;
+    const rr = Math.min(w, h) * 0.12;
+    // keep the map square in degrees-scaled space: widen the view to the box's shape
+    const sw = Math.max(w, h), ox = x + (w - sw) / 2, oy = y + (h - sw) / 2;
+    ctx.save();
+    roundRect(x, y, w, h, rr); ctx.clip();
+    ctx.fillStyle = '#bfe3f7'; ctx.fillRect(x, y, w, h);
+    ctx.save(); ctx.translate(ox, oy); ctx.scale(sw, sw);
+    ctx.fillStyle = '#eee3c6'; ctx.fill(v.land, 'evenodd');
+    ctx.fillStyle = '#bfe3f7'; ctx.fill(v.lakes, 'evenodd');
+    ctx.restore();
+    ctx.lineWidth = Math.max(1, dotR * 0.35); ctx.strokeStyle = Draw.INK; ctx.fillStyle = smp.color;
+    for (const p of v.pts) {
+      ctx.beginPath(); ctx.arc(ox + p.u * sw, oy + p.w * sw, dotR * Math.min(2, 0.8 + 0.25 * Math.sqrt(p.n)), 0, 7); ctx.fill(); ctx.stroke();
+    }
+    ctx.restore();
+    roundRect(x, y, w, h, rr); ctx.lineWidth = Math.max(1.5, dotR * 0.6); ctx.strokeStyle = Draw.INK; ctx.stroke();
+    return true;
+  }
+
   function drawStage() {
     const s = F.cam.s, W = F.W;
     ctx.fillStyle = '#3d2c7d'; ctx.fillRect(0, 0, Wc, Hc);
@@ -161,14 +217,26 @@
     if (lw > 4) {
       ctx.fillStyle = '#f7f4ff'; roundRect(lx, sy(SLIDE.y0 + 1500), lw, 22000 * s, Math.min(800 * s, 14)); ctx.fill();
       if (W && lw > 60) {
-        ctx.fillStyle = W.sample.color; ctx.beginPath(); ctx.arc(lx + lw / 2, sy(SLIDE.y0 + 7500), 3500 * s, 0, 7); ctx.fill();
-        ctx.strokeStyle = Draw.INK; ctx.lineWidth = 2; ctx.stroke();
+        const smp = W.sample, dotR = Math.max(2, 380 * s);
+        // a small map of where this slide's water came from (or the slide's colour dot when there are no sites)
+        if (!drawSiteMap(smp, lx + lw * 0.07, sy(SLIDE.y0 + 2400), lw * 0.86, 9800 * s, dotR)) {
+          ctx.fillStyle = smp.color; ctx.beginPath(); ctx.arc(lx + lw / 2, sy(SLIDE.y0 + 7500), 3500 * s, 0, 7); ctx.fill();
+          ctx.strokeStyle = Draw.INK; ctx.lineWidth = 2; ctx.stroke();
+        }
         ctx.fillStyle = Draw.INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        const fs = Math.max(8, 2200 * s);
+        let fs = Math.max(8, 2200 * s);
         ctx.font = `800 ${fs}px ui-rounded, "Nunito", system-ui, sans-serif`;
-        wrapText(W.sample.name, lx + lw / 2, sy(SLIDE.y0 + 15000), lw * 0.9, fs * 1.1);
+        // long names (three lines at full size) shrink so they stay between the map and "1 mL"
+        if (wrapLines(smp.name, lw * 0.9) > 2) { fs *= 0.78; ctx.font = `800 ${fs}px ui-rounded, "Nunito", system-ui, sans-serif`; }
+        wrapText(smp.name, lx + lw / 2, sy(SLIDE.y0 + 15200), lw * 0.9, fs * 1.1);
+        // "1 mL ●": the slide's colour dot sits where the tag used to be
         ctx.font = `700 ${fs * 0.6}px ui-rounded, "Nunito", system-ui, sans-serif`;
-        ctx.fillText('1 mL · ' + (W.sample.tag || ''), lx + lw / 2, sy(SLIDE.y0 + 20500));
+        const ty = sy(SLIDE.y0 + 20800), tw = ctx.measureText('1 mL').width, r = fs * 0.32, gap = fs * 0.3;
+        const x0 = lx + lw / 2 - (tw + gap + 2 * r) / 2;
+        ctx.textAlign = 'left'; ctx.fillText('1 mL', x0, ty);
+        ctx.fillStyle = smp.color; ctx.beginPath(); ctx.arc(x0 + tw + gap + r, ty, r, 0, 7); ctx.fill();
+        ctx.strokeStyle = Draw.INK; ctx.lineWidth = Math.max(1, r * 0.25); ctx.stroke();
+        ctx.textAlign = 'center';
       }
     }
     // coverslip with water
@@ -196,6 +264,11 @@
   function roundRect(x, y, w, h, r) {
     ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
     ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function wrapLines(text, maxW) {
+    let n = 1, line = '';
+    for (const w of text.split(' ')) { const tst = line ? line + ' ' + w : w; if (ctx.measureText(tst).width > maxW && line) { n++; line = w; } else line = tst; }
+    return n;
   }
   function wrapText(text, x, y, maxW, lh) {
     const words = text.split(' '), lines = []; let line = '';

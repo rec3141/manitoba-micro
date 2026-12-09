@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="inherit" font-size="12">
+  <title>How Manitoba Micro turns a genome into a drawn shape and motion</title>
+  <defs>
+    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect width="720" height="300" fill="#fff"/>
+  <g fill="#f2f2f2" stroke="#000">
+    <rect x="20" y="30" width="190" height="60" rx="6"/>
+    <rect x="20" y="180" width="190" height="80" rx="6"/>
+    <rect x="270" y="30" width="200" height="60" rx="6"/>
+    <rect x="270" y="180" width="200" height="80" rx="6"/>
+    <rect x="530" y="100" width="170" height="110" rx="6" fill="#dddddd"/>
+  </g>
+  <g fill="#000">
+    <text x="115" y="55" text-anchor="middle" font-weight="bold">GTDB lineage</text>
+    <text x="115" y="73" text-anchor="middle">phylum → class → … → genus</text>
+    <text x="115" y="203" text-anchor="middle" font-weight="bold">Annotated genes</text>
+    <text x="115" y="221" text-anchor="middle">KofamScan markers (x of n)</text>
+    <text x="115" y="239" text-anchor="middle">Bakta product counts</text>
+    <text x="370" y="55" text-anchor="middle" font-weight="bold">Body template</text>
+    <text x="370" y="73" text-anchor="middle">shape, length, width (µm)</text>
+    <text x="370" y="200" text-anchor="middle" font-weight="bold">genotype() rules</text>
+    <text x="370" y="218" text-anchor="middle">flagellum ≥6/10 (≥8 Bacteroidota)</text>
+    <text x="370" y="234" text-anchor="middle">gliding ≥3 · pili ≥3/5 · gas ≥3</text>
+    <text x="370" y="250" text-anchor="middle">none of these → drifter</text>
+    <text x="615" y="122" text-anchor="middle" font-weight="bold">Drawn microbe</text>
+    <text x="615" y="142" text-anchor="middle">polar flagellum: run–reverse–flick</text>
+    <text x="615" y="158" text-anchor="middle">peritrichous: run and tumble</text>
+    <text x="615" y="174" text-anchor="middle">glide · drift · hitch</text>
+    <text x="615" y="190" text-anchor="middle">gas vesicles, pili shown</text>
+  </g>
+  <g stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#a3)">
+    <line x1="210" y1="60" x2="268" y2="60"/>
+    <line x1="210" y1="220" x2="268" y2="220"/>
+    <path d="M470,60 C505,60 505,130 528,130"/>
+    <path d="M470,220 C505,220 505,175 528,175"/>
+  </g>
+  <text x="370" y="120" text-anchor="middle" fill="#333">size scaled by (genome Mb / 3.5)^0.3, 0.75–1.4</text>
+  <text x="360" y="290" text-anchor="middle" fill="#333">Neither step is an observation: both are inferences that microscopy could test.</text>
+</svg>

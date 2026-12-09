@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" role="img" aria-label="Four steps: get water, take out the books, a machine reads them, a computer puts the pieces together">
+<title>How scientists found the game's microbes</title>
+<defs><marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
+<g stroke="#222" stroke-width="3">
+<path d="M70 40 h30 v20 l12 20 v80 h-54 v-80 l12 -20 Z" fill="#dff1fb"/>
+<path d="M230 150 q20 -60 0 -110 M250 150 q-20 -60 0 -110" fill="none"/>
+<path d="M233 60 h14 M233 95 h14 M233 130 h14"/>
+<rect x="360" y="70" width="110" height="70" rx="10" fill="#ddd"/><rect x="380" y="85" width="70" height="20" rx="4" fill="#fff"/>
+<path d="M560 60 h40 v20 a10 10 0 0 1 0 20 v20 h-40 Z" fill="#fff4cc"/>
+<path d="M610 60 h40 v60 h-40 v-20 a10 10 0 0 0 0 -20 Z" fill="#fff4cc"/>
+</g>
+<g stroke="#333" stroke-width="3" marker-end="url(#e)"><path d="M140 100 H200"/><path d="M285 100 H345"/><path d="M485 100 H545"/></g>
+<g font-family="inherit" font-size="18" text-anchor="middle" fill="#222">
+<text x="85" y="195">1. get water</text><text x="240" y="195">2. take out books</text><text x="415" y="195">3. read them</text><text x="610" y="195">4. put pieces together</text>
+</g>
+</svg>

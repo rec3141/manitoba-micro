@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="inherit" font-size="12">
+  <title>Share of cells made up by the most common microbe on each slide</title>
+  <rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+  <text x="380" y="22" text-anchor="middle" font-size="16" font-weight="bold">How much of each slide is its top microbe?</text>
+  <g stroke="#bbb" stroke-width="1">
+    <line x1="250" y1="36" x2="250" y2="410"/><line x1="362" y1="36" x2="362" y2="410"/>
+    <line x1="474" y1="36" x2="474" y2="410"/><line x1="586" y1="36" x2="586" y2="410"/>
+    <line x1="698" y1="36" x2="698" y2="410"/>
+  </g>
+  <g text-anchor="middle" font-size="11">
+    <text x="250" y="426">0%</text><text x="362" y="426">10%</text><text x="474" y="426">20%</text><text x="586" y="426">30%</text><text x="698" y="426">40%</text>
+  </g>
+  <text x="474" y="446" text-anchor="middle">percent of all cells on the slide (top 95% of abundance)</text>
+  <g text-anchor="end">
+    <text x="244" y="54">Lake Winnipeg</text>
+    <text x="244" y="84">Manitoba Lakes</text>
+    <text x="244" y="114">Winnipeg Rivers</text>
+    <text x="244" y="144">Prairie Bloom Lakes</text>
+    <text x="244" y="174">Churchill, Hudson Bay</text>
+    <text x="244" y="204">Sea-Ice Tanks</text>
+    <text x="244" y="234">Oil Spill Tanks 2024</text>
+    <text x="244" y="264">Hudson Bay Coast</text>
+    <text x="244" y="294">Arctic Sea Ice</text>
+    <text x="244" y="324">Arctic Green Layer</text>
+    <text x="244" y="354">Deep Arctic Ocean</text>
+    <text x="244" y="384">Oil Spill Tanks 2025</text>
+  </g>
+  <g stroke="#222" stroke-width="1">
+    <rect x="250" y="42" width="150.5" height="18" fill="#9fd3ff"/>
+    <rect x="250" y="72" width="305.4" height="18" fill="#9fd3ff"/>
+    <rect x="250" y="102" width="72.5" height="18" fill="#9fd3ff"/>
+    <rect x="250" y="132" width="137.9" height="18" fill="#9fd3ff"/>
+    <rect x="250" y="162" width="337.7" height="18" fill="#9fd3ff"/>
+    <rect x="250" y="192" width="129.4" height="18" fill="#7fd6c8"/>
+    <rect x="250" y="222" width="102.1" height="18" fill="#7fd6c8"/>
+    <rect x="250" y="252" width="155.4" height="18" fill="#7fd6c8"/>
+    <rect x="250" y="282" width="342.6" height="18" fill="#7fd6c8"/>
+    <rect x="250" y="312" width="100.7" height="18" fill="#7fd6c8"/>
+    <rect x="250" y="342" width="152.2" height="18" fill="#7fd6c8"/>
+    <rect x="250" y="372" width="440.6" height="18" fill="#7fd6c8"/>
+  </g>
+  <g font-size="11">
+    <text x="406" y="56">13.4% Accy</text>
+    <text x="561" y="86">27.3% Fonny</text>
+    <text x="328" y="116">6.5% Plani</text>
+    <text x="394" y="146">12.3% Puff</text>
+    <text x="594" y="176">30.2% Fonny</text>
+    <text x="385" y="206">11.6% Suno</text>
+    <text x="358" y="236">9.1% Sully</text>
+    <text x="411" y="266">13.9% Golu</text>
+    <text x="598" y="296">30.6% Luri</text>
+    <text x="357" y="326">9.0% Mabo</text>
+    <text x="408" y="356">13.6% Mabo</text>
+    <text x="606" y="386" text-anchor="end">39.3% Sully</text>
+  </g>
+  <text x="20" y="460" font-size="10"> </text>
+</svg>

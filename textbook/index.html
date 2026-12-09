@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3d2c7d">
+<title>Manitoba Micro textbook</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="stylesheet" href="book.css">
+</head>
+<body class="landing">
+<header class="bar">
+  <a class="brand" href="../" title="Back to the game"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></a>
+  <span class="spacer"></span>
+  <a class="round" href="../" title="Back to the game" aria-label="Back to the game">🎮</a>
+</header>
+<main class="landing-main">
+  <h1>📖 The Manitoba Micro textbook</h1>
+  <p class="lede">Microbes in Manitoba waters: the same book written four times, from Kindergarten to university. Pick your level.</p>
+  <div class="levelcards"><a class="levelcard" data-band="k4" href="basic/"><b>Basic</b><span>Kindergarten to Grade 4</span><small>11 chapters</small><em class="yours">Your game level</em></a><a class="levelcard" data-band="g58" href="intermediate/"><b>Intermediate</b><span>Grades 5 to 8</span><small>11 chapters</small><em class="yours">Your game level</em></a><a class="levelcard" data-band="g912" href="advanced/"><b>Advanced</b><span>Grades 9 to 12</span><small>11 chapters</small><em class="yours">Your game level</em></a><a class="levelcard" data-band="pro" href="professional/"><b>Professional</b><span>University, teachers and scientists</span><small>12 chapters</small><em class="yours">Your game level</em></a></div>
+  <p class="small">Each book is one page you can read here, or download as a PDF to print.</p>
+</main>
+<script>
+// the game remembers its level as manitoba-micro.band; mark that book
+try { const b = JSON.parse(localStorage.getItem('manitoba-micro.band')); const c = document.querySelector('.levelcard[data-band="' + b + '"]'); if (c) c.classList.add('mine'); } catch (e) {}
+</script>
+</body>
+</html>

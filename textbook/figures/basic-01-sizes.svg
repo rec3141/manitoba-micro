@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="From big to tiny: you, an ant, a grain of sand, a microbe">
+<title>From big to tiny</title>
+<g font-family="inherit" font-size="20" text-anchor="middle" fill="#222">
+<circle cx="80" cy="45" r="22" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M80 67 V135 M80 85 L50 115 M80 85 L110 115 M80 135 L58 175 M80 135 L102 175" stroke="#222" stroke-width="4" fill="none"/>
+<text x="80" y="205">you</text>
+<path d="M190 175 H260" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<g stroke="#222" stroke-width="2" fill="#555"><ellipse cx="300" cy="165" rx="9" ry="6"/><ellipse cx="315" cy="165" rx="6" ry="5"/><ellipse cx="327" cy="164" rx="7" ry="6"/></g>
+<text x="315" y="205">ant</text>
+<path d="M360 175 H420" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="460" cy="168" r="4" fill="#bbb" stroke="#222" stroke-width="1.5"/>
+<text x="460" y="205">sand</text>
+<path d="M495 175 H550" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="590" cy="170" r="1.2" fill="#222"/>
+<circle cx="590" cy="170" r="16" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="590" y="205">microbe</text>
+<text x="590" y="140" font-size="16">so tiny!</text>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555"/></marker></defs>
+</svg>

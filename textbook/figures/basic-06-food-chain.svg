@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-label="A lake food chain: sunlight, green microbes, tiny water animals, little fish, big fish">
+<title>A lake food chain</title>
+<defs><marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
+<g stroke="#222" stroke-width="3">
+<circle cx="70" cy="90" r="34" fill="#ffe066"/>
+<circle cx="215" cy="95" r="14" fill="#7fc6a4"/><circle cx="240" cy="80" r="10" fill="#7fc6a4"/><circle cx="238" cy="108" r="11" fill="#7fc6a4"/>
+<ellipse cx="380" cy="92" rx="22" ry="16" fill="#e8e0d0"/><path d="M362 80 l-14 -14 M398 80 l14 -14" fill="none"/>
+<path d="M500 92 q30 -24 60 0 q-30 24 -60 0 Z M560 92 l14 -12 v24 Z" fill="#b8d4e8"/>
+<path d="M630 92 q50 -40 100 0 q-50 40 -100 0 Z M730 92 l20 -18 v36 Z" fill="#8fb2cc" transform="translate(-20 0)"/>
+</g>
+<g stroke="#333" stroke-width="3" marker-end="url(#d)"><path d="M110 92 H190"/><path d="M265 92 H345"/><path d="M410 92 H490"/><path d="M585 92 H605"/></g>
+<g font-family="inherit" font-size="18" text-anchor="middle" fill="#222">
+<text x="70" y="170">sunlight</text><text x="228" y="170">green microbes</text><text x="380" y="170">tiny animals</text><text x="530" y="170">little fish</text><text x="680" y="170">big fish</text>
+</g>
+</svg>

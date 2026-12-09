@@ -180,6 +180,23 @@ python3 tools/build_mag_js.py      # js/mags/<id>.js, lazy-loaded by the card an
 3. `tools/deploy-cryomics.sh` (game + chat relay to cryomics.org; the relay key stays in `~/.config/manitoba-micro/` on DreamHost).
 4. Commit and push to `rec3141/manitoba-micro` (GitHub Pages). `git status` must not show `tools/data/`.
 
+## 9. Textbook
+
+The 📖 button opens `textbook/<level>/` (basic, intermediate, advanced, professional for the k4, g58, g912, pro levels).
+Chapters are Markdown in `textbook/src/<level>/`, written to `textbook/SPEC.md`; figures are SVGs in `textbook/src/figures/`.
+
+```bash
+python3 tools/check_textbook.py textbook/src/intermediate/*.md   # reading level, sentence length, structure (file:line)
+python3 tools/build_textbook.py                                  # all levels; or: build_textbook.py basic --no-pdf
+```
+
+The build resolves `[[mag:id]]`, `[[slide:id]]` and `[[term:word]]` against `js/data-real.js` and each level's
+`glossary.md`, prints warnings (unknown ids, missing boxes or glossary terms) and always exits 0. It writes
+`textbook/index.html`, `textbook/<level>/index.html` (one page per book, styled by `textbook/book.css`, fonts in
+`textbook/fonts/`, Literata and Nunito under the OFL) and `textbook/pdf/manitoba-micro-textbook-<level>.pdf` with headless
+Chrome (`google-chrome` on the PATH, plus `pdftotext` for the page numbers in the printed contents: the PDF is printed
+twice). `tools/deploy-cryomics.sh` uploads `textbook/` without `src/`.
+
 ## Where things are
 
 | path | what |
@@ -192,4 +209,5 @@ python3 tools/build_mag_js.py      # js/mags/<id>.js, lazy-loaded by the card an
 | `tools/make_dossiers.py`, `tools/chat_brief*.md`, `tools/check_chat.py`, `tools/build_mag_js.py` | chat text |
 | `tools/fuzz_chat.py` | chat model test harness |
 | `docs/curriculum-mb.md`, `docs/vocab/` | curriculum and graded vocabulary used by the briefs and checker |
+| `textbook/`, `tools/build_textbook.py`, `tools/check_textbook.py` | textbook sources, build and reading-level check |
 | `relay/`, `tools/deploy-cryomics.sh` | shared chat relay on cryomics.org |

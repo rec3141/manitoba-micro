@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="inherit" font-size="13">
+  <title>The microbial loop in a Manitoba lake</title>
+  <rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">The microbial loop</text>
+  <g stroke="#222" stroke-width="1.5">
+    <rect x="30" y="60" width="170" height="54" rx="8" fill="#e3f4e3"/>
+    <rect x="300" y="60" width="160" height="54" rx="8" fill="#eeeeee"/>
+    <rect x="560" y="60" width="170" height="54" rx="8" fill="#fff4d6"/>
+    <rect x="560" y="200" width="170" height="54" rx="8" fill="#f6e3f4"/>
+    <rect x="300" y="200" width="160" height="54" rx="8" fill="#e6eefc"/>
+    <rect x="300" y="320" width="160" height="54" rx="8" fill="#f1f1f1"/>
+    <rect x="30" y="200" width="170" height="54" rx="8" fill="#fff"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="115" y="82" font-weight="bold">Producers</text>
+    <text x="115" y="100" font-size="12">cyanobacteria, algae</text>
+    <text x="380" y="82" font-weight="bold">Dissolved food</text>
+    <text x="380" y="100" font-size="12">leaked sugars, acids</text>
+    <text x="645" y="82" font-weight="bold">Bacteria</text>
+    <text x="645" y="100" font-size="12">Fonny, Accy, Jelly</text>
+    <text x="645" y="222" font-weight="bold">Protists</text>
+    <text x="645" y="240" font-size="12">tiny grazers</text>
+    <text x="380" y="222" font-weight="bold">Zooplankton</text>
+    <text x="380" y="240" font-size="12">then fish</text>
+    <text x="380" y="342" font-weight="bold">Viruses</text>
+    <text x="380" y="360" font-size="12">burst cells open</text>
+    <text x="115" y="222" font-weight="bold">Nutrients</text>
+    <text x="115" y="240" font-size="12">CO₂, ammonium, phosphate</text>
+  </g>
+  <g stroke="#222" stroke-width="2" fill="none" marker-end="url(#a6)">
+    <path d="M200 87 L296 87"/>
+    <path d="M460 87 L556 87"/>
+    <path d="M645 114 L645 196"/>
+    <path d="M560 227 L464 227"/>
+    <path d="M115 114 Q200 170 300 215"/>
+    <path d="M464 345 Q560 330 600 258"/>
+    <path d="M330 320 Q300 200 360 118" stroke-dasharray="5 3"/>
+    <path d="M560 240 Q300 290 200 240" stroke-dasharray="2 3"/>
+    <path d="M115 200 L115 118"/>
+  </g>
+  <g font-size="11">
+    <text x="204" y="78">leak</text>
+    <text x="476" y="78">uptake</text>
+    <text x="652" y="160">eaten</text>
+    <text x="476" y="218">eaten</text>
+    <text x="210" y="165">eaten</text>
+    <text x="560" y="330">infect</text>
+    <text x="310" y="306" text-anchor="end">viral shunt: back to dissolved food</text>
+    <text x="250" y="282">waste and decay</text>
+    <text x="40" y="160">reused</text>
+  </g>
+</svg>

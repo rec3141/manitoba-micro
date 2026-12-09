@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="inherit" font-size="14">
+  <title>Water flows from Winnipeg's rivers north to Lake Winnipeg, then by the Nelson River to Hudson Bay</title>
+  <rect width="640" height="320" fill="#ffffff"/>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#333"/></marker></defs>
+  <text x="600" y="30" text-anchor="middle" font-weight="bold">N ↑</text>
+  <!-- Hudson Bay -->
+  <path d="M380 20 H630 V110 Q 520 130 420 100 Q 380 80 380 20 z" fill="#d6e6f2" stroke="#333" stroke-width="2"/>
+  <text x="520" y="65" text-anchor="middle" font-weight="bold">Hudson Bay</text>
+  <text x="520" y="85" text-anchor="middle" font-size="12">(Churchill on the coast)</text>
+  <!-- Lake Winnipeg -->
+  <path d="M190 120 Q 220 110 240 135 L 228 170 Q 215 185 222 205 Q 230 230 210 250 Q 190 255 188 235 Q 196 210 190 195 Q 175 170 190 120 z" fill="#d6e6f2" stroke="#333" stroke-width="2"/>
+  <text x="250" y="170" font-weight="bold">Lake Winnipeg</text>
+  <text x="250" y="150" font-size="12">north basin</text>
+  <text x="235" y="235" font-size="12">south basin</text>
+  <!-- Nelson River -->
+  <path d="M232 128 Q 300 100 340 80 T 400 60" fill="none" stroke="#333" stroke-width="3" marker-end="url(#f)"/>
+  <text x="300" y="80" font-size="13">Nelson River</text>
+  <!-- Red and Assiniboine -->
+  <path d="M215 310 Q 205 285 205 255" fill="none" stroke="#333" stroke-width="3" marker-end="url(#f)"/>
+  <path d="M60 290 Q 130 295 205 292" fill="none" stroke="#333" stroke-width="3"/>
+  <circle cx="208" cy="292" r="5" fill="#333"/>
+  <text x="70" y="282" font-size="13">Assiniboine River</text>
+  <text x="225" y="300" font-size="13">Red River (from the south)</text>
+  <text x="215" y="316" font-size="12">The Forks, Winnipeg</text>
+</svg>

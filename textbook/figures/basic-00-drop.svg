@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A drop of water full of tiny microbes">
+<title>A drop of water full of tiny microbes</title>
+<path d="M200 20 C200 20 70 160 70 200 A130 90 0 0 0 330 200 C330 160 200 20 200 20 Z" fill="#dff1fb" stroke="#1f4e6b" stroke-width="4"/>
+<g stroke="#222" stroke-width="2.5">
+<circle cx="160" cy="190" r="12" fill="#9bd27a"/>
+<circle cx="183" cy="195" r="12" fill="#9bd27a"/>
+<rect x="215" y="150" width="44" height="18" rx="9" fill="#ffd27a"/>
+<path d="M259 159 q12 -10 24 0 t24 0" fill="none"/>
+<rect x="120" y="230" width="22" height="12" rx="6" fill="#f2a7c3"/><rect x="142" y="230" width="22" height="12" rx="6" fill="#f2a7c3"/><rect x="164" y="230" width="22" height="12" rx="6" fill="#f2a7c3"/><rect x="186" y="230" width="22" height="12" rx="6" fill="#f2a7c3"/>
+<path d="M240 215 a18 18 0 1 0 30 18" fill="none" stroke-width="7" stroke="#6a5acd"/>
+<circle cx="205" cy="110" r="8" fill="#fff"/><circle cx="270" cy="245" r="9" fill="#9bd27a"/>
+</g>
+<g fill="#222"><circle cx="156" cy="187" r="2"/><circle cx="164" cy="187" r="2"/><circle cx="229" cy="157" r="2"/><circle cx="238" cy="157" r="2"/></g>
+</svg>

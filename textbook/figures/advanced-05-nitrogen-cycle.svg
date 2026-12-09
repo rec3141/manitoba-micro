@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="inherit" font-size="13">
+  <title>The nitrogen cycle with Manitoba Micro microbes placed on each step</title>
+  <rect x="0" y="0" width="760" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">The nitrogen cycle, with game microbes on each step</text>
+  <g stroke="#222" stroke-width="1.5">
+    <rect x="300" y="44" width="160" height="44" rx="8" fill="#eeeeee"/>
+    <rect x="40" y="190" width="170" height="44" rx="8" fill="#e3f4e3"/>
+    <rect x="550" y="190" width="170" height="44" rx="8" fill="#e6eefc"/>
+    <rect x="300" y="390" width="160" height="44" rx="8" fill="#fff4d6"/>
+    <rect x="300" y="190" width="160" height="44" rx="8" fill="#f6e3f4"/>
+    <rect x="560" y="60" width="150" height="40" rx="8" fill="#f1f1f1"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold">
+    <text x="380" y="64">N₂ gas</text>
+    <text x="380" y="80" font-weight="normal" font-size="11">78% of the air</text>
+    <text x="125" y="210">Ammonium NH₄⁺</text>
+    <text x="125" y="226" font-weight="normal" font-size="11">also urea in runoff</text>
+    <text x="635" y="210">Nitrate NO₃⁻</text>
+    <text x="635" y="226" font-weight="normal" font-size="11">runoff, fertilizer</text>
+    <text x="380" y="410">Nitrite NO₂⁻</text>
+    <text x="380" y="426" font-weight="normal" font-size="11">toxic to fish</text>
+    <text x="380" y="210">Living cells</text>
+    <text x="380" y="226" font-weight="normal" font-size="11">proteins, DNA</text>
+    <text x="635" y="80">N₂O gas</text>
+    <text x="635" y="94" font-weight="normal" font-size="11">greenhouse gas</text>
+  </g>
+  <g stroke="#222" stroke-width="2" fill="none" marker-end="url(#ar)">
+    <path d="M300 74 Q150 100 125 186"/>
+    <path d="M125 236 Q160 380 296 410"/>
+    <path d="M464 410 Q620 380 635 238"/>
+    <path d="M635 186 L635 104"/>
+    <path d="M560 70 L464 66"/>
+    <path d="M550 212 L464 212"/>
+    <path d="M300 212 L214 212"/>
+    <path d="M214 200 L296 200" stroke-dasharray="5 3"/>
+  </g>
+  <g font-size="12">
+    <text x="20" y="56" font-weight="bold">1. Fixation</text>
+    <text x="20" y="72">Cappy (Capilliphycus)</text>
+    <text x="20" y="88">Dessy (sea-ice tanks)</text>
+    <text x="40" y="330" font-weight="bold">2. Nitrification, step 1</text>
+    <text x="40" y="346">Basil (bacterium)</text>
+    <text x="40" y="362">Nitrosopumilus (archaeon)</text>
+    <text x="490" y="456" font-weight="bold">3. Nitrification, step 2</text>
+    <text x="490" y="472">Vife (Nitrotoga)</text>
+    <text x="490" y="488">Nitrospira (comammox): both steps</text>
+    <text x="642" y="150" font-weight="bold" font-size="11">4. Denitrification</text>
+    <text x="642" y="166" font-size="11">Colly (Colwellia)</text>
+    <text x="470" y="128" font-weight="bold">5. N₂O to N₂</text>
+    <text x="470" y="144">Sprocket</text>
+    <text x="470" y="250">uptake: Microcystis, Plani</text>
+    <text x="215" y="250">decay: Puff, Suju (urea)</text>
+  </g>
+</svg>

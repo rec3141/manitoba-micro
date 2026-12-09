@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="inherit" font-size="14">
+  <title>Size ladder: each step down is about ten times smaller</title>
+  <rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+  <text x="320" y="24" text-anchor="middle" font-size="16" font-weight="bold">Each step is about 10 times smaller</text>
+  <!-- step 1: grain of sand -->
+  <circle cx="70" cy="140" r="50" fill="#e8d9b0" stroke="#333" stroke-width="2"/>
+  <text x="70" y="220" text-anchor="middle">grain of sand</text>
+  <text x="70" y="238" text-anchor="middle">about 1 mm</text>
+  <text x="70" y="256" text-anchor="middle" fill="#555">(1000 µm)</text>
+  <!-- step 2: hair width -->
+  <rect x="175" y="90" width="12" height="100" fill="#7a5a3a" stroke="#333"/>
+  <text x="181" y="220" text-anchor="middle">width of a hair</text>
+  <text x="181" y="238" text-anchor="middle">about 0.1 mm</text>
+  <text x="181" y="256" text-anchor="middle" fill="#555">(100 µm)</text>
+  <!-- step 3: alga cell -->
+  <circle cx="300" cy="140" r="14" fill="#9ccc65" stroke="#333" stroke-width="2"/>
+  <circle cx="300" cy="140" r="5" fill="#33691e"/>
+  <text x="300" y="220" text-anchor="middle">an algae cell</text>
+  <text x="300" y="238" text-anchor="middle">about 10 µm</text>
+  <!-- step 4: bacterium -->
+  <rect x="410" y="136" width="14" height="7" rx="3.5" fill="#90caf9" stroke="#333" stroke-width="1.5"/>
+  <text x="417" y="220" text-anchor="middle">a bacterium</text>
+  <text x="417" y="238" text-anchor="middle">about 1 µm</text>
+  <!-- step 5: virus -->
+  <circle cx="545" cy="140" r="2" fill="#333"/>
+  <text x="545" y="220" text-anchor="middle">a virus</text>
+  <text x="545" y="238" text-anchor="middle">about 0.1 µm</text>
+  <!-- arrows -->
+  <g stroke="#666" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M128 140 H160"/><path d="M200 140 H275"/><path d="M325 140 H395"/><path d="M435 140 H530"/>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666"/></marker></defs>
+  <text x="320" y="288" text-anchor="middle" fill="#333">You need a microscope to see anything right of the hair.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-label="A circle: plants grow, plants die, microbes eat the dead plants, the bits feed new plants">
+<title>Stuff goes round and round</title>
+<defs><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
+<g fill="none" stroke="#333" stroke-width="4" marker-end="url(#c)">
+<path d="M300 60 A130 130 0 0 1 380 160"/>
+<path d="M370 230 A130 130 0 0 1 280 300"/>
+<path d="M200 300 A130 130 0 0 1 120 210"/>
+<path d="M120 140 A130 130 0 0 1 200 60"/>
+</g>
+<g font-family="inherit" font-size="20" text-anchor="middle" fill="#222">
+<text x="250" y="55">plants grow</text>
+<text x="420" y="200">leaves fall</text>
+<text x="250" y="335">microbes eat them</text>
+<text x="75" y="180">bits feed</text><text x="75" y="203">new plants</text>
+</g>
+<g stroke="#222" stroke-width="2.5"><path d="M250 210 V150" fill="none"/><ellipse cx="232" cy="160" rx="18" ry="9" fill="#9bd27a"/><ellipse cx="268" cy="175" rx="18" ry="9" fill="#9bd27a"/><circle cx="235" cy="230" r="9" fill="#ffd27a"/><circle cx="262" cy="232" r="7" fill="#c9b8f0"/></g>
+</svg>

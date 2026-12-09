@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="inherit" font-size="14">
+  <title>The microbial loop: leaked food goes through bacteria and protists back into the food web</title>
+  <rect width="640" height="330" fill="#ffffff"/>
+  <defs><marker id="l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#333"/></marker></defs>
+  <g stroke="#333" stroke-width="2">
+    <rect x="20" y="40" width="130" height="50" rx="10" fill="#e8f5e9"/>
+    <rect x="255" y="40" width="130" height="50" rx="10" fill="#fff3e0"/>
+    <rect x="490" y="40" width="130" height="50" rx="10" fill="#e3f2fd"/>
+    <rect x="20" y="230" width="130" height="50" rx="10" fill="#f5f5f5"/>
+    <rect x="255" y="230" width="130" height="50" rx="10" fill="#f5f5f5"/>
+    <rect x="490" y="230" width="130" height="50" rx="10" fill="#f5f5f5"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="85" y="70">algae</text>
+    <text x="320" y="70">tiny animals</text>
+    <text x="555" y="70">fish</text>
+    <text x="85" y="252">leaked sugars</text>
+    <text x="85" y="270">in the water</text>
+    <text x="320" y="260">bacteria (Havi)</text>
+    <text x="555" y="260">protists</text>
+  </g>
+  <g fill="none" stroke="#333" stroke-width="2" marker-end="url(#l)">
+    <path d="M150 65 H250"/>
+    <path d="M385 65 H485"/>
+    <path d="M85 90 V225"/>
+    <path d="M150 255 H250"/>
+    <path d="M385 255 H485"/>
+    <path d="M555 230 Q 470 160 385 85" stroke-dasharray="6 4"/>
+  </g>
+  <text x="200" y="55" text-anchor="middle" font-size="12">eaten by</text>
+  <text x="435" y="55" text-anchor="middle" font-size="12">eaten by</text>
+  <text x="200" y="245" text-anchor="middle" font-size="12">taken up</text>
+  <text x="435" y="245" text-anchor="middle" font-size="12">eaten by</text>
+  <text x="500" y="160" text-anchor="middle" font-size="12">eaten by</text>
+  <text x="320" y="315" text-anchor="middle" fill="#333">Bottom row: the microbial loop. Top row: the food chain you may already know.</text>
+</svg>

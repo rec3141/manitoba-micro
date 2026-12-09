@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="inherit" font-size="13">
+  <title>From water sample to game microbe: the genome-resolved metagenomics pipeline</title>
+  <defs>
+    <marker id="ar7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <g fill="#f2f2f2" stroke="#333" stroke-width="1.5">
+    <rect x="10" y="20" width="130" height="70" rx="8"/>
+    <rect x="160" y="20" width="130" height="70" rx="8"/>
+    <rect x="310" y="20" width="130" height="70" rx="8"/>
+    <rect x="460" y="20" width="130" height="70" rx="8"/>
+    <rect x="610" y="20" width="140" height="70" rx="8"/>
+    <rect x="610" y="180" width="140" height="80" rx="8"/>
+    <rect x="410" y="180" width="180" height="80" rx="8"/>
+    <rect x="210" y="180" width="180" height="80" rx="8"/>
+    <rect x="10" y="180" width="180" height="80" rx="8"/>
+  </g>
+  <g fill="#111" text-anchor="middle">
+    <text x="75" y="45" font-weight="bold">1 Sample</text>
+    <text x="75" y="63">filter water/ice,</text>
+    <text x="75" y="79">extract DNA</text>
+    <text x="225" y="45" font-weight="bold">2 Sequence</text>
+    <text x="225" y="63">nanopore</text>
+    <text x="225" y="79">long reads</text>
+    <text x="375" y="45" font-weight="bold">3 Co-assemble</text>
+    <text x="375" y="63">all samples,</text>
+    <text x="375" y="79">Flye → contigs</text>
+    <text x="525" y="45" font-weight="bold">4 Map reads</text>
+    <text x="525" y="63">depth of each</text>
+    <text x="525" y="79">contig per sample</text>
+    <text x="680" y="45" font-weight="bold">5 Bin</text>
+    <text x="680" y="63">6 binners: shape</text>
+    <text x="680" y="79">of DNA + depth</text>
+    <text x="680" y="205" font-weight="bold">6 Refine</text>
+    <text x="680" y="223">DAS Tool, Binette,</text>
+    <text x="680" y="239">MAGScoT; dereplicate</text>
+    <text x="500" y="205" font-weight="bold">7 Check quality</text>
+    <text x="500" y="223">CheckM2 ≥ 50% / &lt; 10%</text>
+    <text x="500" y="239">screen viruses (geNomad),</text>
+    <text x="500" y="254">eukaryotes (Tiara)</text>
+    <text x="300" y="205" font-weight="bold">8 Name and annotate</text>
+    <text x="300" y="223">GTDB-Tk; Bakta, KOfam,</text>
+    <text x="300" y="239">KEGG-Decoder, antiSMASH,</text>
+    <text x="300" y="254">dbCAN</text>
+    <text x="100" y="205" font-weight="bold">9 Game</text>
+    <text x="100" y="223">slides from depths,</text>
+    <text x="100" y="239">cartoons from lineage,</text>
+    <text x="100" y="254">traits from genes</text>
+  </g>
+  <g stroke="#333" stroke-width="1.5" fill="none" marker-end="url(#ar7)">
+    <line x1="140" y1="55" x2="158" y2="55"/>
+    <line x1="290" y1="55" x2="308" y2="55"/>
+    <line x1="440" y1="55" x2="458" y2="55"/>
+    <line x1="590" y1="55" x2="608" y2="55"/>
+    <line x1="680" y1="90" x2="680" y2="178"/>
+    <line x1="610" y1="220" x2="592" y2="220"/>
+    <line x1="410" y1="220" x2="392" y2="220"/>
+    <line x1="210" y1="220" x2="192" y2="220"/>
+  </g>
+  <text x="380" y="140" text-anchor="middle" fill="#444" font-style="italic">Depth from step 4 is reused at step 9 as each microbe's abundance on a slide</text>
+</svg>

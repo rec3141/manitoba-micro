@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="inherit" font-size="13">
+  <title>Sizes of microbes on a powers-of-ten scale</title>
+  <rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">From proteins to protists: each tick is ten times bigger</text>
+  <line x1="60" y1="200" x2="720" y2="200" stroke="#222" stroke-width="2"/>
+  <g stroke="#222" stroke-width="2">
+    <line x1="60" y1="192" x2="60" y2="208"/><line x1="170" y1="192" x2="170" y2="208"/>
+    <line x1="280" y1="192" x2="280" y2="208"/><line x1="390" y1="192" x2="390" y2="208"/>
+    <line x1="500" y1="192" x2="500" y2="208"/><line x1="610" y1="192" x2="610" y2="208"/>
+    <line x1="720" y1="192" x2="720" y2="208"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="60" y="226">1 nm</text><text x="170" y="226">10 nm</text><text x="280" y="226">100 nm</text>
+    <text x="390" y="226">1 µm</text><text x="500" y="226">10 µm</text><text x="610" y="226">100 µm</text>
+    <text x="720" y="226">1 mm</text>
+    <text x="60" y="244" font-size="11">10⁻⁹ m</text><text x="170" y="244" font-size="11">10⁻⁸ m</text><text x="280" y="244" font-size="11">10⁻⁷ m</text>
+    <text x="390" y="244" font-size="11">10⁻⁶ m</text><text x="500" y="244" font-size="11">10⁻⁵ m</text><text x="610" y="244" font-size="11">10⁻⁴ m</text>
+    <text x="720" y="244" font-size="11">10⁻³ m</text>
+  </g>
+  <!-- items -->
+  <g>
+    <circle cx="80" cy="170" r="5" fill="#555"/>
+    <text x="80" y="150" text-anchor="middle">protein</text>
+    <polygon points="250,160 262,166 262,180 250,186 238,180 238,166" fill="#bbb" stroke="#222"/>
+    <text x="250" y="148" text-anchor="middle">virus</text>
+    <ellipse cx="340" cy="172" rx="14" ry="8" fill="#9fd3ff" stroke="#222"/>
+    <text x="340" y="150" text-anchor="middle">tiny bacterium</text>
+    <rect x="400" y="164" width="48" height="16" rx="8" fill="#9fd3ff" stroke="#222"/>
+    <text x="424" y="122" text-anchor="middle">typical</text>
+    <text x="424" y="138" text-anchor="middle">bacterium</text>
+    <g fill="#8fd18f" stroke="#222">
+      <rect x="510" y="166" width="16" height="12"/><rect x="526" y="166" width="16" height="12"/><rect x="542" y="166" width="16" height="12"/><rect x="558" y="166" width="16" height="12"/>
+    </g>
+    <text x="542" y="122" text-anchor="middle">cyanobacterial</text>
+    <text x="542" y="138" text-anchor="middle">filament</text>
+    <ellipse cx="640" cy="170" rx="26" ry="14" fill="#f3c98b" stroke="#222"/>
+    <text x="640" y="138" text-anchor="middle">protist</text>
+  </g>
+  <line x1="610" y1="262" x2="720" y2="262" stroke="#222" stroke-dasharray="5 4"/>
+  <text x="665" y="282" text-anchor="middle">seen with the eye</text>
+  <line x1="280" y1="262" x2="600" y2="262" stroke="#222" stroke-width="3"/>
+  <text x="440" y="282" text-anchor="middle">light microscope</text>
+  <line x1="60" y1="262" x2="270" y2="262" stroke="#222" stroke-width="1.5"/>
+  <text x="165" y="282" text-anchor="middle">electron microscope</text>
+</svg>

@@ -450,6 +450,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('mapBtn').onclick = openMap;
     $('bandName').textContent = BANDS[band];
     $('bandBtn').onclick = () => { const ks = Object.keys(BANDS); setBand(ks[(ks.indexOf(band) + 1) % ks.length]); toast(`🎒 Level: <b>${BANDS[band]}</b>`); };
+    $('bookBtn').onclick = () => open(`textbook/${{ k4: 'basic', g58: 'intermediate', g912: 'advanced', pro: 'professional' }[band] || 'intermediate'}/`, '_blank', 'noopener');
     $('helpBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
       if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
       sel.value = mv; $('intro').showModal(); };

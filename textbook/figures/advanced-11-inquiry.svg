@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="inherit" font-size="13">
+  <title>An inquiry cycle for investigations with the game</title>
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="a11" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">A cycle for microbe investigations</text>
+  <g stroke="#222" stroke-width="1.5">
+    <rect x="300" y="44" width="160" height="56" rx="10" fill="#e6eefc"/>
+    <rect x="560" y="120" width="170" height="56" rx="10" fill="#e3f4e3"/>
+    <rect x="470" y="250" width="180" height="56" rx="10" fill="#fff4d6"/>
+    <rect x="110" y="250" width="180" height="56" rx="10" fill="#f6e3f4"/>
+    <rect x="30" y="120" width="170" height="56" rx="10" fill="#f1f1f1"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="380" y="68" font-weight="bold">1. Notice and ask</text><text x="380" y="88" font-size="12">a testable question</text>
+    <text x="645" y="144" font-weight="bold">2. Predict</text><text x="645" y="164" font-size="12">hypothesis and reason</text>
+    <text x="560" y="274" font-weight="bold">3. Gather data</text><text x="560" y="294" font-size="12">slides, cards, map, lab</text>
+    <text x="200" y="274" font-weight="bold">4. Analyze</text><text x="200" y="294" font-size="12">tables, graphs, limits</text>
+    <text x="115" y="144" font-weight="bold">5. Share and revise</text><text x="115" y="164" font-size="12">new questions</text>
+  </g>
+  <g stroke="#222" stroke-width="2" fill="none" marker-end="url(#a11)">
+    <path d="M460 72 Q600 80 640 116"/>
+    <path d="M645 176 Q640 230 640 246"/>
+    <path d="M470 278 L294 278"/>
+    <path d="M140 250 Q110 210 112 180"/>
+    <path d="M120 120 Q170 70 296 72"/>
+  </g>
+</svg>

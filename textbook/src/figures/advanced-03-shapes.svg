@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="inherit" font-size="13">
+  <title>Common microbe shapes and ways of moving, with game examples</title>
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">Shapes and movement</text>
+  <g stroke="#222" stroke-width="1.5">
+    <circle cx="70" cy="80" r="16" fill="#cfe8ff"/>
+    <rect x="160" y="68" width="70" height="24" rx="12" fill="#cfe8ff"/>
+    <path d="M300 92 Q330 50 360 80" fill="none" stroke-width="12" stroke-linecap="round" stroke="#7aa9d6"/>
+    <path d="M420 80 q15 -25 30 0 t30 0 t30 0" fill="none" stroke-width="8" stroke-linecap="round" stroke="#7aa9d6"/>
+    <g fill="#bfe3bf"><rect x="580" y="70" width="22" height="20"/><rect x="602" y="70" width="22" height="20"/><rect x="624" y="70" width="22" height="20"/><rect x="646" y="70" width="22" height="20"/><rect x="668" y="70" width="22" height="20"/><rect x="690" y="70" width="22" height="20"/></g>
+  </g>
+  <g text-anchor="middle">
+    <text x="70" y="124">coccus (sphere)</text>
+    <text x="195" y="124">rod</text>
+    <text x="330" y="124">vibrio (curved rod)</text>
+    <text x="465" y="124">spiral</text>
+    <text x="645" y="124">filament (chain)</text>
+  </g>
+  <g stroke="#222" stroke-width="1.5">
+    <g fill="#bfe3bf"><circle cx="60" cy="190" r="9"/><circle cx="80" cy="184" r="9"/><circle cx="72" cy="204" r="9"/><circle cx="94" cy="200" r="9"/><circle cx="52" cy="210" r="9"/></g>
+    <ellipse cx="73" cy="198" rx="40" ry="30" fill="none" stroke-dasharray="4 3"/>
+    <ellipse cx="190" cy="195" rx="24" ry="18" fill="#cfe8ff"/><ellipse cx="222" cy="190" rx="10" ry="8" fill="#cfe8ff"/>
+    <rect x="300" y="186" width="60" height="22" rx="11" fill="#cfe8ff"/><circle cx="364" cy="186" r="6" fill="#eee"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="73" y="250">colony in jelly</text>
+    <text x="200" y="250">budding cell</text>
+    <text x="330" y="250">big cell with a tiny</text>
+    <text x="330" y="266">partner on its side</text>
+  </g>
+  <rect x="440" y="160" width="300" height="150" fill="#f6f6f6" stroke="#222"/>
+  <text x="590" y="180" text-anchor="middle" font-weight="bold">How they move</text>
+  <g font-size="12">
+    <text x="452" y="204">Flagellum: a spinning tail (swim)</text>
+    <text x="452" y="226">Pili: hairs that grab and pull (twitch)</text>
+    <text x="452" y="248">Gliding: surface proteins on a track</text>
+    <text x="452" y="270">Gas vesicles: float up or sink down</text>
+    <text x="452" y="292">No motion genes: drift with the water</text>
+  </g>
+</svg>

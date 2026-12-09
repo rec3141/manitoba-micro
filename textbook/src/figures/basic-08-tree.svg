@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-label="A family tree: close cousins sit on the same small branch">
+<title>A family tree of microbes</title>
+<g fill="none" stroke="#5a4630" stroke-width="6" stroke-linecap="round">
+<path d="M280 290 V200"/><path d="M280 200 L150 130"/><path d="M280 200 L410 130"/>
+<path d="M150 130 L90 70"/><path d="M150 130 L210 70"/><path d="M410 130 L410 60"/>
+</g>
+<g stroke="#222" stroke-width="2.5">
+<circle cx="90" cy="50" r="18" fill="#9bd27a"/><circle cx="210" cy="50" r="18" fill="#7fc6a4"/>
+<rect x="385" y="30" width="50" height="22" rx="11" fill="#ffd27a"/>
+</g>
+<g font-family="inherit" font-size="18" text-anchor="middle" fill="#222">
+<text x="150" y="20">close cousins</text>
+<text x="410" y="20">faraway family</text>
+<text x="295" y="260" text-anchor="start">the trunk joins everyone</text>
+</g>
+</svg>
