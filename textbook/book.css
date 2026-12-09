@@ -129,7 +129,6 @@ main > * { max-width: var(--measure); margin-left: auto; margin-right: auto; }
 
 /* ---------- links ---------- */
 a.mag { color: #c4176b; font-weight: 600; text-decoration: none; border-bottom: 2px solid #ffb3d6; }
-a.mag::before { content: "🔬"; font-size: .7em; margin-right: .15em; }
 a.slide { color: #0d6bb8; font-weight: 600; text-decoration: none; border-bottom: 2px solid #a8d8ff; }
 a.slide::before { content: "💧"; font-size: .7em; margin-right: .1em; }
 a.term { text-decoration: underline dotted #8e7cc3 2px; text-underline-offset: 3px; cursor: help; }
