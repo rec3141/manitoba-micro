@@ -375,20 +375,24 @@ def boxes_check(text, fname, level, is_chapter):
             warn(fname, 'no "## Learn more" section')
 
 
-GERM = '🦠'
 
 
 def germify(h):
-    """Prefix 🦠 to every microbe nickname in a chapter: in its game links, and in plain-text mentions of the
-    nicknames that chapter links to (text nodes only, not inside tags, headings' ids or attributes)."""
+    """Mark plain-text mentions of the nicknames a chapter links to as <span class="nick">, so the stylesheet can give
+    every nickname (a.mag links and .nick spans) the same 🦠 prefix. Text nodes only, never tags or attributes."""
     nicks = sorted({html.unescape(m) for m in re.findall(r'<a class="mag"[^>]*data-print="([^"]+)"', h)}, key=len, reverse=True)
     if not nicks:
         return h
-    pat = re.compile(r'(?<![\w🦠])(?<!🦠 )(' + '|'.join(re.escape(html.escape(n)) for n in nicks) + r')(?![\w-])')
+    pat = re.compile(r'(?<![\w])(' + '|'.join(re.escape(html.escape(n)) for n in nicks) + r')(?![\w-])')
     parts = re.split(r'(<[^>]+>)', h)
+    in_mag = False                       # link text of a.mag already gets its germ from the stylesheet
     for i, part in enumerate(parts):
-        if part and not part.startswith('<'):
-            parts[i] = pat.sub(GERM + '\u00a0' + r'\1', part)
+        if part.startswith('<a ') and 'class="mag"' in part:
+            in_mag = True
+        elif part == '</a>':
+            in_mag = False
+        elif part and not part.startswith('<') and not in_mag:
+            parts[i] = pat.sub(r'<span class="nick">\1</span>', part)
     return ''.join(parts)
 
 
@@ -512,7 +516,7 @@ def build_level(level, pdf=True):
                 if cp.get('mag') and cp['mag'] in TAXA:
                     sl = first_slide(cp['mag'])
                     meet = (f' <a class="mag" href="{html.escape(GAME_URL + "#" + (f"slide={sl}&" if sl else "") + "meet=" + cp["mag"] + "&band=" + LEVELS[level][0])}" '
-                            f'target="_blank" rel="noopener" data-print="{html.escape(TAXA[cp["mag"]])}">{GERM}\u00a0{html.escape(TAXA[cp["mag"]])}</a>')
+                            f'target="_blank" rel="noopener" data-print="{html.escape(TAXA[cp["mag"]])}">{html.escape(TAXA[cp["mag"]])}</a>')
                 figs.append(f'<figure class="colorpage"><img src="{src}" alt="{html.escape(cp.get("title", ""))}">'
                             f'<figcaption><b>{html.escape(cp.get("title", ""))}</b> {html.escape(cp.get("caption", ""))}{meet}'
                             f' <a class="printme" href="{src}" target="_blank" rel="noopener">Print this page</a></figcaption></figure>')

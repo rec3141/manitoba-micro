@@ -129,6 +129,8 @@ main > * { max-width: var(--measure); margin-left: auto; margin-right: auto; }
 
 /* ---------- links ---------- */
 a.mag { color: #c4176b; font-weight: 600; text-decoration: none; border-bottom: 2px solid #ffb3d6; }
+/* every microbe nickname, linked or not, wears the same germ */
+a.mag::before, .nick::before { content: "🦠\00a0"; font-weight: normal; }
 a.slide { color: #0d6bb8; font-weight: 600; text-decoration: none; border-bottom: 2px solid #a8d8ff; }
 a.slide::before { content: "💧"; font-size: .7em; margin-right: .1em; }
 a.term { text-decoration: underline dotted #8e7cc3 2px; text-underline-offset: 3px; cursor: help; }
@@ -226,7 +228,7 @@ figure.missing { border: 3px dashed #ccc; border-radius: 16px; padding: 2em 1em;
   a { text-decoration: none; color: inherit; }
   a:hover { background: none; }
   a.mag, a.slide { color: inherit; border-bottom: 0; font-weight: 600; }
-  a.mag::before, a.slide::before, a.ext::after { content: none; }
+  a.slide::before, a.ext::after { content: none; }
   a.term { text-decoration: none; }
   a.ext { color: inherit; }
   .linklist a.ext::after, .footnote a.ext::after { content: " " attr(data-short); font-family: var(--sans); font-size: .82em; font-weight: 600; color: #6a5d94; vertical-align: 0; opacity: 1; margin: 0; word-break: break-all; }
