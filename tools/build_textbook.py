@@ -375,6 +375,23 @@ def boxes_check(text, fname, level, is_chapter):
             warn(fname, 'no "## Learn more" section')
 
 
+GERM = '🦠'
+
+
+def germify(h):
+    """Prefix 🦠 to every microbe nickname in a chapter: in its game links, and in plain-text mentions of the
+    nicknames that chapter links to (text nodes only, not inside tags, headings' ids or attributes)."""
+    nicks = sorted({html.unescape(m) for m in re.findall(r'<a class="mag"[^>]*data-print="([^"]+)"', h)}, key=len, reverse=True)
+    if not nicks:
+        return h
+    pat = re.compile(r'(?<![\w🦠])(?<!🦠 )(' + '|'.join(re.escape(html.escape(n)) for n in nicks) + r')(?![\w-])')
+    parts = re.split(r'(<[^>]+>)', h)
+    for i, part in enumerate(parts):
+        if part and not part.startswith('<'):
+            parts[i] = pat.sub(GERM + '\u00a0' + r'\1', part)
+    return ''.join(parts)
+
+
 def render(path, level, gl, prefix, is_chapter=True):
     rel = os.path.relpath(path, ROOT)
     fm, body, off = front_matter(open(path, encoding='utf-8').read())
@@ -382,6 +399,7 @@ def render(path, level, gl, prefix, is_chapter=True):
     body = resolve_links(body, level, gl, (rel, off))
     md = md_instance(prefix)
     h = merge_refs(md.convert(body), prefix, rel)
+    h = germify(h)
     toc = [(t['id'], t['name'], [(c['id'], c['name']) for c in t.get('children', [])]) for t in md.toc_tokens]
     title = fm.get('title')
     m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
@@ -482,6 +500,24 @@ def build_level(level, pdf=True):
 <header class="opener"><p class="kicker">Chapter {num}</p><h1>{html.escape(title)}</h1>{('<p class="codes">Curriculum: ' + ', '.join('<span>' + html.escape(str(c)) + '</span>' for c in curr) + '</p>') if curr else ''}</header>
 {h}
 </section>''')
+        cpages = load_coloring(level)
+        if cpages:
+            side.append('<li><a href="#coloring">Colouring pages</a></li>')
+            pn = (pagenums or {}).get('coloring', '')
+            ptoc.append(f'<li><a href="#coloring"><span class="n"></span><span class="t">Colouring pages</span><span class="dots"></span><span class="pg">{pn}</span></a></li>')
+            figs = []
+            for cp in cpages:
+                src = f'../coloring/{level}/{cp["file"]}'
+                meet = ''
+                if cp.get('mag') and cp['mag'] in TAXA:
+                    sl = first_slide(cp['mag'])
+                    meet = (f' <a class="mag" href="{html.escape(GAME_URL + "#" + (f"slide={sl}&" if sl else "") + "meet=" + cp["mag"] + "&band=" + LEVELS[level][0])}" '
+                            f'target="_blank" rel="noopener" data-print="{html.escape(TAXA[cp["mag"]])}">{GERM}\u00a0{html.escape(TAXA[cp["mag"]])}</a>')
+                figs.append(f'<figure class="colorpage"><img src="{src}" alt="{html.escape(cp.get("title", ""))}">'
+                            f'<figcaption><b>{html.escape(cp.get("title", ""))}</b> {html.escape(cp.get("caption", ""))}{meet}'
+                            f' <a class="printme" href="{src}" target="_blank" rel="noopener">Print this page</a></figcaption></figure>')
+            secs.append(f'<section class="chapter coloring" id="coloring" style="page: coloring"><header class="opener"><p class="kicker">Colour me!</p><h1>Colouring pages</h1></header>'
+                        f'<p class="colorintro">Print a page, grab your pencils, and colour the microbes. Real microbes have colours too: look for them in the game!</p>{"".join(figs)}</section>')
         if gl:
             side.append('<li><a href="#glossary">Glossary</a></li>')
             pn = (pagenums or {}).get('glossary', '')
@@ -561,7 +597,7 @@ document.querySelectorAll('.sidebar a[href^="#"]').forEach(a => a.addEventListen
         try:
             open(pindex, 'w', encoding='utf-8').write(page(None, True))
             if print_pdf(pindex, out):
-                pages = find_pages(out, chapters, bool(gl))
+                pages = find_pages(out, chapters, bool(gl), bool(load_coloring(level)))
                 if pages:
                     open(pindex, 'w', encoding='utf-8').write(page(pages, True))
                     print_pdf(pindex, out)
@@ -589,7 +625,16 @@ def print_pdf(index, out):
     return True
 
 
-def find_pages(pdf, chapters, glossary):
+def load_coloring(level):
+    """Colouring pages for a level: textbook/src/coloring/<level>/pages.json plus its SVG files."""
+    p = os.path.join(SRC, 'coloring', level, 'pages.json')
+    if not os.path.exists(p):
+        return []
+    pages = [c for c in json.load(open(p, encoding='utf-8')) if os.path.exists(os.path.join(SRC, 'coloring', level, c.get('file', '')))]
+    return pages
+
+
+def find_pages(pdf, chapters, glossary, coloring=False):
     """Page where each chapter opens: the page whose text starts (after the running head) with 'Chapter N'."""
     if not shutil.which('pdftotext'):
         return None
@@ -598,6 +643,8 @@ def find_pages(pdf, chapters, glossary):
     want = {f'ch{n}': f'Chapter {n}' for n, *_ in chapters}
     if glossary:
         want['glossary'] = 'Words to know'
+    if coloring:
+        want['coloring'] = 'Colour me!'
     found = {}
     for pno, ptxt in enumerate(pages, 1):
         lines = [l.strip() for l in ptxt.splitlines() if l.strip()][:6]
@@ -660,6 +707,15 @@ def main():
         os.makedirs(fd, exist_ok=True)
         for f in os.listdir(os.path.join(SRC, 'figures')):
             shutil.copy2(os.path.join(SRC, 'figures', f), fd)
+    # colouring pages: served as files so a teacher can print one on its own
+    for lv in LEVELS:
+        cs = os.path.join(SRC, 'coloring', lv)
+        if os.path.isdir(cs):
+            cd = os.path.join(TB, 'coloring', lv)
+            os.makedirs(cd, exist_ok=True)
+            for f in os.listdir(cs):
+                if f.endswith('.svg'):
+                    shutil.copy2(os.path.join(cs, f), cd)
     counts = {}
     for lv in LEVELS:
         d = os.path.join(SRC, lv)

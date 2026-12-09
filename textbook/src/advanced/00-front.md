@@ -10,8 +10,6 @@ curriculum: [SCI.9.E.15, SCI.9.E.21, SCI.9.E.22, SCI.9.E.23, SCI.10.E.14, SCI.10
 
 Advanced edition of the Manitoba Micro textbook
 
-![The nitrogen cycle, with real microbes from Manitoba placed on each step](figures/advanced-05-nitrogen-cycle.svg)
-
 ## Welcome
 
 This book is about the microbes that live in Manitoba's lakes, rivers, Hudson Bay and the Arctic Ocean. They are too

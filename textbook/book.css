@@ -307,3 +307,16 @@ sup.cite:target { background: #fff1a8; }
 .credits { margin-top: 2em; padding: .9em 1.1em; border: 2px solid var(--ink); border-radius: 14px; background: #fff; break-inside: avoid; }
 .credits h2 { font-family: var(--sans); font-size: 1.05em; margin: 0 0 .4em; }
 .credits p { margin: .3em 0; font-size: .92em; }
+
+/* colouring pages */
+.coloring .colorintro { font-family: var(--sans); }
+.colorpage { margin: 1.5em 0; text-align: center; }
+.colorpage img { width: 100%; max-width: 640px; border: 2px solid var(--ink); border-radius: 10px; background: #fff; }
+.colorpage figcaption { font-family: var(--sans); margin-top: .5em; }
+.colorpage .printme { margin-left: .5em; font-size: .85em; }
+@page coloring { @top-right { content: "Colouring pages"; } }
+@media print {
+  .colorpage { break-before: page; break-inside: avoid; margin: 0; }
+  .colorpage img { border: none; border-radius: 0; max-width: none; width: auto; height: 8.3in; }
+  .colorpage .printme { display: none; }
+}
