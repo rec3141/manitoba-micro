@@ -143,59 +143,119 @@
     }
   }
 
-  // ---- site map on the slide label: Natural Earth outlines (js/basemap.js) and the slide's sample sites ----
-  const siteMaps = new Map();
+  // ---- site map on the slide label ----
+  // A real web map (OpenStreetMap tiles, Web Mercator) of where the slide's water came from. Zooming the
+  // microscope into the label zooms the map too: the tile level follows the label's size on screen, so students
+  // go from a province to a shoreline to a street, with a km scale bar beside the microscope's µm one.
+  // Natural Earth outlines (js/basemap.js) are drawn underneath, so the map works offline and while tiles load.
+  const siteMaps = new Map(), tiles = new Map();
+  let tilesLoading = 0;
+  const TILE_URL = (z, x, y) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`, TILE_MAX = 19, TILE_CACHE = 400;
+  const merc = (lon, lat) => {
+    const f = Math.max(-85, Math.min(85, lat)) * Math.PI / 180;
+    return [(lon + 180) / 360, (1 - Math.log(Math.tan(f) + 1 / Math.cos(f)) / Math.PI) / 2];
+  };
   function siteMapView(smp) {
     if (siteMaps.has(smp)) return siteMaps.get(smp);
     const B = window.MM_BASEMAP, st = smp.sites || [];
     let v = null;
-    if (B && st.length) {
-      const la = st.map(p => p.lat), lo = st.map(p => p.lon);
-      const lat0 = Math.min(...la), lat1 = Math.max(...la), lon0 = Math.min(...lo), lon1 = Math.max(...lo);
-      const latc = (lat0 + lat1) / 2, lonc = (lon0 + lon1) / 2, k = Math.cos(latc * Math.PI / 180);
-      const A = 1.5;                        // label map box is about 1.5 wide per 1 tall
-      v = { latc, lonc, k, latSpan: Math.max(1.4 * A * (lat1 - lat0), 1.4 * (lon1 - lon0) * k, 5 * A) };
-      v.lonSpan = v.latSpan / k;          // a square view; the box aspect is applied when drawing
-      const P = (ring, path) => {
-        let x = 0, y = 0, first = true, inView = false;
-        const pts = [];
-        for (let i = 0; i < ring.length; i += 2) {
-          x += ring[i]; y += ring[i + 1];
-          const lon = B.lon0 + x * B.q, lat = B.lat0 + y * B.q;
-          const u = (lon - lonc) / v.lonSpan + 0.5, w = 0.5 - (lat - latc) / v.latSpan;
-          if (u > -0.6 && u < 1.6 && w > -0.6 && w < 1.6) inView = true;
-          pts.push(u, w);
-        }
-        if (!inView) return;
-        for (let i = 0; i < pts.length; i += 2) { if (first) { path.moveTo(pts[i], pts[i + 1]); first = false; } else path.lineTo(pts[i], pts[i + 1]); }
-        path.closePath();
-      };
-      v.land = new Path2D(); B.land.forEach(r => P(r, v.land));
-      v.lakes = new Path2D(); B.lakes.forEach(r => P(r, v.lakes));
-      v.pts = st.map(p => ({ u: (p.lon - lonc) / v.lonSpan + 0.5, w: 0.5 - (p.lat - latc) / v.latSpan, n: p.n || 1 }));
+    if (st.length) {
+      const P = st.map(p => merc(p.lon, p.lat)), xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+      const mx0 = Math.min(...xs), mx1 = Math.max(...xs), my0 = Math.min(...ys), my1 = Math.max(...ys);
+      const A = 1.49;                       // label map box: about 1.5 wide per 1 tall
+      v = { cx: (mx0 + mx1) / 2, cy: (my0 + my1) / 2, latc: st.reduce((a, p) => a + p.lat, 0) / st.length };
+      v.span = Math.max(1.4 * (mx1 - mx0), 1.4 * A * (my1 - my0), 12 / 360);   // map width, in world units (1 = whole earth)
+      v.pts = st.map((p, i) => ({ u: (P[i][0] - v.cx) / v.span, w: (P[i][1] - v.cy) / v.span, n: p.n || 1 }));
+      if (B) {                              // outlines in the same units: offsets from the centre, map width = 1
+        const ring = (r, path) => {
+          let x = 0, y = 0;
+          for (let i = 0; i < r.length; i += 2) {
+            x += r[i]; y += r[i + 1];
+            const m = merc(B.lon0 + x * B.q, B.lat0 + y * B.q), u = (m[0] - v.cx) / v.span, w = (m[1] - v.cy) / v.span;
+            i ? path.lineTo(u, w) : path.moveTo(u, w);
+          }
+          path.closePath();
+        };
+        v.land = new Path2D(); B.land.forEach(r => ring(r, v.land));
+        v.lakes = new Path2D(); B.lakes.forEach(r => ring(r, v.lakes));
+      }
     }
     siteMaps.set(smp, v);
     return v;
   }
+  function tile(z, x, y, fetch) {
+    const key = z + '/' + x + '/' + y;
+    let t = tiles.get(key);
+    if (t) { tiles.delete(key); tiles.set(key, t); return t.ok ? t.img : null; }   // most recently used last
+    if (!fetch || tilesLoading >= 6) return null;
+    t = { img: new Image(), ok: false }; tilesLoading++;
+    t.img.crossOrigin = 'anonymous';      // the tile server allows it, so the canvas stays readable
+    t.img.onload = () => { t.ok = true; tilesLoading--; };
+    t.img.onerror = () => { tilesLoading--; setTimeout(() => tiles.delete(key), 30000); };
+    t.img.src = TILE_URL(z, x, y);
+    tiles.set(key, t);
+    while (tiles.size > TILE_CACHE) tiles.delete(tiles.keys().next().value);
+    return null;
+  }
   function drawSiteMap(smp, x, y, w, h, dotR) {
     const v = siteMapView(smp);
     if (!v) return false;
-    const rr = Math.min(w, h) * 0.12;
-    // keep the map square in degrees-scaled space: widen the view to the box's shape
-    const sw = Math.max(w, h), ox = x + (w - sw) / 2, oy = y + (h - sw) / 2;
+    const rr = Math.min(w, h) * 0.12, k = w / v.span, ox = x + w / 2, oy = y + h / 2;   // k: screen px per world unit
+    // the part of the map box that is on screen
+    const vx0 = Math.max(x, 0), vx1 = Math.min(x + w, Wc), vy0 = Math.max(y, 0), vy1 = Math.min(y + h, Hc);
+    if (vx1 <= vx0 || vy1 <= vy0) return true;
     ctx.save();
     roundRect(x, y, w, h, rr); ctx.clip();
-    ctx.fillStyle = '#bfe3f7'; ctx.fillRect(x, y, w, h);
-    ctx.save(); ctx.translate(ox, oy); ctx.scale(sw, sw);
-    ctx.fillStyle = '#eee3c6'; ctx.fill(v.land, 'evenodd');
-    ctx.fillStyle = '#bfe3f7'; ctx.fill(v.lakes, 'evenodd');
-    ctx.restore();
-    ctx.lineWidth = Math.max(1, dotR * 0.35); ctx.strokeStyle = Draw.INK; ctx.fillStyle = smp.color;
+    ctx.fillStyle = '#aad3df'; ctx.fillRect(vx0, vy0, vx1 - vx0, vy1 - vy0);   // OSM water colour
+    if (v.land) {
+      ctx.save(); ctx.translate(ox, oy); ctx.scale(w, w);
+      ctx.fillStyle = '#f2efe9'; ctx.fill(v.land, 'evenodd');
+      ctx.fillStyle = '#aad3df'; ctx.fill(v.lakes, 'evenodd');
+      ctx.restore();
+    }
+    // tiles: pick the zoom level whose tiles are about 256 device pixels at this magnification
+    const z = Math.max(0, Math.min(TILE_MAX, Math.round(Math.log2(k * dpr / 256)))), n = 2 ** z, ts = k / n;
+    const tx0 = Math.max(0, Math.floor((v.cx + (vx0 - ox) / k) * n)), tx1 = Math.min(n - 1, Math.floor((v.cx + (vx1 - ox) / k) * n));
+    const ty0 = Math.max(0, Math.floor((v.cy + (vy0 - oy) / k) * n)), ty1 = Math.min(n - 1, Math.floor((v.cy + (vy1 - oy) / k) * n));
+    if ((tx1 - tx0 + 1) * (ty1 - ty0 + 1) <= 160) {
+      ctx.imageSmoothingEnabled = true;
+      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+        const dx = ox + (tx / n - v.cx) * k, dy = oy + (ty / n - v.cy) * k;
+        const img = tile(z, tx, ty, true);
+        if (img) { ctx.drawImage(img, dx, dy, ts + 0.5, ts + 0.5); continue; }
+        for (let up = 1; up <= Math.min(z, 8); up++) {     // while it loads, stretch a coarser tile we already have
+          const pz = z - up, f = 2 ** up, px = Math.floor(tx / f), py = Math.floor(ty / f), pimg = tile(pz, px, py, false);
+          if (pimg) { const sz = 256 / f; ctx.drawImage(pimg, (tx - px * f) * sz, (ty - py * f) * sz, sz, sz, dx, dy, ts + 0.5, ts + 0.5); break; }
+        }
+      }
+    }
+    // sample sites: fixed size on screen, like pins on a web map
+    const r0 = Math.max(3, Math.min(dotR, 8));
+    ctx.lineWidth = Math.max(1, r0 * 0.35); ctx.strokeStyle = Draw.INK; ctx.fillStyle = smp.color;
     for (const p of v.pts) {
-      ctx.beginPath(); ctx.arc(ox + p.u * sw, oy + p.w * sw, dotR * Math.min(2, 0.8 + 0.25 * Math.sqrt(p.n)), 0, 7); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(ox + p.u * w, oy + p.w * w, r0 * Math.min(2, 0.8 + 0.25 * Math.sqrt(p.n)), 0, 7); ctx.fill(); ctx.stroke();
+    }
+    const vw = vx1 - vx0, vh = vy1 - vy0;
+    if (vw > 150 && vh > 60) {
+      // km scale bar, bottom left of the visible map
+      const lat = Math.atan(Math.sinh(Math.PI * (1 - 2 * (v.cy + ((vy0 + vy1) / 2 - oy) / k)))) * 180 / Math.PI;
+      const mpp = 40075016.7 * Math.cos(lat * Math.PI / 180) / k;           // metres per screen pixel
+      let L = 10 ** Math.floor(Math.log10(mpp * Math.min(110, vw * 0.3)));
+      for (const m of [5, 2]) if (L * m / mpp <= Math.min(110, vw * 0.3)) { L *= m; break; }
+      // keep clear of the game's own corner controls (scale bar, toast, minimap) when the map fills the screen
+      const bl = L / mpp, bx = Math.max(vx0 + Math.max(10, rr * 0.4), 12), by = Math.min(vy1 - Math.max(10, rr * 0.4), Hc - 78);
+      ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.fillRect(bx - 4, by - 17, bl + 8, 21);
+      ctx.strokeStyle = Draw.INK; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(bx, by - 6); ctx.lineTo(bx, by); ctx.lineTo(bx + bl, by); ctx.lineTo(bx + bl, by - 6); ctx.stroke();
+      ctx.fillStyle = Draw.INK; ctx.font = '700 11px ui-rounded, "Nunito", system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+      ctx.fillText(L >= 1000 ? `${L / 1000} km` : `${L} m`, bx + bl / 2, by - 5);
+      // attribution, right after the scale bar
+      ctx.font = '600 10px system-ui, sans-serif'; ctx.textAlign = 'left';
+      const at = '© OpenStreetMap', aw = ctx.measureText(at).width, ax = bx + bl + 12;
+      ctx.fillStyle = 'rgba(255,255,255,0.8)'; ctx.fillRect(ax - 3, by - 13, aw + 6, 15);
+      ctx.fillStyle = '#333'; ctx.fillText(at, ax, by - 2);
     }
     ctx.restore();
-    roundRect(x, y, w, h, rr); ctx.lineWidth = Math.max(1.5, dotR * 0.6); ctx.strokeStyle = Draw.INK; ctx.stroke();
+    roundRect(x, y, w, h, rr); ctx.lineWidth = Math.max(1.5, Math.min(4, dotR * 0.6)); ctx.strokeStyle = Draw.INK; ctx.stroke();
     return true;
   }
 
