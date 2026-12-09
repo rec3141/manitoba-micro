@@ -502,11 +502,10 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
   // ---------- 📏 compare sizes: drag familiar things onto the slide, then fly in on them ----------
   function initSizes() {
     const box = $('sizes'), items = $('sizesItems');
-    const SHORT = { dime: ['Dime', '18 mm'], rice: ['Rice grain', '7 mm'], sand: ['Sand grain', '0.5 mm'], hair: ['Hair', '70 µm wide'], rbc: ['Blood cell', '7.5 µm'], bug: ['Bacterium', '2 µm'] };
     const open = on => { box.hidden = !on; $('sizesBtn').setAttribute('aria-pressed', on); if (on) items.querySelectorAll('canvas').forEach(cv => Sizes.icon(cv, cv.dataset.k)); };
     for (const o of Sizes.KINDS) {
       const b = document.createElement('div'); b.className = 'sizeitem'; b.dataset.k = o.k; b.title = `${o.name}, ${o.size}: drag it onto the slide`;
-      b.innerHTML = `<canvas data-k="${o.k}"></canvas>${SHORT[o.k][0]}<small>${SHORT[o.k][1]}</small>`;
+      b.innerHTML = `<canvas data-k="${o.k}"></canvas>${o.short}<small>${o.ssize}</small>`;
       items.appendChild(b);
       b.addEventListener('pointerdown', e => {
         e.preventDefault(); b.setPointerCapture(e.pointerId);
@@ -525,7 +524,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
             if (under && under !== $('field')) return; // dropped back on the tray or a button: nothing happens
             x = ev.clientX; y = ev.clientY;
           }
-          drop(o.k, x, y); b.classList.add('placed');
+          drop(o.k, x, y);
           if (innerWidth <= 720) open(false); // on a phone, get the tray out of the way of the view
         };
         b.addEventListener('pointermove', move); b.addEventListener('pointerup', up); b.addEventListener('pointercancel', up);
@@ -539,7 +538,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     }
     $('sizesBtn').onclick = () => open(box.hidden);
     $('sizesClose').onclick = () => open(false);
-    $('sizesClear').onclick = () => { Sizes.clear(); items.querySelectorAll('.placed').forEach(b => b.classList.remove('placed')); };
+    $('sizesClear').onclick = () => Sizes.clear();
   }
 
   // ---------- wiring ----------

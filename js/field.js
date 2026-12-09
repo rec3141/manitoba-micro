@@ -580,6 +580,7 @@
     });
   }
   function tap(mx, my) {
+    if (window.Sizes && Sizes.tapLabel(mx, my)) return; // the ✕ on a size-comparison label
     const i = F.pick(mx, my);
     if (i >= 0) { F.onPick && F.onPick(i, mx, my); return; }
     if (F.cam.s < dotFull()) F.zoomAt(mx, my, 3); // tapping specks zooms toward them

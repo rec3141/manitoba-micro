@@ -2,7 +2,7 @@
 // Pages (HTML) come from the network first, so updates show at once, with the cached copy as the offline fallback.
 // Everything else on this site is served from the cache and refreshed in the background (stale-while-revalidate).
 // Never cached: the chat relay, other sites (map tiles, OpenRouter) and non-GET requests.
-const VERSION = 'mm-2026-12-08c';
+const VERSION = 'mm-2026-12-08d';
 const CORE = [
   './', 'index.html', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon.svg',
   'js/vendor/leaflet/leaflet.js', 'js/vendor/leaflet/leaflet.css',

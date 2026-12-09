@@ -290,14 +290,16 @@ dialog > h2:first-of-type { padding-right: 48px; }
 .install[hidden] { display: none; }
 
 /* 📏 compare-sizes tray: drag familiar things onto the slide */
-.sizes { position: fixed; left: 14px; top: 50%; transform: translateY(-50%); z-index: 5; width: 210px; padding: 10px 12px 12px; background: #fff;
+.sizes { position: fixed; left: 14px; top: 50%; transform: translateY(-50%); z-index: 5; width: 290px; max-height: calc(100vh - 150px); display: flex; flex-direction: column; padding: 10px 12px 12px; background: #fff;
   border: 3px solid var(--ink); border-radius: 18px; box-shadow: 0 5px 0 var(--ink); touch-action: none; }
 .sizes[hidden] { display: none; }
+.sizeshead, .sizeshint, .sizesclear { flex: none; align-self: flex-start; }
+.sizeshead { align-self: stretch; }
 .sizeshead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .sizeshead .round { width: 32px; height: 32px; font-size: 14px; }
 .sizeshint { margin: 6px 0 8px; font-size: 13px; line-height: 1.3; }
 .sizesclear { padding: 6px 12px; font-size: 13px; }
-#sizesItems { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+#sizesItems { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-bottom: 10px; overflow-y: auto; min-height: 0; padding: 2px; }
 .sizeitem { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 4px; background: #f4f0ff; border: 2px solid var(--ink); border-radius: 12px;
   font: 700 12px/1.15 var(--font); color: var(--ink); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
 .sizeitem canvas { width: 48px; height: 48px; pointer-events: none; }
@@ -306,6 +308,8 @@ dialog > h2:first-of-type { padding-right: 48px; }
 .sizeghost { position: fixed; z-index: 50; width: 64px; height: 64px; pointer-events: none; transform: translate(-50%, -50%) scale(1.15); filter: drop-shadow(0 6px 6px rgba(20,10,50,.35)); }
 #sizesBtn[aria-pressed="true"] { background: var(--sun); }
 @media (max-width: 720px) {
-  .sizes { left: 8px; right: 8px; top: auto; bottom: 8px; transform: none; width: auto; }
-  #sizesItems { grid-template-columns: repeat(3, 1fr); }
+  .sizes { left: 8px; right: 8px; top: auto; bottom: 8px; transform: none; width: auto; max-height: 58vh; }
+  #sizesItems { grid-template-columns: repeat(4, 1fr); }
+  .sizeitem canvas { width: 40px; height: 40px; }
+  .sizeshint { display: none; }
 }
