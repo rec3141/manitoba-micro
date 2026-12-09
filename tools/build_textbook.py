@@ -39,7 +39,18 @@ BOXES = {'curriculum': 'Manitoba curriculum', 'try': 'Try it in the game', 'thin
          'fact': 'Did you know?', 'note': 'Note', 'caveat': 'Caveat'}
 BOOK = 'Manitoba Micro'
 SUBTITLE = 'Microbes in Manitoba waters'
-GAME_URL = 'https://rec3141.github.io/manitoba-micro/'  # deployed game (README.md); the PDFs link here
+GAME_URL = 'https://cryomics.org/manitoba-micro/'  # the game's home; every game link in the books (web and PDF) goes here
+
+# credits, on the title page and at the end of "About this book"
+AUTHORED = 'Claude Opus 5.5 (Anthropic)'
+REVIEWED = 'GPT-6.2 Astra (OpenAI) and Gemini 4 Neon (Google)'
+SUPERVISOR = 'Dr. R. Eric Collins'
+SUPERVISOR_AFFIL = ('Associate Professor and Canada Research Chair in Northern Aquatic Microbial Ecosystem Services, '
+                    'Department of Environment and Geography, University of Manitoba')
+CREDITS_HTML = (f'<section class="credits" id="credits"><h2>Who made this book</h2>'
+                f'<p><b>Written by</b> {AUTHORED}, working from the game\'s genome data and the Manitoba curriculum.</p>'
+                f'<p><b>Reviewed by</b> {REVIEWED}, each checking the science, reading level, curriculum links and page layout.</p>'
+                f'<p><b>Supervised by</b> {SUPERVISOR}, {SUPERVISOR_AFFIL}.</p></section>')
 WARN = []
 
 
@@ -155,14 +166,14 @@ def resolve_links(text, level, gl, where):
                 s = first_slide(ident)
                 if not s:
                     warn(loc, f'microbe {ident} is on no slide; link opens the game without it')
-                href = '../../#' + (f'slide={s}&' if s else '') + f'meet={ident}&band={band}'
+                href = GAME_URL + '#' + (f'slide={s}&' if s else '') + f'meet={ident}&band={band}'
                 text_ = label or TAXA[ident]
                 return f'<a class="mag" href="{html.escape(href)}" target="_blank" rel="noopener" data-print="{html.escape(TAXA[ident])}">{html.escape(text_)}</a>'
             if kind == 'slide':
                 if ident not in SLIDE_NAME:
                     warn(loc, f'unknown slide id [[slide:{ident}]]')
                     return html.escape(label or ident)
-                return f'<a class="slide" href="../../#slide={html.escape(ident)}&amp;band={band}" target="_blank" rel="noopener">{html.escape(label or SLIDE_NAME[ident])}</a>'
+                return f'<a class="slide" href="{GAME_URL}#slide={html.escape(ident)}&amp;band={band}" target="_blank" rel="noopener">{html.escape(label or SLIDE_NAME[ident])}</a>'
             # term
             k = find_term(gl, ident)
             if not k:
@@ -482,10 +493,10 @@ def build_level(level, pdf=True):
                 dh = re.sub(r'^<p>|</p>$', '', dh.strip())
                 items.append(f'<dt id="g-{slug(term)}">{html.escape(term)}</dt><dd>{ext_links(dh)}</dd>')
             secs.append(f'<section class="chapter glossary" id="glossary" style="page: gloss"><header class="opener"><p class="kicker">Words to know</p><h1>Glossary</h1></header><dl>{"".join(items)}</dl></section>')
-        fronth = ''
+        fronth = f'<section class="front" id="front" style="page: front"><h1 class="front-title">About this book</h1>{CREDITS_HTML}</section>'
         if front:
             fm, ftitle, fh, _ = front
-            fronth = f'<section class="front" id="front" style="page: front"><h1 class="front-title">About this book</h1>{fh}</section>'
+            fronth = f'<section class="front" id="front" style="page: front"><h1 class="front-title">About this book</h1>{fh}{CREDITS_HTML}</section>'
         if not chapters:
             secs.append('<section class="chapter empty"><header class="opener"><h1>Being written</h1></header><p>The chapters of this level are being written. Please check back soon, or try another level.</p></section>')
         pdfbtn = f'<a class="pill pdf" href="../pdf/{pdfname}" download>⬇ <span class="lw">Download</span> PDF</a>' if has_pdf or os.path.exists(os.path.join(TB, 'pdf', pdfname)) else ''
@@ -503,14 +514,14 @@ def build_level(level, pdf=True):
 <body class="level-{level}">
 <input type="checkbox" id="navtoggle" class="navtoggle" aria-hidden="true">
 <header class="bar">
-  <a class="brand" href="../../" title="Back to the game"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></a>
+  <a class="brand" href="{GAME_URL}" title="Back to the game"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></a>
   <label for="navtoggle" class="pill navbtn" title="Contents">☰ <span class="lw">Contents</span></label>
   {level_switch(level)}
   <span class="spacer"></span>
   {pdfbtn}
-  <a class="round" href="../../" title="Back to the game" aria-label="Back to the game">🎮</a>
+  <a class="round" href="{GAME_URL}" title="Back to the game" aria-label="Back to the game">🎮</a>
 </header>
-<nav class="sidebar" aria-label="Contents"><p class="sidehead">{label} book</p><ol>{''.join(side)}</ol><p class="sidefoot"><a href="../">All levels</a> · <a href="../../">Play the game</a></p></nav>
+<nav class="sidebar" aria-label="Contents"><p class="sidehead">{label} book</p><ol>{''.join(side)}</ol><p class="sidefoot"><a href="../">All levels</a> · <a href="{GAME_URL}">Play the game</a></p></nav>
 <label for="navtoggle" class="scrim" aria-hidden="true"></label>
 <main>
 <section class="titlepage" style="page: title">
@@ -519,8 +530,9 @@ def build_level(level, pdf=True):
   <p class="tp-sub">{html.escape(cover_sub)}</p>
   {f'<p class="tp-sub2">{html.escape(cover_sub2)}</p>' if cover_sub2 else ''}
   <p class="tp-level">{label} · {readers}</p>
-  <a class="tp-play" href="../../#band={band}"><b>🎮 Play {BOOK}</b><span>{short_url(GAME_URL)}</span></a>
+  <a class="tp-play" href="{GAME_URL}#band={band}"><b>🎮 Play {BOOK}</b><span>{short_url(GAME_URL)}</span></a>
   <p class="tp-foot">A textbook for the {BOOK} microscope game</p>
+  <p class="tp-credits">Written by {AUTHORED} · Reviewed by {REVIEWED}<br>Supervised by {SUPERVISOR}, Department of Environment and Geography, University of Manitoba</p>
 </section>
 <nav class="printtoc" style="page: toc"><h2>Contents</h2><ol>{''.join(ptoc)}</ol></nav>
 {fronth}
@@ -616,9 +628,9 @@ def build_landing(counts):
 </head>
 <body class="landing">
 <header class="bar">
-  <a class="brand" href="../" title="Back to the game"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></a>
+  <a class="brand" href="{GAME_URL}" title="Back to the game"><span class="logo" aria-hidden="true">🔬</span><span>Manitoba <b>Micro</b></span></a>
   <span class="spacer"></span>
-  <a class="round" href="../" title="Back to the game" aria-label="Back to the game">🎮</a>
+  <a class="round" href="{GAME_URL}" title="Back to the game" aria-label="Back to the game">🎮</a>
 </header>
 <main class="landing-main">
   <h1>📖 The {BOOK} textbook</h1>

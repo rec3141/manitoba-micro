@@ -246,13 +246,13 @@ def site_label(r):
 
 
 def slide_sites(members, sites):
-    """Public map points: coordinates rounded to 0.01° (~1 km), samples pooled per point."""
+    """Map points at the recorded coordinates (not rounded); samples taken at the same spot are pooled."""
     pts = collections.OrderedDict()
     for smp in members:
         r = sites.get(smp)
         if not r or not r.get('lat'):
             continue
-        key = (round(float(r['lat']), 2), round(float(r['lon']), 2))
+        key = (round(float(r['lat']), 6), round(float(r['lon']), 6))  # 6 dp only drops float noise
         p = pts.setdefault(key, {'lat': key[0], 'lon': key[1], 'n': 0, 'names': collections.Counter()})
         p['n'] += 1
         p['names'][site_label(r)] += 1

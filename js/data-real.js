@@ -14047,7 +14047,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MAG-120531;s__MAG-120531 sp000173115",
    "hello": "Hey, I'm Suno! I was the most common microbe in the clean Churchill sea-ice tanks. Scientists only know my group by a code name, but there are lots of us.",
    "facts": [
-    "I made up almost 10% of all cells in the clean sea-ice tanks, more than any other microbe.",
+    "I made up more than 11% of all cells in the clean sea-ice tanks, more than any other microbe.",
     "Where oil was spilled, I dropped to about 1% of cells.",
     "A light-catching protein lets me pump with sunlight, like a tiny solar panel.",
     "My genome, my full set of genes, is small, so I travel light."
@@ -14089,7 +14089,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Sulfitobacter;s__Sulfitobacter sp041552635",
    "hello": "Hey, I'm Ribo, a Sulfitobacter! In the Churchill sea-ice tanks I'm the 2nd most common microbe. I swim, eat sulfur chemicals and team up with algae.",
    "facts": [
-    "I make up about 9% of all cells in the Churchill sea-ice tanks.",
+    "I make up about 11% of all cells in the Churchill sea-ice tanks.",
     "Algae make DMSP, a sulfur chemical, and I break it down for food.",
     "I make vitamin B12, which many algae need but cannot make.",
     "My genome, my full set of DNA, is almost 100% complete in just 17 pieces."
@@ -14136,7 +14136,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MAG-120531;s__",
    "hello": "Hey, I'm Boro! In the clean sea-ice tanks at Churchill, I'm the third most common microbe. I glide, eat sugars, and catch light. Clean ice, happy Boro!",
    "facts": [
-    "I make up about 4.5% of all cells in the clean tanks, but under 0.3% in oiled tanks.",
+    "I make up about 5.3% of all cells in the clean tanks, but about 0.3% in oiled tanks.",
     "A light-catching protein in my skin works like a tiny solar panel for energy.",
     "I break down sugars from algae, so I am a decomposer in the icy sea.",
     "My kind has only a code name, so scientists still know very little about it."
@@ -14178,8 +14178,8 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Yoonia;s__",
    "hello": "Hey, I'm Yooni, a Yoonia from Churchill. I was one of the most common microbes in the clean sea-ice tanks and on the coast, but almost disappeared where oil was added.",
    "facts": [
-    "I made up about 5% of cells in the clean sea-ice tanks, ranking 4th of 154.",
-    "In the oil-spill tanks I ranked 199th of 203, so oil seems to harm me or favour my rivals.",
+    "I made up about 5% of cells in the clean sea-ice tanks, ranking 4th of 153.",
+    "In the oil-spill tanks I ranked 197th of 200, so oil seems to harm me or favour my rivals.",
     "I can take energy from sulfur compounds, the kind that smell like rotten eggs.",
     "I eat DMSP, a molecule from algae that gives the sea its salty smell."
    ],
@@ -14219,7 +14219,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Yoonia;s__Yoonia sp963976475",
    "hello": "Hey, I'm Tebo, a swimming bacterium. I was the fifth most common microbe in the clean Churchill sea-ice tanks, but very rare where oil was spilled.",
    "facts": [
-    "In clean winter tanks I was 5th of 193 microbes, but only 232nd of 237 in the oil spill tanks.",
+    "In clean winter tanks I was 5th of 153 microbes, but only 193rd of 200 in the oil spill tanks.",
     "I send chemical signals so I can tell when many of my kind are nearby.",
     "I break down a sulfur compound made by algae, which helps make the smell of the sea.",
     "My genome, my full set of genes, is almost complete, so scientists know me well."
@@ -14262,7 +14262,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Coggy! I'm a cold-loving swimmer from the Churchill sea-ice tanks. I chase food, breathe nitrate when air runs low, and make my own vitamin B12.",
    "facts": [
     "I swim with a flagellum, a spinning whip-like tail.",
-    "I made up about 3.6% of all cells in the clean ice tanks, 6th of 193 microbes.",
+    "I made up about 4.2% of all cells in the clean ice tanks, 6th of 153 microbes.",
     "When the water runs low on air, I can breathe nitrate, a nitrogen food, instead.",
     "My genome is almost 100% complete, so scientists can see nearly every tool I have."
    ],
@@ -14307,7 +14307,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Colwellia;s__",
    "hello": "Hi, I'm Kiju! I'm a cold-loving bacterium and one of the top ten microbes in the Churchill sea-ice tanks. I swim, sniff and eat seaweed jelly.",
    "facts": [
-    "I ranked 7th of 193 microbes in the Churchill sea-ice tanks.",
+    "I ranked 7th of 153 microbes in the Churchill sea-ice tanks.",
     "My flagellum, a spinning tail, pushes me toward food that I can smell.",
     "My enzymes, proteins that do jobs, cut up jelly-like sugars from seaweed and algae.",
     "I store memories of viruses in my DNA, so I can fight them off next time."
@@ -14400,7 +14400,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Maha! I was one of the most common bacteria on the Hudson Bay coast. I glide, make yellow pigments, and my whole genome was read as one complete circle.",
    "facts": [
     "My genome was put together as one complete circle of DNA, which is rare for wild microbes.",
-    "I was about 1 in 36 cells on the Hudson Bay coast, the 6th most common microbe.",
+    "I was about 1 in 35 cells on the Hudson Bay coast, the 6th most common microbe.",
     "I was common in clean tanks but rare in the oiled tanks in 2024.",
     "My genus is named after Patiria, a sea star, because the first one lived on a starfish."
    ],
@@ -14443,7 +14443,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Vipi, a swimming sea bacterium. I'm one of the top ten microbes in the Churchill sea-ice tanks, in both oiled and clean water.",
    "facts": [
     "I swim with a flagellum, a whip-like tail that spins like a propeller.",
-    "I made up about 2.4% of cells in the oil-spill tanks, ranking 8th.",
+    "I made up about 2.7% of cells in the oil-spill tanks, ranking 8th.",
     "I was just as common in the clean sea-ice tanks, so oil was not my main food.",
     "My group is so new that it only has a code name, UBA9145."
    ],
@@ -14487,7 +14487,7 @@ window.MM_REAL = {
     "I glide on surfaces using tiny motors in my outer layer, with no flagellum.",
     "My genome is one complete circle, so nothing is missing from my gene list.",
     "I eat proteins and sugars from algae, so I am a decomposer.",
-    "I am 13th most common on both the ice tank and coast slides."
+    "I am 11th most common on the ice tank slide and 13th on the coast slide."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no tail",
@@ -14522,9 +14522,9 @@ window.MM_REAL = {
    "color": "#ed62e8",
    "mag": "sea-binette_849",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Colwellia;s__",
-   "hello": "Hey, I'm Boro, a cold-loving Colwellia. In Churchill's sea-ice tanks, I doubled in number after a small test oil spill. I swim, sniff out food, and eat parts of oil.",
+   "hello": "Hey, I'm Colly, a cold-loving Colwellia. In Churchill's sea-ice tanks, I doubled in number after a small test oil spill. I swim, sniff out food, and eat parts of oil.",
    "facts": [
-    "In clean tanks I was about 1.6% of cells, but in oiled tanks I jumped to 3.2%.",
+    "In clean tanks I was about 1.9% of cells, but in oiled tanks I jumped to 3.6%.",
     "I have genes to break down benzene, one of the harmful chemicals in oil.",
     "When oxygen runs out, I can breathe nitrate instead and turn it into nitrogen gas.",
     "I swim with a flagellum, a spinning whip-like tail, and steer toward food smells."
@@ -14572,7 +14572,7 @@ window.MM_REAL = {
     "My light-catching protein uses sunlight to pump particles and make energy. It does not make sugar like photosynthesis does.",
     "I have no flagellum, the whip-like tail many bacteria swim with. About 20 of my genes help me glide.",
     "My enzymes, proteins that cut things, break down plant-like sugars from algae.",
-    "In the clean sea-ice tanks I was about 1.6 in every 100 cells, ranking 15th of 193."
+    "In the clean sea-ice tanks I was about 1.9 in every 100 cells, ranking 13th of 153."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
@@ -14614,7 +14614,7 @@ window.MM_REAL = {
     "My genes build a flagellum, a spinning tail. Sensors steer me toward food.",
     "My cold-shock proteins help me keep working in freezing salt water under the ice.",
     "I am a decomposer. My enzymes, proteins that speed up reactions, cut starch into sugars I can eat.",
-    "In the clean ice tanks I was about 1 in 60 cells. In the oil tanks I was rare."
+    "In the clean ice tanks I was about 1 in 54 cells. In the oil tanks I was rare."
    ],
    "traits": [
     "\ud83e\uddca Built for the cold",
@@ -14657,7 +14657,7 @@ window.MM_REAL = {
    "facts": [
     "I carry a light-catching protein that pumps charged particles across my skin, giving me energy without making food.",
     "I am a decomposer, breaking down bits of dead plankton and the shells of tiny sea animals.",
-    "In Arctic sea ice I made up about 1 in every 70 cells, ranking 15th of 110 microbes.",
+    "In Arctic sea ice I made up about 1 in every 66 cells, ranking 15th of 98 microbes.",
     "My genome, my full set of DNA instructions, has only about 1,240 genes."
    ],
    "traits": [
@@ -14785,7 +14785,7 @@ window.MM_REAL = {
     "I have a flagellum, a spinning whip-like tail, plus about 25 genes for sensing and swimming toward food.",
     "I can make omega-3 fat, the healthy oil in fish. It keeps my skin bendy so I don't freeze stiff.",
     "When oxygen runs low, I breathe nitrate, a nitrogen salt, and turn it into ammonium.",
-    "In the Churchill tanks I made up about 1 of every 100 cells, ranking 21st of 193 microbes."
+    "In the Churchill tanks I made up about 1 of every 85 cells, ranking 18th of 153 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
@@ -14829,7 +14829,7 @@ window.MM_REAL = {
    "facts": [
     "My genome, my full set of genes, is only about 1.1 million letters long.",
     "I can eat a very simple alcohol, with just one carbon, that algae give off.",
-    "I was the 6th most common microbe in the 2025 Churchill oil spill tanks.",
+    "I was the 4th most common microbe in the 2025 Churchill oil spill tanks.",
     "I may lack a tail, so I drift with the water."
    ],
    "traits": [
@@ -14868,7 +14868,7 @@ window.MM_REAL = {
     "My flagellum, a whip-like tail, spins to push me. Sensors on my surface tell me which way food is.",
     "Sea ice has tiny tunnels of very salty water called brine. My relatives grow there even far below zero.",
     "I can turn nitrate, a nitrogen nutrient, into ammonium that other microbes and algae can use.",
-    "In the clean tanks I was about 1 in 100 cells, but much rarer in the oily tanks."
+    "In the clean tanks I was about 1 in 90 cells, but much rarer in the oily tanks."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
@@ -14912,8 +14912,8 @@ window.MM_REAL = {
    "facts": [
     "My genome, my full set of DNA instructions, is under one million letters long, smaller than most bacteria.",
     "I carry a light-catching protein that pumps tiny particles to give me a little extra energy.",
-    "In the clean Churchill tanks I was about 1 of every 125 cells, ranking 24th of 193 microbes.",
-    "In the tanks with a small oil spill, I dropped to rank 202 of 237."
+    "In the clean Churchill tanks I was about 1 of every 107 cells, ranking 21st of 153 microbes.",
+    "In the tanks with a small oil spill, I dropped to rank 168 of 200."
    ],
    "traits": [
     "\ud83c\udf43 Floats, no flagellum",
@@ -14947,7 +14947,7 @@ window.MM_REAL = {
    "color": "#ed7362",
    "mag": "sea-dastool-lorbin_054",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__BACL14;s__BACL14 sp002384685",
-   "hello": "Hey, I'm Luta, a drifting bacterium from the Churchill sea-ice tanks. My genome is tiny, and I live on the simplest alcohol, a fuel that algae release.",
+   "hello": "Hey, I'm Koki, a drifting bacterium from the Churchill sea-ice tanks. My genome is tiny, and I live on the simplest alcohol, a fuel that algae release.",
    "facts": [
     "My genome has only about 1,300 genes, so I keep only what I need.",
     "I eat the simplest alcohol, a one-carbon molecule that algae release as they grow and decay.",
@@ -14991,7 +14991,7 @@ window.MM_REAL = {
     "My family, SAR11, may be the most common living thing in the ocean.",
     "My genome is very small because I got rid of genes I do not need.",
     "A light-catching protein in my skin helps me make energy from sunlight.",
-    "In the 2025 oil tank test, I was the third most common microbe."
+    "In the 2025 oil tank test, I was the second most common microbe."
    ],
    "traits": [
     "\ud83c\udf0d Ocean's most common",
@@ -15029,7 +15029,7 @@ window.MM_REAL = {
    "facts": [
     "Many algae, tiny plant-like living things, need vitamin B12 but cannot make it, and I can.",
     "When oxygen is low, I use nitrate instead, a bit like a backup air tank.",
-    "I am one of the more common microbes in the clean ice tanks, ranked 28th.",
+    "I am one of the more common microbes in the clean ice tanks, ranked 24th.",
     "I have proteins that push out arsenic and copper, which are harmful metals."
    ],
    "traits": [
@@ -15117,7 +15117,7 @@ window.MM_REAL = {
     "When oxygen runs low, I can use nitrate, a nitrogen nutrient, to breathe instead. This turns it into nitrogen gas.",
     "I can get energy from sulfur compounds, the kind that can smell like rotten eggs.",
     "I can break down urea, a waste from animals, and use its nitrogen.",
-    "I was common in the clean comparison tanks at Churchill, ranking 31st of 193 microbes."
+    "I was common in the clean comparison tanks at Churchill, ranking 26th of 153 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims, one flagellum",
@@ -15163,7 +15163,7 @@ window.MM_REAL = {
     "My genome, my full set of DNA instructions, is small and has very few spare genes.",
     "I have no flagellum, the whip-like tail some bacteria swim with, so I drift.",
     "I eat dissolved food, so small it is mixed into the water like sugar in tea.",
-    "I was common in both clean and oily ice tanks at Churchill, about 1 of every 100 cells."
+    "I was common in both clean and oily ice tanks at Churchill, about 1 of every 140 cells."
    ],
    "traits": [
     "\ud83c\udf0d Ocean's top group",
@@ -15718,7 +15718,7 @@ window.MM_REAL = {
     "My genome, my full set of genes, is almost 100% complete and in only two pieces.",
     "Pumps in my skin push out toxic metals such as cadmium and lead.",
     "I can turn nitrite into a gas, which helps remove extra nitrogen from the sea.",
-    "I am one of the more common microbes on the Hudson Bay coast slide, about 23rd of 226."
+    "I am one of the more common microbes on the Hudson Bay coast slide, about 23rd of 206."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no tail",
@@ -15846,7 +15846,7 @@ window.MM_REAL = {
    "facts": [
     "My relatives live in the salty tunnels inside sea ice, where water stays liquid far below freezing.",
     "When oxygen runs out, I can breathe nitrate, a nitrogen nutrient, and turn it into nitrogen gas.",
-    "I made up 0.81% of cells in the oil-spill tanks, but only 0.36% in the clean tanks.",
+    "I made up 0.90% of cells in the oil-spill tanks, but only 0.42% in the clean tanks.",
     "My enzymes, proteins that speed up reactions, can break down sugars from seaweed and algae."
    ],
    "traits": [
@@ -15887,11 +15887,11 @@ window.MM_REAL = {
    "color": "#3d74f4",
    "mag": "sea-binette_717",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__",
-   "hello": "Hey, I'm Kiha, a Pelagibacter from the SAR11 family, the ocean's most common bacteria. I drift through Churchill's sea-ice tanks and eat tiny amounts of food.",
+   "hello": "Hey, I'm Koju, a Pelagibacter from the SAR11 family, the ocean's most common bacteria. I drift through Churchill's sea-ice tanks and eat tiny amounts of food.",
    "facts": [
     "My family, SAR11, has more cells than almost any other group of living things.",
     "I break down a sulfur compound that algae make, helping recycle it in the sea.",
-    "In the 2025 oil spill tanks I was 19th of 103 microbes.",
+    "In the 2025 oil spill tanks I was 19th of 102 microbes.",
     "I keep a small genome, so I rely on others for some things I need."
    ],
    "traits": [
@@ -15973,11 +15973,11 @@ window.MM_REAL = {
    "color": "#ebad62",
    "mag": "sea-magscot_016",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Winogradskyella;s__",
-   "hello": "Hey, I'm Jiha, a gliding bacterium from the Churchill sea-ice tanks. I have 23 gliding genes and lots of enzymes for eating the slimy sugar in seaweed.",
+   "hello": "Hey, I'm Halu, a gliding bacterium from the Churchill sea-ice tanks. I have 23 gliding genes and lots of enzymes for eating the slimy sugar in seaweed.",
    "facts": [
     "I have 23 genes for gliding, so I slide over surfaces very well.",
     "My enzymes, proteins that cut food, chop up the slimy sugar in kelp and seaweed.",
-    "I was about 1 in 270 cells in clean tanks, but very rare in oily tanks.",
+    "I was about 1 in 260 cells in clean tanks, but very rare in oily tanks.",
     "My genus is named after Sergei Winogradsky, a famous microbe scientist."
    ],
    "traits": [
@@ -16018,7 +16018,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__BACL14;s__BACL14 sp000168995",
    "hello": "Hey, I'm Noha, a drifting bacterium from Churchill. I was the sixth most common microbe in the 2025 sea-ice tanks, and I live on the simplest alcohol that algae release.",
    "facts": [
-    "In the 2025 tanks I made up about 2% of all cells, ranking 6th of 103.",
+    "In the 2025 tanks I made up about 2% of all cells, ranking 6th of 102.",
     "I eat the simplest alcohol, a one-carbon molecule that algae release.",
     "A light-catching protein with an extra pigment helps me collect more sunlight."
    ],
@@ -16481,7 +16481,7 @@ window.MM_REAL = {
     "My genome, my full set of genes, is small but nearly complete.",
     "I have no tail for swimming, so the water carries me around.",
     "A light-catching protein pumps for me when the sun shines.",
-    "I was most common in the 2025 sea-ice tanks at Churchill, about one in a hundred cells."
+    "I was most common in the 2025 sea-ice tanks at Churchill, about one in 75 cells."
    ],
    "traits": [
     "\ud83c\udf43 Floater, no tail",
@@ -16814,7 +16814,7 @@ window.MM_REAL = {
    "color": "#f43373",
    "mag": "sea-binette_816",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Cyclobacteriaceae;g__Roseivirga;s__",
-   "hello": "Hey, I'm Zona, a rosy bacterium from Churchill's sea-ice tanks. I glide without a flagellum, catch sunlight with a special protein, and chop up proteins for food.",
+   "hello": "Hey, I'm Mizo, a rosy bacterium from Churchill's sea-ice tanks. I glide without a flagellum, catch sunlight with a special protein, and chop up proteins for food.",
    "facts": [
     "My genus name, Roseivirga, means pink rod, after the colourful pigments in my family.",
     "I have ten gliding genes that let me crawl over surfaces with no flagellum, the whip-like tail many bacteria use.",
@@ -17025,7 +17025,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria use. I glide over surfaces instead.",
     "My enzymes, proteins that speed up reactions, cut long algae sugars into small pieces.",
     "A light-catching protein uses sunlight to give me extra energy, but it does not make food.",
-    "In the oiled tanks I was 19th most common of 237 microbes, much more than in clean tanks."
+    "In the oiled tanks I was 18th most common of 200 microbes, much more than in clean tanks."
    ],
    "traits": [
     "\ud83d\udef7 Glides, no flagellum",
@@ -17149,7 +17149,7 @@ window.MM_REAL = {
    "color": "#f4eb3d",
    "mag": "sea-binette_869",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__",
-   "hello": "Hey, I'm Lupa, an Aquiluna. My name means water moon, because my family is curved like a crescent. I live in cold seawater from Churchill to the High Arctic.",
+   "hello": "Hey, I'm Habo, an Aquiluna. My name means water moon, because my family is curved like a crescent. I live in cold seawater from Churchill to the High Arctic.",
    "facts": [
     "My genus name, Aquiluna, means water moon, after the curved shape of my relatives.",
     "I showed up on five slides, from Churchill tanks to sea ice near Greenland.",
@@ -17238,7 +17238,7 @@ window.MM_REAL = {
     "I get energy by changing sulfur leftovers in seawater, a bit like burning fuel but without fire.",
     "I can use that energy to turn carbon dioxide into sugar, making me a producer even in the dark.",
     "I also carry a light-catching protein that pumps charged particles to give me extra energy in sunlight.",
-    "On the Hudson Bay coast I made up about 0.6% of cells, ranking 29th of 226 microbes."
+    "On the Hudson Bay coast I made up about 0.6% of cells, ranking 28th of 206 microbes."
    ],
    "traits": [
     "\ud83d\udfe1 Sulfur for energy",
@@ -17407,7 +17407,7 @@ window.MM_REAL = {
     "I have a flagellum, a whip-like tail that spins to push me toward food I can smell.",
     "Plants use sunlight to make food. I use energy from sulfur chemicals instead, even in the dark.",
     "When oxygen runs low, I can breathe nitrate, a nitrogen chemical, instead.",
-    "In the 2025 oiled tanks I was the most common microbe, about one third of all cells."
+    "In the 2025 oiled tanks I was the most common microbe, about two fifths of all cells."
    ],
    "traits": [
     "\ud83e\udd47 #1 in oil tanks",
@@ -17489,7 +17489,7 @@ window.MM_REAL = {
    "hello": "Hello! I'm Taha, a Pelagibacter from the SAR11 group, maybe the most common bacteria in the ocean. I live from deep Arctic water to the Churchill tanks.",
    "facts": [
     "I was found in five different sample sets, from 200 metres deep to the Churchill tanks.",
-    "In deep Arctic water I am one of the most common microbes, about 1 in 60 cells.",
+    "In deep Arctic water I am one of the most common microbes, about 1 in 55 cells.",
     "I have a light-catching protein that turns sunlight into extra energy when I am near the surface.",
     "I break down DMSP, a compound that algae make, for food and sulfur."
    ],
@@ -17901,7 +17901,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Yoonia;s__Yoonia sp002378665",
    "hello": "Hey, I'm Komi, one of the most common bacteria on the Hudson Bay coast. I make vitamin B12, burn sulfur compounds and chat with neighbours using chemical signals.",
    "facts": [
-    "On the Hudson Bay coast I was 15th of 226 microbes, about 1 of every 100 cells.",
+    "On the Hudson Bay coast I was 15th of 206 microbes, about 1 of every 100 cells.",
     "I build vitamin B12, which many algae need but cannot make themselves.",
     "I can get extra energy by burning a sulfur compound, like a tiny engine.",
     "My cousin Tebo swims, but I have no flagellum, so I drift instead."
@@ -18519,7 +18519,7 @@ window.MM_REAL = {
    "facts": [
     "I have a full set of tools to get energy from a sulfur compound in seawater.",
     "My family is known for eating a tiny alcohol with just one carbon.",
-    "I am about 0.34% of the cells on the Hudson Bay coast slide.",
+    "I am about 0.35% of the cells on the Hudson Bay coast slide.",
     "My cousin Tora is in the same genus but lives in the oil spill tanks."
    ],
    "traits": [
@@ -18641,7 +18641,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Weru, from the Churchill sea-ice tanks on Hudson Bay. I was over three times more common where scientists spilled a little oil. My whole genome was read as one complete circle!",
    "facts": [
     "My genome, all of my DNA, was read as one complete circle. That is rare for a microbe found only in sea water samples.",
-    "In the oiled tanks I made up about 0.28% of cells, but only about 0.08% in clean tanks.",
+    "In the oiled tanks I made up about 0.31% of cells, but only about 0.09% in clean tanks.",
     "I save short pieces of virus DNA in my genome. They help me recognise viruses that attack again.",
     "My relatives often grow a thin stalk and make a new cell at its tip, like a bud."
    ],
@@ -18680,10 +18680,10 @@ window.MM_REAL = {
    "color": "#ed7762",
    "mag": "sea-binette_443",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__S36-B12;g__UBA4592;s__UBA4592 sp905181745",
-   "hello": "Hey, I'm Mugi, a drifting bacterium from the Churchill sea-ice tanks. I'm never common, but I show up in clean tanks, oily tanks and along the coast.",
+   "hello": "Hey, I'm Mugi, a drifting bacterium from the Churchill sea-ice tanks. I'm never common, but I show up in clean tanks and oily tanks.",
    "facts": [
     "I carry two different light-catching proteins, one that pumps and one whose job is unknown.",
-    "I appear on four slides from Churchill and Hudson Bay, but always under 0.2% of cells.",
+    "I appear on three slides from Churchill and Hudson Bay, but always under 0.2% of cells.",
     "My group has only code names, because scientists have never grown it in a lab.",
     "I store phosphate, a nutrient, as long chains to use later."
    ],
@@ -18985,7 +18985,7 @@ window.MM_REAL = {
     "My family eats a tiny food with just one carbon atom.",
     "I keep bits of virus DNA in a CRISPR system to recognise those viruses later.",
     "One of my enzymes, a protein that does a job, lets me get nitrogen from animal waste.",
-    "I am rare in the Churchill tanks, ranked 157th of 193 microbes."
+    "I am rare in the Churchill tanks, ranked 118th of 153 microbes."
    ],
    "traits": [
     "\ud83e\udd44 Eats one-carbon food",
@@ -19110,7 +19110,7 @@ window.MM_REAL = {
    "facts": [
     "My light-catching protein pumps tiny charged bits to make energy from sunlight.",
     "I was found in tanks, on the coast, in sea ice and in the Arctic green layer.",
-    "I was most common in High Arctic sea ice, ranking 26th of 110.",
+    "I was most common in High Arctic sea ice, ranking 26th of 98.",
     "My relatives also live in lakes, so they handle both fresh and salty water."
    ],
    "traits": [
@@ -19192,7 +19192,7 @@ window.MM_REAL = {
     "Many algae cannot make vitamin B12. My genes for building it may help feed them.",
     "A sulfur chemical in seawater gives me extra energy, on top of food.",
     "I have no flagellum, a whip-like tail. I use tiny sticky hairs to grab particles.",
-    "I was rare in the tanks, about 1 in every 1,500 cells."
+    "I was rare in the tanks, about 1 in every 1,300 cells."
    ],
    "traits": [
     "\ud83d\udc8a Makes vitamin B12",
@@ -19231,7 +19231,7 @@ window.MM_REAL = {
    "color": "#ed9462",
    "mag": "sea-binette_575",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Porticoccaceae;g__HTCC2207;s__",
-   "hello": "Hey, I'm Diti, a swimming bacterium from the Churchill ice tanks. I carry four light-catching proteins and a memory system against viruses.",
+   "hello": "Hey, I'm Jehi, a swimming bacterium from the Churchill ice tanks. I carry four light-catching proteins and a memory system against viruses.",
    "facts": [
     "I have four genes for light-catching proteins that make energy from sunlight.",
     "My CRISPR system stores bits of virus DNA so I can block repeat attacks.",
@@ -19280,7 +19280,7 @@ window.MM_REAL = {
     "I have a flagellum, a whip-like tail that spins, and sensors that steer me toward food.",
     "Pumps in my skin push out metals like copper and cadmium before they harm me.",
     "I may send chemical messages so neighbours of my kind know how many of us are nearby.",
-    "I was rare in the Churchill sea-ice tanks, about 6 in every 10,000 cells."
+    "I was rare in the Churchill sea-ice tanks, about 8 in every 10,000 cells."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
@@ -19318,7 +19318,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Micavibrionales;f__Micavibrionaceae;g__GCA-2708415;s__",
    "hello": "Hello! I'm Nobo, from the Churchill sea-ice tanks. In clean tanks I was rare, but in the oil-spill tanks I became the third most common microbe of all.",
    "facts": [
-    "I made up almost 6 in every 100 cells in the oily tanks, but under 1 in 1,000 in clean tanks.",
+    "I made up more than 6 in every 100 cells in the oily tanks, but under 1 in 1,000 in clean tanks.",
     "Relatives in my family attach to other bacteria and feed on them from the outside.",
     "If I am a hunter, the oil may have fed my prey, and then my prey fed me.",
     "My whole genome was read as one loop of DNA."
@@ -19402,7 +19402,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Ascidiaceihabitans;s__Ascidiaceihabitans sp905182105",
    "hello": "Hey, I'm Sufe! My name means I live with sea squirts, but I travel everywhere, from Churchill to the High Arctic. Follow the plankton!",
    "facts": [
-    "In the Arctic green layer, where algae gather, I am about 2% of all cells.",
+    "In the Arctic green layer, where algae gather, I am about 3% of all cells.",
     "I make vitamin B12, which many algae need but cannot make themselves.",
     "In the Churchill tanks I was about ten times more common in oiled water than clean water.",
     "I use a flagellum, a spinning whip-like tail, to swim to food."
@@ -19441,7 +19441,7 @@ window.MM_REAL = {
    "color": "#f4943a",
    "mag": "sea-binette_861",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Sediminibacterium;s__Sediminibacterium sp937911175",
-   "hello": "Hi, I'm Hisi, a Sediminibacterium. My family usually lives in lakes and rivers, but I was found in the salty water near Churchill. Maybe a river carried me there!",
+   "hello": "Hi, I'm Muga, a Sediminibacterium. My family usually lives in lakes and rivers, but I was found in the salty water near Churchill. Maybe a river carried me there!",
    "facts": [
     "Most of my relatives live in fresh water, so finding me in the sea is a clue about rivers.",
     "Rivers like the Churchill River pour fresh water and microbes into Hudson Bay.",
@@ -19484,7 +19484,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Wasa, a swimming bacterium from the Churchill sea-ice tanks. I became far more common when scientists added oil, and I find food by smell.",
    "facts": [
     "My flagellum, a whip-like tail, spins like a propeller, and my sensing genes steer me toward food.",
-    "In the clean tanks I ranked 172nd of 193 microbes, but in the oil tanks I jumped to 31st.",
+    "In the clean tanks I ranked 130th of 153 microbes, but in the oil tanks I jumped to 28th.",
     "When oxygen runs low, I can breathe nitrate, a form of nitrogen, instead.",
     "My genome is complete and in just four pieces, which is rare for DNA sorted from seawater."
    ],
@@ -20074,7 +20074,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Porticoccaceae;g__Porticoccus;s__Porticoccus sp950063125",
    "hello": "Hey, I'm Bewa, a bacterium from the Churchill oil-spill tanks. My relatives can eat oil. I was six times more common where oil was spilled.",
    "facts": [
-    "I made up 0.33% of cells in oiled tanks but only 0.06% in clean tanks.",
+    "I made up 0.37% of cells in oiled tanks but only 0.07% in clean tanks.",
     "My genome has a memory system that stores bits of virus DNA. It helps me block repeat attacks.",
     "I make a natural shield chemical that protects me from salt and cold.",
     "When oxygen runs low, I can breathe nitrate instead."
@@ -20118,7 +20118,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Yoonia;s__",
    "hello": "Hello, I'm Zunu, a rare bacterium from the Churchill sea-ice tanks and Hudson Bay. I recycle sulfur and nitrogen stuff from dead algae and sea animals.",
    "facts": [
-    "I ranked 188th of 193 microbes in the sea-ice tanks, so I am rare there.",
+    "I ranked 145th of 153 microbes in the sea-ice tanks, so I am rare there.",
     "I use tiny hairs to stick to bits of food floating in the water.",
     "I can break down DMSP, a sulfur compound that algae make, and use it as food.",
     "I also break down stuff from dead sea animals, which gives off the fishy smell of the sea."
@@ -20396,7 +20396,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Sulfitobacter;s__Sulfitobacter sp017854675",
    "hello": "Hi, I'm Kiha, a Sulfitobacter from the Churchill oil-spill tanks. I'm one of the ten most common microbes there. I swim, sniff out food, and eat stuff others can't.",
    "facts": [
-    "I was about 2% of all cells in the oil-spill tanks, 9th of 237 kinds.",
+    "I was about 2% of all cells in the oil-spill tanks, 9th of 200 kinds.",
     "I can pull phosphorus out of tough compounds that most microbes cannot break.",
     "My genome is almost 100% complete, so scientists know nearly all my genes.",
     "My cousin Goki is in my genus too, but it preferred the clean tanks."
@@ -20486,13 +20486,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Sulfitobacter;s__Sulfitobacter sp024636495",
    "hello": "Hey, I'm Taki, a Sulfitobacter and one of the top four microbes in the Churchill oil tanks. I catch light, use sulfur compounds and team up with algae.",
    "facts": [
-    "I made up about 4% of all cells in the oil-spill tanks, ranking 4th of 237.",
+    "I made up about 4.5% of all cells in the oil-spill tanks, ranking 4th of 200.",
     "I use a purple pigment to catch light energy, but unlike plants I do not make oxygen.",
     "I can take energy from sulfur compounds, the kind that smell like rotten eggs.",
     "Some of my relatives trade chemicals with tiny algae, helping them grow."
    ],
    "traits": [
-    "\ud83c\udfc6 4% of tank cells",
+    "\ud83c\udfc6 4.5% of tank cells",
     "\ud83d\udfe3 Light-catching pigment",
     "\ud83d\udfe1 Sulfur for energy",
     "\ud83e\udd1d Algae partner"
@@ -20575,7 +20575,7 @@ window.MM_REAL = {
    "color": "#ed62ea",
    "mag": "sea-binette_044",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodospirillales;f__Casp-alpha2;g__;s__",
-   "hello": "Hey, I'm Temi, a swimming bacterium from the Churchill oil spill tanks. I was the 14th most common microbe there, and I can breathe nitrate when oxygen runs low.",
+   "hello": "Hey, I'm Temi, a swimming bacterium from the Churchill oil spill tanks. I was the 13th most common microbe there, and I can breathe nitrate when oxygen runs low.",
    "facts": [
     "I swim with a flagellum, a whip-like tail that spins. I sense chemicals and steer toward food.",
     "When oxygen runs low under the ice, I can breathe nitrate instead, a salt that contains nitrogen.",
@@ -20623,7 +20623,7 @@ window.MM_REAL = {
    "facts": [
     "My genome, my full set of DNA instructions, is 99% complete, so my missing flagellum is real.",
     "I have 16 genes for tiny sticky hairs that help me hold onto particles.",
-    "In the 2024 oiled tanks, about 1 in every 100 cells was me.",
+    "In the 2024 oiled tanks, about 1 in every 90 cells was me.",
     "I make a salt shield compound that keeps water balanced inside my cell."
    ],
    "traits": [
@@ -20707,7 +20707,7 @@ window.MM_REAL = {
     "My enzymes, proteins that cut food, chop up the slimy sugar in brown seaweed.",
     "A light-catching protein helps me make extra energy from sunlight.",
     "I make signal chemicals, so bacteria like me can count each other and act together.",
-    "I was fairly common in the Churchill oil spill tanks, ranking 27th of 237 microbes."
+    "I was fairly common in the Churchill oil spill tanks, ranking 24th of 200 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -20795,7 +20795,7 @@ window.MM_REAL = {
     "I have a flagellum, a spinning whip that pushes me through the water.",
     "My family is known for eating a tiny alcohol with just one carbon.",
     "I can build vitamin B12, which many algae and microbes must get from others.",
-    "I am about 0.65% of the cells in the oil spill tanks."
+    "I am about 0.72% of the cells in the oil spill tanks."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -20882,7 +20882,7 @@ window.MM_REAL = {
     "My flagellum is a whip-like tail that spins like a boat propeller. My sensors tell it which way to steer.",
     "I store extra carbon as tiny plastic-like grains, like packing a lunch for later.",
     "I can turn urea, a waste made by animals, into ammonia that tiny algae can use.",
-    "In the Churchill oil tanks I made up about 0.6% of cells, ranking 40th of 237 microbes."
+    "In the Churchill oil tanks I made up about 0.7% of cells, ranking 37th of 200 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
@@ -20923,7 +20923,7 @@ window.MM_REAL = {
     "I swim with a flagellum, a whip-like tail that spins like a propeller.",
     "A light-catching protein helps me make extra energy from sunlight, but I still need food.",
     "My enzymes, proteins that cut food, chop up the gooey sugar in seaweed.",
-    "I was fairly common in the Churchill oil spill tanks, about 1 in 160 cells."
+    "I was fairly common in the Churchill oil spill tanks, about 1 in 140 cells."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -20965,7 +20965,7 @@ window.MM_REAL = {
     "My relatives grow a thin stalk and bud new cells from its tip, unlike bacteria that split in half.",
     "Each new cell swims with a flagellum, a whip-like tail, then settles and grows its own stalk.",
     "I have genes for tiny hairs that help me stick to surfaces, like oil droplets or ice.",
-    "I made up about 1 of every 200 cells in the oiled tanks."
+    "I made up about 1 of every 185 cells in the oiled tanks."
    ],
    "traits": [
     "\ud83c\udf31 Buds from a stalk",
@@ -21220,7 +21220,7 @@ window.MM_REAL = {
    "color": "#edbc62",
    "mag": "sea-magscot_018",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__RS62;s__RS62 sp002340675",
-   "hello": "Hey, I'm Siju, a swimming bacterium from the Churchill oil-spill tanks. I catch light with a pigment, get energy from sulfur and make a salt-protecting chemical.",
+   "hello": "Hey, I'm Zate, a swimming bacterium from the Churchill oil-spill tanks. I catch light with a pigment, get energy from sulfur and make a salt-protecting chemical.",
    "facts": [
     "I catch light with a pigment like purple bacteria use, but I make no oxygen.",
     "I can get extra energy by changing sulfur chemicals in the water.",
@@ -21314,7 +21314,7 @@ window.MM_REAL = {
     "I have nearly all the genes to build vitamin B12, which many algae must get from bacteria.",
     "I make orange pigments that protect me from sunlight damage, like sunscreen.",
     "I can make a compound that balances salt, so my cell does not dry out in salty water.",
-    "In the 2025 Churchill oil-spill tanks I ranked 51st of 127 microbes."
+    "In the 2025 Churchill oil-spill tanks I ranked 42nd of 102 microbes."
    ],
    "traits": [
     "\ud83d\udc8a Makes vitamin B12",
@@ -21522,7 +21522,7 @@ window.MM_REAL = {
     "Most bacteria split in half, but I grow a small bud that becomes a new cell.",
     "My genome, my full set of DNA instructions, has about 6,400 genes, and about 7 of every 10 have unknown jobs.",
     "I carry many tools that cut apart sugary slime made by algae, tiny plant-like living things.",
-    "I lived in the oil-test tanks at Churchill, where I was rare, about 1 in 400 cells."
+    "I lived in the oil-test tanks at Churchill, where I was rare, about 1 in 360 cells."
    ],
    "traits": [
     "\ud83c\udf88 Budding, not splitting",
@@ -22265,7 +22265,7 @@ window.MM_REAL = {
     "I can pull energy from sulfur compounds, the same stuff that makes rotten eggs smell.",
     "I make a small salt-shield chemical that stops salty water from drying me out.",
     "I can split urea, a waste made by animals, to get nitrogen, a nutrient I need to grow.",
-    "I was a small part of the microbes in the oiled tanks, about 1 in every 600 cells."
+    "I was a small part of the microbes in the oiled tanks, about 1 in every 550 cells."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
@@ -22934,7 +22934,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria swim with, so currents carry me around.",
     "My genes let me pull energy from sulfur leftovers in seawater, like a chemical battery.",
     "I can break down urea, a waste from animals, and use its nitrogen to grow.",
-    "In the 2025 Churchill oil-spill tanks I ranked 36th of 127 microbes counted."
+    "In the 2025 Churchill oil-spill tanks I ranked 30th of 102 microbes counted."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no flagellum",
@@ -23016,7 +23016,7 @@ window.MM_REAL = {
     "I have no tail to swim, but tiny hairs let me hold on to bits of food.",
     "My genes make a full kit of proteins that split urea, a waste, to free its nitrogen.",
     "I have six proteins that cut up the hard coats of tiny sea shrimp.",
-    "I am most common in the green layer where algae gather, about 0.7% of cells."
+    "I am most common in the green layer where algae gather, about 1.1% of cells."
    ],
    "traits": [
     "\ud83e\ude9d Grabby tiny hairs",
@@ -23144,7 +23144,7 @@ window.MM_REAL = {
     "I have 14 genes for gliding. They let me slide over ice and surfaces without a flagellum, the whip-like tail many bacteria use.",
     "I carry a light-catching protein that gives me extra energy in sunlight. It does not make food like photosynthesis does.",
     "Pumps in my skin push out harmful metals like mercury and cadmium. That helps me survive in polluted water.",
-    "I was a small part of the tank crowd, about 1 cell in every 850."
+    "I was a small part of the tank crowd, about 1 cell in every 760."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
@@ -23666,7 +23666,7 @@ window.MM_REAL = {
     "I have 14 gliding genes. They let me slide over ice and bits of algae without a flagellum.",
     "My enzymes, proteins that speed up reactions, cut up slimy sugars from brown seaweed and algae.",
     "I can turn laughing gas, which traps heat in the air, into plain nitrogen gas.",
-    "I was a small part of the tank microbes, about 1 in every 1,000 cells."
+    "I was a small part of the tank microbes, about 1 in every 900 cells."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
@@ -24089,7 +24089,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Pseudoalteromonas;s__Pseudoalteromonas rhizosphaerae",
    "hello": "Hey, I'm a Pseudoalteromonas from the Hudson Bay coast! I swim with a flagellum, a spinning tail, and I break down shells, seaweed and starch.",
    "facts": [
-    "On the Hudson Bay coast I make up about 3% of all cells, ranked 5th of 226.",
+    "On the Hudson Bay coast I make up about 3% of all cells, ranked 5th of 206.",
     "I have enzymes, proteins that cut food apart, for shells, starch, seaweed and plant fibres.",
     "CRISPR is a gene system that remembers viruses so I can fight them next time.",
     "I make a chemical that grabs iron, which is scarce in seawater."
@@ -24221,7 +24221,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp000257665",
    "hello": "Hey, I'm Vipa, a tiny curved microbe from the High Arctic. I am the second most common one on the sea ice slide, and I use a light-catching protein for energy.",
    "facts": [
-    "I make up about 4% of cells in High Arctic sea ice and surface water, second of 110.",
+    "I make up about 4% of cells in High Arctic sea ice and surface water, second of 98.",
     "My light-catching protein pumps with sunlight, like a small solar panel.",
     "My genome, my full set of instructions, holds only about 1,300 genes.",
     "I can stockpile phosphate, a nutrient, for times when food is scarce."
@@ -24261,7 +24261,7 @@ window.MM_REAL = {
    "color": "#f43d4a",
    "mag": "sea-binette_558",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__JL08;s__",
-   "hello": "Hey, I'm Fune, a bacterium from Hudson Bay. I use sulfur compounds for energy and make vitamin B12. I chat with neighbours using chemical signals.",
+   "hello": "Hey, I'm Siwo, a bacterium from Hudson Bay. I use sulfur compounds for energy and make vitamin B12. I chat with neighbours using chemical signals.",
    "facts": [
     "I can get extra energy by changing sulfur compounds in seawater.",
     "I eat a sulfur compound that algae make. It gives the sea its smell.",
@@ -24429,7 +24429,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA9320;g__UBA987;s__",
    "hello": "Hey, I'm Gotu, a rare drifting bacterium from the Churchill sea-ice tanks. Scientists only found about half my genome, so I am still a bit of a mystery.",
    "facts": [
-    "I was one of the rarest microbes in the tanks, ranked 206th of 237.",
+    "I was one of the rarest microbes in the tanks, ranked 171st of 200.",
     "Only about 58% of my genome, my full set of genes, was found.",
     "My genes may turn a heat-trapping gas into harmless nitrogen, the main gas in air."
    ],
@@ -24508,7 +24508,7 @@ window.MM_REAL = {
     "I have a flagellum, a spinning tail, and genes for swimming toward tasty chemicals.",
     "I make a natural salt shield that keeps water inside me in salty seawater.",
     "I can get phosphorus, a key nutrient, from tough compounds most living things cannot use.",
-    "I am rare in the Churchill oil spill tanks, ranked 211th of 237."
+    "I am rare in the Churchill oil spill tanks, ranked 175th of 200."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -24585,7 +24585,7 @@ window.MM_REAL = {
    "color": "#efea5e",
    "mag": "sea-binette_871",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__BMS3Bbin11;f__BMS3Bbin11;g__BMS3Bbin11;s__BMS3Bbin11 sp033791885",
-   "hello": "Hey, I'm Jihe, from the Hudson Bay coast. I get energy from sulfur and hydrogen, and I use it to turn carbon dioxide into food, all without sunlight.",
+   "hello": "Hey, I'm Ziro, from the Hudson Bay coast. I get energy from sulfur and hydrogen, and I use it to turn carbon dioxide into food, all without sunlight.",
    "facts": [
     "I carry the same carbon-fixing enzyme that plants use, but I power it with chemicals instead of light.",
     "My energy can come from sulfide, the rotten-egg smelling gas, or from hydrogen gas.",
@@ -24675,7 +24675,7 @@ window.MM_REAL = {
     "I carry RuBisCO, the same protein plants use to grab carbon dioxide from the air or water.",
     "I make a small salt-shield molecule that keeps salt from drying out my insides.",
     "I store extra carbon as tiny granules, like a pantry for hungry times.",
-    "I was rare in the tanks, ranked 217th of 237 microbes."
+    "I was rare in the tanks, ranked 181st of 200 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -24714,7 +24714,7 @@ window.MM_REAL = {
    "facts": [
     "I have no flagellum, the whip-like tail many bacteria swim with. Nine gliding genes help me slide instead.",
     "My enzymes, proteins that cut food apart, break down other proteins into pieces I can eat.",
-    "In the Churchill oil spill tanks I ranked 218th of 237 microbes, so I am quite rare.",
+    "In the Churchill oil spill tanks I ranked 182nd of 200 microbes, so I am quite rare.",
     "I have genes that probably make a yellow or orange colour that protects me from sunlight."
    ],
    "traits": [
@@ -24754,7 +24754,7 @@ window.MM_REAL = {
     "I lack a working flagellum, the whip-like tail many bacteria swim with. I float with the currents instead.",
     "I have a light-catching protein that pumps tiny particles with green light. It gives me a little bonus energy.",
     "I make vitamin B12. Many algae, tiny plant-like living things, cannot make it and must get it from bacteria.",
-    "In the Arctic green layer, I was the 7th most common of 136 microbes, almost 3 of every 100 cells."
+    "In the Arctic green layer, I was the 2nd most common of 137 microbes, almost 4.5 of every 100 cells."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
@@ -24881,7 +24881,7 @@ window.MM_REAL = {
    "color": "#90f43d",
    "mag": "sea-binette_711",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodospirillales;f__Casp-alpha2;g__UBA1479;s__",
-   "hello": "Hey, I'm Soji, a swimming bacterium from the Churchill oil spill tanks. I steer toward food, make vitamin B12 and can both build and break phosphorus compounds.",
+   "hello": "Hey, I'm Kere, a swimming bacterium from the Churchill oil spill tanks. I steer toward food, make vitamin B12 and can both build and break phosphorus compounds.",
    "facts": [
     "I have all six main genes for steering toward food, like a tiny compass.",
     "I can make special phosphorus compounds and also break them apart.",
@@ -24970,7 +24970,7 @@ window.MM_REAL = {
    "color": "#62ede8",
    "mag": "sea-binette_716",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Emcibacteraceae;g__Pseudemcibacter;s__Pseudemcibacter sp018675425",
-   "hello": "Hey, I'm Hida, a drifting bacterium from the Churchill sea-ice tanks and the Hudson Bay coast. I catch sunlight with a light-catching protein to get extra energy.",
+   "hello": "Hey, I'm Juko, a drifting bacterium from the Churchill sea-ice tanks and the Hudson Bay coast. I catch sunlight with a light-catching protein to get extra energy.",
    "facts": [
     "My light-catching protein uses sunlight to pump charged particles, giving me extra energy.",
     "I make my own pigment that this protein needs to catch light.",
@@ -25146,7 +25146,7 @@ window.MM_REAL = {
     "My species name means Arctic, because it was first found in Arctic water."
    ],
    "traits": [
-    "\ud83c\udfc6 Rank 1 of 226",
+    "\ud83c\udfc6 Rank 1 of 206",
     "\ud83c\udf3f Seaweed sugar eater",
     "\ud83e\udd90 Eats shell stuff",
     "\ud83c\udf00 Flagellum swimmer",
@@ -25184,7 +25184,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas sabulinigri_A",
    "hello": "Hey, I'm Hally, a salt-loving swimmer from the Hudson Bay coast. I was the second most common microbe there, and my whole genome was found in one complete piece.",
    "facts": [
-    "I made up about 12% of all cells counted on the Hudson Bay Coast slide, ranking 2nd of 226 microbes.",
+    "I made up about 13% of all cells counted on the Hudson Bay Coast slide, ranking 2nd of 206 microbes.",
     "My flagellum, a spinning whip-like tail, plus many chemical sensors let me swim toward food.",
     "I make a special salt-balancing substance, so water does not rush out of me.",
     "My genome, my full set of DNA, is about 3.9 million letters in a single circle."
@@ -25230,7 +25230,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Marinomonadaceae;g__Marinomonas;s__Marinomonas arenicola",
    "hello": "Hey, I'm Fevi, one of the top three microbes on the Hudson Bay coast near Churchill and Chesterfield Inlet. I swim, I sniff out food, and I make my own salt shield.",
    "facts": [
-    "On the Hudson Bay coast I made up about 4.7% of all cells counted, ranking 3rd of 226 microbes.",
+    "On the Hudson Bay coast I made up about 4.8% of all cells counted, ranking 3rd of 206 microbes.",
     "I make a small molecule that balances water in my cell when the sea gets saltier.",
     "Vitamin B12 is needed by many algae, but they cannot make it. Bacteria like me can.",
     "I carry cold-shock proteins that help my cell keep working in near-freezing water."
@@ -25320,7 +25320,7 @@ window.MM_REAL = {
    "color": "#62edba",
    "mag": "sea-binette_327",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Shewanellaceae;g__Shewanella;s__Shewanella vesiculosa",
-   "hello": "Hey, I'm Shewi, a Shewanella! I rank seventh out of 226 microbes on the Hudson Bay coast. I swim, sniff out food, and grab iron from seawater.",
+   "hello": "Hey, I'm Shewi, a Shewanella! I rank seventh out of 206 microbes on the Hudson Bay coast. I swim, sniff out food, and grab iron from seawater.",
    "facts": [
     "My species name means bubbly, because my relatives release tiny bubbles from their outer skin.",
     "I make an omega-3 fat, like the one in fish oil, that keeps my skin bendy in icy water.",
@@ -25367,7 +25367,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Aliivibrio;s__Aliivibrio salmonicida",
    "hello": "Hi, I'm Zata, a cold-loving sea microbe from the Hudson Bay coast. I swim fast, sniff out food, and munch on the shells of tiny sea animals.",
    "facts": [
-    "I am one of the most common microbes on the Hudson Bay Coast slide, 10th of 226.",
+    "I am one of the most common microbes on the Hudson Bay Coast slide, 10th of 206.",
     "Many of my enzymes break down the hard shells of tiny shrimp-like animals.",
     "I make my own iron-catching chemicals to grab scarce iron from seawater.",
     "My species can make farmed salmon sick in cold water, but it does not harm people."
@@ -25414,7 +25414,7 @@ window.MM_REAL = {
     "My genome has about 5,300 genes, many more than most sea microbes, so I can do lots of jobs.",
     "I swim with a flagellum, a whip-like tail, and I have over 40 genes for sensing food.",
     "I can make vitamin B12, which many algae need but cannot make themselves.",
-    "On the Hudson Bay coast I was the 11th most common of 226 microbes."
+    "On the Hudson Bay coast I was the 11th most common of 206 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -25459,7 +25459,7 @@ window.MM_REAL = {
    "facts": [
     "I swim with a flagellum, a whip-like tail, and steer toward food I can sense.",
     "I make many enzymes, proteins that speed up reactions, for cutting proteins, starch and seaweed sugars.",
-    "I rank 12th out of 226 microbes on the Hudson Bay coast.",
+    "I rank 12th out of 206 microbes on the Hudson Bay coast.",
     "I carry several cold shock proteins that help my body keep working near freezing."
    ],
    "traits": [
@@ -25540,7 +25540,7 @@ window.MM_REAL = {
     "I have a flagellum, a spinning whip-like tail, and fourteen genes for swimming toward food.",
     "My enzymes, proteins that cut food apart, chop up the slime in brown seaweed.",
     "I may make special fats like omega-3s, which keep my cell soft in freezing water.",
-    "I was one of the commoner microbes on the Hudson Bay coast, ranked 17th of 226."
+    "I was one of the commoner microbes on the Hudson Bay coast, ranked 17th of 206."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -25664,7 +25664,7 @@ window.MM_REAL = {
    "color": "#3df473",
    "mag": "sea-binette_823",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Psychromonadaceae;g__Psychromonas;s__",
-   "hello": "Hey, I'm Juta, a cold-loving bacterium from the Hudson Bay coast. I swim with a flagellum, follow the smell of food, and chop up slimy seaweed sugars.",
+   "hello": "Hey, I'm Mago, a cold-loving bacterium from the Hudson Bay coast. I swim with a flagellum, follow the smell of food, and chop up slimy seaweed sugars.",
    "facts": [
     "My genus name, Psychromonas, means cold unit, and some cousins live inside sea ice.",
     "I have ten enzymes, proteins that cut things, that break down the slimy sugar in kelp.",
@@ -25956,7 +25956,7 @@ window.MM_REAL = {
     "My light-catching protein sits in my skin upside-down compared to other ones, and its job is unknown.",
     "I can break down a sulfur substance made by algae, which helps give the sea its smell.",
     "I take in protective molecules that help me handle salty water.",
-    "I am the 36th most common microbe out of 226 on the coast slide."
+    "I am the 35th most common microbe out of 206 on the coast slide."
    ],
    "traits": [
     "\ud83d\udd26 Mystery light protein",
@@ -26080,7 +26080,7 @@ window.MM_REAL = {
    "color": "#62b9ed",
    "mag": "sea-binette_136",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Cognaticolwellia;s__Cognaticolwellia sp003971255",
-   "hello": "Hey, I'm Puke, a cold-loving sea microbe from the Hudson Bay coast. I swim with a flagellum, smell my way to food, and can breathe nitrate when air runs low.",
+   "hello": "Hey, I'm Kogo, a cold-loving sea microbe from the Hudson Bay coast. I swim with a flagellum, smell my way to food, and can breathe nitrate when air runs low.",
    "facts": [
     "My flagellum, a spinning tail, pushes me toward food that I smell in the water.",
     "When the air runs out, I breathe nitrate instead and turn it into nitrogen gas.",
@@ -26433,7 +26433,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Bolu, a gliding bacterium found from Hudson Bay to deep Arctic water. I catch light with a special protein when I'm near the surface.",
    "facts": [
     "I was found on four slides: the Hudson Bay coast, sea ice, the green layer and deep water.",
-    "I was most common in deep Arctic water, ranking 17th of 109 microbes.",
+    "I was most common in deep Arctic water, ranking 17th of 107 microbes.",
     "A light-catching protein in my skin helps me make energy from sunlight.",
     "Seven of my genes help me glide on surfaces instead of swimming."
    ],
@@ -26518,7 +26518,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marifrigoribacter;s__",
    "hello": "Hey, I'm Bogo! I'm one of the most common microbes in the Arctic green layer, and I ride sinking algae bits into the deep. Up in the green, down in the deep!",
    "facts": [
-    "In the Arctic green layer, where algae gather, I am about 2% of all cells.",
+    "In the Arctic green layer, where algae gather, I am about 4% of all cells.",
     "I am also found 80 to 200 metres down, where it is always dark.",
     "A light-catching protein lets me make a little energy from sunlight without being a plant.",
     "I have about fifty tools for cutting proteins, so I recycle leftovers from algae."
@@ -27231,7 +27231,7 @@ window.MM_REAL = {
    "color": "#ed62d0",
    "mag": "sea-binette_712",
    "lineage": "d__Bacteria;p__;c__;o__;f__;g__;s__",
-   "hello": "Hey, I'm Goba, a bacterium from the Hudson Bay coast that fits no known group. I breathe oxygen, but I can switch to nitrite when oxygen runs low.",
+   "hello": "Hey, I'm Mipu, a bacterium from the Hudson Bay coast that fits no known group. I breathe oxygen, but I can switch to nitrite when oxygen runs low.",
    "facts": [
     "Scientists know I am a bacterium, but not which big group I belong to.",
     "When oxygen runs low, I may breathe nitrite instead, a nitrogen compound.",
@@ -27483,7 +27483,7 @@ window.MM_REAL = {
     "I catch light with a pigment like the one in purple bacteria, but I make no oxygen.",
     "I use light for extra energy while I keep eating food from the water.",
     "I can also get energy by changing sulfur chemicals in the water.",
-    "I was fairly common in the 2025 Churchill tanks, ranking 41st of 127 microbes."
+    "I was fairly common in the 2025 Churchill tanks, ranking 33rd of 102 microbes."
    ],
    "traits": [
     "\ud83d\udfe3 Light-catching pigment",
@@ -27692,7 +27692,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria swim with. I drift with the water instead.",
     "One of my light-catching proteins pumps tiny charged bits across my skin to make energy.",
     "My genome is a small set of genes, so I need only a little food to grow.",
-    "In the 2025 sea-ice tanks at Churchill, I was the 22nd most common of 127 microbes."
+    "In the 2025 sea-ice tanks at Churchill, I was the 18th most common of 102 microbes."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no flagellum",
@@ -27853,7 +27853,7 @@ window.MM_REAL = {
    "color": "#edd662",
    "mag": "sea-binette_714",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__",
-   "hello": "Hey, I'm Tere, a swimming bacterium from the Hudson Bay coast. I catch sunlight with a special protein and may help break down benzene, a ring from oil.",
+   "hello": "Hey, I'm Mimo, a swimming bacterium from the Hudson Bay coast. I catch sunlight with a special protein and may help break down benzene, a ring from oil.",
    "facts": [
     "My genome has every step for turning benzene, a ring-shaped part of oil, into an easier compound.",
     "A light-catching protein gives me a little extra energy from sunlight.",
@@ -27901,7 +27901,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Hel1-33-131;s__Hel1-33-131 sp018608625",
    "hello": "Hey, I'm Taza! I'm one of the more common microbes in the Arctic Ocean's green layer. I break down the tough fibres in algae walls.",
    "facts": [
-    "I make up about 1.2% of cells in the Arctic green layer, 17th of 136.",
+    "I make up about 1.9% of cells in the Arctic green layer, 12th of 137.",
     "I have many enzymes, proteins that cut things, for tough plant and algae fibres.",
     "Decomposers like me return carbon and nutrients to the ocean food web.",
     "My genus has only a code name, so scientists know little about it."
@@ -27982,7 +27982,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__PS1;f__Pseudothioglobaceae;g__Pseudothioglobus;s__Pseudothioglobus sp905620445",
    "hello": "Hey, I'm Pife, a Pseudothioglobus. In deep Arctic water I'm the second most common microbe on my slide. I get energy from sulfur and can turn carbon dioxide into food.",
    "facts": [
-    "I make up about 3.5% of the microbes in the deep Arctic samples.",
+    "I make up about 3.7% of the microbes in the deep Arctic samples.",
     "I burn tiny sulfur compounds for energy, like a stove burns wood.",
     "I can turn carbon dioxide from the water into sugar, even in the dark.",
     "A light-catching protein lets me use sunlight when I drift up near the surface."
@@ -28235,7 +28235,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__SGZJ01;s__SGZJ01 sp905182835",
    "hello": "Hey, I'm Kibo! I'm one of the most common bacteria in the deep, dark Arctic Ocean. I glide over sinking bits of algae and break down their sugars.",
    "facts": [
-    "I rank 7th of 121 kinds of microbes in deep Arctic water, down to 200 metres.",
+    "I rank 7th of 107 kinds of microbes in deep Arctic water, down to 200 metres.",
     "I eat marine snow, the bits of dead algae and waste that sink from above.",
     "I carry a light-catching protein that pumps with sunlight, useful when I live near the surface.",
     "My genus has only a code name, because scientists have never grown it in a lab."
@@ -28359,7 +28359,7 @@ window.MM_REAL = {
    "color": "#ebb062",
    "mag": "sea-binette_863",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
-   "hello": "Hey, I'm Ropu, a Polaribacter from the Hudson Bay coast. I glide without a flagellum, and I use a light-catching protein to get extra energy from sunlight.",
+   "hello": "Hey, I'm Nifu, a Polaribacter from the Hudson Bay coast. I glide without a flagellum, and I use a light-catching protein to get extra energy from sunlight.",
    "facts": [
     "My genus name, Polaribacter, means polar bacterium, because my family was first found in cold polar seas.",
     "I carry a light-catching protein that uses sunlight to pump energy into my cell.",
@@ -28960,7 +28960,7 @@ window.MM_REAL = {
     "Tiny sticky hairs on my surface help me hold onto drifting bits.",
     "I can get extra energy by burning a sulfur compound, like a tiny engine.",
     "My enzymes, proteins that cut food apart, chop up seaweed slime and plant fibres.",
-    "I am rare on the Hudson Bay coast, ranked 191st of 226 microbes."
+    "I am rare on the Hudson Bay coast, ranked 185th of 206 microbes."
    ],
    "traits": [
     "\ud83e\ude9d Tiny sticky hairs",
@@ -29001,7 +29001,7 @@ window.MM_REAL = {
     "In deep Arctic water, 80 to 200 metres down, about 1 in every 30 cells counted was me.",
     "I have no flagellum, the whip-like tail many bacteria swim with. I drift and grab on with tiny hairs.",
     "I eat small leftover molecules, like sulfur compounds that algae release and simple alcohols.",
-    "I was found in four places: the Hudson Bay coast, Arctic sea ice, the green layer and deep water."
+    "I was found in three places: the Hudson Bay coast, the green layer and deep water."
    ],
    "traits": [
     "\ud83c\udf0a Drifter, no flagellum",
@@ -29041,7 +29041,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria swim with, so I float with the currents.",
     "Algae make a sulfur compound called DMSP. When they die, I break it down for food and energy.",
     "My genome is small but complete, and I can still build vitamin B12 that many algae need.",
-    "In deep Arctic samples I made up almost 1 in every 100 cells, ranking 31st of 121 microbes."
+    "In deep Arctic samples I made up almost 1 in every 100 cells, ranking 29th of 107 microbes."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
@@ -29207,7 +29207,7 @@ window.MM_REAL = {
     "I have a flagellum, a whip-like tail that spins like a propeller. Sensors on my surface steer me toward food.",
     "When oxygen runs low, I can use nitrate, a nitrogen nutrient, to breathe instead.",
     "I can pull phosphorus out of tough compounds that most living things cannot use.",
-    "On the Hudson Bay coast I was rare, about 6 out of every 10,000 cells counted."
+    "On the Hudson Bay coast I was rare, about 7 out of every 10,000 cells counted."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
@@ -29327,7 +29327,7 @@ window.MM_REAL = {
     "I have no flagellum, but tiny hairs let me grab and pull along surfaces.",
     "My enzymes, proteins that do jobs, let me use tiny amounts of natural alcohol as food.",
     "I have cold-shock proteins that keep my parts working in freezing water.",
-    "I was very rare on the Hudson Bay coast, ranked 208th of 226 microbes."
+    "I was very rare on the Hudson Bay coast, ranked 199th of 206 microbes."
    ],
    "traits": [
     "\ud83e\ude9d Tiny grabbing hooks",
@@ -29466,7 +29466,7 @@ window.MM_REAL = {
    "facts": [
     "I have two different light-catching proteins that help me make energy from sunlight.",
     "My genome is small, about 1.3 million DNA letters, so I depend on neighbours for some needs.",
-    "I'm rare on the Hudson Bay coast, ranked 212th of 226 microbes.",
+    "I'm rare on the Hudson Bay coast, ranked 203rd of 206 microbes.",
     "Rivers like the Churchill bring fresh water, and maybe freshwater microbes like me, into the bay."
    ],
    "ownText": true
@@ -29479,7 +29479,7 @@ window.MM_REAL = {
    "color": "#afed62",
    "mag": "sea-binette_822",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__TMED109;f__TMED109;g__TMED109;s__TMED109 sp963934475",
-   "hello": "Hi, I'm Kore, a bacterium from the Hudson Bay coast. My group has only a code name, TMED109. I break down urea, a waste made by animals.",
+   "hello": "Hi, I'm Seku, a bacterium from the Hudson Bay coast. My group has only a code name, TMED109. I break down urea, a waste made by animals.",
    "facts": [
     "Animals release a waste called urea, and one of my enzymes turns it into food.",
     "I have genes for handling sulfide, the rotten-egg smelling gas, which may give me extra energy.",
@@ -29563,7 +29563,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Nonlabens;s__Nonlabens sp047636915",
    "hello": "Hey, I'm Nonny, a gliding bacterium from High Arctic sea ice. I use a light-catching protein for bonus energy, and I'm one of the most common microbes in the ice.",
    "facts": [
-    "In the Arctic sea ice samples I ranked 9th of 110 microbes, making up almost 2 of every 100 cells.",
+    "In the Arctic sea ice samples I ranked 9th of 98 microbes, making up almost 1.8 of every 100 cells.",
     "A light-catching protein pumps tiny charged particles out of my cell, which helps me make energy.",
     "I have 13 genes for gliding, so I slide over ice and algae instead of swimming.",
     "My genes for orange pigments may protect me from strong summer light reflecting off the ice."
@@ -29650,7 +29650,7 @@ window.MM_REAL = {
    "color": "#713df4",
    "mag": "sea-magscot_017",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Nonlabens;s__Nonlabens sp002831625",
-   "hello": "Hey, I'm Teza! My genus name means 'not gliding', but I have 15 gliding genes. I live in Arctic sea ice and catch light with a special protein.",
+   "hello": "Hey, I'm Roha! My genus name means 'not gliding', but I have 15 gliding genes. I live in Arctic sea ice and catch light with a special protein.",
    "facts": [
     "My genus is called Nonlabens, which means not gliding, yet I carry 15 gliding genes.",
     "A light-catching protein pumps tiny particles to make energy from sunlight.",
@@ -29694,7 +29694,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hello! I'm Kolu, a Polaribacter from High Arctic sea ice. I glide instead of swimming, and I eat the sugars made by ice algae.",
    "facts": [
-    "I am one of the more common microbes in the Arctic sea ice samples, about 1 in 65 cells.",
+    "I am one of the more common microbes in the Arctic sea ice samples, about 1 in 62 cells.",
     "I move by gliding along surfaces instead of using a flagellum, a whip-like tail.",
     "My genome has enzymes, proteins that speed up reactions, for breaking starch and other algae sugars.",
     "I make orange pigments that may protect me from strong light on the ice."
@@ -29758,7 +29758,7 @@ window.MM_REAL = {
     "Flavobacterium glide using surface proteins that move like a conveyor belt.",
     "A light-catching protein helps me make energy from sunlight, but it does not make food like photosynthesis.",
     "My enzymes, proteins that speed up reactions, break down starch stored by ice algae.",
-    "In the Arctic sea ice samples I ranked 13th of 110 microbes, about 1 in 65 cells."
+    "In the Arctic sea ice samples I ranked 13th of 98 microbes, about 1 in 65 cells."
    ],
    "ownText": true,
    "pigment": "yellow"
@@ -29776,7 +29776,7 @@ window.MM_REAL = {
     "When seawater freezes, salt is pushed into tiny brine tunnels inside the ice. I live in those salty, freezing tunnels.",
     "A light-catching protein in my skin pumps tiny charged bits, giving me extra energy without making sugar.",
     "I have genes to make vitamin B12, which many algae need but cannot make themselves.",
-    "In sea-ice samples I made up about 1 of every 65 cells, ranking 14th of 110 microbes."
+    "In sea-ice samples I made up about 1 of every 65 cells, ranking 14th of 98 microbes."
    ],
    "traits": [
     "\ud83e\uddca Common in sea ice",
@@ -29818,7 +29818,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Porticoccaceae;g__HTCC2207;s__HTCC2207 sp905182275",
    "hello": "Hey, I'm Viri, from the SAR92 group of ocean bacteria. I'm one of the most common microbes in the High Arctic, from the sea ice down to 200 metres.",
    "facts": [
-    "I ranked about 15th or 16th of all microbes in sea ice, the green layer and deep water.",
+    "I ranked between 10th and 16th of all microbes in sea ice, the green layer and deep water.",
     "A light-catching protein in my skin pumps tiny charged bits, giving me bonus energy on sunny days.",
     "I break down sugars that algae make, returning their carbon to the ocean food web.",
     "I swim with a flagellum, a whip-like tail that spins like a propeller."
@@ -29861,7 +29861,7 @@ window.MM_REAL = {
    "facts": [
     "I swim with a flagellum, a spinning whip-like tail.",
     "I can break down urea, a waste made by animals, to get nitrogen.",
-    "I am about 1.4% of cells in the Arctic sea ice samples, 17th of 110.",
+    "I am about 1.4% of cells in the Arctic sea ice samples, 17th of 98.",
     "I have a light-catching protein that helps me make energy from sunlight."
    ],
    "traits": [
@@ -29907,7 +29907,7 @@ window.MM_REAL = {
     "Sea ice has tiny tunnels filled with very salty, cold water. That is my home.",
     "I swim with a flagellum, a whip-like tail, and steer toward the smell of food.",
     "I have genes for gas bubbles, which may help me float like a tiny balloon.",
-    "In High Arctic ice samples, about 1 in every 100 cells counted was me."
+    "In High Arctic ice samples, about 1 in every 90 cells counted was me."
    ],
    "traits": [
     "\ud83e\uddca Lives in sea ice",
@@ -30249,7 +30249,7 @@ window.MM_REAL = {
    "color": "#62ed7e",
    "mag": "sea-dastool-lorbin_043",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__JBLHOS01;s__JBLHOS01 sp047623825",
-   "hello": "Hey, I'm Vohu, a swimming bacterium from High Arctic sea ice. I catch light with a special protein and make a salt-shield molecule for the salty pockets inside ice.",
+   "hello": "Hey, I'm Boza, a swimming bacterium from High Arctic sea ice. I catch light with a special protein and make a salt-shield molecule for the salty pockets inside ice.",
    "facts": [
     "Sea ice has tiny pockets of very salty water, and that is where I live.",
     "I make a small salt-shield molecule that keeps salt from drying out my insides.",
@@ -30423,7 +30423,7 @@ window.MM_REAL = {
    "color": "#f1bf73",
    "mag": "sea-binette_637",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
-   "hello": "Hello, I'm Paje, a gliding bacterium from High Arctic sea ice. I catch light with a special pump and eat sugars made by ice algae.",
+   "hello": "Hello, I'm Kilu, a gliding bacterium from High Arctic sea ice. I catch light with a special pump and eat sugars made by ice algae.",
    "facts": [
     "My light-catching protein pumps tiny charged bits to make energy from sunlight.",
     "I glide using special proteins instead of a flagellum, a whip-like tail.",
@@ -30790,7 +30790,7 @@ window.MM_REAL = {
     "I can make vitamin B12. Many algae cannot make it, so bacteria like me help them grow.",
     "I can split urea, a waste made by animals, to get nitrogen for building my cells.",
     "I may lack a flagellum, the whip-like tail many bacteria swim with, so I float and grab with tiny hairs.",
-    "In the green layer I was about 1 in every 100 cells, ranking 20th of 136."
+    "In the green layer I was about 1 in every 100 cells, ranking 15th of 137."
    ],
    "traits": [
     "\ud83d\udc8a Makes vitamin B12",
@@ -31292,7 +31292,7 @@ window.MM_REAL = {
     "My light-catching protein pumps particles out of my cell using sunlight. That gives me a little extra energy.",
     "I have a flagellum, a whip-like tail, but I am missing most genes for steering toward food.",
     "I can make vitamin B12, which many algae need but cannot make themselves.",
-    "In Arctic sea ice samples I made up about 0.35% of cells, ranking 64th of 110 microbes."
+    "In Arctic sea ice samples I made up about 0.36% of cells, ranking 61st of 98 microbes."
    ],
    "traits": [
     "\u2600\ufe0f Light-catching pump",
@@ -31897,7 +31897,7 @@ window.MM_REAL = {
     "I make vitamin B12, which many algae need but cannot make themselves.",
     "I drift with the currents instead of swimming, so I save energy.",
     "I break down DMSP, a chemical algae make, which keeps sulfur moving in the sea.",
-    "I am about 1% of all cells in the Arctic green layer."
+    "I am about 1.5% of all cells in the Arctic green layer."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no tail",
@@ -31932,7 +31932,7 @@ window.MM_REAL = {
    "color": "#f49d3d",
    "mag": "sea-magscot_557",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__",
-   "hello": "Hey, I'm Pavo, an Aquiluna from High Arctic sea ice. I'm a tiny curved bacterium, and most of my close relatives live in lakes and ponds, not the ocean.",
+   "hello": "Hey, I'm Jute, an Aquiluna from High Arctic sea ice. I'm a tiny curved bacterium, and most of my close relatives live in lakes and ponds, not the ocean.",
    "facts": [
     "My group of bacteria is famous for being ultra-small, small enough to slip through some filters.",
     "My close relatives mostly live in fresh water like lakes and ponds.",
@@ -32098,7 +32098,7 @@ window.MM_REAL = {
    "color": "#f99e3e",
    "mag": "sea-binette_860",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__UBA9145;s__",
-   "hello": "Hey, I'm Rogu, a gadget-packed bacterium from High Arctic sea ice. I can swim, float with gas bubbles, catch light with a special protein, and make vitamin B12.",
+   "hello": "Hey, I'm Sake, a gadget-packed bacterium from High Arctic sea ice. I can swim, float with gas bubbles, catch light with a special protein, and make vitamin B12.",
    "facts": [
     "My genome, my full set of DNA instructions, is 100% complete, so scientists can see all my tools.",
     "I carry genes for gas bubbles that can make a cell float higher toward light.",
@@ -32367,7 +32367,7 @@ window.MM_REAL = {
     "I live in sea ice and the cold water right under it, in the High Arctic.",
     "A light-catching protein in my skin uses sunlight to help me make energy.",
     "I glide on surfaces instead of swimming with a flagellum, a whip-like tail.",
-    "I am rare in my habitat, ranking 104th out of 110 microbes."
+    "I am rare in my habitat, ranking 97th out of 98 microbes."
    ],
    "traits": [
     "\ud83d\udef7 Glides, no flagellum",
@@ -32449,7 +32449,7 @@ window.MM_REAL = {
    "facts": [
     "My name means cold sea bacterium, and I live in near-freezing Arctic water.",
     "I have a light-catching protein that pumps energy into my cell when sunlight hits it.",
-    "I am about 1 in 54 cells in the green layer, ranking 13th of 136.",
+    "I am about 1 in 35 cells in the green layer, ranking 8th of 137.",
     "I was also fairly common in the 2025 Churchill oil-spill tank experiment."
    ],
    "traits": [
@@ -32493,7 +32493,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria use. Instead, gliding genes let me slide over surfaces.",
     "My enzymes, proteins that speed up reactions, cut big algae sugars into small pieces I can eat.",
     "A light-catching protein in my skin pumps tiny particles with sunlight, giving me a little extra energy.",
-    "In the Arctic green layer I was 14th of 136 microbes, about 1.5 of every 100 cells."
+    "In the Arctic green layer I was 9th of 137 microbes, about 2.4 of every 100 cells."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
@@ -32536,7 +32536,7 @@ window.MM_REAL = {
     "I have a flagellum, a spinning whip-like tail at one end of my body, so I can swim toward food.",
     "Many algae cannot make vitamin B12. I have the full gene set to build it, so I may share it with them.",
     "I can also take energy from a sulfur salt, a bit like burning a snack.",
-    "In the green layer I made up about 1 of every 80 cells counted, ranking 16th of 136 microbes."
+    "In the green layer I made up about 1 of every 50 cells counted, ranking 11th of 137 microbes."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
@@ -32581,7 +32581,7 @@ window.MM_REAL = {
     "My light-catching protein pumps tiny charged particles out of my cell. That gives me extra energy, but it makes no food.",
     "I am a decomposer that chops up protein leftovers from algae, the tiny plant-like living things of the sea.",
     "My genome, all my DNA instructions, is small and complete, with about 2,100 genes.",
-    "In the green layer, I made up about 1 of every 93 cells counted, ranking 18th of 136."
+    "In the green layer, I made up about 1 of every 60 cells counted, ranking 13th of 137."
    ],
    "traits": [
     "\u2600\ufe0f Light-catching pump",
@@ -32624,7 +32624,7 @@ window.MM_REAL = {
     "My name Polaribacter means polar bacterium, and my relatives live in cold seas near both poles.",
     "I have 15 genes for gliding, so I slide over algae and bits of dead matter instead of swimming.",
     "My enzymes, proteins that speed up reactions, chop the slimy sugars of algae into pieces I can eat.",
-    "In the Arctic green layer, I was one of the more common microbes, about 1 in 115 cells."
+    "In the Arctic green layer, I was one of the more common microbes, about 1 in 75 cells."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
@@ -32664,7 +32664,7 @@ window.MM_REAL = {
     "I have a light-catching protein that pumps tiny charged bits, giving me extra energy.",
     "I can make vitamin B12, which many algae need but cannot make themselves.",
     "I have a full set of genes to split urea and free its nitrogen.",
-    "I am about 0.8% of cells in the green layer, ranking 24th of 136."
+    "I am about 1.2% of cells in the green layer, ranking 19th of 137."
    ],
    "traits": [
     "\ud83c\udf08 Light-powered pump",
@@ -32709,7 +32709,7 @@ window.MM_REAL = {
     "My light-catching protein pumps tiny charged bits out of my skin. This stores energy, but it does not make food.",
     "Algae store sugar in long chains. My enzymes cut those chains so I can eat the pieces.",
     "I make special proteins that help me keep working when the water is near freezing.",
-    "In the Arctic green layer I ranked 25th of 136 microbes, about 1 in every 130 cells."
+    "In the Arctic green layer I ranked 20th of 137 microbes, about 1 in every 85 cells."
    ],
    "traits": [
     "\ud83c\udf08 Light-powered pump",
@@ -32750,7 +32750,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Feno, a bacterium from the High Arctic green layer. I eat the sugars algae store, and a light-catching protein gives me a sunny energy bonus.",
    "facts": [
     "Algae, tiny plant-like living things, store sugar much like potatoes store starch, and my enzymes cut it up.",
-    "In the green layer I was common, 28th of 136 microbes, but in sea ice I ranked last.",
+    "In the green layer I was common, 23rd of 137 microbes.",
     "A light-catching protein in my skin helps me make energy, but it does not make food.",
     "I carry a protein that turns nitrite into a gas, helping move nitrogen through the sea."
    ],
@@ -32878,7 +32878,7 @@ window.MM_REAL = {
     "I have a light-catching protein that turns sunlight into a little extra energy, but I still need food.",
     "I eat a storage sugar made by algae that live inside glassy shells.",
     "I glide across surfaces without a flagellum, the tail many bacteria use.",
-    "I am fairly common in the green layer, ranking 34th of 136 microbes."
+    "I am fairly common in the green layer, ranking 29th of 137 microbes."
    ],
    "traits": [
     "\u2600\ufe0f Light-powered pump",
@@ -32921,7 +32921,7 @@ window.MM_REAL = {
     "My enzymes, proteins that cut food apart, can break down seaweed goo, crab-like shells and plant fibres.",
     "Thirteen gliding genes let me slide over algae and drifting bits without a flagellum.",
     "I have a CRISPR system that saves bits of virus DNA so I can fight the same virus again.",
-    "I was one of the more common microbes in the green layer, ranked 35th of 136."
+    "I was one of the more common microbes in the green layer, ranked 30th of 137."
    ],
    "traits": [
     "\ud83d\udef7 Glides, no flagellum",
@@ -33007,7 +33007,7 @@ window.MM_REAL = {
     "I have tiny hairs that stretch out, grab a surface, and pull back. This makes me twitch along.",
     "Brown seaweeds and algae make knotty sugars. My enzymes snip them into small sugars I can eat.",
     "I can break down urea, a waste made by animals, and use its nitrogen to build my proteins.",
-    "I was equally common near the surface and in deep water, about 1 in every 175 cells."
+    "I was more common near the surface than in deep water, about 1 in every 110 cells in the green layer."
    ],
    "traits": [
     "\u26aa Round, no flagellum",
@@ -33123,7 +33123,7 @@ window.MM_REAL = {
    "color": "#62ed94",
    "mag": "sea-binette_882",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Ascidiaceihabitans;s__",
-   "hello": "Hey, I'm Luko, from the Arctic green layer where algae gather. I trade vitamin B12 to algae, eat the sulfur compounds they release, and chat with neighbours using chemical signals.",
+   "hello": "Hey, I'm Hosa, from the Arctic green layer where algae gather. I trade vitamin B12 to algae, eat the sulfur compounds they release, and chat with neighbours using chemical signals.",
    "facts": [
     "Many algae cannot make vitamin B12, and I can, so we help each other.",
     "Algae release a sulfur compound, and I can eat it for food and energy.",
@@ -33345,7 +33345,7 @@ window.MM_REAL = {
     "I glide instead of swimming. A belt of proteins slides along my outside like a tank tread.",
     "My CRISPR system stores bits of virus DNA, so my cutting enzymes can find that virus again.",
     "I have enzymes that cut the slimy sugars made by seaweed and algae into food I can absorb.",
-    "Among 136 microbes in the green layer samples, I ranked 63rd in how common I was."
+    "Among 137 microbes in the green layer samples, I ranked 57th in how common I was."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
@@ -34429,7 +34429,7 @@ window.MM_REAL = {
    "color": "#62c2ed",
    "mag": "sea-magscot_538",
    "lineage": "d__Bacteria;p__Patescibacteriota;c__Minisyncoccia;o__Phycocordibacterales;f__UBA2100;g__UBA10103;s__",
-   "hello": "Hey, I'm Liju, an ultra-tiny bacterium from the Arctic green layer. My genome is so small that I probably have to cling to a bigger microbe to get what I need.",
+   "hello": "Hey, I'm Nafu, an ultra-tiny bacterium from the Arctic green layer. My genome is so small that I probably have to cling to a bigger microbe to get what I need.",
    "facts": [
     "My genome, my full set of genes, has only about 730 genes, one of the smallest in this game.",
     "I am missing the genes to make most of my own building blocks.",
@@ -34520,7 +34520,7 @@ window.MM_REAL = {
     "My genome, my full set of DNA instructions, has only about 1,070 genes.",
     "I cannot make most building blocks, so I probably take them from a host microbe.",
     "I have an enzyme, a protein helper, that uses copper to change nitrite, a nitrogen compound.",
-    "I was rare in the green layer, ranked 114th of 136 microbes."
+    "I was rare in the green layer, ranked 106th of 137 microbes."
    ],
    "traits": [
     "\ud83e\ude9d Sticky tiny hairs",
@@ -34602,7 +34602,7 @@ window.MM_REAL = {
     "I burn a sulfur compound for extra energy, while also eating food.",
     "I can split urea, a waste from animals, to get the nitrogen I need.",
     "I have no tail, but tiny hairs help me grab things.",
-    "I am rare: about one cell in a thousand in my samples."
+    "I am rare: about one cell in 650 in my samples."
    ],
    "traits": [
     "\ud83e\ude9d Tiny grabbing hairs",
@@ -34726,7 +34726,7 @@ window.MM_REAL = {
     "My light-catching protein uses sunlight to pump, like a tiny solar panel.",
     "I have enzymes, proteins that cut food, for seaweed slime and crab-shell stuff.",
     "I glide using gliding genes, the instructions for my sliding parts.",
-    "I am rare, under 0.1% of cells where I live."
+    "I am rare, under 0.2% of cells where I live."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no tail",
@@ -34805,7 +34805,7 @@ window.MM_REAL = {
     "About 76% of my proteins have no known job, more than most microbes.",
     "I glide on surfaces using tiny motors in my outer layer.",
     "I keep a memory of past viruses so I can fight them next time.",
-    "I am one of the rarest microbes in the green layer, about 0.09% of cells."
+    "I am one of the rarest microbes in the green layer, about 0.14% of cells."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no tail",
@@ -34962,7 +34962,7 @@ window.MM_REAL = {
     "I swim with a flagellum, a whip-like tail, and steer toward food.",
     "I can make vitamin B12, which many algae need but cannot make themselves.",
     "I break down DMSP, a sulfur compound algae make, and its smell is part of the sea breeze.",
-    "I am one of the rarest microbes in my samples, ranked 134th of 136."
+    "I am one of the rarest microbes in my samples, ranked 123rd of 137."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
@@ -35002,15 +35002,15 @@ window.MM_REAL = {
    "color": "#ceed62",
    "mag": "sea-magscot_341",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Parvibaculales;f__Parvibaculaceae;g__Mf105b01;s__Mf105b01 sp002695905",
-   "hello": "Hey, I'm Noge, from the High Arctic green layer. I was the rarest of 136 microbes there, but rare doesn't mean useless: I make vitamin B12 and break down odd chemicals.",
+   "hello": "Hey, I'm Noge, from the High Arctic green layer. I was one of the rarest of 137 microbes there, but rare doesn't mean useless: I make vitamin B12 and break down odd chemicals.",
    "facts": [
-    "I ranked 136th of 136 microbes in the green layer, so I am a member of the rare crowd.",
+    "I ranked 125th of 137 microbes in the green layer, so I am a member of the rare crowd.",
     "I make vitamin B12, which many algae need but cannot make.",
     "I carry a protein that can break down a cleaning liquid that people make and spill.",
     "I swim with a flagellum, a spinning whip-like tail, and steer toward food."
    ],
    "traits": [
-    "\ud83e\udd2b Rarest of 136",
+    "\ud83e\udd2b Rare, rank 125 of 137",
     "\ud83c\udf81 Makes vitamin B12",
     "\ud83c\udf00 Swims with a flagellum",
     "\ud83e\uddea Breaks odd chemicals",
@@ -35215,17 +35215,17 @@ window.MM_REAL = {
    "color": "#f0e937",
    "mag": "sea-dastool-comebin_3633_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__UBA974;s__",
-   "hello": "Hey, I'm Megu, a gliding bacterium from deep Arctic water. I was the rarest microbe on my slide, and I carry a light-catching protein even though I live in the dark.",
+   "hello": "Hey, I'm Megu, a gliding bacterium from deep Arctic water. I was one of the rarest microbes on my slide, and I carry a light-catching protein even though I live in the dark.",
    "facts": [
     "Six of my genes help me glide on surfaces instead of swimming with a flagellum, a whip-like tail.",
     "A light-catching protein could give me energy if I drift up toward sunlight.",
-    "I ranked 121st of 121 microbes in deep Arctic water, the very rarest."
+    "I ranked 133rd of 137 microbes in the Arctic green layer, among the very rarest."
    ],
    "traits": [
     "\ud83d\udef7 Glides, no flagellum",
     "\ud83c\udf08 Light-catching protein",
     "\ud83c\udf11 Deep Arctic water",
-    "\ud83e\udd2b Rarest on my slide"
+    "\ud83e\udd2b Among the rarest"
    ],
    "genomeMb": 1.7,
    "morph": "rod",
@@ -35461,7 +35461,7 @@ window.MM_REAL = {
    "facts": [
     "Marine snow is made of dead plankton, waste and slime that sink from sunny water. It is the main food in the deep sea.",
     "My enzymes, proteins that speed up reactions, can break down the tough stuff in shrimp-like animal shells.",
-    "In deep Arctic water I made up about 2.6% of all cells, ranking 8th of 121 microbes.",
+    "In deep Arctic water I made up about 2.7% of all cells, ranking 8th of 107 microbes.",
     "More than half of my proteins have no known job, so scientists still have a lot to learn about me."
    ],
    "traits": [
@@ -35498,7 +35498,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-2700405;s__GCA-2700405 sp018657955",
    "hello": "Hey, I'm Lupi, a small-genome microbe in the deep Arctic Ocean. I'm the ninth most common microbe down there, and I eat the sugary frosting off other cells.",
    "facts": [
-    "I make up about 2.5% of the microbes in the deep Arctic samples.",
+    "I make up about 2.6% of the microbes in the deep Arctic samples.",
     "My genome is less than half the size of many cousins in sunny water.",
     "I have no light-catching protein, which makes sense in the dark.",
     "My enzymes cut sugar chains off proteins, like peeling frosting off a cake."
@@ -35540,7 +35540,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria swim with. I float with the water.",
     "My genome, my full set of genes, is small. I keep only what I need, which saves energy.",
     "I eat tiny dissolved bits of food left by dead plankton sinking from above.",
-    "In deep Arctic water I was about 2 out of every 100 cells, ranking 10th of 121."
+    "In deep Arctic water I was about 2 out of every 100 cells, ranking 10th of 107."
    ],
    "traits": [
     "\ud83c\udf43 Floats, no flagellum",
@@ -35617,7 +35617,7 @@ window.MM_REAL = {
     "I have about 27 parts for a flagellum, a whip-like tail that spins like a propeller to push me along.",
     "Sea snow is dead plankton and waste that sinks. In the dark, it is my main food.",
     "I am a decomposer: I break down sinking food and return nutrients to the deep water.",
-    "In deep Arctic Ocean water I was common, ranking 12th of 121 microbes counted."
+    "In deep Arctic Ocean water I was common, ranking 12th of 107 microbes counted."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
@@ -35655,7 +35655,7 @@ window.MM_REAL = {
    "facts": [
     "My genome, all my DNA instructions, has only about 1,600 genes. Many bacteria have twice that.",
     "I eat small leftover molecules, such as simple alcohols and compounds made when sea animals break down.",
-    "In deep Arctic water, I made up about 1 of every 60 cells counted, ranking 14th of 121.",
+    "In deep Arctic water, I made up about 1 of every 60 cells counted, ranking 14th of 107.",
     "No one has grown my group in a lab, so we know me only from my DNA."
    ],
    "traits": [
@@ -35695,7 +35695,7 @@ window.MM_REAL = {
     "My genome, all my DNA instructions, has only about 1,100 genes, far fewer than many bacteria.",
     "I can make an enzyme, a protein helper, that breaks down the shells of tiny sea animals.",
     "I have no flagellum, so I drift with the currents instead of swimming.",
-    "In deep Arctic water I made up about 1 of every 76 cells, ranking 18th of 121 microbes."
+    "In deep Arctic water I made up about 1 of every 72 cells, ranking 18th of 107 microbes."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no flagellum",
@@ -35812,7 +35812,7 @@ window.MM_REAL = {
     "I have no flagellum, the whip-like tail many bacteria swim with. My genes for gliding let me slide over specks instead.",
     "I am a decomposer. I chop up protein from dead algae and plankton that sink from above.",
     "I carry a pump that uses light for energy. Down where I live, there is almost no light, so that is a puzzle!",
-    "In deep Arctic water, I made up about 1 of every 90 cells counted, ranking 22nd of 121."
+    "In deep Arctic water, I made up about 1 of every 90 cells counted, ranking 21st of 107."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no tail",
@@ -35892,7 +35892,7 @@ window.MM_REAL = {
    "facts": [
     "Archaea are tiny single cells like bacteria, but their genes and outer layers are very different.",
     "My order, Poseidoniales, is named after Poseidon, the Greek god of the sea.",
-    "I was about 1 in 90 cells in deep Arctic water, one of the more common microbes.",
+    "I was about 1 in 85 cells in deep Arctic water, one of the more common microbes.",
     "Scientists do not know what most of my genes do, about 85 out of 100."
    ],
    "traits": [
@@ -35927,7 +35927,7 @@ window.MM_REAL = {
    "color": "#3df49b",
    "mag": "sea-binette_827",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Arenicellales;f__UBA868;g__UBA868;s__UBA868 sp028825345",
-   "hello": "Hey, I'm Mima, from the dark deep Arctic Ocean. Plants need light to make food, but I use energy from sulfur instead. I build sugar from carbon dioxide in total darkness!",
+   "hello": "Hey, I'm Suvi, from the dark deep Arctic Ocean. Plants need light to make food, but I use energy from sulfur instead. I build sugar from carbon dioxide in total darkness!",
    "facts": [
     "I take carbon dioxide from seawater and turn it into food, using the same enzyme plants use.",
     "My energy comes from sulfur compounds, not from the Sun.",
@@ -35939,7 +35939,7 @@ window.MM_REAL = {
     "\ud83d\udfe1 Burns sulfur",
     "\ud83c\udf3f Fixes carbon dioxide",
     "\ud83e\ude9d 25 sticky hairs",
-    "\ud83c\udfc6 Top 26 in deep sea"
+    "\ud83c\udfc6 Top 24 in deep sea"
    ],
    "genomeMb": 2.9,
    "morph": "rod",
@@ -35972,7 +35972,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Romi, a deep-sea bacterium from a group called SAR406. Scientists have only met me through my DNA, because nobody has grown my group in a lab.",
    "facts": [
     "My group, SAR406, was first found by reading DNA from seawater, not by growing it.",
-    "I make up about 1% of cells in deep Arctic water, ranked 27th of 121.",
+    "I make up about 1% of cells in deep Arctic water, ranked 25th of 107.",
     "I have enzymes, proteins that speed up reactions, to break down sugars algae make near the surface.",
     "A cold-shock protein helps me keep working in near-freezing deep water."
    ],
@@ -36016,7 +36016,7 @@ window.MM_REAL = {
     "My genome, my full set of genes, is only about 1.9 million letters long, small for a bacterium.",
     "I have no flagellum, the whip-like tail many bacteria swim with, so I drift with deep currents.",
     "My family is named after Carl Woese, who used DNA to discover a whole new group of microbes.",
-    "In deep Arctic samples I made up about 1 in every 100 cells, ranking 28th of 121."
+    "In deep Arctic samples I made up about 1 in every 100 cells, ranking 26th of 107."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
@@ -36174,7 +36174,7 @@ window.MM_REAL = {
     "I live 80 to 200 metres down, where it is dark and close to freezing all year.",
     "Dead plankton and waste sink down like snow. I break down some of it for food and energy.",
     "I make three kinds of cold-shock proteins, which help my genes keep working in icy water.",
-    "In deep Arctic samples I ranked 37th of 121 microbes, about 1 in every 130 cells."
+    "In deep Arctic samples I ranked 34th of 107 microbes, about 1 in every 120 cells."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
@@ -36213,7 +36213,7 @@ window.MM_REAL = {
     "Marine snow is dead plankton and waste that sinks, and it is my main food.",
     "My enzymes, proteins that cut food, break down the shell material of tiny shrimp-like animals.",
     "My genome is small, so I carry only the tools I really need.",
-    "I made up almost 1 in every 140 cells in deep Arctic water."
+    "I made up about 1 in every 130 cells in deep Arctic water."
    ],
    "traits": [
     "\ud83d\udef7 Glides, no flagellum",
@@ -36252,7 +36252,7 @@ window.MM_REAL = {
     "My genome, my full set of DNA instructions, is only about 1.3 million letters long. Many bacteria have three or four times more.",
     "I have no flagellum, the whip-like tail some bacteria swim with, so I drift with the currents.",
     "I take in tiny bits of food dissolved in seawater, like proteins and sugars from dead plankton.",
-    "I was found in deep water on a 2025 Arctic research trip, about 7 in every 1000 cells."
+    "I was found in deep water on a 2025 Arctic research trip, about 8 in every 1000 cells."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no flagellum",
@@ -36675,7 +36675,7 @@ window.MM_REAL = {
    "color": "#ede962",
    "mag": "sea-binette_784",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__;s__",
-   "hello": "Hi, I'm Remo, from the SAR11 family, the ocean's most common bacteria! Most of my cousins live near the sunny surface, but I live in deep, dark Arctic water.",
+   "hello": "Hi, I'm Zapi, from the SAR11 family, the ocean's most common bacteria! Most of my cousins live near the sunny surface, but I live in deep, dark Arctic water.",
    "facts": [
     "My family, SAR11, is the most common kind of bacteria in the ocean.",
     "Some SAR11 groups live mostly in deep water, where food is scarce and it is always dark.",
@@ -37087,7 +37087,7 @@ window.MM_REAL = {
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
    "nickname": "Beko",
-   "hello": "Greetings, I'm Bewa, an archaeon, not a bacterium! I live in the dark Arctic Ocean. My family gets energy from ammonia and builds food from carbon dioxide without sunlight.",
+   "hello": "Greetings, I'm Beko, an archaeon, not a bacterium! I live in the dark Arctic Ocean. My family gets energy from ammonia and builds food from carbon dioxide without sunlight.",
    "traits": [
     "\ud83c\udf33 Archaea, not bacteria",
     "\ud83c\udf7d\ufe0f Ammonia eater",
@@ -37150,7 +37150,7 @@ window.MM_REAL = {
    "color": "#62aced",
    "mag": "sea-binette_868",
    "lineage": "d__Bacteria;p__;c__;o__;f__;g__;s__",
-   "hello": "Hi, I'm Beko, a nameless bacterium from the deep Arctic Ocean. I carry dozens of enzymes, proteins that cut things, for unlocking sugars from sinking marine snow.",
+   "hello": "Hi, I'm Napa, a nameless bacterium from the deep Arctic Ocean. I carry dozens of enzymes, proteins that cut things, for unlocking sugars from sinking marine snow.",
    "facts": [
     "Marine snow is falling clumps of dead algae, waste and slime, and it feeds the deep sea.",
     "Many of my enzymes cut the sugar coats found on other cells and on slime.",
@@ -37831,7 +37831,7 @@ window.MM_REAL = {
     "Many of my relatives make a daughter cell by budding, growing a small bump that breaks off.",
     "Tiny sticky hairs let me hold onto marine snow, clumps of dead stuff sinking from above.",
     "My enzymes, proteins that cut food, may chop up sugar coats from dead cells.",
-    "I was one of the rarest microbes in the deep Arctic samples, ranked 116th of 121."
+    "I was one of the rarest microbes in the deep Arctic samples, ranked 106th of 107."
    ],
    "traits": [
     "\ud83e\udee7 Budding cell",
@@ -37909,13 +37909,13 @@ window.MM_REAL = {
     "I glide over surfaces using motor proteins on my outside, with no flagellum, or tail.",
     "My light-catching protein pumps tiny charged bits to make extra energy in sunshine.",
     "I have many tools for chopping protein, but few for cutting sugars.",
-    "I am the 12th most common microbe in the 2025 Churchill tank experiment."
+    "I am the 9th most common microbe in the 2025 Churchill tank experiment."
    ],
    "traits": [
     "\u26f8\ufe0f Glides, no tail",
     "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf57 Protein chopper",
-    "\u2b50 Top 12 in tanks",
+    "\u2b50 Top 9 in tanks",
     "\ud83e\uddca Churchill ice tanks"
    ],
    "genomeMb": 3.4,
@@ -37990,7 +37990,7 @@ window.MM_REAL = {
    "facts": [
     "I have no flagellum, the whip-like tail many bacteria swim with. I glide over surfaces instead.",
     "My light-catching protein gives me extra energy, but it does not make food like algae do.",
-    "On the coast I was 217th of 226 microbes. In the 2025 tanks I was 26th of 127.",
+    "In the 2025 tanks I was 22nd of 102.",
     "No scientist has grown my genus in a lab, so I am known only from my genome."
    ],
    "traits": [
@@ -38076,7 +38076,7 @@ window.MM_REAL = {
     "I have about 15 enzymes, proteins that speed up a job, for snipping sugar tips off slime.",
     "I can use nitrite, a nitrogen salt, instead of the air animals breathe.",
     "My cousin Akkermansia lives in human guts and eats gut slime.",
-    "I make up about 0.6% of the cells in the 2025 Churchill oil-spill tanks."
+    "I make up about 0.7% of the cells in the 2025 Churchill oil-spill tanks."
    ],
    "traits": [
     "\ud83c\udf6c Slime sugar snipper",
@@ -38118,7 +38118,7 @@ window.MM_REAL = {
     "I have a big set of enzymes, proteins that cut things, for the sugary coats on algae and other cells.",
     "One set of my genes matches a recipe for a compound containing bromine, an element in seawater.",
     "About two out of three of my proteins have no known job yet.",
-    "I am the 31st most common microbe in the 2025 Churchill tanks."
+    "I am the 26th most common microbe in the 2025 Churchill tanks."
    ],
    "traits": [
     "\ud83c\udf6c Sugar-coat peeler",
@@ -38663,7 +38663,7 @@ window.MM_REAL = {
     "My family, SAR11, may be the most common living thing in the sea.",
     "My genome, my full set of DNA, is one of the smallest of any free-living cell.",
     "I take up tiny amounts of simple food dissolved in seawater.",
-    "In the 2025 Churchill tanks I ranked 72nd of 103 microbes."
+    "In the 2025 Churchill tanks I ranked 72nd of 102 microbes."
    ],
    "traits": [
     "\ud83c\udf0a Most common in ocean",
@@ -38905,7 +38905,7 @@ window.MM_REAL = {
     "Most bacteria split in half, but I bud. A small daughter cell grows from one end of me.",
     "My enzymes, proteins that speed up reactions, cut the jelly-like sugars made by seaweeds.",
     "I store bits of virus DNA in my genome. If the virus comes back, I can spot it and cut it up.",
-    "I was rare in the 2025 tanks, ranking 99th of 127 microbes."
+    "I was rare in the 2025 tanks, ranking 83rd of 102 microbes."
    ],
    "traits": [
     "\ud83c\udf31 Reproduce by budding",
@@ -39326,8 +39326,8 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 56.16,
-     "lon": -96.24,
+     "lat": 56.156454,
+     "lon": -96.244563,
      "n": 1,
      "name": "Old Fish Camp Narrow"
     },
@@ -39368,151 +39368,163 @@ window.MM_REAL = {
      "name": "Saggitiwak"
     },
     {
-     "lat": 50.69,
-     "lon": -96.52,
+     "lat": 50.6877,
+     "lon": -96.522,
      "n": 1,
      "name": "Victoria Beach (East) / Albert Beach"
     },
     {
      "lat": 50.65,
      "lon": -96.38,
-     "n": 2,
-     "name": "Station 7 / Station S7_SFC"
+     "n": 1,
+     "name": "Station 7"
     },
     {
-     "lat": 50.7,
-     "lon": -96.79,
+     "lat": 50.6954,
+     "lon": -96.7914,
      "n": 4,
      "name": "S59_5m / Station S59_SFC"
     },
     {
-     "lat": 51.02,
-     "lon": -96.58,
-     "n": 4,
+     "lat": 51.021567,
+     "lon": -96.584183,
+     "n": 3,
      "name": "W9_9m / W9_5m"
     },
     {
-     "lat": 50.52,
-     "lon": -96.83,
+     "lat": 50.650183,
+     "lon": -96.3794,
+     "n": 1,
+     "name": "Station S7_SFC"
+    },
+    {
+     "lat": 50.517683,
+     "lon": -96.834283,
      "n": 1,
      "name": "Station W12_SFC"
     },
     {
-     "lat": 50.85,
-     "lon": -96.77,
+     "lat": 50.845683,
+     "lon": -96.770283,
      "n": 2,
      "name": "W10_5m / W10_Sfc"
     },
     {
-     "lat": 50.85,
-     "lon": -96.48,
+     "lat": 50.851529,
+     "lon": -96.478143,
      "n": 2,
      "name": "CS_5m / CS_Sfc_A"
     },
     {
-     "lat": 50.26,
-     "lon": -96.06,
+     "lat": 50.2561,
+     "lon": -96.0571,
      "n": 1,
      "name": "Lac Du Bonnet"
     },
     {
-     "lat": 52.43,
-     "lon": -97.34,
+     "lat": 52.434,
+     "lon": -97.3385,
      "n": 1,
      "name": "Station W7"
     },
     {
-     "lat": 52.27,
-     "lon": -97.19,
+     "lat": 52.267,
+     "lon": -97.1907,
      "n": 1,
      "name": "Station W14"
     },
     {
-     "lat": 52.64,
-     "lon": -97.73,
+     "lat": 52.6422,
+     "lon": -97.7332,
      "n": 1,
      "name": "Station W6"
     },
     {
-     "lat": 53.41,
-     "lon": -97.91,
+     "lat": 53.4122,
+     "lon": -97.9082,
      "n": 1,
      "name": "Station 21"
     },
     {
-     "lat": 51.12,
+     "lat": 51.1245,
      "lon": -96.66,
      "n": 1,
      "name": "Station 6NS"
     },
     {
-     "lat": 51.17,
+     "lat": 51.0225,
+     "lon": -96.58,
+     "n": 1,
+     "name": "Station W9"
+    },
+    {
+     "lat": 51.1745,
      "lon": -96.38,
      "n": 1,
      "name": "Station 7NS"
     },
     {
-     "lat": 53.08,
-     "lon": -98.2,
+     "lat": 53.0751,
+     "lon": -98.2011,
      "n": 1,
      "name": "Station 39"
     },
     {
-     "lat": 53.26,
-     "lon": -99.02,
+     "lat": 53.2625,
+     "lon": -99.0246,
      "n": 2,
      "name": "Station W2"
     },
     {
-     "lat": 52.0,
-     "lon": -97.04,
+     "lat": 51.9997,
+     "lon": -97.0428,
      "n": 1,
      "name": "Station 54"
     },
     {
-     "lat": 51.78,
+     "lat": 51.7753,
      "lon": -96.86,
      "n": 1,
      "name": "Station W8"
     },
     {
-     "lat": 53.66,
-     "lon": -98.48,
+     "lat": 53.662,
+     "lon": -98.482,
      "n": 1,
      "name": "Station 34S"
     },
     {
-     "lat": 53.21,
-     "lon": -99.23,
+     "lat": 53.2128,
+     "lon": -99.2312,
      "n": 1,
      "name": "Station 28"
     },
     {
-     "lat": 51.14,
+     "lat": 51.1418,
      "lon": -96.42,
      "n": 1,
      "name": "Station 46S"
     },
     {
-     "lat": 53.17,
-     "lon": -97.84,
+     "lat": 53.1697,
+     "lon": -97.8377,
      "n": 1,
      "name": "Station W3"
     },
     {
-     "lat": 53.8,
-     "lon": -98.04,
+     "lat": 53.8006,
+     "lon": -98.0425,
      "n": 1,
      "name": "2 mile out"
     },
     {
-     "lat": 52.8,
-     "lon": -97.56,
+     "lat": 52.796,
+     "lon": -97.5631,
      "n": 1,
      "name": "Station W5"
     },
     {
-     "lat": 51.14,
+     "lat": 51.1382,
      "lon": -96.62,
      "n": 1,
      "name": "Station 12B"
@@ -39635,26 +39647,26 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 56.11,
-     "lon": -96.47,
+     "lat": 56.114849,
+     "lon": -96.468558,
      "n": 1,
      "name": "Hole in the Rock Bay"
     },
     {
-     "lat": 50.64,
-     "lon": -96.98,
+     "lat": 50.6359,
+     "lon": -96.9837,
      "n": 1,
      "name": "Gimli Beach"
     },
     {
-     "lat": 56.28,
-     "lon": -95.92,
+     "lat": 56.27994,
+     "lon": -95.919824,
      "n": 1,
      "name": "Clark Lake"
     },
     {
-     "lat": 56.23,
-     "lon": -96.42,
+     "lat": 56.233007,
+     "lon": -96.419163,
      "n": 1,
      "name": "Assean Lake (west)"
     },
@@ -39665,110 +39677,110 @@ window.MM_REAL = {
      "name": "Split Clark Narrow"
     },
     {
-     "lat": 56.04,
-     "lon": -96.56,
+     "lat": 56.042369,
+     "lon": -96.561823,
      "n": 1,
      "name": "Grassy River"
     },
     {
-     "lat": 51.13,
-     "lon": -99.02,
+     "lat": 51.1296,
+     "lon": -99.0227,
      "n": 3,
      "name": "Ebb & Flow Lake / EbbFlow_Malcolm - 1"
     },
     {
-     "lat": 51.12,
-     "lon": -99.01,
+     "lat": 51.11895,
+     "lon": -99.01259,
      "n": 3,
      "name": "Ebb & Flow Lake / EbbFlow_Malcolm - 2"
     },
     {
-     "lat": 51.11,
-     "lon": -99.01,
+     "lat": 51.10652,
+     "lon": -99.00771,
      "n": 3,
      "name": "Ebb & Flow Lake / EbbFlow_Koe -1"
     },
     {
-     "lat": 51.12,
-     "lon": -99.03,
+     "lat": 51.12477,
+     "lon": -99.02847,
      "n": 3,
      "name": "Ebb & Flow Lake / EbbFlow_Koe - 2"
     },
     {
-     "lat": 51.65,
-     "lon": -99.92,
+     "lat": 51.6467,
+     "lon": -99.9232,
      "n": 2,
      "name": "Station WINRI"
     },
     {
-     "lat": 51.13,
-     "lon": -99.8,
+     "lat": 51.1313,
+     "lon": -99.8036,
      "n": 2,
      "name": "Station DALA"
     },
     {
-     "lat": 52.17,
-     "lon": -97.85,
+     "lat": 52.1707,
+     "lon": -97.8542,
      "n": 1,
      "name": "Station 65"
     },
     {
-     "lat": 52.1,
-     "lon": -97.42,
+     "lat": 52.1038,
+     "lon": -97.4172,
      "n": 2,
      "name": "Station 68"
     },
     {
-     "lat": 52.64,
-     "lon": -97.73,
+     "lat": 52.6422,
+     "lon": -97.7332,
      "n": 1,
      "name": "Station W6"
     },
     {
-     "lat": 51.52,
-     "lon": -99.55,
+     "lat": 51.5173,
+     "lon": -99.5469,
      "n": 5,
      "name": "Station LAMB"
     },
     {
-     "lat": 53.98,
-     "lon": -101.19,
+     "lat": 53.979,
+     "lon": -101.1931,
      "n": 1,
      "name": "Station CWLA"
     },
     {
-     "lat": 54.57,
-     "lon": -101.39,
+     "lat": 54.5736,
+     "lon": -101.3901,
      "n": 1,
      "name": "Station ATPLA"
     },
     {
-     "lat": 54.59,
-     "lon": -101.36,
+     "lat": 54.5893,
+     "lon": -101.3559,
      "n": 1,
      "name": "Station FCRBLA"
     },
     {
-     "lat": 53.83,
-     "lon": -101.26,
+     "lat": 53.8279,
+     "lon": -101.2565,
      "n": 2,
      "name": "Station SARI"
     },
     {
-     "lat": 52.64,
-     "lon": -98.32,
+     "lat": 52.6374,
+     "lon": -98.3245,
      "n": 1,
      "name": "Station 45"
     },
     {
-     "lat": 52.89,
-     "lon": -97.39,
+     "lat": 52.8899,
+     "lon": -97.3942,
      "n": 1,
      "name": "Station 1NS"
     },
     {
-     "lat": 58.66,
-     "lon": -94.17,
+     "lat": 58.661244,
+     "lon": -94.165339,
      "n": 1,
      "name": "Station CMO"
     }
@@ -39916,56 +39928,56 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 50.39,
+     "lat": 50.3858,
      "lon": -96.81,
      "n": 1,
      "name": "Station 1"
     },
     {
-     "lat": 50.43,
+     "lat": 50.4333,
      "lon": -96.83,
      "n": 1,
      "name": "Station 2"
     },
     {
-     "lat": 49.89,
+     "lat": 49.8863,
      "lon": -97.13,
      "n": 7,
      "name": "Station FORK / The Forks"
     },
     {
-     "lat": 49.82,
-     "lon": -97.22,
+     "lat": 49.81672,
+     "lon": -97.22234,
      "n": 1,
      "name": "Fort Whyte Lake Muir"
     },
     {
-     "lat": 49.87,
-     "lon": -97.13,
+     "lat": 49.8693,
+     "lon": -97.129,
      "n": 4,
      "name": "Churchill Drive/ Manitoba Canoe & Kayak Center"
     },
     {
-     "lat": 49.83,
-     "lon": -97.22,
+     "lat": 49.82566,
+     "lon": -97.21904,
      "n": 1,
      "name": "Fort Whyte Lake Cargill"
     },
     {
-     "lat": 49.75,
-     "lon": -97.14,
+     "lat": 49.751,
+     "lon": -97.137,
      "n": 5,
      "name": "Station SNCB / St. Norbert / Courchaine Bridge"
     },
     {
-     "lat": 50.09,
-     "lon": -96.51,
+     "lat": 50.0857,
+     "lon": -96.5121,
      "n": 1,
      "name": "Selkirk Park"
     },
     {
-     "lat": 49.9,
-     "lon": -97.11,
+     "lat": 49.8962,
+     "lon": -97.114,
      "n": 2,
      "name": "Station SBLP"
     }
@@ -40130,26 +40142,26 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 50.7,
-     "lon": -96.56,
+     "lat": 50.7032,
+     "lon": -96.562,
      "n": 1,
      "name": "Victoria Beach (West)"
     },
     {
-     "lat": 49.4,
-     "lon": -99.63,
+     "lat": 49.3996,
+     "lon": -99.6268,
      "n": 5,
      "name": "Station PELA"
     },
     {
-     "lat": 50.96,
-     "lon": -101.41,
+     "lat": 50.9622,
+     "lon": -101.4101,
      "n": 4,
      "name": "Station LOTP"
     },
     {
-     "lat": 52.9,
-     "lon": -99.5,
+     "lat": 52.8969,
+     "lon": -99.5015,
      "n": 2,
      "name": "Station KWKLA"
     }
@@ -40252,15 +40264,21 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 58.79,
-     "lon": -94.19,
+     "lat": 58.785756,
+     "lon": -94.192794,
      "n": 5,
      "name": "Station CMO"
     },
     {
-     "lat": 58.78,
-     "lon": -94.2,
-     "n": 4,
+     "lat": 58.784692,
+     "lon": -94.203053,
+     "n": 3,
+     "name": "Station CMO"
+    },
+    {
+     "lat": 58.784691,
+     "lon": -94.203256,
+     "n": 1,
      "name": "Station CMO"
     }
    ],
@@ -40335,8 +40353,8 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 58.78,
-     "lon": -94.2,
+     "lat": 58.784531,
+     "lon": -94.199323,
      "n": 48,
      "name": "Station CMO"
     }
@@ -40516,8 +40534,8 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 58.78,
-     "lon": -94.2,
+     "lat": 58.784531,
+     "lon": -94.199323,
      "n": 46,
      "name": "Station CMO"
     }
@@ -40747,16 +40765,22 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 58.78,
-     "lon": -94.2,
-     "n": 15,
-     "name": "Station CMO / Station CMO-CTL"
-    },
-    {
-     "lat": 58.79,
-     "lon": -94.19,
+     "lat": 58.784692,
+     "lon": -94.203053,
      "n": 3,
      "name": "Station CMO"
+    },
+    {
+     "lat": 58.785756,
+     "lon": -94.192794,
+     "n": 3,
+     "name": "Station CMO"
+    },
+    {
+     "lat": 58.784531,
+     "lon": -94.199323,
+     "n": 8,
+     "name": "Station CMO / Station CMO-CTL"
     },
     {
      "lat": 63.33,
@@ -40771,26 +40795,44 @@ window.MM_REAL = {
      "name": "Chesterfield Inlet"
     },
     {
-     "lat": 53.98,
-     "lon": -101.19,
+     "lat": 58.784434,
+     "lon": -94.202916,
+     "n": 1,
+     "name": "Station CLR-ESTUARY"
+    },
+    {
+     "lat": 58.7844,
+     "lon": -94.2034,
+     "n": 1,
+     "name": "Station CO"
+    },
+    {
+     "lat": 53.979,
+     "lon": -101.1931,
      "n": 1,
      "name": "Station CWLA"
     },
     {
-     "lat": 54.18,
-     "lon": -101.39,
+     "lat": 54.1759,
+     "lon": -101.3906,
      "n": 1,
      "name": "Station ROLA"
     },
     {
-     "lat": 58.76,
-     "lon": -94.0,
+     "lat": 58.756401,
+     "lon": -93.99905,
      "n": 2,
      "name": "Station CMO"
     },
     {
-     "lat": 58.77,
-     "lon": -94.17,
+     "lat": 58.784691,
+     "lon": -94.203256,
+     "n": 2,
+     "name": "Station CMO"
+    },
+    {
+     "lat": 58.774861,
+     "lon": -94.169381,
      "n": 1,
      "name": "Station CMO"
     }
@@ -41024,38 +41066,44 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 78.01,
-     "lon": -88.59,
+     "lat": 78.009198,
+     "lon": -88.58769,
      "n": 4,
      "name": "ESS3_10m / ESS3_surf"
     },
     {
-     "lat": 81.11,
-     "lon": -90.32,
-     "n": 6,
+     "lat": 81.106946,
+     "lon": -90.320371,
+     "n": 4,
      "name": "NS5_pancake / NS5_grease"
     },
     {
+     "lat": 81.106343,
+     "lon": -90.318038,
+     "n": 2,
+     "name": "NS5_scm"
+    },
+    {
      "lat": 81.27,
-     "lon": -91.66,
+     "lon": -91.655,
      "n": 16,
      "name": "NSice_uiw / NSice_core"
     },
     {
-     "lat": 80.47,
-     "lon": -86.84,
+     "lat": 80.470104,
+     "lon": -86.83734,
      "n": 4,
      "name": "NS_CTD3_uiw / NS_CTD3_greyice"
     },
     {
-     "lat": 81.3,
-     "lon": -84.74,
+     "lat": 81.295306,
+     "lon": -84.741521,
      "n": 4,
      "name": "OF3_surf"
     },
     {
-     "lat": 81.1,
-     "lon": -91.02,
+     "lat": 81.10319,
+     "lon": -91.020972,
      "n": 2,
      "name": "NS3_surf"
     }
@@ -41181,86 +41229,86 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 78.01,
-     "lon": -88.59,
+     "lat": 78.009198,
+     "lon": -88.58769,
      "n": 4,
      "name": "ESS3_scm / ESS3_20m"
     },
     {
-     "lat": 75.67,
-     "lon": -94.45,
+     "lat": 75.667166,
+     "lon": -94.4489,
      "n": 1,
      "name": "Station FT2"
     },
     {
-     "lat": 76.11,
-     "lon": -96.37,
+     "lat": 76.109136,
+     "lon": -96.36501,
      "n": 1,
      "name": "Station FT7"
     },
     {
-     "lat": 75.99,
-     "lon": -96.71,
+     "lat": 75.992595,
+     "lon": -96.707516,
      "n": 1,
      "name": "Station FT8"
     },
     {
-     "lat": 77.3,
-     "lon": -96.83,
+     "lat": 77.298321,
+     "lon": -96.8348,
      "n": 1,
      "name": "Station FT11"
     },
     {
-     "lat": 77.74,
-     "lon": -91.63,
+     "lat": 77.737896,
+     "lon": -91.63101,
      "n": 1,
      "name": "Station FT14"
     },
     {
-     "lat": 77.86,
-     "lon": -90.58,
+     "lat": 77.860568,
+     "lon": -90.575513,
      "n": 1,
      "name": "Station FT17"
     },
     {
-     "lat": 77.98,
-     "lon": -90.53,
+     "lat": 77.975175,
+     "lon": -90.532678,
      "n": 1,
      "name": "Station FT18"
     },
     {
-     "lat": 76.16,
-     "lon": -95.93,
+     "lat": 76.157285,
+     "lon": -95.928637,
      "n": 1,
      "name": "Station FT3"
     },
     {
-     "lat": 76.71,
-     "lon": -97.02,
+     "lat": 76.712204,
+     "lon": -97.020243,
      "n": 2,
      "name": "PS5_scm / PS5_surf"
     },
     {
-     "lat": 80.98,
-     "lon": -89.24,
+     "lat": 80.981446,
+     "lon": -89.238533,
      "n": 2,
      "name": "OF1_20m"
     },
     {
-     "lat": 80.66,
-     "lon": -88.36,
+     "lat": 80.658255,
+     "lon": -88.359465,
      "n": 1,
      "name": "NSM1_scm"
     },
     {
-     "lat": 81.3,
-     "lon": -84.74,
+     "lat": 81.295306,
+     "lon": -84.741521,
      "n": 4,
      "name": "OF3_scm"
     },
     {
-     "lat": 76.21,
-     "lon": -96.48,
+     "lat": 76.206875,
+     "lon": -96.483645,
      "n": 2,
      "name": "Station FT6"
     }
@@ -41424,44 +41472,44 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 78.01,
-     "lon": -88.59,
+     "lat": 78.009198,
+     "lon": -88.58769,
      "n": 8,
      "name": "ESS3_bot / ESS3_200m"
     },
     {
-     "lat": 76.71,
-     "lon": -97.02,
+     "lat": 76.712204,
+     "lon": -97.020243,
      "n": 1,
      "name": "PS5_bot"
     },
     {
-     "lat": 80.98,
-     "lon": -89.24,
+     "lat": 80.981446,
+     "lon": -89.238533,
      "n": 4,
      "name": "OF1_80m / OF1_scm"
     },
     {
-     "lat": 80.66,
-     "lon": -88.36,
+     "lat": 80.658255,
+     "lon": -88.359465,
      "n": 1,
      "name": "NSM1_150m"
     },
     {
-     "lat": 81.11,
-     "lon": -90.32,
+     "lat": 81.106343,
+     "lon": -90.318038,
      "n": 1,
      "name": "NS5_bot"
     },
     {
-     "lat": 81.1,
-     "lon": -91.02,
+     "lat": 81.10319,
+     "lon": -91.020972,
      "n": 2,
      "name": "NS3_scm / NS3_100m"
     },
     {
-     "lat": 81.3,
-     "lon": -84.74,
+     "lat": 81.295306,
+     "lon": -84.741521,
      "n": 4,
      "name": "OF3_bot / OF3_80m"
     }
@@ -41596,8 +41644,8 @@ window.MM_REAL = {
    },
    "sites": [
     {
-     "lat": 58.78,
-     "lon": -94.2,
+     "lat": 58.7845,
+     "lon": -94.1994,
      "n": 19,
      "name": "Station CMO"
     }

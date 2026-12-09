@@ -301,3 +301,9 @@ sup { line-height: 0; }
 .backref { text-decoration: none; font-family: var(--sans); font-weight: 800; margin-left: .25em; color: #6a5d94; }
 sup.cite + sup.cite::before { content: ","; }
 sup.cite:target { background: #fff1a8; }
+
+/* credits */
+.tp-credits { font-family: var(--sans); font-size: .72em; line-height: 1.45; opacity: .8; margin: 1.6em auto 0; max-width: 34em; }
+.credits { margin-top: 2em; padding: .9em 1.1em; border: 2px solid var(--ink); border-radius: 14px; background: #fff; break-inside: avoid; }
+.credits h2 { font-family: var(--sans); font-size: 1.05em; margin: 0 0 .4em; }
+.credits p { margin: .3em 0; font-size: .92em; }

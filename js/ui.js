@@ -197,6 +197,10 @@
     }
   }
   zoom.addEventListener('input', () => { F.follow = false; F.setMag(sliderToMag(+zoom.value)); });
+  function mapDist(m) {               // metres → '48 km', '3.2 km', '850 m' (two significant figures)
+    const r = v => Number(v.toPrecision(2)).toLocaleString();
+    return m >= 1000 ? r(m / 1000) + ' km' : r(m) + ' m';
+  }
   function niceBar(px) {
     const um = px / F.cam.s, p = Math.pow(10, Math.floor(Math.log10(um))), n = um / p, m = n >= 5 ? 5 : n >= 2 ? 2 : 1;
     const v = m * p; return { v, px: v * F.cam.s, label: v >= 1000 ? (v / 1000) + ' mm' : v + ' µm' };
@@ -205,10 +209,13 @@
     const m = F.mag();
     $('mag').textContent = m < 2 ? 'Whole slide' : m > 1000 ? `×${fmt(Math.round(m / 100) * 100)} ✨` : `×${fmt(Math.round(m))}`;
     if (document.activeElement !== zoom) zoom.value = magToSlider(m);
-    const b = niceBar(120); $('barLine').style.width = b.px + 'px'; $('barLabel').textContent = b.label;
+    const b = niceBar(120); $('barLine').style.width = b.px + 'px';
+    // over the slide label's map, the same bar also reads in map distance: magnification you can feel
+    const mv = F.mapView && F.mapView.area > 0.15 * innerWidth * innerHeight ? F.mapView : null;
+    $('barLabel').textContent = mv ? `${b.label} = ${mapDist(b.px * mv.mpp)} on the map` : b.label;
     const n = F.cellsInView();
     const onSlip = F.cam.x > 0 && F.cam.y > 0 && F.cam.x < World.SIZE && F.cam.y < World.SIZE;
-    $('inView').textContent = n ? `${approx(n)} microbe${n === 1 ? '' : 's'} in view` : onSlip ? 'Just water here: keep exploring!' : 'No microbes here: try the coverslip!';
+    $('inView').textContent = n ? `${approx(n)} microbe${n === 1 ? '' : 's'} in view` : onSlip ? 'Just water here: keep exploring!' : F.mapView ? 'This map shows where this slide\'s water came from' : 'No microbes here: try the coverslip!';
     $('hint').textContent = F.cam.s < 1.1 ? 'Every speck is a microbe. Zoom in to meet them!' : 'Tap a microbe to say hi 👋';
     updateMini();
     if (cardCell >= 0) drawPortrait();

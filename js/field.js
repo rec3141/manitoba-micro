@@ -235,24 +235,17 @@
     for (const p of v.pts) {
       ctx.beginPath(); ctx.arc(ox + p.u * w, oy + p.w * w, r0 * Math.min(2, 0.8 + 0.25 * Math.sqrt(p.n)), 0, 7); ctx.fill(); ctx.stroke();
     }
+    // ground metres per screen pixel at the middle of the visible map: the HUD scale bar shows the same bar in
+    // µm on the slide and in km on the map, so the two readings never drift apart
+    const lat = Math.atan(Math.sinh(Math.PI * (1 - 2 * (v.cy + ((vy0 + vy1) / 2 - oy) / k)))) * 180 / Math.PI;
+    F.mapView = { mpp: 40075016.7 * Math.cos(lat * Math.PI / 180) / k, area: (vx1 - vx0) * (vy1 - vy0) };
     const vw = vx1 - vx0, vh = vy1 - vy0;
-    if (vw > 150 && vh > 60) {
-      // km scale bar, bottom left of the visible map
-      const lat = Math.atan(Math.sinh(Math.PI * (1 - 2 * (v.cy + ((vy0 + vy1) / 2 - oy) / k)))) * 180 / Math.PI;
-      const mpp = 40075016.7 * Math.cos(lat * Math.PI / 180) / k;           // metres per screen pixel
-      let L = 10 ** Math.floor(Math.log10(mpp * Math.min(110, vw * 0.3)));
-      for (const m of [5, 2]) if (L * m / mpp <= Math.min(110, vw * 0.3)) { L *= m; break; }
-      // keep clear of the game's own corner controls (scale bar, toast, minimap) when the map fills the screen
-      const bl = L / mpp, bx = Math.max(vx0 + Math.max(10, rr * 0.4), 12), by = Math.min(vy1 - Math.max(10, rr * 0.4), Hc - 78);
-      ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.fillRect(bx - 4, by - 17, bl + 8, 21);
-      ctx.strokeStyle = Draw.INK; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(bx, by - 6); ctx.lineTo(bx, by); ctx.lineTo(bx + bl, by); ctx.lineTo(bx + bl, by - 6); ctx.stroke();
-      ctx.fillStyle = Draw.INK; ctx.font = '700 11px ui-rounded, "Nunito", system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-      ctx.fillText(L >= 1000 ? `${L / 1000} km` : `${L} m`, bx + bl / 2, by - 5);
-      // attribution, right after the scale bar
-      ctx.font = '600 10px system-ui, sans-serif'; ctx.textAlign = 'left';
-      const at = '© OpenStreetMap', aw = ctx.measureText(at).width, ax = bx + bl + 12;
-      ctx.fillStyle = 'rgba(255,255,255,0.8)'; ctx.fillRect(ax - 3, by - 13, aw + 6, 15);
-      ctx.fillStyle = '#333'; ctx.fillText(at, ax, by - 2);
+    if (vw > 120 && vh > 40) {          // attribution, bottom left of the visible map, clear of the game's corner controls
+      ctx.font = '600 10px system-ui, sans-serif'; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+      const at = '© OpenStreetMap', aw = ctx.measureText(at).width;
+      const ax = Math.max(vx0 + Math.max(8, rr * 0.4), 12), ay = Math.min(vy1 - Math.max(8, rr * 0.4), Hc - 80);
+      ctx.fillStyle = 'rgba(255,255,255,0.8)'; ctx.fillRect(ax - 3, ay - 11, aw + 6, 15);
+      ctx.fillStyle = '#333'; ctx.fillText(at, ax, ay);
     }
     ctx.restore();
     roundRect(x, y, w, h, rr); ctx.lineWidth = Math.max(1.5, Math.min(4, dotR * 0.6)); ctx.strokeStyle = Draw.INK; ctx.stroke();
@@ -261,6 +254,7 @@
 
   function drawStage() {
     const s = F.cam.s, W = F.W;
+    F.mapView = null;                   // set by drawSiteMap when the label's map is on screen
     ctx.fillStyle = '#3d2c7d'; ctx.fillRect(0, 0, Wc, Hc);
     // lab bench polka dots
     if (s < 0.2) {
