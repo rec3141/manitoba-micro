@@ -2,3 +2,4 @@ tools/data/
 __pycache__/
 textbook/review/pages/
 textbook/review/figures-png/
+textbook/review/neon-claude-partial/

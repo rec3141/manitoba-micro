@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Draw a microbe</title>
+  <desc id="desc">A big empty microscope view leaves room to draw. A ball, a rod and a curved cell below give three starting shapes.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="65" font-weight="800" text-anchor="start" fill="black" stroke="none">Draw a microbe</text>
+  <text x="65" y="182" font-size="30" font-weight="400" text-anchor="start" fill="black" stroke="none">Draw your own tiny friend inside the circle.</text>
+  <g fill="white" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="500" cy="592" r="342"/>
+    <circle cx="500" cy="592" r="328"/>
+    <text x="77" y="998" font-size="30" font-weight="700" text-anchor="start" fill="black" stroke="none">Try a shape</text>
+    <circle cx="353" cy="1001" r="40"/>
+    <g transform="translate(353 1003)">
+      <g stroke-width="5">
+        <ellipse cx="-14.08" cy="0" rx="6.56" ry="8.8"/>
+        <ellipse cx="-12.96" cy="0.38" rx="4" ry="6.24" fill="black" stroke="none"/>
+        <circle cx="-13.92" cy="-1.92" r="1.6" fill="white" stroke="none"/>
+        <ellipse cx="14.08" cy="0" rx="6.56" ry="8.8"/>
+        <ellipse cx="15.2" cy="0.38" rx="4" ry="6.24" fill="black" stroke="none"/>
+        <circle cx="14.24" cy="-1.92" r="1.6" fill="white" stroke="none"/>
+        <path d="M-6.4 10.24 Q0 19.84 6.4 10.24" fill="none"/>
+      </g>
+    </g>
+    <text x="353" y="1093" font-size="25" font-weight="700" text-anchor="middle" fill="black" stroke="none">Ball</text>
+    <g transform="translate(544 1002) rotate(-10)">
+      <g stroke-width="7">
+        <rect x="-70.5" y="-30" width="141" height="60" rx="30"/>
+      </g>
+    </g>
+    <g transform="translate(547.6 1002)">
+      <g stroke-width="5.25">
+        <ellipse cx="-13.73" cy="0" rx="6.4" ry="8.58"/>
+        <ellipse cx="-12.64" cy="0.37" rx="3.9" ry="6.08" fill="black" stroke="none"/>
+        <circle cx="-13.57" cy="-1.87" r="1.56" fill="white" stroke="none"/>
+        <ellipse cx="13.73" cy="0" rx="6.4" ry="8.58"/>
+        <ellipse cx="14.82" cy="0.37" rx="3.9" ry="6.08" fill="black" stroke="none"/>
+        <circle cx="13.88" cy="-1.87" r="1.56" fill="white" stroke="none"/>
+        <path d="M-4.68 12.17 q3.12 -3.74 5.3 0 t4.99 0" fill="none"/>
+      </g>
+    </g>
+    <text x="544" y="1093" font-size="25" font-weight="700" text-anchor="middle" fill="black" stroke="none">Rod</text>
+    <g transform="translate(788 1011)">
+      <g stroke-width="7">
+        <path d="M-67.5 0 Q0 -63.45 67.5 0 Q90.3 25.65 57.53 40.47 Q43.28 45.6 29.03 29.93 Q0 -22.95 -29.02 29.93 Q-67.5 57 -73.77 19.38 Q-76.62 8.55 -67.5 0Z"/>
+      </g>
+    </g>
+    <g transform="translate(788 999)">
+      <g stroke-width="5.25">
+        <ellipse cx="-10.03" cy="0" rx="4.67" ry="6.27"/>
+        <ellipse cx="-9.23" cy="0.27" rx="2.85" ry="4.45" fill="black" stroke="none"/>
+        <circle cx="-9.92" cy="-1.37" r="1.14" fill="white" stroke="none"/>
+        <ellipse cx="10.03" cy="0" rx="4.67" ry="6.27"/>
+        <ellipse cx="10.83" cy="0.27" rx="2.85" ry="4.45" fill="black" stroke="none"/>
+        <circle cx="10.15" cy="-1.37" r="1.14" fill="white" stroke="none"/>
+        <path d="M-4.56 7.3 Q0 14.14 4.56 7.3" fill="none"/>
+      </g>
+    </g>
+    <text x="788" y="1093" font-size="25" font-weight="700" text-anchor="middle" fill="black" stroke="none">Curve</text>
+  </g>
+  <text x="67" y="1218" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">My name</text>
+  <path d="M219 1222 H928" fill="none" stroke-width="3" stroke="black"/>
+</svg>

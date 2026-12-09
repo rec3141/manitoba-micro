@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Inside a bacterial cell</title>
+  <desc id="desc">A cutaway of Perry shows a rod with an envelope around a loop of DNA and small ribosomes, with pili and a single flagellum on the outside.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="58" font-weight="800" text-anchor="start" fill="black" stroke="none">Inside a bacterial cell</text>
+  <text x="65" y="182" font-size="27" font-weight="400" text-anchor="start" fill="black" stroke="none">Colour each part of Perry, a Lake Winnipeg bacterium.</text>
+  <g fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <text x="69" y="327" font-size="32" font-weight="700" text-anchor="start" fill="black" stroke="none">Flagellum</text>
+    <text x="69" y="365" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">Spins to move Perry</text>
+    <text x="69" y="396" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">through water.</text>
+    <text x="386" y="314" font-size="32" font-weight="700" text-anchor="start" fill="black" stroke="none">Cell wall</text>
+    <text x="386" y="352" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">Helps the cell</text>
+    <text x="386" y="383" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">keep its shape.</text>
+    <text x="666" y="314" font-size="32" font-weight="700" text-anchor="start" fill="black" stroke="none">Cell membrane</text>
+    <text x="666" y="352" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">Controls what goes</text>
+    <text x="666" y="383" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">in and out.</text>
+    <path d="M250 654 C207 708 183 735 154 686 S91 624 64 684" fill="none" stroke-width="5"/>
+    <path d="M307 530 q-12 -32 -28 -46" fill="none" stroke-width="4"/>
+    <path d="M337 518 q-11 -31 -25 -48" fill="none" stroke-width="4"/>
+    <path d="M260 569 q-18 -17 -47 -26" fill="none" stroke-width="4"/>
+    <path d="M808 528 q23 -22 29 -44" fill="none" stroke-width="4"/>
+    <path d="M841 546 q28 -17 39 -37" fill="none" stroke-width="4"/>
+    <path d="M866 577 q34 -8 50 -25" fill="none" stroke-width="4"/>
+    <path d="M815 773 q24 22 32 47" fill="none" stroke-width="4"/>
+    <path d="M842 754 q25 14 35 38" fill="none" stroke-width="4"/>
+    <rect x="237" y="507" width="648" height="289" rx="144"/>
+    <rect x="247" y="517" width="628" height="269" rx="134"/>
+    <rect x="255" y="525" width="612" height="253" rx="126"/>
+    <rect x="265" y="535" width="592" height="233" rx="116"/>
+    <rect x="273" y="543" width="576" height="217" rx="108"/>
+    <path d="M426 666 C393 635 423 574 461 599 C503 626 453 706 503 710 C549 714 527 595 574 594 C612 594 615 648 587 666 C548 692 506 639 473 651 C447 661 451 691 426 666Z" stroke-width="13" fill="none"/>
+    <path d="M426 666 C393 635 423 574 461 599 C503 626 453 706 503 710 C549 714 527 595 574 594 C612 594 615 648 587 666 C548 692 506 639 473 651 C447 661 451 691 426 666Z" stroke="white" stroke-width="5" fill="none"/>
+    <g transform="translate(335 635) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="13.64" ry="9.13"/>
+    </g>
+    <g transform="translate(369 592) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="11.16" ry="7.47"/>
+    </g>
+    <g transform="translate(376 709) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="12.4" ry="8.3"/>
+    </g>
+    <g transform="translate(555 731) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="11.16" ry="7.47"/>
+    </g>
+    <g transform="translate(624 690) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="12.4" ry="8.3"/>
+    </g>
+    <g transform="translate(654 592) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="12.4" ry="8.3"/>
+    </g>
+    <g transform="translate(681 650) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="13.64" ry="9.13"/>
+    </g>
+    <g transform="translate(725 605) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="12.4" ry="8.3"/>
+    </g>
+    <g transform="translate(769 665) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="13.64" ry="9.13"/>
+    </g>
+    <g transform="translate(724 718) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="11.16" ry="7.47"/>
+    </g>
+    <g transform="translate(805 625) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="11.16" ry="7.47"/>
+    </g>
+    <path d="M131 416 V537 L150 671" fill="none" stroke-width="3"/>
+    <circle cx="150" cy="671" r="4" fill="black" stroke="none"/>
+    <path d="M449 406 V476 L466 521" fill="none" stroke-width="3"/>
+    <circle cx="466" cy="521" r="3.5" fill="black" stroke="none"/>
+    <path d="M737 405 V465 L699 539" fill="none" stroke-width="3"/>
+    <circle cx="699" cy="539" r="3.5" fill="black" stroke="none"/>
+    <path d="M447 676 L403 825 H214 V856" fill="none" stroke-width="3"/>
+    <circle cx="447" cy="676" r="4" fill="black" stroke="none"/>
+    <path d="M681 650 L650 825 H527 V856" fill="none" stroke-width="3"/>
+    <circle cx="681" cy="650" r="4" fill="black" stroke="none"/>
+    <path d="M847 820 L873 841 V856" fill="none" stroke-width="3"/>
+    <circle cx="847" cy="820" r="3.5" fill="black" stroke="none"/>
+    <text x="80" y="907" font-size="32" font-weight="700" text-anchor="start" fill="black" stroke="none">DNA</text>
+    <text x="80" y="948" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">Carries the cell’s</text>
+    <text x="80" y="980" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">instructions.</text>
+    <text x="394" y="907" font-size="32" font-weight="700" text-anchor="start" fill="black" stroke="none">Ribosomes</text>
+    <text x="394" y="948" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">Build proteins from</text>
+    <text x="394" y="980" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">those instructions.</text>
+    <text x="744" y="907" font-size="32" font-weight="700" text-anchor="start" fill="black" stroke="none">Pili</text>
+    <text x="744" y="948" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">Help the cell grip</text>
+    <text x="744" y="980" font-size="24" font-weight="400" text-anchor="start" fill="black" stroke="none">a surface.</text>
+    <path d="M237 1093 l8 -14 M249 1091 l10 -11 M271 1142 l9 12" fill="none" stroke-width="3"/>
+    <g transform="translate(226 1120) rotate(-7)">
+      <g stroke-width="4">
+        <path d="M-77.5 0 c-34.65 44.1 -50.4 -56.7 -97.65 -13.86" fill="none" stroke-width="4"/>
+        <rect x="-77.5" y="-31.5" width="155" height="63" rx="31.5"/>
+      </g>
+    </g>
+    <g transform="translate(229.78 1120)">
+      <g stroke-width="3">
+        <ellipse cx="-14.41" cy="0" rx="6.72" ry="9.01"/>
+        <ellipse cx="-13.27" cy="0.39" rx="4.09" ry="6.39" fill="black" stroke="none"/>
+        <circle cx="-14.25" cy="-1.97" r="1.64" fill="white" stroke="none"/>
+        <ellipse cx="14.41" cy="0" rx="6.72" ry="9.01"/>
+        <ellipse cx="15.56" cy="0.39" rx="4.09" ry="6.39" fill="black" stroke="none"/>
+        <circle cx="14.58" cy="-1.97" r="1.64" fill="white" stroke="none"/>
+        <path d="M-6.55 10.48 Q0 20.31 6.55 10.48" fill="none"/>
+      </g>
+    </g>
+    <text x="385" y="1115" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Perry is a rod-shaped swimmer.</text>
+    <text x="385" y="1155" font-size="25" font-weight="400" text-anchor="start" fill="black" stroke="none">Find its one long tail and its short pili.</text>
+  </g>
+</svg>

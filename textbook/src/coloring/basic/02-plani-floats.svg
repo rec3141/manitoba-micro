@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Plani floats</title>
+  <desc id="desc">Plani floats near the sunny surface. Short gas pockets sit inside the chain of cells. Oxygen bubbles rise outside.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="65" font-weight="800" text-anchor="start" fill="black" stroke="none">Plani floats</text>
+  <text x="65" y="182" font-size="30" font-weight="400" text-anchor="start" fill="black" stroke="none">Look for the gas pockets inside Plani.</text>
+  <g fill="white" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="61" y="237" width="878" height="864" rx="64"/>
+    <circle cx="748" cy="351" r="49"/>
+    <path d="M814.15 351 L828.85 351" fill="none"/>
+    <path d="M794.78 397.78 L805.17 408.17" fill="none"/>
+    <path d="M748 417.15 L748 431.85" fill="none"/>
+    <path d="M701.22 397.78 L690.83 408.17" fill="none"/>
+    <path d="M681.85 351 L667.15 351" fill="none"/>
+    <path d="M701.22 304.22 L690.83 293.83" fill="none"/>
+    <path d="M748 284.85 L748 270.15" fill="none"/>
+    <path d="M794.78 304.22 L805.17 293.83" fill="none"/>
+    <path d="M117 407 Q113 378 145 374 C146 340 200 331 215 366 C243 354 265 374 265 394 Q295 396 292 415 H123 Q116 415 117 407Z"/>
+    <path d="M62 487 Q172 453 285 485 T508 486 T727 485 T938 483" fill="none"/>
+    <g stroke-width="8">
+      <circle cx="150" cy="719" r="51"/>
+      <circle cx="246" cy="718" r="51"/>
+      <circle cx="339" cy="693" r="51"/>
+      <circle cx="431" cy="662" r="51"/>
+      <circle cx="524" cy="651" r="51"/>
+      <circle cx="620" cy="661" r="51"/>
+      <circle cx="711" cy="687" r="51"/>
+      <circle cx="804" cy="699" r="51"/>
+    </g>
+    <g transform="translate(804 699)">
+      <g stroke-width="6.24">
+        <ellipse cx="-19.3" cy="0" rx="14.91" ry="11.4"/>
+        <path d="M-25 2.63 l8.33 -7.02" fill="none" stroke-width="4.56"/>
+        <ellipse cx="19.3" cy="0" rx="14.91" ry="11.4"/>
+        <path d="M13.6 2.63 l8.33 -7.02" fill="none" stroke-width="4.56"/>
+        <path d="M-4.39 0 Q0 -3.73 4.39 0" fill="none"/>
+        <path d="M-8.77 14.04 Q0 27.19 8.77 14.04" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(150 707) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(150 731) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(339 681) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(339 705) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(524 639) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(524 663) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(711 675) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <g transform="translate(711 699) rotate(-14)">
+      <rect x="-23" y="-6.5" width="46" height="13" rx="6.5" stroke-width="6"/>
+    </g>
+    <circle cx="842" cy="597" r="15"/>
+    <circle cx="814" cy="550" r="11"/>
+    <circle cx="858" cy="523" r="9"/>
+    <path d="M61 1008 Q241 953 410 1005 T742 1018 T938 987" fill="none"/>
+    <g transform="translate(118 989)">
+      <path d="M0 0 Q8.19 -24.3 35.1 -43.2 Q56.16 -63.72 76.05 -46.44 Q108.81 -29.16 117 0 Z"/>
+    </g>
+    <g transform="translate(252 987)">
+      <path d="M0 0 Q4.27 -14.4 18.3 -25.6 Q29.28 -37.76 39.65 -27.52 Q56.73 -17.28 61 0 Z"/>
+    </g>
+    <path d="M781 1009 Q713 929 735 855 Q782 906 790 966 Q779 883 831 837 Q844 922 801 997 Q841 937 881 932 Q859 982 820 1014Z"/>
+    <text x="122" y="843" font-size="30" font-weight="700" text-anchor="start" fill="black" stroke="none">Gas pockets</text>
+    <path d="M211 810 Q193 769 161 733" fill="none" stroke-width="6"/>
+  </g>
+  <text x="67" y="1218" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">My name</text>
+  <path d="M219 1222 H928" fill="none" stroke-width="3" stroke="black"/>
+</svg>

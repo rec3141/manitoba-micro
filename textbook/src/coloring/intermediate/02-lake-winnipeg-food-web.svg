@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Lake Winnipeg food web</title>
+  <desc id="desc">Algae feed water fleas directly. Leaked algal sugars feed Fonny, which feeds a grazing protist. The protist feeds a water flea. Water fleas feed small fish, which feed pickerel.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="58" font-weight="800" text-anchor="start" fill="black" stroke="none">Lake Winnipeg food web</text>
+  <text x="65" y="182" font-size="27" font-weight="400" text-anchor="start" fill="black" stroke="none">Follow each arrow from a food source to the cell or animal it feeds.</text>
+  <g fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M74 260 Q179 238 282 255 T484 255 T686 255 T921 249" fill="none" stroke-width="4"/>
+    <g transform="translate(277 393) rotate(0) scale(1.12)">
+      <g stroke-width="3.57">
+        <path d="M-113 -12 L-165 -63 Q-174 -64 -170 -45 L-163 -4 L-171 46 Q-174 59 -160 53 L-111 19Z"/>
+        <path d="M-35 -42 L-19 -91 L-10 -74 L3 -99 L11 -79 L24 -101 L32 -79 L45 -94 L54 -70 L68 -76 L70 -46Z"/>
+        <path d="M-92 -31 Q-84 -61 -71 -65 L-70 -56 Q-54 -70 -46 -65 L-42 -41Z"/>
+        <path d="M-69 31 L-76 67 Q-47 62 -29 39Z"/>
+        <path d="M13 38 Q5 64 -16 73 L-15 42Z"/>
+        <path d="M-118 -13 Q-66 -48 5 -51 Q64 -54 101 -29 Q132 -15 161 2 L146 11 L160 15 Q153 26 127 29 Q82 53 17 46 Q-48 47 -113 20Z"/>
+        <path d="M77 -27 Q65 -5 73 19 Q79 27 91 33" fill="none"/>
+        <path d="M59 9 Q36 9 10 24 Q28 32 55 27Z"/>
+        <circle cx="110" cy="-8" r="12"/>
+        <circle cx="112" cy="-7" r="5" fill="black" stroke="none"/>
+        <path d="M146 11 Q133 13 126 12" fill="none"/>
+        <path d="M-168 34 L-146 43" fill="none"/>
+        <path d="M-92 -6 Q-40 -13 13 -8" fill="none"/>
+        <path d="M-45 -36 q3 12 11 16" fill="none" stroke-width="3"/>
+        <path d="M-13 -42 q3 12 11 16" fill="none" stroke-width="3"/>
+        <path d="M24 -42 q3 12 11 16" fill="none" stroke-width="3"/>
+      </g>
+    </g>
+    <text x="277" y="503" font-size="27" font-weight="700" text-anchor="middle" fill="black" stroke="none">Pickerel (walleye)</text>
+    <g transform="translate(733 386) rotate(0) scale(0.7)">
+      <g stroke-width="5.71">
+        <path d="M-113 -12 L-165 -63 Q-174 -64 -170 -45 L-163 -4 L-171 46 Q-174 59 -160 53 L-111 19Z"/>
+        <path d="M-31 -33 L1 -64 Q19 -60 35 -33Z"/>
+        <path d="M-69 31 L-76 67 Q-47 62 -29 39Z"/>
+        <path d="M13 38 Q5 64 -16 73 L-15 42Z"/>
+        <path d="M-118 -13 Q-66 -48 5 -51 Q64 -54 101 -29 Q132 -15 161 2 L146 11 L160 15 Q153 26 127 29 Q82 53 17 46 Q-48 47 -113 20Z"/>
+        <path d="M77 -27 Q65 -5 73 19 Q79 27 91 33" fill="none"/>
+        <path d="M59 9 Q36 9 10 24 Q28 32 55 27Z"/>
+        <circle cx="110" cy="-8" r="12"/>
+        <circle cx="112" cy="-7" r="5" fill="black" stroke="none"/>
+        <path d="M146 11 Q133 13 126 12" fill="none"/>
+      </g>
+    </g>
+    <text x="733" y="492" font-size="27" font-weight="700" text-anchor="middle" fill="black" stroke="none">Small fish</text>
+    <path d="M586 388 H490" fill="none" stroke-width="4"/>
+    <g transform="translate(490 388) rotate(180)">
+      <path d="M0 0 L-17 -7 L-13 0 L-17 7Z" stroke-width="4"/>
+    </g>
+    <g transform="translate(268 707)">
+      <path d="M-30 -44 Q-13 -69 11 -53 C57 -52 90 -10 72 38 Q60 67 31 71 L54 99 L18 74 Q-32 73 -52 34 Q-63 10 -50 -17 Q-74 -25 -59 -43 Q-48 -55 -30 -44Z"/>
+      <path d="M-30 -28 Q-23 -6 -36 21 M-22 0 Q16 -14 45 16 M-19 12 Q15 0 37 28 M-14 25 Q8 18 25 39" fill="none"/>
+      <circle cx="-40" cy="-30" r="8"/>
+      <circle cx="-41" cy="-31" r="3" fill="black" stroke="none"/>
+      <path d="M-32 -39 Q-52 -76 -77 -74 L-101 -60 M-56 -64 L-69 -91 M-75 -74 L-98 -82 M-83 -71 L-108 -71 M-27 -48 Q-32 -88 -16 -105 M-30 -83 L-48 -94 M-29 -83 L-13 -91" fill="none"/>
+      <ellipse cx="38" cy="-20" rx="12" ry="9"/>
+      <ellipse cx="57" cy="-2" rx="9" ry="11"/>
+    </g>
+    <text x="276" y="838" font-size="27" font-weight="700" text-anchor="middle" fill="black" stroke="none">Water flea</text>
+    <g transform="translate(717 703) rotate(42)">
+      <path d="M69 0 q9 6 15 9" fill="none" stroke-width="3"/>
+      <path d="M67.39 20.42 q7.5 7.79 12.71 12.01" fill="none" stroke-width="3"/>
+      <path d="M62.62 39.89 q5.65 9.22 9.83 14.47" fill="none" stroke-width="3"/>
+      <path d="M54.93 57.49 q3.53 10.22 6.49 16.24" fill="none" stroke-width="3"/>
+      <path d="M44.67 72.41 q1.25 10.74 2.85 17.26" fill="none" stroke-width="3"/>
+      <path d="M32.32 83.93 q-1.09 10.76 -0.93 17.47" fill="none" stroke-width="3"/>
+      <path d="M18.46 91.54 q-3.37 10.28 -4.66 16.86" fill="none" stroke-width="3"/>
+      <path d="M3.74 94.86 q-5.5 9.31 -8.17 15.47" fill="none" stroke-width="3"/>
+      <path d="M-11.16 93.75 q-7.38 7.91 -11.31 13.35" fill="none" stroke-width="3"/>
+      <path d="M-25.54 88.25 q-8.91 6.14 -13.91 10.6" fill="none" stroke-width="3"/>
+      <path d="M-38.72 78.63 q-10.02 4.08 -15.87 7.36" fill="none" stroke-width="3"/>
+      <path d="M-50.09 65.33 q-10.66 1.83 -17.08 3.78" fill="none" stroke-width="3"/>
+      <path d="M-59.12 48.98 q-10.81 -0.5 -17.49 0.02" fill="none" stroke-width="3"/>
+      <path d="M-65.39 30.33 q-10.44 -2.81 -17.09 -3.74" fill="none" stroke-width="3"/>
+      <path d="M-68.6 10.27 q-9.6 -4.99 -15.89 -7.33" fill="none" stroke-width="3"/>
+      <path d="M-68.6 -10.27 q-8.3 -6.94 -13.94 -10.57" fill="none" stroke-width="3"/>
+      <path d="M-65.39 -30.33 q-6.61 -8.56 -11.34 -13.32" fill="none" stroke-width="3"/>
+      <path d="M-59.12 -48.98 q-4.62 -9.78 -8.21 -15.45" fill="none" stroke-width="3"/>
+      <path d="M-50.09 -65.33 q-2.41 -10.55 -4.7 -16.85" fill="none" stroke-width="3"/>
+      <path d="M-38.72 -78.63 q-0.08 -10.82 -0.97 -17.47" fill="none" stroke-width="3"/>
+      <path d="M-25.54 -88.25 q2.24 -10.58 2.81 -17.27" fill="none" stroke-width="3"/>
+      <path d="M-11.16 -93.75 q4.46 -9.85 6.45 -16.26" fill="none" stroke-width="3"/>
+      <path d="M3.74 -94.86 q6.48 -8.66 9.8 -14.49" fill="none" stroke-width="3"/>
+      <path d="M18.46 -91.54 q8.19 -7.07 12.68 -12.05" fill="none" stroke-width="3"/>
+      <path d="M32.32 -83.93 q9.52 -5.14 14.98 -9.04" fill="none" stroke-width="3"/>
+      <path d="M44.67 -72.41 q10.4 -2.98 16.57 -5.61" fill="none" stroke-width="3"/>
+      <path d="M54.93 -57.49 q10.8 -0.67 17.39 -1.91" fill="none" stroke-width="3"/>
+      <path d="M62.62 -39.89 q10.69 1.67 17.39 1.87" fill="none" stroke-width="3"/>
+      <path d="M67.39 -20.42 q10.08 3.92 16.58 5.57" fill="none" stroke-width="3"/>
+      <path d="M0 -95 C46 -98 76 -48 65 -12 Q46 12 54 32 C60 67 27 98 -7 94 C-57 92 -79 43 -67 -17 Q-62 -75 -25 -90 Q-9 -96 0 -95Z"/>
+      <path d="M2 -37 Q22 -41 26 -20 Q27 -2 9 10 Q-4 21 -14 14 Q-27 -1 -15 -17Z"/>
+      <circle cx="-22" cy="45" r="11"/>
+      <circle cx="28" cy="45" r="6"/>
+      <circle cx="-25" cy="-51" r="7"/>
+    </g>
+    <text x="711" y="838" font-size="27" font-weight="700" text-anchor="middle" fill="black" stroke="none">Grazing protist</text>
+    <path d="M617 709 H395" fill="none" stroke-width="4"/>
+    <g transform="translate(395 709) rotate(180)">
+      <path d="M0 0 L-17 -7 L-13 0 L-17 7Z" stroke-width="4"/>
+    </g>
+    <path d="M332 632 Q441 565 641 513" fill="none" stroke-width="4"/>
+    <g transform="translate(641 513) rotate(-16)">
+      <path d="M0 0 L-17 -7 L-13 0 L-17 7Z" stroke-width="4"/>
+    </g>
+    <g transform="translate(232 1026) rotate(-25)">
+      <path d="M-69 0 Q-39 -59 23 -33 Q51 -23 69 0 Q35 37 -6 37 Q-44 36 -69 0Z"/>
+      <path d="M-49 0 Q0 -8 50 1" fill="none"/>
+      <path d="M-34 -13 l6 -7 M-34 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M-17 -13 l6 -7 M-17 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M0 -13 l6 -7 M0 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M17 -13 l6 -7 M17 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M34 -13 l6 -7 M34 12 l5 7" fill="none" stroke-width="3"/>
+    </g>
+    <g transform="translate(307 1075) rotate(-17)">
+      <path d="M-69 0 Q-39 -59 23 -33 Q51 -23 69 0 Q35 37 -6 37 Q-44 36 -69 0Z"/>
+      <path d="M-49 0 Q0 -8 50 1" fill="none"/>
+      <path d="M-34 -13 l6 -7 M-34 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M-17 -13 l6 -7 M-17 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M0 -13 l6 -7 M0 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M17 -13 l6 -7 M17 12 l5 7" fill="none" stroke-width="3"/>
+      <path d="M34 -13 l6 -7 M34 12 l5 7" fill="none" stroke-width="3"/>
+    </g>
+    <text x="270" y="1164" font-size="27" font-weight="700" text-anchor="middle" fill="black" stroke="none">Algae</text>
+    <g transform="translate(735 1035) rotate(-10)">
+      <g stroke-width="4">
+        <rect x="-90.5" y="-36.5" width="181" height="73" rx="36.5"/>
+      </g>
+    </g>
+    <g transform="translate(739.38 1035)">
+      <g stroke-width="3">
+        <ellipse cx="-16.7" cy="0" rx="7.78" ry="10.44"/>
+        <ellipse cx="-15.37" cy="0.46" rx="4.75" ry="7.4" fill="black" stroke="none"/>
+        <circle cx="-16.51" cy="-2.28" r="1.9" fill="white" stroke="none"/>
+        <ellipse cx="16.7" cy="0" rx="7.78" ry="10.44"/>
+        <ellipse cx="18.03" cy="0.46" rx="4.75" ry="7.4" fill="black" stroke="none"/>
+        <circle cx="16.89" cy="-2.28" r="1.9" fill="white" stroke="none"/>
+        <path d="M-7.59 12.15 Q0 23.54 7.59 12.15" fill="none"/>
+      </g>
+    </g>
+    <text x="735" y="1164" font-size="27" font-weight="700" text-anchor="middle" fill="black" stroke="none">Fonny</text>
+    <path d="M267 950 V866" fill="none" stroke-width="4"/>
+    <g transform="translate(267 866) rotate(-90)">
+      <path d="M0 0 L-17 -7 L-13 0 L-17 7Z" stroke-width="4"/>
+    </g>
+    <path d="M722 959 V865" fill="none" stroke-width="4"/>
+    <g transform="translate(722 865) rotate(-90)">
+      <path d="M0 0 L-17 -7 L-13 0 L-17 7Z" stroke-width="4"/>
+    </g>
+    <path d="M361 1032 Q454 1008 611 1031" fill="none" stroke-width="4"/>
+    <g transform="translate(611 1031) rotate(9)">
+      <path d="M0 0 L-17 -7 L-13 0 L-17 7Z" stroke-width="4"/>
+    </g>
+    <text x="483" y="1083" font-size="23" font-weight="700" text-anchor="middle" fill="black" stroke="none">Leaked sugars</text>
+  </g>
+</svg>

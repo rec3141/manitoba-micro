@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Look through a lens</title>
+  <desc id="desc">A tabletop microscope with an eyepiece, focus knob, three objective lenses and a glass slide directly below one lens.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="65" font-weight="800" text-anchor="start" fill="black" stroke="none">Look through a lens</text>
+  <text x="65" y="182" font-size="30" font-weight="400" text-anchor="start" fill="black" stroke="none">Colour the slide under the lens.</text>
+  <g fill="white" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="72" y="1001" width="856" height="65" rx="16"/>
+    <rect x="118" y="1066" width="49" height="76" rx="9"/>
+    <rect x="831" y="1066" width="49" height="76" rx="9"/>
+    <path d="M577 916 L636 814 C705 683 679 548 566 513 L504 493 L491 389 C668 406 798 540 785 710 Q781 815 716 923Z"/>
+    <path d="M550 886 Q609 760 643 744 L685 754 Q670 836 634 908Z"/>
+    <path d="M304 919 Q315 897 343 897 L663 897 Q694 897 715 916 L779 975 Q788 991 766 1000 H249 Q228 995 242 979Z"/>
+    <rect x="292" y="711" width="359" height="36" rx="10"/>
+    <path d="M345 709 L385 681 H536 L509 709Z"/>
+    <ellipse cx="440" cy="697" rx="16" ry="6" stroke-width="6"/>
+    <path d="M391 902 L393 862 Q400 835 426 834 H471 Q499 839 499 868 V901Z"/>
+    <ellipse cx="445" cy="833" rx="48" ry="16"/>
+    <rect x="389" y="328" width="110" height="229" rx="16"/>
+    <rect x="406" y="276" width="76" height="67" rx="6"/>
+    <rect x="391" y="253" width="106" height="32" rx="9"/>
+    <g transform="translate(507 567) rotate(-29)">
+      <rect x="-20" y="-5" width="40" height="69" rx="8"/>
+    </g>
+    <g transform="translate(395 572) rotate(27)">
+      <rect x="-17" y="0" width="34" height="61" rx="7"/>
+    </g>
+    <rect x="427" y="563" width="45" height="94" rx="7"/>
+    <rect x="382" y="538" width="135" height="40" rx="18"/>
+    <path d="M429 632 H469" fill="none" stroke-width="6"/>
+    <path d="M395 359 H492" fill="none" stroke-width="6"/>
+    <circle cx="638" cy="513" r="59"/>
+    <circle cx="638" cy="513" r="32"/>
+    <path d="M372 687 L264 640 H195" fill="none" stroke-width="6"/>
+    <text x="106" y="648" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Slide</text>
+  </g>
+  <text x="67" y="1218" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">My name</text>
+  <path d="M219 1222 H928" fill="none" stroke-width="3" stroke="black"/>
+</svg>

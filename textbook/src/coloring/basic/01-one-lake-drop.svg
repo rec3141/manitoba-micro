@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">One lake drop</title>
+  <desc id="desc">A water drop holds Accy, a shy rod, Boko, a round cell, and Nori, a curved cell.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="65" font-weight="800" text-anchor="start" fill="black" stroke="none">One lake drop</text>
+  <text x="65" y="182" font-size="30" font-weight="400" text-anchor="start" fill="black" stroke="none">Meet three friends from Lake Winnipeg.</text>
+  <g fill="white" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M501 240 C460 363 152 612 152 817 C152 1002 304 1110 499 1110 C703 1110 851 990 848 821 C845 650 693 507 609 412 Q532 324 501 240 Z"/>
+    <path d="M194 797 Q204 700 277 612" fill="none"/>
+    <path d="M188 832 l0 18" fill="none"/>
+    <g transform="translate(494 496) rotate(-20)">
+      <g stroke-width="8">
+        <rect x="-100.5" y="-45.5" width="201" height="91" rx="45.5"/>
+      </g>
+    </g>
+    <g transform="translate(499.46 496)">
+      <g stroke-width="6">
+        <ellipse cx="-20.82" cy="0" rx="9.7" ry="13.01"/>
+        <ellipse cx="-19.16" cy="0.57" rx="5.92" ry="9.23" fill="black" stroke="none"/>
+        <circle cx="-20.58" cy="-2.84" r="2.37" fill="white" stroke="none"/>
+        <ellipse cx="20.82" cy="0" rx="9.7" ry="13.01"/>
+        <ellipse cx="22.48" cy="0.57" rx="5.92" ry="9.23" fill="black" stroke="none"/>
+        <circle cx="21.06" cy="-2.84" r="2.37" fill="white" stroke="none"/>
+        <path d="M-7.1 18.45 q4.73 -5.68 8.04 0 t7.57 0" fill="none"/>
+      </g>
+    </g>
+    <text x="494" y="596" font-size="32" font-weight="700" text-anchor="middle" fill="black" stroke="none">Accy</text>
+    <circle cx="337" cy="785" r="98"/>
+    <g transform="translate(337 790)">
+      <g stroke-width="6">
+        <ellipse cx="-35.2" cy="0" rx="16.4" ry="22"/>
+        <ellipse cx="-32.4" cy="0.96" rx="10" ry="15.6" fill="black" stroke="none"/>
+        <circle cx="-34.8" cy="-4.8" r="4" fill="white" stroke="none"/>
+        <ellipse cx="35.2" cy="0" rx="16.4" ry="22"/>
+        <ellipse cx="38" cy="0.96" rx="10" ry="15.6" fill="black" stroke="none"/>
+        <circle cx="35.6" cy="-4.8" r="4" fill="white" stroke="none"/>
+        <path d="M-16 25.6 Q0 49.6 16 25.6" fill="none"/>
+      </g>
+    </g>
+    <text x="337" y="932" font-size="32" font-weight="700" text-anchor="middle" fill="black" stroke="none">Boko</text>
+    <g transform="translate(644 808) rotate(16)">
+      <g stroke-width="8">
+        <path d="M-105 0 Q0 -98.7 105 0 Q143.8 43.65 88.03 68.87 Q63.78 77.6 39.52 50.93 Q0 -35.7 -39.52 50.93 Q-105 97 -115.67 32.98 Q-120.52 14.55 -105 0Z"/>
+      </g>
+    </g>
+    <g transform="translate(648 790)">
+      <g stroke-width="6">
+        <ellipse cx="-17.07" cy="0" rx="7.95" ry="10.67"/>
+        <ellipse cx="-15.71" cy="0.47" rx="4.85" ry="7.57" fill="black" stroke="none"/>
+        <circle cx="-16.88" cy="-2.33" r="1.94" fill="white" stroke="none"/>
+        <ellipse cx="17.07" cy="0" rx="7.95" ry="10.67"/>
+        <ellipse cx="18.43" cy="0.47" rx="4.85" ry="7.57" fill="black" stroke="none"/>
+        <circle cx="17.27" cy="-2.33" r="1.94" fill="white" stroke="none"/>
+        <path d="M-7.76 12.42 Q0 24.06 7.76 12.42" fill="none"/>
+      </g>
+    </g>
+    <text x="646" y="944" font-size="32" font-weight="700" text-anchor="middle" fill="black" stroke="none">Nori</text>
+    <ellipse cx="476" cy="1008" rx="40" ry="18"/>
+    <circle cx="534" cy="973" r="13"/>
+  </g>
+  <text x="67" y="1218" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">My name</text>
+  <path d="M219 1222 H928" fill="none" stroke-width="3" stroke="black"/>
+</svg>

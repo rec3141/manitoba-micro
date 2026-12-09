@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">A chain of cells</title>
+  <desc id="desc">Fourteen connected bead-like cells wind across a round microscope view. Miccy wears the game’s sunglasses. Oxygen bubbles rise beside the filament.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="65" font-weight="800" text-anchor="start" fill="black" stroke="none">A chain of cells</text>
+  <text x="65" y="182" font-size="30" font-weight="400" text-anchor="start" fill="black" stroke="none">Give each cell in Miccy’s chain a colour.</text>
+  <g fill="white" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="500" cy="681" r="426"/>
+    <g stroke-width="8">
+      <circle cx="272" cy="481" r="67"/>
+      <circle cx="385" cy="441" r="67"/>
+      <circle cx="509" cy="442" r="67"/>
+      <circle cx="626" cy="480" r="67"/>
+      <circle cx="705" cy="565" r="67"/>
+      <circle cx="692" cy="675" r="67"/>
+      <circle cx="589" cy="735" r="67"/>
+      <circle cx="466" cy="741" r="67"/>
+      <circle cx="342" cy="762" r="67"/>
+      <circle cx="274" cy="854" r="67"/>
+      <circle cx="350" cy="941" r="67"/>
+      <circle cx="473" cy="960" r="67"/>
+      <circle cx="593" cy="933" r="67"/>
+      <circle cx="694" cy="877" r="67"/>
+    </g>
+    <g transform="translate(694 877)">
+      <g stroke-width="6.24">
+        <ellipse cx="-25.35" cy="0" rx="19.59" ry="14.98"/>
+        <path d="M-32.84 3.46 l10.95 -9.22" fill="none" stroke-width="4.56"/>
+        <ellipse cx="25.35" cy="0" rx="19.59" ry="14.98"/>
+        <path d="M17.86 3.46 l10.95 -9.22" fill="none" stroke-width="4.56"/>
+        <path d="M-5.76 0 Q0 -4.9 5.76 0" fill="none"/>
+        <path d="M-11.52 18.44 Q0 35.72 11.52 18.44" fill="none"/>
+      </g>
+    </g>
+    <circle cx="759" cy="778" r="17"/>
+    <circle cx="802" cy="708" r="23"/>
+    <circle cx="789" cy="630" r="12"/>
+    <text x="500" y="1154" font-size="31" font-weight="700" text-anchor="middle" fill="black" stroke="none">Can you count the cells in Miccy?</text>
+  </g>
+  <text x="67" y="1218" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">My name</text>
+  <path d="M219 1222 H928" fill="none" stroke-width="3" stroke="black"/>
+</svg>

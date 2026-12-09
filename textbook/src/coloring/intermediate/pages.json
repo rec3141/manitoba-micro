@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01-inside-perry.svg",
+    "title": "Inside a bacterial cell",
+    "caption": "Perry has a long flagellum for swimming and short pili for gripping surfaces.",
+    "mag": "dastool-lorbin_028"
+  },
+  {
+    "file": "02-lake-winnipeg-food-web.svg",
+    "title": "Lake Winnipeg food web",
+    "caption": "Follow energy from algae to a pickerel along two routes, one passing through Fonny and a protist.",
+    "mag": "dastool-maxbin_001"
+  },
+  {
+    "file": "03-nitrogen-cycle.svg",
+    "title": "The nitrogen cycle",
+    "caption": "Colour the five forms of nitrogen and follow the changes that different microbes can make.",
+    "mag": null
+  },
+  {
+    "file": "04-five-microbe-shapes.svg",
+    "title": "Five microbe shapes",
+    "caption": "Compare five game microbes and look for the body shape that gives each group its name.",
+    "mag": null
+  }
+]
