@@ -147,6 +147,12 @@ dialog label input { display: block; width: 100%; font: inherit; padding: 8px 12
 .tag { background: var(--pink); color: #fff; border-radius: 6px; padding: 0 6px; font-size: 11px; font-weight: 800; }
 
 /* map of sampling sites */
+dialog.level { text-align: center; }
+dialog.level .levels { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 14px; }
+dialog.level .levels .big { border-radius: 20px; background: #fff; color: var(--ink); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 14px 10px; font: inherit; }
+dialog.level .levels span { font-size: 34px; line-height: 1.1; }
+dialog.level .levels b { font-size: 19px; }
+dialog.level .levels small { font-size: 13px; opacity: .8; }
 dialog.wide { max-width: min(900px, 94vw); width: 900px; }
 #mapBox { height: min(56vh, 520px); border: 3px solid var(--ink); border-radius: 16px; overflow: hidden; background: #cfe8f5; }
 #mapLegend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -313,3 +319,4 @@ dialog > h2:first-of-type { padding-right: 48px; }
   .sizeitem canvas { width: 40px; height: 40px; }
   .sizeshint { display: none; }
 }
+dialog.level .levels .big:hover, dialog.level .levels .big:focus-visible { background: var(--sun); }

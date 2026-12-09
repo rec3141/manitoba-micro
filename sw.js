@@ -2,7 +2,7 @@
 // Pages (HTML) come from the network first, so updates show at once, with the cached copy as the offline fallback.
 // Everything else on this site is served from the cache and refreshed in the background (stale-while-revalidate).
 // Never cached: the chat relay, other sites (map tiles, OpenRouter) and non-GET requests.
-const VERSION = 'mm-2026-12-08g';
+const VERSION = 'mm-2026-12-09a'; // tools/deploy-cryomics.sh stamps a new one on every deploy, so phones always update
 const CORE = [
   './', 'index.html', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon.svg',
   'js/vendor/leaflet/leaflet.js', 'js/vendor/leaflet/leaflet.css',
@@ -15,7 +15,7 @@ const CORE = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => Promise.all(CORE.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));

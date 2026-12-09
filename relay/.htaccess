@@ -1,2 +1,8 @@
 # no gzip on the streamed chat replies
 SetEnvIfNoCase Request_URI chat\.php$ no-gzip=1
+# the service worker and the page are always checked for a newer copy, so installed apps update
+<IfModule mod_headers.c>
+  <FilesMatch "^(sw\.js|index\.html|manifest\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

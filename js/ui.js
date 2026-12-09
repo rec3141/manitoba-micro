@@ -632,7 +632,15 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     const num = v => Number.isFinite(+v) && v !== '' && v != null ? +v : undefined; // partial links must not give the camera NaN
     const opts = num(h.x) != null ? { x: num(h.x), y: num(h.y) || 0, ...(num(h.mag) ? { mag: num(h.mag) } : {}) } : num(h.mag) ? { mag: num(h.mag) } : null;
     loadSample(Math.max(0, D.samples.findIndex(s => s.id === want)), opts);
-    if (!store.get('seenIntro', false) && !h.x && !h.meet) { $('helpBtn').onclick(); store.set('seenIntro', true); } // a link to a microbe goes straight to its card
+    const intro = () => { if (!store.get('seenIntro', false) && !h.x && !h.meet) { $('helpBtn').onclick(); store.set('seenIntro', true); } }; // a link to a microbe goes straight to its card
+    // first visit: a level must be picked before anything else (a link that names one counts)
+    if (store.get('band', null) == null && !BANDS[h.band]) {
+      const dlg = $('levelDlg'); let picked = false;
+      dlg.addEventListener('cancel', e => e.preventDefault()); // no Escape
+      dlg.addEventListener('close', () => { if (!picked) dlg.showModal(); });
+      dlg.querySelectorAll('[data-band]').forEach(b => b.onclick = () => { picked = true; setBand(b.dataset.band); dlg.close(); intro(); });
+      dlg.showModal();
+    } else intro();
     if (h.bench) setTimeout(() => { // synchronous render timing: #...&bench=1
       const t0 = performance.now(); for (let j = 0; j < 20; j++) F.renderOnce();
       console.log('[manitoba-micro] bench', ((performance.now() - t0) / 20).toFixed(1), 'ms/frame at ×' + Math.round(F.mag()), F.cellsInView(), 'cells in view');
@@ -647,7 +655,16 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
   addEventListener('DOMContentLoaded', init);
 })();
 // installable app and offline play (sw.js caches the game and the textbooks)
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+// Updates: check for a new version on every open and every return to the app (an installed app on a phone resumes rather
+// than reloads); when the new version takes over, reload once so the page and its scripts all come from it.
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  const had = !!navigator.serviceWorker.controller; let reloaded = false;
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+    reg.update().catch(() => {});
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+  }).catch(() => {});
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && !reloaded) { reloaded = true; location.reload(); } });
+}
 // "Install" in the ? dialog: the browser's own prompt where there is one; on iPhone and iPad, the Share-menu steps
 (() => {
   const box = $('installBox'), btn = $('installBtn');
