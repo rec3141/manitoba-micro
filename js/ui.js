@@ -41,7 +41,9 @@
       // start on the whole slide, then swoop down to the coverslip
       F.jump(World.SIZE / 2 - 12000, World.SIZE / 2, F.sMin());
       if (opts && opts.x != null) { F.jump(opts.x, opts.y, F.sForMag(opts.mag || 400)); return; }
-      setTimeout(() => F.flyTo(World.SIZE / 2, World.SIZE / 2, F.sForMag(opts && opts.mag || 60)), 700);
+      // opening zoom to the middle of the slide, unless a link (#meet=) or the player has already moved the camera
+      camMoved = false;
+      setTimeout(() => { if (!camMoved) F.flyTo(World.SIZE / 2, World.SIZE / 2, F.sForMag(opts && opts.mag || 60)); }, 700);
     }, 30);
   }
   // taxonomy map on/off: rebuild the same slide in place, keeping the camera where it is
@@ -143,7 +145,11 @@
     $('foundCount').textContent = `${fs.size}/${W.taxa.length}`;
     $('logSub').textContent = `${fmt(W.n)} microbes in 1 mL of ${W.sample.name} water`;
   }
+  let camMoved = false;
+  // the player taking the controls also cancels the opening zoom
+  ['pointerdown', 'wheel'].forEach(ev => $('field').addEventListener(ev, () => { camMoved = true; }, { passive: true }));
   function findOne(k, select) {
+    camMoved = true;
     const ex = W.examples[k]; if (!ex.length) return;
     const i = ex[Math.floor(Math.random() * ex.length)], p = World.pos(W, i, F.t, {});
     const T = W.taxa[k], mag = Math.max(1200, 27000 / T.len);
@@ -480,7 +486,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     const num = v => Number.isFinite(+v) && v !== '' && v != null ? +v : undefined; // partial links must not give the camera NaN
     const opts = num(h.x) != null ? { x: num(h.x), y: num(h.y) || 0, ...(num(h.mag) ? { mag: num(h.mag) } : {}) } : num(h.mag) ? { mag: num(h.mag) } : null;
     loadSample(Math.max(0, D.samples.findIndex(s => s.id === want)), opts);
-    if (!store.get('seenIntro', false) && !h.x) { $('helpBtn').onclick(); store.set('seenIntro', true); }
+    if (!store.get('seenIntro', false) && !h.x && !h.meet) { $('helpBtn').onclick(); store.set('seenIntro', true); } // a link to a microbe goes straight to its card
     if (h.bench) setTimeout(() => { // synchronous render timing: #...&bench=1
       const t0 = performance.now(); for (let j = 0; j < 20; j++) F.renderOnce();
       console.log('[manitoba-micro] bench', ((performance.now() - t0) / 20).toFixed(1), 'ms/frame at ×' + Math.round(F.mag()), F.cellsInView(), 'cells in view');
