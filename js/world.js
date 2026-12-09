@@ -145,9 +145,68 @@
   // spread along the branches from the root out to its tip, so every branch holds a mixture of all the microbes
   // beyond it, and the trunk is the whole drop.
   const PC = SIZE / 2, PR0 = 2250, PR1 = 2850, PDEPTH = 7, PLEAF = 0.45;
-  function phylo(taxa) {
-    const RANKS = ['d', 'p', 'c', 'o', 'f', 'g'];
-    const root = { kids: [], map: {}, v: 0, d: 0, name: '' };
+  // the GTDB tree (js/phylo-gtdb.js, built by tools/build_gtdb_tree.py): parsed once into { id, len, kids }
+  let GTDB = null;
+  function gtdbTree() {
+    if (GTDB || !window.MM_GTDB_TREE) return GTDB;
+    const t = window.MM_GTDB_TREE, stack = []; let cur = { len: 0, kids: [] }, i = 0; const root = cur;
+    while (i < t.length) {
+      const ch = t[i];
+      if (ch === '(') { const c = { len: 0, kids: [] }; cur.kids.push(c); stack.push(cur); cur = c; i++; }
+      else if (ch === ',') { const c = { len: 0, kids: [] }; stack[stack.length - 1].kids.push(c); cur = c; i++; }
+      else if (ch === ')') { cur = stack.pop(); i++; }
+      else if (ch === ':') { let j = i + 1; while (j < t.length && !',();'.includes(t[j])) j++; cur.len = +t.slice(i + 1, j); i = j; }
+      else if (ch === ';') break;
+      else { let j = i; while (j < t.length && !',():;'.includes(t[j])) j++; cur.id = t.slice(i, j); i = j; }
+    }
+    return (GTDB = root);
+  }
+  const RANKS = ['d', 'p', 'c', 'o', 'f', 'g'];
+  // the GTDB tree pruned to this slide's microbes; each clade is named by the deepest rank all its microbes
+  // share, when that says more than its parent clade's name. Microbes missing from the tree hang from the root.
+  function gtdbNodes(taxa) {
+    const G = gtdbTree(), byId = {}; taxa.forEach((T, k) => { byId[T.id] = k; });
+    const seen = new Set();
+    function prune(g) {
+      if (!g.kids.length) { const k = byId[g.id]; if (k == null) return null; seen.add(k); return { k, len: g.len, kids: [] }; }
+      const ks = g.kids.map(prune).filter(Boolean);
+      if (!ks.length) return null;
+      if (ks.length === 1) { ks[0].len += g.len; return ks[0]; }
+      return { len: g.len, kids: ks };
+    }
+    let root = (G && prune(G)) || { len: 0, kids: [] };
+    if (root.k != null) root = { len: 0, kids: [root] }; // a slide with a single microbe
+    root.len = 0;
+    taxa.forEach((T, k) => { if (!seen.has(k)) root.kids.push({ k, len: 1, kids: [] }); });
+    let maxD = 0;
+    (function walk(n, dist, parentShared) {
+      n.dist = dist; maxD = Math.max(maxD, dist);
+      if (n.k != null) { const T = taxa[n.k]; Object.assign(n, { leaf: true, name: T.nickname || T.name, v: T.frac, tint: T.color, d: PDEPTH, lin: T.lineage || '' }); return; }
+      n.kids.forEach(c => walk(c, dist + c.len, null));
+      n.v = n.kids.reduce((a, c) => a + c.v, 0);
+      const big = n.kids.reduce((a, c) => (c.v > a.v ? c : a)); n.tint = big.tint;
+      const lins = []; (function gl(x) { if (x.leaf) lins.push(x.lin); else x.kids.forEach(gl); })(n);
+      n.shared = -1; n.name = '';
+      for (let r = 0; r < RANKS.length; r++) { const nm = rankOf(lins[0], RANKS[r]); if (nm && lins.every(L => rankOf(L, RANKS[r]) === nm)) { n.shared = r; n.sharedName = nm; } else break; }
+    })(root, 0, null);
+    (function label(n, parentShared) { // named only where the shared rank goes deeper than the parent's
+      if (n.leaf) return;
+      if (n.shared > parentShared) { n.name = n.sharedName.replace(/_[A-Z]+$/, ''); n.d = n.shared + 1; } else n.d = 6;
+      n.kids.forEach(c => label(c, Math.max(parentShared, n.shared)));
+    })(root, -1);
+    root.d = 0;
+    // scale to the 90th-percentile tip distance, so a few very long branches don't squeeze everything else
+    // into the middle (those few reach the rim)
+    const tips = []; (function tp(n) { if (n.leaf) tips.push(n.dist); else n.kids.forEach(tp); })(root);
+    tips.sort((a, b) => a - b); const scale = tips.length ? tips[Math.floor(tips.length * 0.9)] || maxD : maxD;
+    (function radius(n) { n.r = scale ? PR0 * Math.min(1, n.dist / scale) : 0; n.kids.forEach(radius); })(root);
+    return root;
+  }
+  function phylo(taxa, mode) {
+    let root;
+    if (mode === 'gtdb' && window.MM_GTDB_TREE) root = gtdbNodes(taxa);
+    else {
+    root = { kids: [], map: {}, v: 0, d: 0, name: '' };
     taxa.forEach((T, k) => {
       const L = T.lineage || ''; let node = root; root.v += T.frac;
       RANKS.forEach((r, i) => {
@@ -158,6 +217,8 @@
       });
       node.kids.push({ name: T.nickname || T.name, k, v: T.frac, kids: [], d: PDEPTH, tint: T.color, leaf: true });
     });
+    (function radius(n) { n.r = PR0 * n.d / PDEPTH; n.kids.forEach(radius); })(root);
+    }
     // leaves in tree order, biggest clades first; each gets an angle span
     const leaves = [];
     (function order(n) { n.kids.sort((a, b) => b.v - a.v); for (const c of n.kids) { c.parent = n; if (c.leaf) leaves.push(c); else order(c); } })(root);
@@ -166,11 +227,12 @@
     (function ang(n) { if (n.leaf) return; n.kids.forEach(ang); n.a = (n.kids[0].a + n.kids[n.kids.length - 1].a) / 2; n.a0 = n.kids[0].a0; n.a1 = n.kids[n.kids.length - 1].a1; })(root);
     root.a = root.a || 0;
     const rad = d => PR0 * d / PDEPTH;
+    if (root.kids.length === 1 && !root.kids[0].leaf) root.kids[0].r = Math.max(root.kids[0].r, 1);
     // each node's stem: an arc at its parent's radius from the parent's angle to its own, then a radial run out to its own radius
     const nodes = [];
     (function stem(n) {
       if (n !== root) {
-        const p = n.parent, pr = rad(p.d), nr = rad(n.d), arc = Math.abs(n.a - p.a) * pr, run = nr - pr;
+        const p = n.parent, pr = p.r, nr = n.r, arc = Math.abs(n.a - p.a) * pr, run = nr - pr;
         Object.assign(n, { pa: p.a, pr, nr, arc, run, len: arc + run, hw: 5 + 55 * Math.sqrt(n.v) });
         nodes.push(n);
       }
@@ -225,8 +287,9 @@
     const MINI = 200, mini = new Float32Array(MINI * MINI * 4); // minimap colour accumulator
     const rgb = taxa.map(t => hexRgb(t.color));
 
-    if (window.World.LAYOUT === 'tree' || window.World.LAYOUT === 'phylo') { // taxonomy map / tree of life: cells start in their taxon's place
-      const isPhylo = window.World.LAYOUT === 'phylo', PH = isPhylo ? phylo(taxa) : null, pt = { x: 0, y: 0 };
+    const LAY = window.World.LAYOUT;
+    if (LAY === 'tree' || LAY === 'phylo' || LAY === 'gtdb') { // taxonomy map / tree of life: cells start in their taxon's place
+      const isPhylo = LAY !== 'tree', PH = isPhylo ? phylo(taxa, LAY) : null, pt = { x: 0, y: 0 };
       const { nodes, rect } = isPhylo ? { nodes: null, rect: null } : treemap(taxa), cnt = new Uint32Array(NT * NT + 1);
       const X = new Float32Array(n), Y = new Float32Array(n), P = new Float32Array(n), A = new Float32Array(n), K = new Uint16Array(n), tl = new Uint32Array(n);
       for (let i = 0; i < n; i++) {

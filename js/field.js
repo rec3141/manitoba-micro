@@ -366,6 +366,10 @@
       ctx.moveTo(cx + Math.cos(n.a) * n.pr * s, cy + Math.sin(n.a) * n.pr * s); ctx.lineTo(cx + Math.cos(n.a) * n.nr * s, cy + Math.sin(n.a) * n.nr * s);
       ctx.stroke();
     }
+    // on the GTDB tree, tips end at their own distance from the root: a faint guide runs on to the rim
+    ctx.globalAlpha = 0.18 * fade; ctx.lineWidth = 0.8; ctx.setLineDash([3, 4]); ctx.beginPath();
+    for (const n of P.nodes) if (n.leaf && n.nr < P.R0 - 1) { ctx.moveTo(cx + Math.cos(n.a) * n.nr * s, cy + Math.sin(n.a) * n.nr * s); ctx.lineTo(cx + Math.cos(n.a) * P.R0 * s, cy + Math.sin(n.a) * P.R0 * s); }
+    ctx.stroke(); ctx.setLineDash([]);
     // the rim where each microbe's wedge starts
     ctx.globalAlpha = 0.3 * fade; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(cx, cy, P.R0 * s, 0, 7); ctx.stroke();
     ctx.restore();

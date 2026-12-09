@@ -603,11 +603,11 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('helpBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
       if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
       sel.value = mv; $('intro').showModal(); };
-    // 🧩 cycles: the mixed-up drop → taxonomy map (boxes) → tree of life → back
+    // 🧩 cycles: the mixed-up drop → taxonomy map (boxes) → tree of life by rank → GTDB tree → back
     const treeUI = () => { const on = World.LAYOUT !== 'mix'; $('treeBtn').classList.toggle('on', on); $('treeBtn').setAttribute('aria-pressed', on); };
-    $('treeBtn').onclick = () => { const lay = { mix: 'tree', tree: 'phylo', phylo: 'mix' }[World.LAYOUT] || 'mix'; store.set('layout', lay); setLayout(lay); treeUI();
-      if (lay === 'phylo') F.flyTo(World.SIZE / 2, World.SIZE / 2, Math.min(innerWidth, innerHeight) * 0.9 / 6200); // the whole tree
-      toast({ tree: '🧩 Taxonomy map: microbes sorted into boxes by family', phylo: '🌳 Tree of life: each branch holds a mix of every microbe beyond it', mix: '🔬 Back to the mixed-up drop' }[lay]); };
+    $('treeBtn').onclick = () => { const lay = { mix: 'tree', tree: 'phylo', phylo: window.MM_GTDB_TREE ? 'gtdb' : 'mix', gtdb: 'mix' }[World.LAYOUT] || 'mix'; store.set('layout', lay); setLayout(lay); treeUI();
+      if (lay === 'phylo' || lay === 'gtdb') F.flyTo(World.SIZE / 2, World.SIZE / 2, Math.min(innerWidth, innerHeight) * 0.9 / 6200); // the whole tree
+      toast({ tree: '🧩 Taxonomy map: microbes sorted into boxes by family', phylo: '🌳 Tree of life by rank: each branch holds a mix of every microbe beyond it', gtdb: '🧬 The GTDB tree: branch lengths show how different the genomes are', mix: '🔬 Back to the mixed-up drop' }[lay]); };
     const saveSettings = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
     ['orKey', 'orModel', 'orWeb'].forEach(id => $(id).addEventListener('change', saveSettings));
     // every dialog closes from its ✕ or a click on the dim backdrop around it
@@ -617,7 +617,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) closeCard(); });
     // deep link: #slide=group-c&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
-    World.LAYOUT = ['tree', 'mix', 'phylo'].includes(h.layout) ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map, #layout=phylo: tree of life
+    World.LAYOUT = ['tree', 'mix', 'phylo', 'gtdb'].includes(h.layout) ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map, #layout=phylo: tree of life, #layout=gtdb: GTDB tree
     treeUI();
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);

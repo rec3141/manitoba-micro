@@ -2,11 +2,11 @@
 // Pages (HTML) come from the network first, so updates show at once, with the cached copy as the offline fallback.
 // Everything else on this site is served from the cache and refreshed in the background (stale-while-revalidate).
 // Never cached: the chat relay, other sites (map tiles, OpenRouter) and non-GET requests.
-const VERSION = 'mm-2026-12-08e';
+const VERSION = 'mm-2026-12-08f';
 const CORE = [
   './', 'index.html', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon.svg',
   'js/vendor/leaflet/leaflet.js', 'js/vendor/leaflet/leaflet.css',
-  'js/data.js', 'js/data-real.js', 'js/basemap.js', 'js/world.js', 'js/draw.js', 'js/sizes.js', 'js/field.js', 'js/ui.js',
+  'js/data.js', 'js/data-real.js', 'js/basemap.js', 'js/phylo-gtdb.js', 'js/world.js', 'js/draw.js', 'js/sizes.js', 'js/field.js', 'js/ui.js',
   'textbook/', 'textbook/book.css', 'textbook/basic/', 'textbook/intermediate/', 'textbook/advanced/', 'textbook/professional/',
   'textbook/fonts/Literata-400.woff2', 'textbook/fonts/Literata-600.woff2', 'textbook/fonts/Literata-700.woff2',
   'textbook/fonts/Literata-Italic-400.woff2', 'textbook/fonts/Literata-Italic-700.woff2',
