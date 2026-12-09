@@ -31,11 +31,24 @@
     }
     // iOS Safari ignores user-scalable=no: stop the page itself from pinch-zooming (the field handles pinch).
     document.addEventListener('gesturestart', e => e.preventDefault());
-    let last = performance.now();
+    // Frame budget: full rate while anything moves fast on screen; 30 fps when the camera rests and the cells move
+    // less than a pixel a frame (low magnification); when paused with the camera at rest, only a refresh twice a second.
+    // Any input brings full rate back at once (F.wake() does the same for changes made from code).
+    let last = performance.now(), lastDraw = 0, lastInput = performance.now();
+    F.wake = () => { lastInput = performance.now(); };
+    ['pointerdown', 'pointermove', 'wheel', 'keydown', 'resize', 'focus'].forEach(ev => addEventListener(ev, F.wake, { passive: true, capture: true }));
+    const settled = () => Math.abs(F.cam.s / F.tgt.s - 1) < 1e-3 && Math.hypot(F.cam.x - F.tgt.x, F.cam.y - F.tgt.y) * F.cam.s < 0.3 && !F.anchor;
+    const interval = now => {
+      if (now - lastInput < 1500 || !settled() || F.confetti.length || (F.W && World.animProgress(F.W) < 1) || (F.hint >= 0 && now < F.hintUntil + 200)) return 0;
+      if (F.paused) return 500;
+      return F.mag() < 150 ? 33 : 0;
+    };
     const loop = now => {
+      requestAnimationFrame(loop);
+      if (now - lastDraw < interval(now) - 4) return;
+      lastDraw = now;
       const dt = Math.min(0.05, (now - last) / 1000); last = now;
       if (!F.paused) F.t += dt; step(dt); const r0 = performance.now(); render(); F.stats.ms = F.stats.ms * 0.9 + (performance.now() - r0) * 0.1; F.onFrame && F.onFrame(dt);
-      requestAnimationFrame(loop);
     };
     requestAnimationFrame(loop);
   };
