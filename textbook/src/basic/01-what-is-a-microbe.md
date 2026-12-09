@@ -30,7 +30,7 @@ Living things eat. Living things grow.
 Living things make more of their own kind.
 Microbes do all of these things!
 
-[[mag:dastool-semibin_040]] is the most common microbe in Lake Winnipeg water.
+[[mag:dastool-semibin_040]] is the top microbe on the Lake Winnipeg slide.
 Accy has no tail. It floats wherever the water goes.
 It eats, it grows, and it makes new Accys.
 
@@ -40,15 +40,16 @@ There are many, many kinds of microbes.
 Some are round. Some are long. Some swim. Some float.
 Some make food from sunlight, like a plant.
 
-Some microbes are a whole different kind.
-[[mag:dastool-comebin_5057]] comes from a different branch of life.
-It is not like most other tiny living things.
+Living things sort into three big groups.
+Most microbes in this book are in one group.
+[[mag:dastool-comebin_5057]] is in a second group.
+You, dogs and trees are all in the third group!
 
-There are also tiny germs that attack microbes.
+There are also tiny [[term:attacker|attackers]] that get inside microbes.
 They are even smaller than microbes!
 They can't eat or grow on their own.
 Are they alive? Scientists still talk about it.
-[[mag:dastool-comebin_1186]] can remember germs that attacked it.
+[[mag:dastool-comebin_1186]] can remember attackers that came before.
 Then it can fight them the next time.
 
 !!! fact "Did you know?"
@@ -56,14 +57,21 @@ Then it can fight them the next time.
     They were the first living things on Earth.
 
 !!! try "Try it in the game"
-    Pick a slide. It is one drop of water.
+    Pick a slide. It is like one drop of water.
     Make the picture bigger until you see dots.
-    Each dot is a microbe! Tap one to meet it.
+    Each dot is a microbe! Tap the dots to get closer.
+    When dots turn into microbes, tap one to meet it.
 
 !!! think "Think about it"
     In the game, microbes talk to you.
     Can real microbes talk? No! That part is pretend.
     What other parts of the game are pretend?
+
+!!! note "A poem to share"
+    Hold up a cup and look inside.  
+    A world of tiny life can hide!  
+    Too small to see, but there they grow.  
+    They eat, they split, they come and go!
 
 !!! curriculum "Manitoba curriculum"
     Kindergarten SCI.K.E.4: characteristics of living organisms that make them different from non-living things
@@ -72,6 +80,13 @@ Then it can fight them the next time.
     Earth"). Legacy 1-1-06: similarities in life processes ("they eat, sleep, grow, and breathe, and so do other living
     things"); 1-1-15: recognize that some information about living things is not scientific (talking movie animals),
     so the game's talking microbes are pretend.
+
+!!! curriculum "For teachers: science words to say aloud"
+    Pause after each idea. "A cell is a tiny living part. Many microbes are just one cell." "The tiny attackers are
+    viruses. A virus needs a living cell to make more viruses." The three big groups are the three domains of life:
+    Bacteria (Accy, and most microbes in this book), Archaea (Rite, a *Nitrososphaera*) and Eukarya (people, dogs,
+    trees, and also single-celled algae and protists). A slide in the game is a model built from the DNA in many
+    water samples, so "most common on this slide" means most common in the samples behind it.
 
 ## Check your understanding
 

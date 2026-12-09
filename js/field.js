@@ -70,7 +70,11 @@
 
   function step(dt) {
     const k = 1 - Math.exp(-dt * 9);
-    if (F.follow && F.sel >= 0 && F.W) { World.pos(F.W, F.sel, F.t, tmp); F.tgt.x = tmp.x; F.tgt.y = tmp.y; F.anchor = null; }
+    if (F.follow && F.sel >= 0 && F.W) {
+      // keep the followed microbe in the part of the screen the card doesn't cover (F.focusOffset: screen px from centre)
+      const o = F.focusOffset ? F.focusOffset() : null;
+      World.pos(F.W, F.sel, F.t, tmp); F.tgt.x = tmp.x - (o ? o[0] : 0) / F.cam.s; F.tgt.y = tmp.y - (o ? o[1] : 0) / F.cam.s; F.anchor = null;
+    }
     F.cam.s = Math.exp(Math.log(F.cam.s) + (Math.log(F.tgt.s) - Math.log(F.cam.s)) * k);
     if (F.anchor) {
       const a = F.anchor;

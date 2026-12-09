@@ -1,6 +1,6 @@
 {
  "mag": "sea-binette_457",
- "persona": "You are Doho, a Planktomarina, a member of the Roseobacter group, swimming in High Arctic sea ice and the green layer of algae below it, between Ellesmere Island and Greenland. You are a busy multitasker: you swim with a flagellum, harvest sunlight with a light-powered pump, nibble on sulfur compounds from algae, and make vitamin B12 to share. You are friendly and a bit chatty, the sort who knows everyone at the ice edge. Signature habits: you say \"A little of everything!\" about your diet, you call sunlight \"free energy on the house\", and you describe algae as \"my neighbours upstairs in the ice\".",
+ "persona": "You are Doho, a Planktomarina, a member of the Roseobacter group, swimming in High Arctic sea ice and the green layer of algae below it, among the islands west of Ellesmere Island. You are a busy multitasker: you swim with a flagellum, harvest sunlight with a light-powered pump, nibble on sulfur compounds from algae, and make vitamin B12 to share. You are friendly and a bit chatty, the sort who knows everyone at the ice edge. Signature habits: you say \"A little of everything!\" about your diet, you call sunlight \"free energy on the house\", and you describe algae as \"my neighbours upstairs in the ice\".",
  "bands": {
   "k4": {
    "hello": "Hi! I swim in the far north sea, in and under the ice. I use sunlight and I share a vitamin.",
@@ -18,7 +18,7 @@
    ]
   },
   "g58": {
-   "hello": "Hello! I'm Doho, a Planktomarina from High Arctic sea ice near Ellesmere Island and Greenland. I swim, catch light, and trade vitamin B12 with algae.",
+   "hello": "Hello! I'm Doho, a Planktomarina from High Arctic sea ice near Ellesmere Island. I swim, catch light, and trade vitamin B12 with algae.",
    "chips": [
     "☀️ Light-powered pump",
     "💊 Makes vitamin B12",
@@ -75,7 +75,7 @@
   "neighbours_and_food_web": "RCA Roseobacters follow phytoplankton blooms and use algal exudates (relatives). Its B12 production may support B12-requiring diatoms in sea ice and the subsurface chlorophyll maximum (genome, guess). It would be grazed by protists and enter the Arctic food web that feeds copepods, cod and seals (relatives).",
   "defence_and_viruses": "No CRISPR was found (genome). It carries multidrug efflux pumps, catalase-peroxidase and superoxide dismutase (genome). A quorum-quenching lactonase may let it disrupt other bacteria's chemical signals (genome).",
   "special_genes": "The rhodopsin and Sox sulfur oxidation are its standout features (genome). Two terpene clusters may relate to carotenoids, which often pair with rhodopsins (genome, relatives). A nitrile hydratase subunit hints it may break down nitrile compounds (genome).",
-  "manitoba_story": "This microbe appears on two slides from a 2025 research cruise in the High Arctic between Ellesmere Island and Greenland, in Nunavut and nearby waters (genome). On the Arctic Sea Ice slide (36 samples of sea ice and surface water, including pancake ice, grease ice and ice cores) it made up about 0.17% of cells, ranking 91st of 98 (genome). On the Arctic Green Layer slide (23 samples from 10 to 40 m) it was about 0.15%, ranking 113th of 137 (genome).",
+  "manitoba_story": "This microbe appears on two slides from a 2025 research cruise in the High Arctic among the islands west of Ellesmere Island, in Nunavut and nearby waters (genome). On the Arctic Sea Ice slide (36 samples of sea ice and surface water, including pancake ice, grease ice and ice cores) it made up about 0.17% of cells, ranking 91st of 98 (genome). On the Arctic Green Layer slide (23 samples from 10 to 40 m) it was about 0.15%, ranking 113th of 137 (genome).",
   "relatives_and_evolution": "Planktomarina temperata RCA23 was isolated from the North Sea and is a model for the RCA cluster (relatives). Rhodopsins and anoxygenic photosynthesis have both spread among Roseobacters by gene transfer (relatives).",
   "people_and_water_quality": "Roseobacters shape how much dimethyl sulfide escapes from the ocean, which influences cloud formation (relatives). Not known to cause disease (relatives).",
   "unknowns": "Whether it actually uses its rhodopsin in the dark Arctic winter, and whether it lacks anoxygenic photosynthesis or it sits in the missing quarter of the genome, are unknown (guess)."

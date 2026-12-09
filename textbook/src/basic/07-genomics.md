@@ -30,7 +30,7 @@ Scientists did not see these microbes first.
 They found them by reading their books!
 Here is how.
 
-![Four steps: get water, take out books, read, sort](figures/basic-07-steps.svg)
+![Four steps: get water, take out the DNA, read it, join the pieces](figures/basic-07-steps.svg)
 
 1. Scientists filled bottles with lake, river and sea water.
 2. They took the instruction books out of the microbes.
@@ -43,9 +43,9 @@ That is how scientists met every microbe in the game!
 
 ## Whole books and half books
 
-Some books came out whole.
-[[mag:sea-binette_128]] has its whole book in one neat ring.
-There are no gaps at all!
+Some books came out whole, or almost whole.
+Scientists joined [[mag:sea-binette_128]]'s book into one long piece.
+They did not find any missing pages.
 
 Some books have missing pages.
 Scientists found only half of [[mag:dastool-lorbin_330]]'s book.
@@ -55,8 +55,8 @@ Some books are very short.
 Maybe that is why it holds on to bigger microbes.
 
 !!! try "Try it in the game"
-    Tap a microbe to open its card.
-    Ask it about its instruction book.
+    Tap [[mag:dastool-metabat_749]] to go and meet it.
+    Press 💬 Chat. Ask it about its instruction book.
     Is its book long or short?
 
 !!! think "Think about it"
@@ -66,12 +66,24 @@ Maybe that is why it holds on to bigger microbes.
     The book of a microbe is much shorter than yours.
     But it still holds lots and lots of letters!
 
+!!! note "A poem to share"
+    Four little letters in a long, thin string.  
+    They tell a microbe how to do each thing!  
+    Scientists read them, bit by bit.  
+    Then join the pieces, and they fit!
+
 !!! curriculum "Manitoba curriculum"
     Grade 2 SCI.2.E.10: offspring are "of the same type but are not identical to their parents"; legacy 2-1-08:
     offspring resemble their parents. Grade 3 SCI.3.D.2: data from observations and measurements (the game's microbes
     were found from DNA data, not by eye). Kindergarten SCI.K.D.1: "everyone can ask questions about the world and try
     to explain what is happening." DNA, genes and genomes are formally taught in Grade 9; here they are the
     "instruction book".
+
+!!! curriculum "For teachers: science words to say aloud"
+    Pause after each idea. "Cells keep their instructions in a long string called DNA." "DNA is spelled with four
+    letters: A, C, G and T." The four steps are: get water, take out the DNA, read it (with a nanopore sequencer), and
+    join the pieces (assembly); then the computer sorts the pieces into one pile per microbe (binning). Juri's DNA was
+    joined into one long piece and looks complete, but that alone does not prove its two ends join into a ring.
 
 ## Check your understanding
 

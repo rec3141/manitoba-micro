@@ -18,6 +18,7 @@ community. It pools many water samples whose microbes looked alike, from the sam
 Ecologists describe a community in two main ways. **Richness** is how many kinds of living things are present.
 **Evenness** is how equally the cells are shared among those kinds. A community where one microbe makes up half
 the cells is less even than one where many share the space.
+Every population also has a [[term:carrying capacity]]: the largest population its habitat's resources can support.
 
 The game's slides differ a lot. The [[slide:group-c]] slide has 136 microbes. The [[slide:group-e]] slide has only 49.
 On the Churchill slide, [[mag:dastool-maxbin_001]] alone makes up about 30% of all cells.
@@ -32,13 +33,14 @@ In a classic lake food web, zooplankton eat algae. Small fish eat the zooplankto
 That picture misses most of the action.
 
 Algae and cyanobacteria leak a lot of what they make into the water as dissolved sugars and acids. Some estimates
-say a large share of all the carbon they fix ends up dissolved. Animals cannot eat dissolved molecules, but bacteria can.
+say a large share of all the carbon they fix ends up dissolved. Animals cannot eat dissolved molecules, but many
+bacteria and archaea can.
 
-Bacteria take up this dissolved food and turn it into new cells. Tiny protists eat the bacteria. Zooplankton eat the
+These microbes take up the dissolved food and turn it into new cells. Tiny protists eat the bacteria. Zooplankton eat the
 protists, and the food finally reaches fish. This side path is called the [[term:microbial loop]]. It rescues carbon
 that would otherwise be lost to the food web.
 
-![The microbial loop: dissolved food, bacteria, protists, viruses and nutrients](figures/advanced-06-microbial-loop.svg)
+![The microbial loop: dissolved food feeds bacteria and archaea, protists eat them, and viruses return their contents to the water](figures/advanced-06-microbial-loop.svg)
 
 The game's most common microbes are loop specialists. [[mag:dastool-semibin_040]] and [[mag:dastool-maxbin_001]]
 live on small dissolved molecules. So does [[mag:dastool-lorbin_167]], an acI bacterium, about 10% of cells on the
@@ -59,8 +61,8 @@ cells and very large colonies.
 
 ## Viruses: the hidden killers
 
-Viruses infect bacteria and archaea everywhere in water. When a virus bursts a cell open, the cell's contents spill
-into the water. Other bacteria then eat them. This short-circuit is called the [[term:viral shunt]].
+Viruses infect bacteria and archaea everywhere in water. When a virus bursts its host cell open, the host's contents
+spill into the water as dissolved food. Other bacteria and archaea then take it up. This short-circuit is called the [[term:viral shunt]].
 
 It keeps nutrients near the surface, where producers can reuse them. But it also means less carbon passes up the
 food web to fish.
@@ -80,7 +82,8 @@ Many microbes in the game carry defences:
 
 Some microbes cannot live alone.
 
-**Vitamin sharing.** [[mag:dastool-lorbin_167]] cannot make vitamins B1 or B12. Its cultured relatives needed these
+**Vitamin sharing.** The genome of [[mag:dastool-lorbin_167]] suggests it cannot make vitamins B1 or B12. The genome
+is only 78% complete, though, so a missing gene could simply be unseen. Its cultured relatives needed these
 vitamins from other microbes. Meanwhile, many microbes do make vitamin B12. [[mag:sea-binette_250]] from the Churchill
 sea-ice tanks has the genes to make it. It belongs to a group often found living beside algae.
 
@@ -124,7 +127,8 @@ are home to specially adapted microbes. In spring, algae grow on the underside o
 
 The game has winter samples. The [[slide:group-e]] slide comes from the Churchill Marine Observatory in December 2024.
 The [[slide:sea-d]] slide pools sea ice from the High Arctic. There, [[mag:sea-binette_209]] made up about 31% of cells.
-Its four light pumps may give it extra energy in the bright Arctic spring and summer.
+Its rhodopsin genes include at least one light-driven pump. That may give it extra energy in the bright Arctic
+spring and summer.
 
 Deeper down, the [[slide:sea-e]] slide samples a green layer about 10 to 40 metres down. Algae gather there, where
 enough light still reaches and nutrients come up from below.
@@ -137,18 +141,24 @@ Below that, in the [[slide:sea-f]] slide, there is no light. Microbes live on de
     water. For each slide, note the top three microbes and one trait of each. How do the traits change as light fades?
     Record any microbe found on more than one slide.
 
-## Lab: a community that changes over time
+## Data activity: a community that changes over time
 
-You can watch a microbial community change in a jar. Ecologists call this change succession.
+Ecologists call the change in a community over time succession. You can study it from images, without growing
+anything yourself.
 
-1. Put a handful of dry grass or hay in a clean jar. Add pond or lake water until the jar is three-quarters full.
-2. Cover loosely and keep it at room temperature, out of direct sun.
-3. Every two days for two weeks, make a wet mount from just below the surface.
-4. Count how many different kinds of organisms you see in five fields of view. Note which kind is most common.
+Your teacher will supply dated micrographs from a pond-water study. There are five fields of view for each date,
+each with a scale bar.
 
-Graph the number of kinds against time. Early on, small bacteria usually boom on the food from the hay. Then
-the protists that eat them appear, followed by larger predators. What happens to richness over time? Why?
-Wear gloves, and wash your hands after each session.
+1. Count the cells of each shape in every field.
+2. Work out the mean count for each date, and plot it against time.
+3. Describe one change you can see in the images.
+4. What evidence would help identify the organisms, beyond their shape?
+
+In many such studies, small bacteria boom first. Then the protists that eat them appear, followed by larger
+predators. What happens to richness over time in your data? Why?
+
+For hands-on microscope work, use prepared slides of identified organisms. Do not keep or reopen jars of
+enriched pond water, because they grow unknown microbes in large numbers.
 
 ## Data activity: richness and dominance
 

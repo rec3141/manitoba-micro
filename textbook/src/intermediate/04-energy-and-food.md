@@ -74,7 +74,7 @@ Without decomposers, dead plants, algae and animals would pile up forever.
 
 ## Energy from chemicals
 
-Some microbes need no light and no food. They get energy from chemicals.
+Some microbes need no light, and they do not eat food made by others. They get energy from chemicals.
 [[mag:sea-binette_202]] gets energy from sulfur chemicals, even in the dark.
 It uses that energy to build its body from carbon dioxide, like a plant.
 [[mag:sea-binette_518|This Nitrosopumilus]] is an archaeon from deep, dark Arctic water.

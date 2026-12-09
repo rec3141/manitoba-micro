@@ -15,7 +15,7 @@
   <!-- step 3: alga cell -->
   <circle cx="300" cy="140" r="14" fill="#9ccc65" stroke="#333" stroke-width="2"/>
   <circle cx="300" cy="140" r="5" fill="#33691e"/>
-  <text x="300" y="220" text-anchor="middle">an algae cell</text>
+  <text x="300" y="220" text-anchor="middle">an algal cell</text>
   <text x="300" y="238" text-anchor="middle">about 10 µm</text>
   <!-- step 4: bacterium -->
   <rect x="410" y="136" width="14" height="7" rx="3.5" fill="#90caf9" stroke="#333" stroke-width="1.5"/>
@@ -30,5 +30,5 @@
     <path d="M128 140 H160"/><path d="M200 140 H275"/><path d="M325 140 H395"/><path d="M435 140 H530"/>
   </g>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666"/></marker></defs>
-  <text x="320" y="288" text-anchor="middle" fill="#333">You need a microscope to see anything right of the hair.</text>
+  <text x="320" y="288" text-anchor="middle" fill="#333">Cells show up in a light microscope. Most viruses need an electron microscope.</text>
 </svg>

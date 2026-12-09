@@ -25,7 +25,7 @@
         "📖 Almost all unknown"
       ],
       "facts": [
-        "I live in sea ice and the water just under it, between Ellesmere Island and Greenland.",
+        "I live in sea ice and the water just under it, among the islands west of Ellesmere Island.",
         "Almost all my proteins look like nothing scientists have seen before.",
         "A few of my genes look like parts of viruses that attack bacteria.",
         "I was more common in sea ice than in the deeper green layer below."
@@ -73,7 +73,7 @@
     "neighbours_and_food_web": "Sea ice hosts dense communities of algae, bacteria and viruses in brine channels (relatives). GH24 lysozymes break peptidoglycan, the bacterial cell wall, and are used by phages to escape their hosts (relatives). If I am a phage, my hosts would be other sea-ice bacteria (guess).",
     "defence_and_viruses": "My recognised genes include a phage tail protein and a TIGR03299 phage/plasmid-like protein (genome). No CRISPR or restriction systems were found (genome). Glycosyltransferases could decorate a cell surface or a phage coat (guess).",
     "special_genes": "My most special feature is how little is known: about 96% of my proteins are unannotated (genome). No biosynthetic gene clusters were detected (genome).",
-    "manitoba_story": "I come from the 2025 High Arctic research cruise between Ellesmere Island and Greenland, in Nunavut and nearby waters, not from Manitoba itself (genome). On the Arctic Sea Ice slide (36 samples of sea ice and surface water, including pancake ice, grease ice and grey ice) I was 0.43% of cells, rank 48 of 110 (genome). On the Arctic Green Layer slide (10 to 40 m) I was 0.16%, rank 87 of 136 (genome).",
+    "manitoba_story": "I come from the 2025 High Arctic research cruise among the islands west of Ellesmere Island, in Nunavut and nearby waters, not from Manitoba itself (genome). On the Arctic Sea Ice slide (36 samples of sea ice and surface water, including pancake ice, grease ice and grey ice) I was 0.43% of cells, rank 48 of 110 (genome). On the Arctic Green Layer slide (10 to 40 m) I was 0.16%, rank 87 of 136 (genome).",
     "relatives_and_evolution": "I have no named relatives in GTDB (genome). Huge phages with genomes over 500,000 base pairs have been found in many environments, but a 1.2 million base-pair bin would be very large for one (relatives). Some unclassified bins also belong to candidate phyla with small, unusual genomes (relatives).",
     "people_and_water_quality": "Nothing suggests I harm people (guess). Sea ice is shrinking, so unknown ice microbes like me may disappear before they are studied (guess).",
     "unknowns": "My lineage, shape, energy source and whether I am a cell or a virus are all unknown (guess). My 8.5% contamination may mean two organisms were binned together (guess). Long-read sequencing or imaging of ice samples could help solve this (guess)."

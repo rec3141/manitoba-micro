@@ -1,7 +1,7 @@
 ---
 title: Reading genomes from water
 chapter: 7
-curriculum: [SCI.9.E.21, S1-1-13, S1-1-16, S1-1-17, B12-2-01, B12-2-06, B12-4-04]
+curriculum: [SCI.9.E.21, SCI.9.E.19, S1-1-13, S1-1-16, S1-1-17, B12-2-02, B12-2-06, B12-2-07, B12-4-04]
 ---
 
 # Reading genomes from water
@@ -24,8 +24,13 @@ Chapter 1. It cannot tell you everything, though. A genome shows what a cell cou
 DNA is a long chain built from four chemical letters, called bases: A, C, G and T. The two strands of the double
 helix pair up, A with T and C with G. So DNA length is counted in base pairs.
 
-A [[term:gene]] is a stretch of DNA that holds the recipe for one protein or other product. The cell reads the gene
-and builds the protein from it. Proteins do most of the work in a cell. They pump, cut, build and sense.
+A [[term:gene]] is a stretch of DNA that holds the recipe for one protein or other product. Proteins do most of the
+work in a cell. They pump, cut, build and sense.
+
+Before a cell divides, it copies its DNA. This is called replication. To build a protein, the cell first copies the
+gene into a working message made of RNA. This step is transcription. A ribosome then reads the RNA three letters at a
+time and links amino acids into a protein. This step is translation. Copying is very accurate, but not perfect.
+A rare error, called a mutation, changes the DNA and can create a new trait that natural selection acts on.
 
 A genome is all the DNA of one organism. Genome sizes vary hugely:
 
@@ -37,7 +42,7 @@ A genome is all the DNA of one organism. Genome sizes vary hugely:
 | [[mag:dastool-comebin_2991]] | 7.5 × 10⁶ | 8,100 |
 | a human | 3 × 10⁹ | 20,000 |
 
-One genome detail shows up often on game cards: **GC content**, the percentage of letters that are G or C.
+One genome detail shows up often on game cards: [[term:GC content]], the percentage of letters that are G or C.
 It differs between groups. [[mag:dastool-maxbin_001]] has only 29% GC, while [[mag:sea-binette_250]] has 57%.
 That difference turns out to be very useful, as you will see.
 
@@ -68,23 +73,24 @@ together. Studying DNA from a whole community at once is called [[term:metagenom
 ## Step 3: Sequencing
 
 Sequencing means reading the order of the letters. The game's data came from
-[nanopore sequencing](https://en.wikipedia.org/wiki/Nanopore_sequencing).
+[[term:nanopore sequencing]].
 
 A nanopore is a hole in a membrane, only a few billionths of a metre wide. An electric current flows through it.
 A single strand of DNA is threaded through the hole, one letter at a time. Each group of letters blocks the current in
 a slightly different way. A computer reads the changing current and turns it into letters.
 
-Each stretch of DNA read in one go is called a read. Nanopore reads can be tens of thousands of letters long.
+Each stretch of DNA read in one go is called a [[term:read]]. Nanopore reads can be tens of thousands of letters long.
 Long reads are like long jigsaw pieces. They make the puzzle much easier to put together.
 
 ## Step 4: Assembly
 
 The reads from all the samples of one dataset were pooled and assembled together. [[term:assembly|Assembly]] means
-finding overlaps between reads and joining them into longer pieces. These joined pieces are called contigs.
+finding overlaps between reads and joining them into longer pieces. Each joined piece is called a [[term:contig]].
 
 The game's data used a program called Flye. The contigs can be hundreds of thousands of letters long. Sometimes a
-whole genome comes out as a single circle. The genome of [[mag:sea-binette_128]] assembled into one contig of
-2,584,462 letters.
+whole genome comes out in one piece. The genome of [[mag:sea-binette_128]] assembled into one contig of
+2,584,462 letters. Bacterial chromosomes are usually loops. Proving that this contig's two ends join into a loop
+would need more evidence.
 
 ## Steps 5 and 6: Sorting contigs into genomes
 
@@ -93,8 +99,9 @@ them into separate genomes. This is called [[term:binning]].
 
 Binning programs use two main clues:
 
-1. **Composition.** Each genome has its own style, such as its GC content. Contigs with the same style probably
-   belong together.
+1. **Composition.** Each genome has its own style, such as its GC content. Programs also count how often each
+   four-letter word, such as AACG, appears. There are 256 such words. A word and its partner on the other strand
+   are counted together, which leaves 136 groups. Contigs with the same style probably belong together.
 2. **Coverage.** Scientists map every read back to the contigs and count how many reads land on each one, in each
    sample. Contigs from the same microbe rise and fall together across samples.
 
@@ -108,11 +115,13 @@ MAGScoT, picked the best version of each genome. You can see this history in eac
 
 A MAG is an estimate, not a perfect genome. A program called CheckM2 gives each one two scores.
 
-- **Completeness** estimates how much of the genome was recovered.
-- **Contamination** estimates how much DNA came from other microbes by mistake.
+- [[term:completeness|Completeness]] estimates how much of the genome was recovered.
+- [[term:contamination|Contamination]] estimates how much DNA came from other microbes by mistake.
 
-The scores come from genes that almost every bacterium carries. If a MAG has all those genes once, it is probably
-complete and clean. If some are missing, it is incomplete. If some appear twice, two genomes may have been mixed.
+CheckM2 is a machine-learning program. It was trained on thousands of genomes whose quality was already known.
+It looks at the pattern of predicted genes in a new MAG and estimates both scores from what it learned. An older
+method counts marker genes that almost every bacterium carries once. Missing markers mean an incomplete genome, and
+doubled markers suggest two genomes mixed. That older idea is a good way to picture what CheckM2 is estimating.
 
 | Microbe | Completeness | Contamination | Notes |
 |---|---|---|---|
@@ -136,10 +145,10 @@ conclusions.
 Some bins are not bacteria or archaea at all. Programs checked each bin. If half or more of its DNA looked like
 virus DNA, it was dropped. Bins that were mostly from algae or protists were also set aside for now.
 
-A few bins were removed by hand. One was Cutibacterium acnes, a common skin bacterium. It almost certainly came
+A few bins were removed by hand. One was *Cutibacterium acnes*, a common skin bacterium. It almost certainly came
 from a human hand, not the lake. Careful scientists always watch for contamination like this.
 
-## Step 9 and 10: Naming and annotating
+## Steps 9 and 10: Naming and annotating
 
 Each MAG was placed on the tree of life with a tool called GTDB-Tk. You will learn about that in Chapter 8.
 
@@ -164,7 +173,8 @@ The computing ran on Grex, a supercomputer cluster at the University of Manitoba
 once needs far more memory than any laptop has.
 
 !!! try "Try it in the game"
-    Open five microbe cards on any slide and note each microbe's ID. Which binning programs appear in the IDs?
+    Open five microbe cards on any slide and note each microbe's ID. If a card shows no genome ID, press 🎒 until
+    the level reads Advanced. Which binning programs appear in the IDs?
     Which program found the most of your five? Then look at each card's genome facts. Which microbe would you trust
     most for a claim about missing genes, and why?
 
@@ -180,11 +190,11 @@ means at least 50% complete with under 10% contamination.
 
 !!! curriculum "Manitoba curriculum"
     **Grade 9 (SCI.9.E.21):** structure, function and location of genetic material, including DNA, genes and
-    genome. **Legacy Senior 1 (S1-1-13):** relationships among DNA, chromosomes, genes and the expression of traits.
+    genome. **SCI.9.E.19:** naturally occurring and induced mutations. **Legacy Senior 1 (S1-1-13):** relationships among DNA, chromosomes, genes and the expression of traits.
     **S1-1-16:** Canadian and international genetics research, such as the Human Genome Project.
     **S1-1-17:** biotechnology, including DNA fingerprinting.
-    **Grade 12 Biology (B12-2-01 to B12-2-06):** DNA structure and replication, DNA compared with RNA, and the steps
-    of protein synthesis. **B12-4-04:** evidence used to classify organisms, including DNA analysis.
+    **Grade 12 Biology (B12-2-02 to B12-2-06):** DNA structure and replication, DNA compared with RNA, and the steps
+    of protein synthesis. **B12-2-07:** gene mutations. **B12-4-04:** evidence used to classify organisms, including DNA analysis.
 
 ## Careers
 
@@ -205,6 +215,7 @@ computer coding. Manitoba has sequencing labs at universities and at the Nationa
 
 - [DNA](https://en.wikipedia.org/wiki/DNA)
 - [Genome](https://en.wikipedia.org/wiki/Genome)
+- [Protein biosynthesis](https://en.wikipedia.org/wiki/Protein_biosynthesis)
 - [Metagenomics](https://en.wikipedia.org/wiki/Metagenomics)
 - [Nanopore sequencing](https://en.wikipedia.org/wiki/Nanopore_sequencing)
 - [Sequence assembly](https://en.wikipedia.org/wiki/Sequence_assembly)

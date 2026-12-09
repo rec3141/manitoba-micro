@@ -28,7 +28,7 @@ You can read about [Antonie van Leeuwenhoek](https://simple.wikipedia.org/wiki/A
 
 ## Making a slide
 
-Scientists put one drop of water on a flat glass.
+Scientists put a drop of water on flat glass.
 This glass is called a [[term:slide]].
 A very thin glass goes on top of the drop.
 Then the slide goes under the microscope.
@@ -46,7 +46,7 @@ Make it bigger, and you see coloured dots.
 Make it bigger again. The dots turn into microbes!
 Bigger still, and you can see their tails.
 
-Game microbes are shown at their real size.
+Game microbes are about their real size.
 But their faces are pretend. Real microbes have no faces!
 
 [[mag:dastool-vamb_534]] is easy to find.
@@ -60,17 +60,30 @@ It grows in long green threads.
     Can you find Plani's long green threads?
 
 !!! fact "Did you know?"
-    The game can make things bigger than real microscopes can.
+    The game can make things bigger than light microscopes can.
     That very last part is pretend magic!
+
+!!! think "Bouncing light"
+    Some microscopes have a little mirror under the slide.
+    The mirror bounces light up through the glass.
+    Shine a flashlight at a mirror. Turn the mirror a little.
+    Where does the light go?
 
 !!! think "Think about it"
     What would you like to look at with a microscope?
     A leaf? A hair? Snow?
 
+!!! note "A poem to share"
+    A curved glass helps the light come through.  
+    It makes a tiny microbe look big to you!  
+    Put a drop on a slide, then look and see.  
+    How many microbes can there be?
+
 !!! curriculum "Manitoba curriculum"
     Kindergarten SCI.K.C.4 instruments: magnifying glass; C.3 example: use a hand lens "to observe plants and animals
     in the local environment". Grade 4 SCI.4.E.4/5: light travels to the eye; reflection (a hook for how a microscope
-    works). Looking ahead to Grade 5, SCI.5.E.13: cells are "observable only with microscope", including the discovery
+    works; the mirror activity shows reflection, and some school microscopes use a mirror to send light up through the
+    slide). Looking ahead to Grade 5, SCI.5.E.13: cells are "observable only with microscope", including the discovery
     of cells; C.4 lists the microscope as an instrument.
 
 ## Check your understanding

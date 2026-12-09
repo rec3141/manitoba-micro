@@ -30,7 +30,7 @@
     "My genome, my full set of genes, is only about 1.2 million letters long.",
     "Small genomes save energy, which helps in food-poor deep water.",
     "I have genes to make a rare kind of phosphorus compound.",
-    "I live in the deep Arctic Ocean, between Ellesmere Island and Greenland."
+    "I live in the deep Arctic Ocean, among the islands west of Ellesmere Island."
    ]
   },
   "g912": {
@@ -75,7 +75,7 @@
   "neighbours_and_food_web": "It lives in deep Arctic water, where food comes as sinking particles and dissolved matter from the sunlit layer above (relatives). Small streamlined heterotrophs like it compete for scarce dissolved organic matter (relatives). Its phosphonates may be used by other microbes, such as cyanobacteria and SAR11, that can break them down and release methane in some cases (relatives).",
   "defence_and_viruses": "No CRISPR or restriction-modification systems were flagged, typical of streamlined genomes (genome). It has heat-shock proteins Hsp20 and HspQ and a major cold shock protein (genome). A RiPP-like cluster may make a small antimicrobial peptide (genome).",
   "special_genes": "The phosphonate biosynthesis cluster is its most unusual feature (genome). Two terpene-related clusters may make pigments or membrane lipids (genome). A polyhydroxyalkanoate repressor (PhaR) hints at carbon storage (genome).",
-  "manitoba_story": "Wura is on the Deep Arctic Ocean slide: 21 samples from 80 to 200 m and near the sea floor, from a 2025 research cruise between Ellesmere Island and Greenland in Nunavut and nearby waters (genome). It made up 0.60% of cells, rank 47 of 107 (genome). It was not found on the Churchill or Hudson Bay slides (genome).",
+  "manitoba_story": "Wura is on the Deep Arctic Ocean slide: 21 samples from 80 to 200 m and near the sea floor, from a 2025 research cruise among the islands west of Ellesmere Island in Nunavut and nearby waters (genome). It made up 0.60% of cells, rank 47 of 107 (genome). It was not found on the Churchill or Hudson Bay slides (genome).",
   "relatives_and_evolution": "Eutrophobiales is a recently defined order of marine Gammaproteobacteria known mainly from metagenomes (relatives). Its tiny genome suggests genome streamlining, as in SAR11 and SAR86, where cells lose genes to save resources (relatives; guess).",
   "people_and_water_quality": "It is not known to cause disease (guess). Phosphonate producers matter for climate science because microbes that break phosphonates down can release methane in the ocean (relatives).",
   "unknowns": "About 46% of its proteins have no known function (genome). Which phosphonate it makes and why is unknown (guess). Whether it actually uses methanol or sulfur for energy in deep water is unknown (guess). No member of the genus has been cultured (relatives)."

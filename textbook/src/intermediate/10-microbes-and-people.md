@@ -12,11 +12,11 @@ This chapter looks at both sides, and at jobs where people work with microbes.
 
 ## Helpful microbes
 
-Microbes make bread rise, turn milk into yogurt and cheese, and help compost break down.
+Microbes make bread rise, turn milk into yogourt and cheese, and help compost break down.
 Bacteria in your gut help you digest food.
 In lakes and seas, microbes recycle nutrients, feed the food web and clean up wastes.
 
-Some game microbes clean up pollution. [[mag:dastool-semibin_090]] has genes to pump out arsenic and heavy metals.
+Some game microbes can live with pollution. [[mag:dastool-semibin_090]] has genes to pump arsenic and heavy metals out of its cell.
 [[mag:dastool-comebin_6677]] has several genes for dealing with arsenic. Arsenic is a poison found naturally in rocks.
 
 ## Clean drinking water
@@ -65,8 +65,12 @@ What would happen if oil spilled in icy northern seas? Scientists at Churchill t
 Some microbes can eat parts of oil.
 
 - [[mag:sea-magscot_041]] is a "ring breaker." It has genes to break down benzene, a harmful chemical in oil.
-- [[mag:sea-binette_849]] also has genes for breaking down benzene. It doubled its share of cells in oiled tanks.
-- [[mag:sea-binette_202]] boomed in the 2025 oiled tanks. Scientists think oil changed the water's chemistry in ways that suited it.
+- [[mag:sea-binette_849]] also has genes for breaking down benzene. Its share on the 2024 oil slide is twice its share on the clean slide.
+- [[mag:sea-binette_202]] is almost 4 cells in 10 on the 2025 tank slide.
+  That slide mixes oiled and clean tanks.
+  One idea is that oil changed the water's chemistry in ways that suited it. Scientists would need more tests to check.
+
+The slides show shares of cells, not counts. To test what oil did, scientists compare tanks with and without oil, before and after.
 
 Microbes help clean up spills, but they work slowly, especially in the cold. Preventing spills is still the best plan.
 
@@ -91,7 +95,7 @@ As the Arctic warms, sea ice shrinks. That changes where ice microbes like [[mag
     Lake Winnipeg blooms affect people who fish, swim and drink the water. Who should help solve the problem? What could your class do?
 
 !!! fact "Did you know?"
-    Yogurt is made by bacteria. They turn the sugar in milk into an acid. The acid makes the milk thick and tangy.
+    Yogourt is made by bacteria. They turn the sugar in milk into an acid. The acid makes the milk thick and tangy.
 
 ## Careers with microbes
 
@@ -102,7 +106,7 @@ Many people work with microbes. Here are a few jobs:
 - **Lab technicians** run tests, such as checking beach water for bacteria.
 - **Computer scientists** write programs that read DNA and build MAGs, like this game's.
 - **Ship crews, divers and northern guides** help scientists sample in tough places like the Arctic.
-- **Food scientists** use microbes to make cheese, bread and yogurt.
+- **Food scientists** use microbes to make cheese, bread and yogourt.
 
 You do not need to know everything now. Curious people who ask good questions do well in science.
 
@@ -117,7 +121,7 @@ Then ask an adult about a time microbes helped or hurt them. Baking bread or an 
 1. Give two ways microbes help people and two ways they can harm people.
 2. List the steps a treatment plant uses to clean drinking water.
 3. Why should you stay out of green, scummy water?
-4. How did the microbes change when oil was added to the Churchill tanks?
+4. Compare the clean-tank slide and the 2024 oil slide. Name one difference. What tank data would let you test whether oil caused it?
 5. Name one microbe that eats a greenhouse gas.
 
 ## Learn more

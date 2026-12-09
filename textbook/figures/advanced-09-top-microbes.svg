@@ -1,57 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="inherit" font-size="12">
-  <title>Share of cells made up by the most common microbe on each slide</title>
-  <rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
-  <text x="380" y="22" text-anchor="middle" font-size="16" font-weight="bold">How much of each slide is its top microbe?</text>
-  <g stroke="#bbb" stroke-width="1">
-    <line x1="250" y1="36" x2="250" y2="410"/><line x1="362" y1="36" x2="362" y2="410"/>
-    <line x1="474" y1="36" x2="474" y2="410"/><line x1="586" y1="36" x2="586" y2="410"/>
-    <line x1="698" y1="36" x2="698" y2="410"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="inherit" font-size="13" role="img" aria-label="Horizontal bar chart showing the percentage of cells accounted for by the top microbe on each of the 12 game slides">
+  <title>How much of each slide is its top microbe?</title>
+  <rect width="760" height="470" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold">How much of each slide is its top microbe?</text>
+  <!-- Legend for blue vs teal datasets -->
+  <g font-size="12" fill="#222">
+    <rect x="240" y="40" width="14" height="12" fill="#9fd3ff" stroke="#222" stroke-width="1"/>
+    <text x="260" y="51">freshwater co-assembly</text>
+    <rect x="435" y="40" width="14" height="12" fill="#82d8c7" stroke="#222" stroke-width="1"/>
+    <text x="455" y="51">marine co-assembly</text>
   </g>
-  <g text-anchor="middle" font-size="11">
-    <text x="250" y="426">0%</text><text x="362" y="426">10%</text><text x="474" y="426">20%</text><text x="586" y="426">30%</text><text x="698" y="426">40%</text>
+  <!-- Plot area: x=220 (0%) to x=670 (50%) -> 9 px per 1% -->
+  <g stroke="#ccc" stroke-width="1">
+    <line x1="220" y1="66" x2="220" y2="414"/>
+    <line x1="310" y1="66" x2="310" y2="414"/>
+    <line x1="400" y1="66" x2="400" y2="414"/>
+    <line x1="490" y1="66" x2="490" y2="414"/>
+    <line x1="580" y1="66" x2="580" y2="414"/>
+    <line x1="670" y1="66" x2="670" y2="414"/>
   </g>
-  <text x="474" y="446" text-anchor="middle">percent of all cells on the slide (top 95% of abundance)</text>
-  <g text-anchor="end">
-    <text x="244" y="54">Lake Winnipeg</text>
-    <text x="244" y="84">Manitoba Lakes</text>
-    <text x="244" y="114">Winnipeg Rivers</text>
-    <text x="244" y="144">Prairie Bloom Lakes</text>
-    <text x="244" y="174">Churchill, Hudson Bay</text>
-    <text x="244" y="204">Sea-Ice Tanks</text>
-    <text x="244" y="234">Oil Spill Tanks 2024</text>
-    <text x="244" y="264">Hudson Bay Coast</text>
-    <text x="244" y="294">Arctic Sea Ice</text>
-    <text x="244" y="324">Arctic Green Layer</text>
-    <text x="244" y="354">Deep Arctic Ocean</text>
-    <text x="244" y="384">Oil Spill Tanks 2025</text>
+  <!-- Freshwater bars -->
+  <g fill="#9fd3ff" stroke="#222" stroke-width="1">
+    <rect x="220" y="72" width="120.6" height="18"/>
+    <rect x="220" y="100" width="245.7" height="18"/>
+    <rect x="220" y="128" width="58.5" height="18"/>
+    <rect x="220" y="156" width="110.7" height="18"/>
+    <rect x="220" y="184" width="271.8" height="18"/>
   </g>
-  <g stroke="#222" stroke-width="1">
-    <rect x="250" y="42" width="150.5" height="18" fill="#9fd3ff"/>
-    <rect x="250" y="72" width="305.4" height="18" fill="#9fd3ff"/>
-    <rect x="250" y="102" width="72.5" height="18" fill="#9fd3ff"/>
-    <rect x="250" y="132" width="137.9" height="18" fill="#9fd3ff"/>
-    <rect x="250" y="162" width="337.7" height="18" fill="#9fd3ff"/>
-    <rect x="250" y="192" width="129.4" height="18" fill="#7fd6c8"/>
-    <rect x="250" y="222" width="102.1" height="18" fill="#7fd6c8"/>
-    <rect x="250" y="252" width="155.4" height="18" fill="#7fd6c8"/>
-    <rect x="250" y="282" width="342.6" height="18" fill="#7fd6c8"/>
-    <rect x="250" y="312" width="100.7" height="18" fill="#7fd6c8"/>
-    <rect x="250" y="342" width="152.2" height="18" fill="#7fd6c8"/>
-    <rect x="250" y="372" width="440.6" height="18" fill="#7fd6c8"/>
+  <!-- Marine bars -->
+  <g fill="#82d8c7" stroke="#222" stroke-width="1">
+    <rect x="220" y="212" width="104.4" height="18"/>
+    <rect x="220" y="240" width="81.9" height="18"/>
+    <rect x="220" y="268" width="125.1" height="18"/>
+    <rect x="220" y="296" width="275.4" height="18"/>
+    <rect x="220" y="324" width="81.0" height="18"/>
+    <rect x="220" y="352" width="122.4" height="18"/>
+    <rect x="220" y="380" width="353.7" height="18"/>
   </g>
-  <g font-size="11">
-    <text x="406" y="56">13.4% Accy</text>
-    <text x="561" y="86">27.3% Fonny</text>
-    <text x="328" y="116">6.5% Plani</text>
-    <text x="394" y="146">12.3% Puff</text>
-    <text x="594" y="176">30.2% Fonny</text>
-    <text x="385" y="206">11.6% Suno</text>
-    <text x="358" y="236">9.1% Sully</text>
-    <text x="411" y="266">13.9% Golu</text>
-    <text x="598" y="296">30.6% Luri</text>
-    <text x="357" y="326">9.0% Mabo</text>
-    <text x="408" y="356">13.6% Mabo</text>
-    <text x="606" y="386" text-anchor="end">39.3% Sully</text>
+  <!-- Slide labels -->
+  <g text-anchor="end" fill="#222">
+    <text x="212" y="86">Lake Winnipeg</text>
+    <text x="212" y="114">Manitoba Lakes</text>
+    <text x="212" y="142">Winnipeg Rivers</text>
+    <text x="212" y="170">Prairie Bloom Lakes</text>
+    <text x="212" y="198">Churchill, Hudson Bay</text>
+    <text x="212" y="226">Sea-Ice Tanks</text>
+    <text x="212" y="254">Oil Spill Tanks 2024</text>
+    <text x="212" y="282">Hudson Bay Coast</text>
+    <text x="212" y="310">Arctic Sea Ice</text>
+    <text x="212" y="338">Arctic Green Layer</text>
+    <text x="212" y="366">Deep Arctic Ocean</text>
+    <text x="212" y="394">Oil Spill Tanks 2025</text>
   </g>
-  <text x="20" y="460" font-size="10"> </text>
+  <!-- Value labels cleanly to the right of EVERY bar -->
+  <g fill="#222" font-size="12.5">
+    <text x="347" y="86">13.4% Accy</text>
+    <text x="472" y="114">27.3% Fonny</text>
+    <text x="285" y="142">6.5% Plani</text>
+    <text x="337" y="170">12.3% Puff</text>
+    <text x="498" y="198">30.2% Fonny</text>
+    <text x="331" y="226">11.6% Suno</text>
+    <text x="308" y="254">9.1% Sully</text>
+    <text x="352" y="282">13.9% Golu</text>
+    <text x="502" y="310">30.6% Luri</text>
+    <text x="307" y="338">9.0% Mabo</text>
+    <text x="349" y="366">13.6% Mabo</text>
+    <text x="580" y="394">39.3% Sully</text>
+  </g>
+  <!-- X-axis ticks -->
+  <g text-anchor="middle" font-size="12" fill="#333">
+    <text x="220" y="432">0%</text>
+    <text x="310" y="432">10%</text>
+    <text x="400" y="432">20%</text>
+    <text x="490" y="432">30%</text>
+    <text x="580" y="432">40%</text>
+    <text x="670" y="432">50%</text>
+  </g>
+  <text x="445" y="454" text-anchor="middle" font-size="12.5" fill="#222">percent of the cells the game draws on the slide</text>
 </svg>

@@ -54,7 +54,7 @@ It needs light to make its food.
 [[mag:dastool-semibin_040]] has no tail and no bubbles.
 It just floats wherever the water goes.
 That is fine for Accy.
-It is the most common microbe in Lake Winnipeg!
+It is the top microbe on the Lake Winnipeg slide!
 
 !!! try "Try it in the game"
     Open [[slide:group-a]] and make it big.
@@ -70,6 +70,12 @@ It is the most common microbe in Lake Winnipeg!
 !!! fact "Did you know?"
     A microbe swims fast for its size.
     Each second, it can go many times its own length!
+
+!!! note "A poem to share"
+    Some are round and some are long.  
+    Some line up in chains so strong!  
+    Some spin a tail and swim away.  
+    Some just float along all day.
 
 !!! curriculum "Manitoba curriculum"
     Kindergarten SCI.K.E.4: living organisms "eat, sleep, grow, breathe, react to stimuli (senses), reproduce, move".

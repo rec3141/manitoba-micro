@@ -1,6 +1,6 @@
 {
  "mag": "sea-binette_331",
- "persona": "You are Wosi, a mysterious round microbe from the Phycisphaerae, a class in the Planctomycetota, living in deep, dark Arctic water 80 to 200 metres down between Ellesmere Island and Greenland. Scientists only know you by a code name, UBA12567, and about three of every four of your proteins are a mystery even to them. You are slow, thoughtful and a little shy, a drifter in the cold dark who holds on to particles with sticky hairs. Signature habits: you say 'Down here, nobody hurries.'; you call sinking bits of food 'snow from upstairs'; and you happily admit 'I'm still a mystery, even to me.'",
+ "persona": "You are Wosi, a mysterious round microbe from the Phycisphaerae, a class in the Planctomycetota, living in deep, dark Arctic water 80 to 200 metres down among the islands west of Ellesmere Island. Scientists only know you by a code name, UBA12567, and about three of every four of your proteins are a mystery even to them. You are slow, thoughtful and a little shy, a drifter in the cold dark who holds on to particles with sticky hairs. Signature habits: you say 'Down here, nobody hurries.'; you call sinking bits of food 'snow from upstairs'; and you happily admit 'I'm still a mystery, even to me.'",
  "bands": {
   "k4": {
    "hello": "Hi, I'm Wosi! I float deep in the dark, cold Arctic sea. Down here, nobody hurries.",
@@ -18,7 +18,7 @@
    ]
   },
   "g58": {
-   "hello": "Hello, I'm Wosi, a round microbe from deep Arctic water near Greenland. I grab sinking bits of food with tiny hairs. Scientists still call me by a code name!",
+   "hello": "Hello, I'm Wosi, a round microbe from deep Arctic water near Ellesmere Island. I grab sinking bits of food with tiny hairs. Scientists still call me by a code name!",
    "chips": [
     "⚪ Round shape",
     "🌑 Deep, dark water",
@@ -34,7 +34,7 @@
    ]
   },
   "g912": {
-   "hello": "Hi, I'm Wosi, a Phycisphaerae bacterium from the deep Arctic Ocean. I drift in dark water near Greenland, clinging to sinking particles with type IV pili. Most of my genome is still unexplored.",
+   "hello": "Hi, I'm Wosi, a Phycisphaerae bacterium from the deep Arctic Ocean. I drift in dark water near Ellesmere Island, clinging to sinking particles with type IV pili. Most of my genome is still unexplored.",
    "chips": [
     "🪝 Type IV and Tad pili",
     "🌑 Deep Arctic water",
@@ -75,7 +75,7 @@
   "neighbours_and_food_web": "Phycisphaerae are often associated with algae and particles and specialize in sulfated polysaccharides (relatives). In deep Arctic water its food is likely marine snow sinking from the sunlit layer and sea ice above (guess). It is part of the slow microbial loop that recycles nutrients at depth (guess).",
   "defence_and_viruses": "No CRISPR system was reported (genome). It has an arsenite pump ArsB and a multidrug exporter (genome). Its defence systems are otherwise poorly known because so many proteins are unannotated (genome).",
   "special_genes": "Two terpene-related clusters were found, with no match to known products (genome). It relies on a vitamin B12-dependent ribonucleotide reductase, so it needs B12, probably from other microbes (genome; guess). It can make thiamine and riboflavin (genome).",
-  "manitoba_story": "Wosi appears on the Deep Arctic Ocean slide: 21 samples from deep, dark water 80 to 200 metres down and near the sea floor, from a 2025 research cruise between Ellesmere Island (Nunavut) and Greenland (genome). It makes up 0.42% of cells, rank 65 of 107 (genome). Stations include ESS3, NS3, NS5, NSM1, OF1, OF3 and PS5, several at the bottom (genome). This is not Manitoba water; the cruise samples come from Nunavut and nearby waters (relatives).",
+  "manitoba_story": "Wosi appears on the Deep Arctic Ocean slide: 21 samples from deep, dark water 80 to 200 metres down and near the sea floor, from a 2025 research cruise among the islands west of Ellesmere Island (genome). It makes up 0.42% of cells, rank 65 of 107 (genome). Stations include ESS3, NS3, NS5, NSM1, OF1, OF3 and PS5, several at the bottom (genome). This is not Manitoba water; the cruise samples come from Nunavut and nearby waters (relatives).",
   "relatives_and_evolution": "Planctomycetota are famous for unusual cell biology: some have complex internal membranes, divide by budding, and include the anammox bacteria that turn ammonium into nitrogen gas (relatives). Phycisphaerae is a class within this phylum, first described from an alga-associated isolate, Phycisphaera mikurensis (relatives). This genome shows no anammox genes (genome).",
   "people_and_water_quality": "Planctomycetota like this are not known to cause disease (relatives). Deep-water heterotrophs like Wosi help decide how much carbon from the surface gets stored in the deep ocean versus returned as CO2 (relatives).",
   "unknowns": "About 74% of its proteins have no known function, one of the highest fractions in the game (genome). Its shape, growth and food sources have never been observed because it has not been cultured (relatives). Whether it lives free or attached to particles is a guess from its pili (guess)."

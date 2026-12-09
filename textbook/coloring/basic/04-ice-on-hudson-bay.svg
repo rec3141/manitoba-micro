@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Ice on Hudson Bay</title>
+  <desc id="desc">A polar bear stands on a floe. A magnified view shows Milu with one wavy tail in a channel of salty water.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="65" font-weight="800" text-anchor="start" fill="black" stroke="none">Ice on Hudson Bay</text>
+  <text x="65" y="182" font-size="30" font-weight="400" text-anchor="start" fill="black" stroke="none">Who lives under the polar bear’s paws?</text>
+  <g fill="white" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="64" y="245" width="872" height="843" rx="56"/>
+    <path d="M134 372 Q131 345 163 340 Q176 300 213 315 Q235 321 239 340 Q269 336 277 360 Q308 360 305 377 H140Z"/>
+    <path d="M65 612 Q140 592 212 608 M805 602 Q879 584 934 601" fill="none"/>
+    <path d="M101 661 L211 598 L383 585 L537 603 L721 579 L879 617 L836 696 L653 730 L479 709 L325 746 L172 722Z"/>
+    <path d="M102 661 L284 675 L420 653 L593 681 L707 657 L878 617 M284 675 L325 746 M593 681 L602 723" fill="none"/>
+    <path d="M314 474 Q354 481 381 509 Q376 534 363 551 L346 579 Q350 593 338 595 H306 Q285 593 296 574 L309 547 Q294 522 301 500Z"/>
+    <path d="M596 478 Q639 481 677 498 L659 550 L690 574 Q706 590 690 598 H638 L607 568 L582 533Z"/>
+    <path d="M241 452 Q264 410 310 397 Q320 345 351 379 Q389 374 427 351 C469 321 510 308 566 318 C620 320 671 340 708 374 Q746 407 750 455 Q756 486 740 516 L729 565 Q760 581 745 601 H688 Q675 599 675 583 L667 537 Q641 534 622 506 Q579 544 509 514 Q477 506 457 497 Q434 513 429 540 L412 588 Q433 604 416 614 H353 Q339 611 349 590 L364 511 Q348 491 324 483 Q283 487 251 475 Q235 469 241 452Z"/>
+    <path d="M247 448 Q262 447 268 456 Q258 474 241 463Z" fill="black" stroke-width="5"/>
+    <circle cx="296" cy="433" r="7" fill="black" stroke="none"/>
+    <path d="M267 472 Q287 478 300 465" fill="none" stroke-width="6"/>
+    <path d="M333 400 Q337 384 346 393" fill="none" stroke-width="6"/>
+    <path d="M419 444 Q441 463 457 497" fill="none" stroke-width="6"/>
+    <circle cx="396" cy="695" r="20"/>
+    <path d="M410 712 L478 789" fill="none" stroke-width="6"/>
+    <circle cx="613" cy="892" r="170"/>
+    <circle cx="613" cy="892" r="157"/>
+    <path d="M461 855 C510 868 505 812 577 813 S655 855 750 813 M483 980 C535 989 561 916 615 929 S707 960 765 918" fill="none" stroke-width="6"/>
+    <g transform="translate(620 874) rotate(-12)">
+      <g stroke-width="6">
+        <path d="M-57.5 0 c-28.6 36.4 -41.6 -46.8 -80.6 -11.44" fill="none" stroke-width="6"/>
+        <rect x="-57.5" y="-26" width="115" height="52" rx="26"/>
+      </g>
+    </g>
+    <g transform="translate(623.12 874)">
+      <g stroke-width="4.5">
+        <ellipse cx="-11.9" cy="0" rx="5.54" ry="7.44"/>
+        <ellipse cx="-10.95" cy="0.32" rx="3.38" ry="5.27" fill="black" stroke="none"/>
+        <circle cx="-11.76" cy="-1.62" r="1.35" fill="white" stroke="none"/>
+        <ellipse cx="11.9" cy="0" rx="5.54" ry="7.44"/>
+        <ellipse cx="12.84" cy="0.32" rx="3.38" ry="5.27" fill="black" stroke="none"/>
+        <circle cx="12.03" cy="-1.62" r="1.35" fill="white" stroke="none"/>
+        <path d="M-5.41 8.65 Q0 16.76 5.41 8.65" fill="none"/>
+      </g>
+    </g>
+    <text x="105" y="910" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">Inside the ice</text>
+    <text x="105" y="953" font-size="27" font-weight="400" text-anchor="start" fill="black" stroke="none">Milu swims in</text>
+    <text x="105" y="986" font-size="27" font-weight="400" text-anchor="start" fill="black" stroke="none">salty water.</text>
+  </g>
+  <text x="67" y="1218" font-size="31" font-weight="700" text-anchor="start" fill="black" stroke="none">My name</text>
+  <path d="M219 1222 H928" fill="none" stroke-width="3" stroke="black"/>
+</svg>

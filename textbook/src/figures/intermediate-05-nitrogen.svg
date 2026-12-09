@@ -1,36 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="inherit" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 455" font-family="inherit" font-size="14" role="img" aria-label="The nitrogen cycle in a lake with game microbes: nitrogen fixation by Cappy, ammonia to nitrite by Subo, both steps at once by some Nitrospira, and nitrate back to gas in steps: Vima has genes for early steps, Sprocket for the last step">
   <title>The nitrogen cycle in a lake, with microbes from the game</title>
-  <rect width="640" height="400" fill="#ffffff"/>
-  <defs><marker id="n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#333"/></marker></defs>
+  <rect width="740" height="455" fill="#ffffff"/>
+  <defs>
+    <marker id="ni" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- Four pool pills -->
   <g stroke="#333" stroke-width="2" fill="#f5f5f5">
-    <rect x="230" y="20" width="180" height="50" rx="25"/>
-    <rect x="460" y="170" width="160" height="50" rx="25"/>
-    <rect x="230" y="320" width="180" height="50" rx="25"/>
-    <rect x="20" y="170" width="160" height="50" rx="25"/>
+    <rect x="275" y="20" width="190" height="48" rx="24"/>
+    <rect x="520" y="186" width="150" height="48" rx="24"/>
+    <rect x="285" y="352" width="170" height="48" rx="24"/>
+    <rect x="70" y="186" width="150" height="48" rx="24"/>
   </g>
-  <g text-anchor="middle" font-weight="bold">
-    <text x="320" y="50">nitrogen gas (air)</text>
-    <text x="540" y="200">ammonia</text>
-    <text x="320" y="350">nitrite</text>
-    <text x="100" y="200">nitrate</text>
+  <g text-anchor="middle" font-weight="bold" fill="#222">
+    <text x="370" y="49">nitrogen gas (air)</text>
+    <text x="595" y="215">ammonia</text>
+    <text x="370" y="381">nitrite</text>
+    <text x="145" y="215">nitrate</text>
   </g>
-  <g fill="none" stroke="#333" stroke-width="2" marker-end="url(#n)">
-    <path d="M410 55 Q 520 80 535 165"/>
-    <path d="M535 225 Q 520 320 415 340"/>
-    <path d="M225 340 Q 115 320 100 225"/>
-    <path d="M100 165 Q 115 80 225 55"/>
-    <path d="M460 195 H185" stroke-dasharray="6 4"/>
+  <!-- Curved cycle arrows kept tighter so outer labels have plenty of clear white space -->
+  <g fill="none" stroke="#333" stroke-width="2" marker-end="url(#ni)">
+    <path d="M465 54 Q556 76 584 182"/>
+    <path d="M584 238 Q556 344 459 372"/>
+    <path d="M281 372 Q184 344 156 238"/>
+    <path d="M156 182 Q184 76 271 54"/>
+    <path d="M520 210 H225" stroke-dasharray="6 4"/>
   </g>
-  <g font-size="13" text-anchor="middle">
-    <text x="530" y="100">catching nitrogen gas</text>
-    <text x="530" y="118">(Cappy)</text>
-    <text x="520" y="290">ammonia to nitrite</text>
-    <text x="520" y="308">(Subo)</text>
-    <text x="110" y="290">nitrite to nitrate</text>
-    <text x="110" y="100">nitrate back to gas</text>
-    <text x="110" y="118">when oxygen is low (Vima)</text>
-    <text x="320" y="185">both steps at once</text>
-    <text x="320" y="215">(Nitrospira)</text>
+  <!-- Labels placed cleanly outside the curves (zero overlap!) -->
+  <g font-size="13" fill="#222">
+    <text x="562" y="88" text-anchor="start">catching nitrogen gas</text>
+    <text x="562" y="106" text-anchor="start">(Cappy)</text>
+    <text x="562" y="324" text-anchor="start">ammonia to nitrite</text>
+    <text x="562" y="342" text-anchor="start">(Subo)</text>
+    <text x="178" y="324" text-anchor="end">nitrite to nitrate</text>
+    <text x="170" y="70" text-anchor="end">nitrate back to gas</text>
+    <text x="170" y="88" text-anchor="end">when oxygen is low</text>
+    <text x="170" y="106" text-anchor="end">(Vima: early steps,</text>
+    <text x="170" y="124" text-anchor="end">Sprocket: last step)</text>
+    <text x="370" y="198" text-anchor="middle">both steps at once</text>
+    <text x="370" y="232" text-anchor="middle">(some <tspan font-style="italic">Nitrospira</tspan>)</text>
   </g>
-  <text x="320" y="265" text-anchor="middle" fill="#555" font-size="12">Algae and plants take up ammonia and nitrate to build proteins.</text>
+  <text x="370" y="434" text-anchor="middle" fill="#555" font-size="13">Algae and plants take up ammonia and nitrate to build proteins.</text>
 </svg>

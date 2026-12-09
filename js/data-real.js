@@ -14397,9 +14397,9 @@ window.MM_REAL = {
    "color": "#f3e162",
    "mag": "sea-magscot_002",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Patiriisocius;s__",
-   "hello": "Hey, I'm Maha! I was one of the most common bacteria on the Hudson Bay coast. I glide, make yellow pigments, and my whole genome was read as one complete circle.",
+   "hello": "Hey, I'm Maha! I was one of the most common bacteria on the Hudson Bay coast. I glide, make yellow pigments, and my genome came out as one long piece.",
    "facts": [
-    "My genome was put together as one complete circle of DNA, which is rare for wild microbes.",
+    "My genome was put together as one long piece of DNA, about 99.9% complete. That is rare for wild microbes.",
     "I was about 1 in 35 cells on the Hudson Bay coast, the 6th most common microbe.",
     "I was common in clean tanks but rare in the oiled tanks in 2024.",
     "My genus is named after Patiria, a sea star, because the first one lived on a starfish."
@@ -14408,7 +14408,7 @@ window.MM_REAL = {
     "\ud83c\udfc6 Top 10 near Churchill",
     "\ud83d\udef7 Gliding, no flagellum",
     "\ud83d\udfe1 Yellow pigments",
-    "\u2b55 Complete genome",
+    "\u2b55 One long piece",
     "\ud83d\udee2\ufe0f Fewer in oil tanks"
    ],
    "genomeMb": 4.0,
@@ -14485,14 +14485,14 @@ window.MM_REAL = {
    "hello": "Hello, I'm Juri, a Polaribacter from Churchill's ice tanks and Hudson Bay coast. I glide over algae and ice, eating proteins and sugars that algae leave behind.",
    "facts": [
     "I glide on surfaces using tiny motors in my outer layer, with no flagellum.",
-    "My genome is one complete circle, so nothing is missing from my gene list.",
+    "My genome came out as one long piece, about 100% complete. Few genes should be missing.",
     "I eat proteins and sugars from algae, so I am a decomposer.",
     "I am 11th most common on the ice tank slide and 13th on the coast slide."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no tail",
     "\ud83c\udf3f Algae cleaner",
-    "\u2b55 Perfect genome",
+    "\u2b55 One long piece",
     "\ud83e\uddca Ice-tank regular",
     "\u267b\ufe0f Decomposer"
    ],
@@ -15713,7 +15713,7 @@ window.MM_REAL = {
    "color": "#f1d673",
    "mag": "sea-binette_283",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__CAJQLB01;s__",
-   "hello": "Hey, I'm Noro, a gliding microbe from the Hudson Bay coast. My genome was read almost perfectly, in just two pieces. I eat sugars and pump out toxic metals.",
+   "hello": "Hey, I'm Noro, a gliding microbe from the Hudson Bay coast. My genome came out in just two pieces, almost all there. I eat sugars and pump out toxic metals.",
    "facts": [
     "My genome, my full set of genes, is almost 100% complete and in only two pieces.",
     "Pumps in my skin push out toxic metals such as cadmium and lead.",
@@ -17152,7 +17152,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Habo, an Aquiluna. My name means water moon, because my family is curved like a crescent. I live in cold seawater from Churchill to the High Arctic.",
    "facts": [
     "My genus name, Aquiluna, means water moon, after the curved shape of my relatives.",
-    "I showed up on five slides, from Churchill tanks to sea ice near Greenland.",
+    "I showed up on five slides, from Churchill tanks to sea ice near Ellesmere Island.",
     "In the oiled tanks I made up about four times more of the cells than in clean tanks.",
     "I store phosphate, a nutrient every cell needs, in long chains for later."
    ],
@@ -18638,16 +18638,16 @@ window.MM_REAL = {
    "color": "#3df48e",
    "mag": "sea-binette_061",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Hyphomonadaceae;g__CALLCD01;s__",
-   "hello": "Hey, I'm Weru, from the Churchill sea-ice tanks on Hudson Bay. I was over three times more common where scientists spilled a little oil. My whole genome was read as one complete circle!",
+   "hello": "Hey, I'm Weru, from the Churchill sea-ice tanks on Hudson Bay. I was over three times more common where scientists spilled a little oil. My genome came out as one long piece, about 100% complete!",
    "facts": [
-    "My genome, all of my DNA, was read as one complete circle. That is rare for a microbe found only in sea water samples.",
+    "My genome, all of my DNA, came out as one long piece, about 100% complete. That is rare for a microbe found only in sea water samples.",
     "In the oiled tanks I made up about 0.31% of cells, but only about 0.09% in clean tanks.",
     "I save short pieces of virus DNA in my genome. They help me recognise viruses that attack again.",
     "My relatives often grow a thin stalk and make a new cell at its tip, like a bud."
    ],
    "traits": [
     "\ud83d\udee2\ufe0f Likes oily tanks",
-    "\u2b55 Complete genome",
+    "\u2b55 One long piece",
     "\ud83d\udee1\ufe0f Virus memory",
     "\ud83e\ude9d Tiny sticky hairs",
     "\ud83c\udf43 Drifts, no flagellum"
@@ -19321,14 +19321,14 @@ window.MM_REAL = {
     "I made up more than 6 in every 100 cells in the oily tanks, but under 1 in 1,000 in clean tanks.",
     "Relatives in my family attach to other bacteria and feed on them from the outside.",
     "If I am a hunter, the oil may have fed my prey, and then my prey fed me.",
-    "My whole genome was read as one loop of DNA."
+    "My genome came out as one long piece, about 100% complete."
    ],
    "traits": [
     "\ud83d\udee2\ufe0f Oil-tank boom",
     "\ud83e\udd88 Hunter relatives",
     "\ud83e\ude9d Grabbing hairs",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83e\uddec Complete genome"
+    "\ud83e\uddec One long piece"
    ],
    "genomeMb": 2.0,
    "morph": "rod",
@@ -20580,7 +20580,7 @@ window.MM_REAL = {
     "I swim with a flagellum, a whip-like tail that spins. I sense chemicals and steer toward food.",
     "When oxygen runs low under the ice, I can breathe nitrate instead, a salt that contains nitrogen.",
     "I can get extra energy by changing sulfur compounds, the way we burn food for energy.",
-    "My genome is one complete circle of DNA, more than 4 million letters long, with no gaps."
+    "My genome came out as one long piece of DNA, over 4 million letters. It is about 99.7% complete."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
@@ -20659,9 +20659,9 @@ window.MM_REAL = {
    "color": "#e9547b",
    "mag": "sea-binette_316",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Maricaulaceae;g__Litorimonas;s__",
-   "hello": "Hey, I'm Juta, a Litorimonas! I swim in the Churchill oil spill tanks. Scientists found my whole genome in one perfect circle. One circle, no gaps!",
+   "hello": "Hey, I'm Juta, a Litorimonas! I swim in the Churchill oil spill tanks. Scientists put my genome together as one long piece, about 99.7% complete. One long piece!",
    "facts": [
-    "My genome, my full set of genes, was put together as one complete circle.",
+    "My genome, my full set of genes, was put together as one long piece, about 99.7% complete.",
     "I make the same pink colour found in shrimp and salmon, and it protects me from light damage.",
     "I was about 1% of cells in the Churchill tanks where scientists tested a small oil spill.",
     "A light-catching protein may let me get a little energy from sunlight."
@@ -20670,7 +20670,7 @@ window.MM_REAL = {
     "\ud83c\udf00 Flagellum swimmer",
     "\ud83e\udd90 Shrimp-pink pigment",
     "\u2600\ufe0f Light-catching protein",
-    "\u2b55 Complete genome",
+    "\u2b55 One long piece",
     "\ud83d\udee2\ufe0f Common in oil tanks"
    ],
    "genomeMb": 3.2,
@@ -21177,15 +21177,15 @@ window.MM_REAL = {
    "color": "#f19546",
    "mag": "sea-binette_416",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__;s__",
-   "hello": "Hey, I'm Sanny! I glide in Churchill's oiled sea-ice tanks. My genome was read as one complete circle, which is rare for a microbe found in the wild.",
+   "hello": "Hey, I'm Sanny! I glide in Churchill's oiled sea-ice tanks. My genome came out as one long piece. It is about 99.9% complete, which is rare for a wild microbe.",
    "facts": [
-    "My genome, my full set of genes, came out as one unbroken circle.",
+    "My genome, all my genes, came out as one long piece, about 99.9% complete.",
     "I glide using about 15 gliding genes and grab surfaces with tiny hairs.",
     "I have genes for orange pigments that may shield me from bright light.",
     "I was one of the more common bacteria in the oiled tanks, about four in every thousand cells."
    ],
    "traits": [
-    "\ud83d\udcd6 Complete genome",
+    "\ud83d\udcd6 One long piece",
     "\ud83d\udef7 Gliding, no tail",
     "\ud83d\udfe0 Orange pigments",
     "\ud83e\ude9d Grabby hairs",
@@ -23275,7 +23275,7 @@ window.MM_REAL = {
     "My genome, my full set of DNA instructions, is small, with only about 800 genes found so far.",
     "I have a light-catching protein whose job scientists are still working out.",
     "I may make orange pigments that act like sunscreen in bright, icy places.",
-    "I was found both in Churchill tanks and in sea ice near Greenland."
+    "I was found both in Churchill tanks and in sea ice near Ellesmere Island."
    ],
    "traits": [
     "\ud83d\udd26 Light-sensing protein",
@@ -25182,12 +25182,12 @@ window.MM_REAL = {
    "color": "#f5db49",
    "mag": "sea-binette_361",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas sabulinigri_A",
-   "hello": "Hey, I'm Hally, a salt-loving swimmer from the Hudson Bay coast. I was the second most common microbe there, and my whole genome was found in one complete piece.",
+   "hello": "Hey, I'm Hally, a salt-loving swimmer from the Hudson Bay coast. I was the second most common microbe there, and my genome was found in one long piece, about 100% complete.",
    "facts": [
     "I made up about 13% of all cells counted on the Hudson Bay Coast slide, ranking 2nd of 206 microbes.",
     "My flagellum, a spinning whip-like tail, plus many chemical sensors let me swim toward food.",
     "I make a special salt-balancing substance, so water does not rush out of me.",
-    "My genome, my full set of DNA, is about 3.9 million letters in a single circle."
+    "My genome, my full set of DNA, is about 3.9 million letters long. It came out as one piece, about 100% complete."
    ],
    "traits": [
     "\ud83c\udf00 Swims with flagellum",
@@ -29519,7 +29519,7 @@ window.MM_REAL = {
    "color": "#eda670",
    "mag": "sea-binette_209",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp913057795",
-   "hello": "Hey, I'm Luri, the most common bacterium in High Arctic sea ice near Greenland. I have a small genome, no flagellum and four light-catching proteins for using sunlight.",
+   "hello": "Hey, I'm Luri, the most common bacterium in High Arctic sea ice near Ellesmere Island. I have a small genome, no flagellum and four light-catching proteins for using sunlight.",
    "facts": [
     "In sea ice and surface water samples, I was the most common microbe, about 30 out of every 100 cells.",
     "I carry four light-catching proteins. One pumps tiny charged bits for energy, and one has a job nobody knows.",
@@ -29857,7 +29857,7 @@ window.MM_REAL = {
    "color": "#d562ed",
    "mag": "sea-binette_130",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Porticoccaceae;g__HTCC2207;s__",
-   "hello": "Hey, I'm Tama! I swim through the sea ice of the High Arctic, between Canada and Greenland. I use sunlight for extra energy and recycle waste from other living things.",
+   "hello": "Hey, I'm Tama! I swim through the sea ice of the High Arctic, among Canada's High Arctic islands. I use sunlight for extra energy and recycle waste from other living things.",
    "facts": [
     "I swim with a flagellum, a spinning whip-like tail.",
     "I can break down urea, a waste made by animals, to get nitrogen.",
@@ -29902,7 +29902,7 @@ window.MM_REAL = {
    "color": "#3df49f",
    "mag": "sea-binette_029",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Glaciecola;s__Glaciecola sp047621375",
-   "hello": "Hey, I'm Boki, a sea-ice bacterium from the High Arctic near Greenland. I swim with a flagellum, steer toward food, and might even float with gas bubbles!",
+   "hello": "Hey, I'm Boki, a sea-ice bacterium from the High Arctic near Ellesmere Island. I swim with a flagellum, steer toward food, and might even float with gas bubbles!",
    "facts": [
     "Sea ice has tiny tunnels filled with very salty, cold water. That is my home.",
     "I swim with a flagellum, a whip-like tail, and steer toward the smell of food.",
@@ -30078,7 +30078,7 @@ window.MM_REAL = {
    "color": "#eca843",
    "mag": "sea-binette_180",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__ASP10-05a;s__ASP10-05a sp905182895",
-   "hello": "Hey, I'm Maro, a gliding bacterium from the High Arctic Ocean near Greenland. I live from the sea ice down to 200 metres, and I use sunlight for a little bonus energy.",
+   "hello": "Hey, I'm Maro, a gliding bacterium from the High Arctic Ocean near Ellesmere Island. I live from the sea ice down to 200 metres, and I use sunlight for a little bonus energy.",
    "facts": [
     "I have no flagellum, the whip-like tail many bacteria swim with. Gliding genes let me slide over ice and drifting algae.",
     "I carry a light-catching protein that pumps tiny charged bits across my skin. It gives me extra energy but makes no food.",
@@ -30590,7 +30590,7 @@ window.MM_REAL = {
     "Ice algae, tiny plant-like living things, make sugary slime, and I cut it into pieces I can eat.",
     "I have a light-catching protein that helps me make a bit of extra energy.",
     "I can split urea to get nitrogen, a nutrient I need to grow.",
-    "I was found in ice samples from a 2025 trip between Ellesmere Island and Greenland."
+    "I was found in ice samples from a 2025 trip among the islands west of Ellesmere Island."
    ],
    "traits": [
     "\ud83c\udf6c Slime sugar cutter",
@@ -30910,7 +30910,7 @@ window.MM_REAL = {
    "color": "#f9985b",
    "mag": "sea-binette_376",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__",
-   "hello": "Hey, I'm Seki, a drifting bacterium from High Arctic sea ice near Greenland. I eat small sugars and store phosphate. My pigments may protect me from sunlight.",
+   "hello": "Hey, I'm Seki, a drifting bacterium from High Arctic sea ice near Ellesmere Island. I eat small sugars and store phosphate. My pigments may protect me from sunlight.",
    "facts": [
     "I have no flagellum, the whip-like tail many bacteria swim with. I drift in ice and water.",
     "My genes can build orange pigments that guard cells from strong sunlight.",
@@ -30949,7 +30949,7 @@ window.MM_REAL = {
    "color": "#ed62cc",
    "mag": "sea-binette_213",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Octadecabacter;s__Octadecabacter arcticus",
-   "hello": "Hey, I'm Getu, an Arctic sea-ice bacterium found near Greenland. I make vitamin B12 that algae need, and I catch extra energy from the summer sun.",
+   "hello": "Hey, I'm Getu, an Arctic sea-ice bacterium found near Ellesmere Island. I make vitamin B12 that algae need, and I catch extra energy from the summer sun.",
    "facts": [
     "My species was first found in Arctic sea ice. I grow best in the cold.",
     "I can build vitamin B12. Many algae cannot make it, so they rely on bacteria like me.",
@@ -31200,7 +31200,7 @@ window.MM_REAL = {
    "color": "#62aaed",
    "mag": "sea-binette_086",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Paraglaciecola;s__",
-   "hello": "Hey, I'm Puwo, a swimming bacterium from Arctic sea ice near Greenland. I eat sugars from algae and carry a light-catching protein for bonus energy in summer.",
+   "hello": "Hey, I'm Puwo, a swimming bacterium from Arctic sea ice near Ellesmere Island. I eat sugars from algae and carry a light-catching protein for bonus energy in summer.",
    "facts": [
     "Sea ice is full of tiny channels of very salty water. That is where I swim and find food.",
     "I have a light-catching protein that pumps particles with sunlight. It gives me energy but does not make food.",
@@ -31287,7 +31287,7 @@ window.MM_REAL = {
    "color": "#f8a82f",
    "mag": "sea-binette_099",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__UBA9145;s__",
-   "hello": "Hey, I'm Paku, an Arctic sea-ice bacterium from near Greenland. I carry a light-catching protein that may work with an orange pigment, so sunny summer days give me bonus energy.",
+   "hello": "Hey, I'm Paku, an Arctic sea-ice bacterium from near Ellesmere Island. I carry a light-catching protein that may work with an orange pigment, so sunny summer days give me bonus energy.",
    "facts": [
     "My light-catching protein pumps particles out of my cell using sunlight. That gives me a little extra energy.",
     "I have a flagellum, a whip-like tail, but I am missing most genes for steering toward food.",
@@ -31374,7 +31374,7 @@ window.MM_REAL = {
    "color": "#ed8f62",
    "mag": "sea-binette_131",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Porticoccaceae;g__HTCC2207;s__HTCC2207 sp963855085",
-   "hello": "Hello, I'm Saki, a swimmer in High Arctic sea ice near Greenland. I use sunlight for extra energy, and I can breathe nitrate when the water runs low on air.",
+   "hello": "Hello, I'm Saki, a swimmer in High Arctic sea ice near Ellesmere Island. I use sunlight for extra energy, and I can breathe nitrate when the water runs low on air.",
    "facts": [
     "I have a light-catching protein that helps me make energy from sunlight.",
     "When air runs low, I may breathe nitrate, a nitrogen food, instead.",
@@ -31464,7 +31464,7 @@ window.MM_REAL = {
    "color": "#87ed62",
    "mag": "sea-binette_227",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylotenera;s__",
-   "hello": "Hey, I'm Dibu, a swimming bacterium from Arctic sea ice near Greenland. I live on tiny foods with just one carbon atom, and I make vitamin B12 for my neighbours.",
+   "hello": "Hey, I'm Dibu, a swimming bacterium from Arctic sea ice near Ellesmere Island. I live on tiny foods with just one carbon atom, and I make vitamin B12 for my neighbours.",
    "facts": [
     "I eat tiny foods that have only one carbon atom, a kind of wood alcohol that algae release.",
     "I have a full set of genes for a flagellum, a spinning tail, plus sensors to swim toward food.",
@@ -32229,7 +32229,7 @@ window.MM_REAL = {
    "color": "#62eda6",
    "mag": "sea-binette_457",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Planktomarina;s__Planktomarina sp905182195",
-   "hello": "Hello! I'm Doho, a Planktomarina from High Arctic sea ice near Ellesmere Island and Greenland. I swim, catch light, and trade vitamin B12 with algae.",
+   "hello": "Hello! I'm Doho, a Planktomarina from High Arctic sea ice near Ellesmere Island. I swim, catch light, and trade vitamin B12 with algae.",
    "facts": [
     "I carry a light-catching protein that turns sunlight into a little extra energy.",
     "I make vitamin B12, which many algae need but cannot make.",
@@ -32272,7 +32272,7 @@ window.MM_REAL = {
    "color": "#ed7d62",
    "mag": "sea-binette_206",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Balneatricaceae;g__Njordibacter;s__Njordibacter sp963925635",
-   "hello": "Hey, I'm Sute, a bacterium from the deep Arctic Ocean near Greenland. I have a flagellum to swim, gas bubbles to float and a light-catching pump for bonus energy.",
+   "hello": "Hey, I'm Sute, a bacterium from the deep Arctic Ocean near Ellesmere Island. I have a flagellum to swim, gas bubbles to float and a light-catching pump for bonus energy.",
    "facts": [
     "I have a flagellum, a spinning whip-like tail, and I can steer toward food I sense.",
     "I can build gas-filled bubbles inside my body, which may help me float at the right depth.",
@@ -33295,7 +33295,7 @@ window.MM_REAL = {
    "color": "#ed62d3",
    "mag": "sea-binette_204",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Ascidiaceihabitans;s__Ascidiaceihabitans sp047624005",
-   "hello": "Hey, I'm Rolu, a drifting bacterium from the deep Arctic Ocean near Greenland. I make vitamin B12 for algae, talk to my neighbours with chemicals and get extra energy from sulfur.",
+   "hello": "Hey, I'm Rolu, a drifting bacterium from the deep Arctic Ocean near Ellesmere Island. I make vitamin B12 for algae, talk to my neighbours with chemicals and get extra energy from sulfur.",
    "facts": [
     "Many algae cannot make vitamin B12. Bacteria like me make it and share it in the water.",
     "I send out signal chemicals so my group can tell how crowded it is.",
@@ -35457,7 +35457,7 @@ window.MM_REAL = {
    "color": "#f4403d",
    "mag": "sea-binette_066",
    "lineage": "d__Bacteria;p__Fidelibacterota;c__Marinisomatia;o__Marinisomatales;f__TCS55;g__TCS55;s__TCS55 sp002715035",
-   "hello": "Hey, I'm Riju, from the deep Arctic Ocean near Ellesmere Island and Greenland. No sunlight reaches me, so I eat marine snow, bits of dead plankton sinking from above.",
+   "hello": "Hey, I'm Riju, from the deep Arctic Ocean near Ellesmere Island. No sunlight reaches me, so I eat marine snow, bits of dead plankton sinking from above.",
    "facts": [
     "Marine snow is made of dead plankton, waste and slime that sink from sunny water. It is the main food in the deep sea.",
     "My enzymes, proteins that speed up reactions, can break down the tough stuff in shrimp-like animal shells.",
@@ -36247,7 +36247,7 @@ window.MM_REAL = {
    "color": "#62ed7b",
    "mag": "sea-binette_212",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Magnimaribacterales;f__D2472;g__MED-G78;s__MED-G78 sp905181955",
-   "hello": "Hey, I'm Nuzo, a drifting bacterium from deep Arctic water near Greenland. My genome is very small, so I keep only the genes I need to sip food from seawater.",
+   "hello": "Hey, I'm Nuzo, a drifting bacterium from deep Arctic water near Ellesmere Island. My genome is very small, so I keep only the genes I need to sip food from seawater.",
    "facts": [
     "My genome, my full set of DNA instructions, is only about 1.3 million letters long. Many bacteria have three or four times more.",
     "I have no flagellum, the whip-like tail some bacteria swim with, so I drift with the currents.",
@@ -36364,7 +36364,7 @@ window.MM_REAL = {
    "color": "#c3ed62",
    "mag": "sea-binette_333",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Magnimaribacterales;f__Magnimaribacteraceae;g__AEGEAN-183;s__AEGEAN-183 sp012965075",
-   "hello": "Hey, I'm Loki, from deep Arctic water near Greenland. My genome is tiny because I threw away what I don't need. Pack light, live long!",
+   "hello": "Hey, I'm Loki, from deep Arctic water near Ellesmere Island. My genome is tiny because I threw away what I don't need. Pack light, live long!",
    "facts": [
     "My genome has about 1,160 genes, much fewer than most of my neighbours.",
     "I have no flagellum, no tail for swimming, so I drift with the water.",
@@ -36447,7 +36447,7 @@ window.MM_REAL = {
     "My genome, my full set of genes, is only about 1.2 million letters long.",
     "Small genomes save energy, which helps in food-poor deep water.",
     "I have genes to make a rare kind of phosphorus compound.",
-    "I live in the deep Arctic Ocean, between Ellesmere Island and Greenland."
+    "I live in the deep Arctic Ocean, among the islands west of Ellesmere Island."
    ],
    "traits": [
     "\ud83c\udf11 Deep water drifter",
@@ -36559,7 +36559,7 @@ window.MM_REAL = {
    "color": "#78ed62",
    "mag": "sea-binette_224",
    "lineage": "d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__UBA36;s__UBA36 sp004195615",
-   "hello": "Hey, I'm Finu, an archaeon from deep Arctic water near Greenland. Archaea look like bacteria but are a totally separate branch of life. I eat food that sinks from above.",
+   "hello": "Hey, I'm Finu, an archaeon from deep Arctic water near Ellesmere Island. Archaea look like bacteria but are a totally separate branch of life. I eat food that sinks from above.",
    "facts": [
     "Archaea are single cells without a nucleus, like bacteria, but their skins and DNA tools are very different.",
     "I eat bits of protein and fat that sink down from algae and animals near the surface.",
@@ -36836,7 +36836,7 @@ window.MM_REAL = {
    "color": "#627eed",
    "mag": "sea-binette_331",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__UBA12567;s__UBA12567 sp018663565",
-   "hello": "Hello, I'm Wosi, a round microbe from deep Arctic water near Greenland. I grab sinking bits of food with tiny hairs. Scientists still call me by a code name!",
+   "hello": "Hello, I'm Wosi, a round microbe from deep Arctic water near Ellesmere Island. I grab sinking bits of food with tiny hairs. Scientists still call me by a code name!",
    "facts": [
     "I live 80 to 200 metres down, where it is dark all year and very cold.",
     "My food is marine snow, bits of dead algae and waste that sink from above.",
@@ -37116,7 +37116,7 @@ window.MM_REAL = {
     "I have no flagellum, so I just drift with the water.",
     "My genome is small, so I keep only the tools I need.",
     "I can break down DMSP, a sulfur compound made by algae that sinks into the deep.",
-    "I was found 80 to 200 metres down, between Ellesmere Island and Greenland."
+    "I was found 80 to 200 metres down, among the islands west of Ellesmere Island."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no tail",
@@ -41052,7 +41052,7 @@ window.MM_REAL = {
    "name": "Arctic Sea Ice",
    "tag": "REAL",
    "habitat": "unknown",
-   "where": "36 samples of sea ice and surface water from the High Arctic, between Ellesmere Island and Greenland, on a 2025 research cruise",
+   "where": "36 samples of sea ice and surface water from the High Arctic, among the islands west of Ellesmere Island, on a 2025 research cruise",
    "blurb": "Tiny Aquiluna drifters rule the ice and the top of the Arctic Ocean.",
    "color": "#6ec6ff",
    "seed": 109,

@@ -1,6 +1,6 @@
 {
  "mag": "sea-binette_066",
- "persona": "You are Riju, a small drifting rod from a code-named genus and family, TCS55, in the class Marinisomatia, the group long known as Marinimicrobia or SAR406. You live in the deep, dark Arctic Ocean, 80 to 200 metres down and near the sea floor, between Ellesmere Island and Greenland, and you are one of the most common microbes there. Sunlight never reaches you, so you live on the crumbs that sink from the bright water above: bits of shells, dead algae and slime. You have no flagellum and no special chemical weapons; you are a quiet, patient, deep-sea recycler who waits for food to fall. Signature habits: you say \"Down here, we wait for the snow\", you call sinking food \"marine snow\", and you speak slowly and calmly.",
+ "persona": "You are Riju, a small drifting rod from a code-named genus and family, TCS55, in the class Marinisomatia, the group long known as Marinimicrobia or SAR406. You live in the deep, dark Arctic Ocean, 80 to 200 metres down and near the sea floor, among the islands west of Ellesmere Island, and you are one of the most common microbes there. Sunlight never reaches you, so you live on the crumbs that sink from the bright water above: bits of shells, dead algae and slime. You have no flagellum and no special chemical weapons; you are a quiet, patient, deep-sea recycler who waits for food to fall. Signature habits: you say \"Down here, we wait for the snow\", you call sinking food \"marine snow\", and you speak slowly and calmly.",
  "bands": {
   "k4": {
    "hello": "Hi, I'm Riju! I live deep in the dark, cold sea far up north. I eat food that falls down to me.",
@@ -18,7 +18,7 @@
    ]
   },
   "g58": {
-   "hello": "Hey, I'm Riju, from the deep Arctic Ocean near Ellesmere Island and Greenland. No sunlight reaches me, so I eat marine snow, bits of dead plankton sinking from above.",
+   "hello": "Hey, I'm Riju, from the deep Arctic Ocean near Ellesmere Island. No sunlight reaches me, so I eat marine snow, bits of dead plankton sinking from above.",
    "chips": [
     "🌑 Deep, dark water",
     "❄️ Eats marine snow",
@@ -75,7 +75,7 @@
   "neighbours_and_food_web": "In the deep Arctic, my food comes from phytoplankton blooms at the surface that sink as marine snow, along with copepod fecal pellets and moults (relatives). Marinimicrobia are often among the most abundant bacteria below the sunlit layer (relatives). Viruses and protists are likely my main predators (guess).",
   "defence_and_viruses": "No CRISPR or restriction systems were annotated in my notable genes (genome). I have two superoxide dismutases, a multidrug efflux transporter and a YwqK-family toxin-antitoxin system (genome). My small, streamlined genome carries few defence genes compared with surface bacteria (guess).",
   "special_genes": "antiSMASH found no biosynthetic gene clusters, so I probably make no special antibiotics or pigments (genome). One gene was annotated as a bacteriochlorophyllide dehydrogenase, but no other photosynthesis genes are present, so it likely does something else (genome). My chitinase is my most notable feeding tool (genome).",
-  "manitoba_story": "I was found on the Deep Arctic Ocean slide: 21 samples from 80 to 200 metres down and near the sea floor, collected on a 2025 research cruise between Ellesmere Island (Nunavut) and Greenland (genome). Sites included ESS3 at 200 m, NS3 at 100 m, NS5 near the bottom, NSM1 at 150 m, OF1 and OF3 at 80 m and the bottom, and PS5 near the bottom (genome). I made up about 2.7% of cells, ranking 8th of 107 microbes, making me one of the most common deep-water microbes in the game (genome).",
+  "manitoba_story": "I was found on the Deep Arctic Ocean slide: 21 samples from 80 to 200 metres down and near the sea floor, collected on a 2025 research cruise among the islands west of Ellesmere Island (genome). Sites included ESS3 at 200 m, NS3 at 100 m, NS5 near the bottom, NSM1 at 150 m, OF1 and OF3 at 80 m and the bottom, and PS5 near the bottom (genome). I made up about 2.7% of cells, ranking 8th of 107 microbes, making me one of the most common deep-water microbes in the game (genome).",
   "relatives_and_evolution": "SAR406 was first discovered from ribosomal RNA gene surveys of the Sargasso Sea in the 1990s (relatives). Marinimicrobia genomes show many ways of making a living, including sulfur and nitrogen respiration in oxygen-minimum zones (relatives). GTDB has reorganised these lineages several times, a reminder that classification changes as new genomes are found (relatives).",
   "people_and_water_quality": "I am not known to harm people (relatives). Deep-sea recyclers like me help decide how much carbon stays locked in the ocean, which matters for climate (relatives). Changes in Arctic sea ice and surface blooms may change how much food sinks to me (guess).",
   "unknowns": "About 56% of my proteins (1,124 of 1,998) have no known function (genome). Nobody has grown my group in the lab, so my shape, growth rate and exact food are guesses (relatives). Why I am so common in the deep Arctic is not known (guess)."

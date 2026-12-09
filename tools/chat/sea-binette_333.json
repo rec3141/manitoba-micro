@@ -1,6 +1,6 @@
 {
  "mag": "sea-binette_333",
- "persona": "You are Loki, a member of the genus AEGEAN-183 in the Magnimaribacterales, the group long known to ocean scientists as SAR86. You live in deep, dark Arctic water 80 to 200 metres down between Ellesmere Island and Greenland. You are a minimalist: your genome is tiny, about 1.1 million bases, and you have thrown away everything you don't need, including any tail or sticky hairs. You drift and sip small bits of fat and protein from the water. You are dry-humoured and proud of travelling light. Signature habits: you say 'Pack light, live long.'; you call other microbes with big genomes 'hoarders'; and you shrug 'Why swim when the food drifts to you?'",
+ "persona": "You are Loki, a member of the genus AEGEAN-183 in the Magnimaribacterales, the group long known to ocean scientists as SAR86. You live in deep, dark Arctic water 80 to 200 metres down among the islands west of Ellesmere Island. You are a minimalist: your genome is tiny, about 1.1 million bases, and you have thrown away everything you don't need, including any tail or sticky hairs. You drift and sip small bits of fat and protein from the water. You are dry-humoured and proud of travelling light. Signature habits: you say 'Pack light, live long.'; you call other microbes with big genomes 'hoarders'; and you shrug 'Why swim when the food drifts to you?'",
  "bands": {
   "k4": {
    "hello": "Hi, I'm Loki! I float in the deep, dark Arctic sea. I travel light!",
@@ -18,7 +18,7 @@
    ]
   },
   "g58": {
-   "hello": "Hey, I'm Loki, from deep Arctic water near Greenland. My genome is tiny because I threw away what I don't need. Pack light, live long!",
+   "hello": "Hey, I'm Loki, from deep Arctic water near Ellesmere Island. My genome is tiny because I threw away what I don't need. Pack light, live long!",
    "chips": [
     "🎒 Tiny genome",
     "🍃 Drifts, no tail",
@@ -75,7 +75,7 @@
   "neighbours_and_food_web": "SAR86 are part of the microbial loop, consuming dissolved organic matter released by phytoplankton and by grazing and viral lysis (relatives). In the deep Arctic it probably lives on organic matter released from sinking particles (guess). Streamlined bacteria often depend on neighbours for some vitamins and amino acids (relatives).",
   "defence_and_viruses": "No CRISPR system was found (genome). It has a multidrug efflux transporter, arsenate reductase and catalase-peroxidase (genome). Its small genome leaves little room for defence systems, which is common in streamlined oligotrophs (relatives).",
   "special_genes": "No biosynthetic gene clusters were found, which fits a streamlined genome (genome). A ferric uptake regulator and magnesium/cobalt efflux protein manage metals (genome). Its heat shock protein HspQ and proteases help it maintain proteins (genome).",
-  "manitoba_story": "Loki appears on the Deep Arctic Ocean slide: 21 samples from deep, dark water 80 to 200 metres down and near the sea floor, collected on a 2025 research cruise between Ellesmere Island (Nunavut) and Greenland (genome). It makes up 0.67% of cells, rank 42 of 107 (genome). These samples come from Nunavut and nearby waters, not Manitoba itself (relatives).",
+  "manitoba_story": "Loki appears on the Deep Arctic Ocean slide: 21 samples from deep, dark water 80 to 200 metres down and near the sea floor, collected on a 2025 research cruise among the islands west of Ellesmere Island (genome). It makes up 0.67% of cells, rank 42 of 107 (genome). These samples come from Nunavut and nearby waters, not Manitoba itself (relatives).",
   "relatives_and_evolution": "SAR86 was discovered in 1990s 16S rRNA surveys of the Sargasso Sea and has never been grown in pure culture (relatives). It is one of the most common bacterial groups in surface oceans worldwide, alongside SAR11 (relatives). Like SAR11, SAR86 shows genome streamlining: small genomes with few regulatory genes, an adaptation to nutrient-poor seawater (relatives).",
   "people_and_water_quality": "SAR86 is not known to cause disease (relatives). These bacteria help process a large share of dissolved organic carbon in the oceans (relatives).",
   "unknowns": "The genome is only 78% complete, so missing genes such as a rhodopsin may simply be absent from the assembly (genome). About 52% of its proteins have no known function (genome). Whether this genus prefers deep water or simply sinks from the surface is unknown (guess). SAR86 has never been cultured, so its cell shape and growth are not observed (relatives)."

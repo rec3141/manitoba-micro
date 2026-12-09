@@ -31,7 +31,7 @@ Here are game examples of each shape:
 |---|---|---|
 | rod | [[mag:dastool-maxbin_001]] | [[slide:group-b]] |
 | vibrio | [[mag:sea-binette_209]] | [[slide:sea-d]] |
-| spiral | [[mag:sea-binette_202]] | [[slide:sea-g]] |
+| spiral (as the game draws it) | [[mag:sea-binette_202]] | [[slide:sea-g]] |
 | filament | [[mag:dastool-vamb_534]] | [[slide:group-c]] |
 | budding | [[mag:dastool-lorbin_069]] | [[slide:group-c]] |
 | stalked | [[mag:dastool-comebin_224]] | [[slide:group-c]] |
@@ -55,9 +55,10 @@ your own cells. Scientists think the genes jumped across from a cell with a nucl
 between very different living things, and you will see more examples in Chapter 7.
 
 !!! note "When the cartoon is wrong"
-    The game draws shapes from rules about each genus or family. Rules can be wrong. Named relatives of
-    [[mag:dastool-comebin_224]] are described as spindle-shaped with a stalk. Check the drawing against that
-    description. Scientists improve models exactly this way, by testing them against new evidence.
+    The game draws shapes from rules about each genus or family. Rules can be wrong. The game draws
+    [[mag:sea-binette_202]] as a long spiral. Yet cultured members of its genus, *Sulfurimonas*, are described as
+    short rods, sometimes slightly curved. Check other drawings against descriptions of their relatives.
+    Scientists improve models exactly this way, by testing them against new evidence.
 
 ## Why does shape matter?
 
@@ -92,8 +93,8 @@ Most swimming bacteria use a [[term:flagellum]]: a long, thin, whip-like tail. T
 It spins, driven by a tiny rotary motor in the cell's membrane. The motor is powered by charged particles flowing
 into the cell. It can spin many thousands of times a minute.
 
-[[mag:sea-binette_202]], nicknamed Sully, has the full kit. Its genome has all ten core flagellum markers and the motor
-genes. In the 2025 oil-spill tanks at Churchill, Sully made up about 39% of all cells, more than any other microbe.
+[[mag:sea-binette_202]], a *Sulfurimonas*, has the full kit. Its genome has all ten core flagellum markers and the motor
+genes. On the 2025 Churchill oil-spill tank slide, Sully makes up about 39% of the cells, more than any other microbe.
 
 !!! fact "Did you know?"
     The bacterial flagellum is one of the few known wheel-like rotating parts in living things. Its motor can switch
@@ -101,23 +102,24 @@ genes. In the 2025 oil-spill tanks at Churchill, Sully made up about 39% of all 
 
 ## Run and tumble
 
-A swimming bacterium is too small to see where food is. It finds food by smell and by chance. Many use a
+A swimming bacterium is too small to see where food is. It finds food by sensing chemicals and by chance. Many use a
 strategy called [[term:run and tumble]].
 
 1. The cell swims straight for a second or so. This is a run.
 2. The motor reverses briefly, and the cell tumbles in place to a random new direction.
 3. It runs again.
 
-The trick is in the timing. If the smell of food gets stronger during a run, the cell waits longer before tumbling.
-If the smell gets weaker, it tumbles sooner. Over many runs, the cell drifts toward the food. This steering by smell is
+The trick is in the timing. If the amount of a food chemical rises during a run, the cell waits longer before tumbling.
+If the amount falls, it tumbles sooner. Over many runs, the cell drifts toward the food. This steering by chemicals is
 called [[term:chemotaxis]].
 
-Sensor proteins in the membrane do the smelling. [[mag:sea-binette_202]] has chemotaxis genes that let it swim toward
-sulfide, hydrogen or nitrate. [[mag:sea-magscot_041]], an oil-eater from the 2024 oil-spill tanks, has all six chemotaxis
+Sensor proteins in the membrane detect the chemicals. [[mag:sea-binette_202]] has chemotaxis genes, including these
+sensors. Its relatives live where sulfide from below meets oxygen from above, and steering helps them stay there. [[mag:sea-magscot_041]], an oil-eater from the 2024 oil-spill tanks, has all six chemotaxis
 markers the scientists checked for.
 
 Many ocean bacteria use a different pattern: run forward, reverse, then flick to a new direction. The game draws both
-styles. Watch a few swimmers on [[slide:sea-c]] and see whether you can tell them apart.
+styles. On [[slide:group-d]], the game draws [[mag:dastool-metabat_10050]] with flagella all over its body, using
+run and tumble. Compare it with a swimmer that has a single tail, which runs, reverses and flicks.
 
 ## Twitching with pili
 
@@ -125,7 +127,7 @@ Some bacteria crawl over surfaces instead of swimming. They use [[term:pili]], t
 A pilus reaches out, sticks to a surface and pulls back, dragging the cell forward in small jerks. This is called
 twitching.
 
-[[mag:dastool-comebin_6265]], an Acinetobacter from the bloom lakes, has no complete flagellum. Instead its genome
+[[mag:dastool-comebin_6265]], an *Acinetobacter* from the bloom lakes, has no complete flagellum. Instead its genome
 carries 18 pilus genes. Its relatives use them to crawl, build sticky films on surfaces and even take up loose DNA.
 
 ## Gliding
@@ -134,7 +136,7 @@ Many members of a large group called the Bacteroidota glide smoothly over surfac
 Proteins move along a track on the cell surface, like a conveyor belt or a tank tread. The cell slides along
 particles and algae.
 
-[[mag:sea-binette_384]], a Polaribacter, has 12 gliding genes. It was the most common microbe in the deep Arctic
+[[mag:sea-binette_384]], a *Polaribacter*, has 12 gliding genes. It was the most common microbe in the deep Arctic
 Ocean slide, about 13.6% of cells. Gliding suits a life spent creeping over sinking specks of dead algae, which it eats.
 
 ## Floating with gas vesicles
@@ -161,14 +163,14 @@ let food molecules bump into it.
 ## Data activity: who moves, where?
 
 The table shows how the game's cells on four slides split by movement. It was worked out from the game's slide data.
-"Other" includes hitchhikers and microbes the game has not yet assigned.
+"Other" includes hitchhikers and darting predators. Shares are rounded, so rows may not add to exactly 100%.
 
 | Slide | Drift | Glide | Swim | Other |
 |---|---|---|---|---|
-| [[slide:group-a]] | 54% | 16% | 7% | 23% |
-| [[slide:group-d]] | 25% | 42% | 12% | 21% |
+| [[slide:group-a]] | 72% | 20% | 7% | 1% |
+| [[slide:group-d]] | 32% | 53% | 12% | 3% |
 | [[slide:sea-b]] | 23% | 10% | 67% | 1% |
-| [[slide:sea-f]] | 56% | 35% | 7% | 2% |
+| [[slide:sea-f]] | 58% | 35% | 7% | 0% |
 
 1. Make a stacked bar graph of the table.
 2. Which slide has the most swimmers? Suggest a reason, using what you know about oil spills and food.

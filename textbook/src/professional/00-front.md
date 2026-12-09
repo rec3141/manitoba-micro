@@ -20,7 +20,7 @@ Three commitments shape every chapter.
 
 ## How to use this book
 
-**Students.** Read a chapter, then open the game and look at the microbes it names: each linked name opens that microbe's card on the slide where it is most abundant. The "Try it in the game" boxes suggest short investigations, and each chapter ends with questions that test understanding rather than recall. Chapter 12 describes the full pipeline, its limits and how to reuse the data in your own projects.
+**Students.** Read a chapter, then open the game and look at the microbes it names: each linked name opens that microbe's card on a slide where it occurs. The "Try it in the game" boxes suggest short investigations, and each chapter ends with questions that test understanding rather than recall. Chapter 12 describes the full pipeline, its limits and how to reuse the data in your own projects.
 
 **Teachers.** Every chapter has a "Manitoba curriculum" box that maps its topic to outcomes in the renewed K–10 science framework (codes such as `SCI.7.E.20`) and the legacy cluster curriculum (codes such as `7-1-13` and `S2-1-01`), and to the Senior Years courses (Biology 11 and 12, Chemistry 11, Current Topics in the Sciences 30S, Interdisciplinary Topics in Science 40S). The professional text gives you the background to answer the harder questions students will ask at any level; the Basic, Intermediate and Advanced books cover the same chapters in classroom language. The microbes chat in a pretend voice built from genome data. That voice is a model, which is itself a teachable point (legacy 1-1-15; renewed SCI.7.D.3).
 

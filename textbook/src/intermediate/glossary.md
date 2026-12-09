@@ -12,12 +12,12 @@ decomposer: A living thing that breaks down dead things and wastes, returning nu
 DNA: The instruction book inside every cell, written with four chemical letters: A, C, G and T.
 domain: The biggest group in taxonomy. The three domains are Bacteria, Archaea and Eukarya.
 ecosystem: All the living things in a place, plus their water, light, air and chemicals.
-enzyme: A protein that does a job in a cell, such as cutting food into small pieces.
+enzyme: A protein that speeds up a chemical change in a cell, such as cutting food into small pieces.
 fermentation: Breaking down sugar for energy without oxygen. It gives less energy than respiration and leaves wastes like acids.
 flagellum: A long, thin tail that spins like a propeller to push a cell through water. The plural is flagella.
 gas vesicle: A hollow bubble made of protein inside a cell. Gas vesicles help some cyanobacteria float up toward light.
 gene: One recipe in a cell's DNA. Most genes tell the cell how to build one protein.
-genome: All the genes of a living thing, its whole instruction book.
+genome: All the DNA of a living thing, including all its genes. It is the whole instruction book.
 hypothesis: A best guess at the answer to a science question, with a reason, that you can test.
 lens: A curved piece of glass that bends light. A convex lens makes things look bigger.
 MAG: Short for metagenome-assembled genome. It is a microbe's genome, rebuilt by computer from DNA mixed together in a water sample.
@@ -32,9 +32,9 @@ pathogen: A microbe that causes disease. Only a small number of microbes are pat
 photosynthesis: Using light energy to turn carbon dioxide and water into sugar. Plants, algae and cyanobacteria release oxygen when they do it.
 producer: A living thing that makes its own food, usually from sunlight.
 protein: A molecule that does work in a cell, like building a flagellum, catching light or cutting up food.
-protist: A single-celled living thing with a nucleus. Many protists hunt or graze on bacteria.
+protist: A single-celled living thing with a nucleus. Many protists hunt or graze on bacteria. Some others use sunlight.
 resolution: How well you can see two close dots as two separate dots.
-respiration: Using oxygen to release the energy stored in food. It gives off carbon dioxide and water.
+respiration: Releasing the energy stored in food, usually by using oxygen. It gives off carbon dioxide and water. When oxygen runs out, some bacteria use nitrate instead.
 species: One kind of living thing. It is the smallest rank in taxonomy.
 taxonomy: The science of naming living things and sorting them into groups.
 toxin: A poison made by a living thing.

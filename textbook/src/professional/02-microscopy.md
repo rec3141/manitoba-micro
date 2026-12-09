@@ -91,7 +91,7 @@ A nucleic-acid stain shows that a cell is there, but not what it is. In 1989 DeL
 ribosomal RNA, which bind inside fixed, permeabilized cells and identify them at the level of domain, phylum, genus or
 even species[^delong1989]. This is [[term:fluorescence in situ hybridization]] (FISH). Because each probe targets
 rRNA, the signal depends on ribosome content, and slowly growing planktonic cells with few ribosomes are often too dim
-to detect. Catalysed reporter deposition FISH (CARD-FISH) amplifies the signal with horseradish peroxidase and
+to detect. Catalyzed reporter deposition FISH (CARD-FISH) amplifies the signal with horseradish peroxidase and
 fluorescent tyramide, raising detection rates for small marine bacteria substantially[^pernthaler2002].
 
 FISH links names to shapes and sizes. It is how microbiologists showed that SAR11 cells make up roughly a third of the cells in
@@ -245,7 +245,7 @@ that players can follow it (Chapter 3).
 5. Describe two ways in which the game's microscope differs from what a student would see when examining a wet mount
    of the same water, and one way in which it is faithful.
 
-<!--REFS-->
+
 ## References
 
 - Betzig E, Patterson GH, Sougrat R, et al. (2006). Imaging intracellular fluorescent proteins at nanometer resolution. *Science* 313(5793):1642-5. [doi:10.1126/science.1127344](https://doi.org/10.1126/science.1127344)

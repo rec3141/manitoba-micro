@@ -65,11 +65,11 @@ metagenome: The total DNA sequence obtained from an environmental sample, a mixt
 metagenome-assembled genome: A draft genome reconstructed by assembling and binning DNA sequences from an environmental sample, representing a population of closely related cells rather than a cultured isolate.
 metagenomics: The study of the pooled DNA of all organisms in an environmental sample, without first isolating them in culture.
 methanotroph: A bacterium that uses methane as its source of energy and carbon, typically starting with methane monooxygenase.
-microbial loop: The pathway by which dissolved organic matter released by phytoplankton and other organisms is taken up by heterotrophic bacteria, which are grazed by protists and so return carbon and nutrients to the food web.
+microbial loop: The pathway by which dissolved organic matter released by phytoplankton and other organisms is taken up by heterotrophic bacteria and archaea, which are grazed by protists and so return carbon and nutrients to the food web.
 microbial rhodopsin: A seven-helix membrane protein with a covalently bound retinal that uses light to pump ions or to signal; proteorhodopsin is the best-known pump.
 mixotrophy: The combination of, or switching between, autotrophic and heterotrophic (or phototrophic and chemotrophic) modes by one organism.
 monophyletic: Describing a group that contains a common ancestor and all of its descendants.
-nitrification: The two-step oxidation of ammonia to nitrite and nitrite to nitrate by chemolithoautotrophic bacteria and archaea.
+nitrification: The oxidation of ammonia to nitrite and nitrite to nitrate by chemolithoautotrophic bacteria and archaea, usually split between two groups but done by one cell in comammox Nitrospira.
 nitrogen fixation: The reduction of atmospheric N₂ to ammonia by the oxygen-sensitive enzyme nitrogenase (NifHDK), found only in some bacteria and archaea.
 nucleoid: The irregular region of a prokaryotic cell that contains the chromosome, not enclosed by a membrane.
 numerical aperture: A measure of a lens's light-gathering angle, n sin θ, where n is the refractive index of the medium and θ the half-angle of the accepted light cone; higher values give finer resolution.
@@ -98,7 +98,7 @@ sulfate reduction: Anaerobic respiration that uses sulfate as the terminal elect
 super-resolution microscopy: Fluorescence methods such as STED and PALM that resolve structures smaller than the diffraction limit, down to tens of nanometres.
 surface-to-volume ratio: The ratio of a cell's membrane area to its cytoplasmic volume; it rises as cells get smaller, favouring nutrient uptake by diffusion.
 taxonomy: The science of naming, describing and classifying organisms into a hierarchy of ranks.
-tetranucleotide frequency: The relative frequencies of the 136 distinct four-base DNA words in a sequence, a genome-wide compositional signature used in binning.
+tetranucleotide frequency: The relative frequencies of four-base DNA words in a sequence (256 oriented words, or 136 canonical classes when each word is pooled with its reverse complement), a genome-wide compositional signature used in binning.
 twitching motility: Surface movement in which type IV pili extend, attach and retract, pulling the cell forward.
 type IV pilus: A thin, retractable protein filament on the cell surface used for twitching motility, attachment and DNA uptake.
 type strain: The living culture designated as the permanent reference for a prokaryotic species name under the traditional nomenclature code.

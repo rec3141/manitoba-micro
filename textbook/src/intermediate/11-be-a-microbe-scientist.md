@@ -53,12 +53,12 @@ Pick one, or invent your own. For each, write a question, a hypothesis, your dat
 
 1. **Slide survey.** Pick two slides. Zoom to ×1000 at five random spots on each. Use the little cover-glass map to jump.
    Count swimmers, gliders and drifters. Which slide has more swimmers? Do the five spots agree?
-2. **Rare hunt.** The Microbe Log gives each microbe rarity stars. Find a five-star microbe.
-   How many cells like it does the card say are on the slide? How long did it take to find?
-3. **Taxonomy map shares.** Press 🧩 on [[slide:sea-d]]. Estimate what fraction of the cover glass the biggest box covers.
-   Then tap that microbe. Does the card's percentage match your guess?
-4. **Clean versus oiled.** Compare [[slide:sea-a]] and [[slide:sea-b]]. List the top five microbes on each.
-   Which ones went up with oil? Which ones went down? Propose a reason for one change.
+2. **Rare hunt.** The Microbe Log gives each microbe rarity stars. Open [[slide:sea-c]] and find a four-star entry in the Log.
+   Use its 🔍 magnifier to visit it. How many cells like it does the card say are on the slide? How long did it take to find?
+3. **Taxonomy map shares.** Press 🧩 on [[slide:sea-d]]. Estimate what fraction of the map the largest phylum box covers.
+   Then open the 📒 Log and find the percentage for that phylum. Does it match your guess?
+4. **Comparing tank communities.** Compare [[slide:sea-a]] and [[slide:sea-b]]. Record each top microbe's share on each slide.
+   Which shares differ most? Give two possible explanations. What tank data would let you test an oil effect?
 5. **Light to dark.** Compare three slides, from sea ice down to deep water.
    Use [[slide:sea-d]], [[slide:sea-e]] and [[slide:sea-f]].
    Count how many of the top ten microbes on each have a light-catching chip. What pattern do you see?
@@ -67,14 +67,18 @@ Pick one, or invent your own. For each, write a question, a hypothesis, your dat
 
 !!! try "Try it in the game"
     Make a "field guide" page for one microbe. Include a sketch at ×1000 with a scale bar in µm.
-    Add its nickname, scientific name and family tree. Then add how it moves, how it gets energy and which slides it lives on.
+    Add its nickname, scientific name and family tree. Then add how it moves and how it gets energy.
+    Which slides does it live on? Check the 📒 Log on a few slides, or ask it in 💬 Chat.
 
-## Activity: grow your own microbes
+## Activity: watch a community change
 
-Fill a clean jar with pond water, or tap water left out overnight. Add a handful of dry grass or hay. Cover it loosely.
-Make a wet mount every two days for two weeks. Draw what you see, and label the magnification.
-Which microbes show up first? Which ones appear later? Wash your hands after each look.
-Compare your drawings with the microbes in the game. Remember that your jar may also hold protists, which the game does not show yet.
+Never grow microbes from pond water, soil or hay at school. You cannot know which microbes will grow.
+Instead, your teacher gives you microscope photos of one jar on different dates.
+Each photo has a scale bar, and there are five fields for each date.
+Count the shapes in each field. Plot the mean count for each date.
+Describe one change you can see in the photos. What evidence would help identify the organisms?
+For hands-on work, look at prepared slides of known organisms.
+Compare them with the game. Remember that real water also holds protists, which the game does not show yet.
 
 ## Knowing water in more than one way
 
@@ -109,7 +113,7 @@ The next person to figure them out could be someone from Manitoba. It could be y
 1. Turn this into a question you can test: "Are microbes interesting?"
 2. What is the difference between an observation and an inference? Give one example of each from the game.
 3. Why should you decide how to count before you start counting?
-4. Plan a fair test using the hay jar activity. What is your variable? What stays the same?
+4. In the photo activity, how would you choose fields fairly? What magnification would you keep the same?
 5. Why is it important to learn about Indigenous knowledge from the people who hold it?
 
 ## Learn more

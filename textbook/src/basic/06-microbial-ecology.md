@@ -18,8 +18,8 @@ Next, little fish eat the tiny animals.
 Then big fish eat the little fish!
 
 This is a [[term:food chain]].
-It starts with sunlight and tiny green microbes.
-Every lake food chain needs them.
+It starts with sunlight and green microbes or plants.
+Lake food chains need them.
 You can read about [food chains](https://simple.wikipedia.org/wiki/Food_chain).
 
 ![A lake food chain, from sunlight to big fish](figures/basic-06-food-chain.svg)
@@ -43,12 +43,12 @@ That is like borrowing from a friend!
 It shares their food.
 Lots of them live in Winnipeg's rivers.
 
-## Fighting germs
+## Fighting attackers
 
-Tiny germs attack microbes.
+Tiny [[term:attacker|attackers]] try to get inside microbes.
 But microbes can fight back!
 [[mag:sea-magscot_224]] puts a secret code on its insides.
-Germs without the code get chopped up.
+Attackers without the code get chopped up.
 
 ## Winter under the ice
 
@@ -59,8 +59,8 @@ In spring, the ice melts. The sun comes back.
 Then the green microbes grow again!
 
 !!! try "Try it in the game"
-    Open [[slide:group-c]]. Find Bubbles and tap it.
-    What does Bubbles hold on to?
+    Tap [[mag:dastool-metabat_749]] to go and meet it.
+    Press 💬 Chat. What does Bubbles hold on to?
     Then open your Microbe Log 📒. Who else lives here?
 
 !!! think "Think about it"
@@ -71,12 +71,22 @@ Then the green microbes grow again!
     Some microbes send smell messages to each other.
     It is a bit like talking with smells!
 
+!!! note "A poem to share"
+    A drop of lake is like a town.  
+    Microbes swim up, and microbes swim down.  
+    Some help a friend, and some eat lunch.  
+    Neighbours together, a busy bunch!
+
 !!! curriculum "Manitoba curriculum"
     Grade 4 SCI.4.E.14: cycling of matter and flow of energy among organisms. "Include: food chains, food webs";
     legacy 4-1-10/11: food chains and webs ("producer, consumer, herbivore, omnivore, carnivore, predator, prey,
     scavenger"). SCI.4.E.13: "every living organism has adapted to survive in a specific habitat" (winter under ice).
     Grade 1 SCI.1.E.8: how seasonal changes affect living organisms; legacy 1-1-10: living things depend on their
     environment. Grade 2 SCI.2.E.7: animals get energy by eating plants or animals (predator, prey).
+
+!!! curriculum "For teachers: science words to say aloud"
+    The "tiny attackers" are viruses that infect bacteria (phages). Koma marks its own DNA so that cutting proteins
+    chop up virus DNA that lacks the mark. The "tiny water animals" are zooplankton such as *Daphnia*.
 
 ## Check your understanding
 

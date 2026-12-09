@@ -8,7 +8,7 @@
 const ALLOWED_ORIGINS = ['https://cryomics.org', 'https://www.cryomics.org', 'https://rec3141.github.io'];
 const MODELS = ['anthropic/claude-haiku-5.5', 'qwen/qwen4-35b-a3b', 'deepseek/deepseek-v4.1-flash', 'openai/gpt-6-luna'];
 const DEFAULT_MODEL = 'anthropic/claude-haiku-5.5';
-const MAX_TOKENS = 1100, MAX_MESSAGES = 14, MAX_CHARS = 90000;
+const MAX_TOKENS = 1200, MAX_MESSAGES = 14, MAX_CHARS = 90000;
 const PER_HOUR = 40, PER_DAY = 150, ALL_PER_DAY = 4000;
 
 // PHP-FPM on DreamHost has no HOME: chat.php sits in ~/<site>/manitoba-micro/, so home is two levels up

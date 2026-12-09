@@ -21,7 +21,8 @@ All the land that drains into one lake or river is its [[term:watershed]].
 ## Winnipeg Rivers
 
 The [[slide:group-c]] slide comes from 25 samples. They were taken from the Red and Assiniboine rivers, The Forks and Fort Whyte.
-It is the most diverse slide in the game, with about 136 kinds of microbes.
+It is the most diverse freshwater slide, with about 136 kinds of microbes.
+Only the [[slide:sea-c]] slide has more, with 206.
 Rivers collect microbes from soil, farms, towns and lakes upstream.
 Look for the long threads of [[mag:dastool-vamb_534]], the most common microbe here.
 [[mag:dastool-lorbin_084]], a microbe with only a code name, comes second.
@@ -59,7 +60,7 @@ Look for [[mag:dastool-lorbin_032|Microcystis]] colonies too. They carry genes f
 The [[slide:group-e]] slide comes from 9 samples taken in December 2024.
 They come from the Churchill Marine Observatory.
 Ocean microbes live here, like [[mag:dastool-metabat_6941]]. Its family is among the most common in the sea.
-But lake microbes like Fonny show up too.
+But the top microbe here is a lake microbe, Fonny. It makes up about 30% of the cells.
 
 ## The sea-ice tanks at Churchill
 
@@ -72,12 +73,19 @@ Its top microbes are [[mag:sea-binette_422]] and [[mag:sea-binette_250]], at abo
 
 In some tanks, scientists tested a small, controlled oil spill under the ice.
 They wanted to learn what would happen if oil spilled in icy northern seas.
-The microbes changed a lot.
+The game has three tank slides. Each one is the typical mix of a group of samples that looked alike.
+[[slide:sea-a]] is mostly clean tanks. [[slide:sea-b]] comes from the 2024 oil experiment.
+[[slide:sea-g]] comes from the 2025 experiment.
+It mixes oiled and clean tanks.
 
-- On the [[slide:sea-b]] slide (2024), oil-eaters moved in.
-  [[mag:sea-magscot_041]] breaks ring-shaped chemicals in oil. It was about 3 cells in 100.
-- [[mag:sea-binette_549]] was rare in clean tanks. In oiled tanks it was about 1 cell in 16.
-- On the [[slide:sea-g]] slide, [[mag:sea-binette_202]] took over. It was almost 4 cells in 10!
+- [[mag:sea-magscot_041]] has genes for breaking ring-shaped chemicals in oil.
+  On the 2024 oil slide it is about 3 cells in 100. It does not show up on the clean-tank slide.
+- [[mag:sea-binette_549]] is about 1 cell in 200 on the clean-tank slide.
+  On the 2024 oil slide it is about 7 cells in 100.
+- [[mag:sea-binette_202]] is almost 4 cells in 10 on the 2025 slide!
+
+These numbers are shares of the cells on each slide. They are not counts.
+A share can grow because other microbes shrink. So these slides show differences, not proof of what oil did.
 
 ## Hudson Bay Coast
 
@@ -89,7 +97,7 @@ Fast growers bloom here, like [[mag:sea-binette_514]], which eats sugars from se
 ## The High Arctic cruise
 
 In 2025, scientists on a research ship sampled the High Arctic Ocean.
-They worked between Ellesmere Island and Greenland.
+They worked among the Queen Elizabeth Islands in Nunavut's High Arctic, west of Ellesmere Island.
 
 - **[[slide:sea-d]]:** sea ice and surface water. [[mag:sea-binette_209]] made up about 30 of every 100 cells.
 - **[[slide:sea-e]]:** 10 to 40 metres down, where algae gather in a green layer. Many microbes here have no proper name.
@@ -98,9 +106,10 @@ They worked between Ellesmere Island and Greenland.
 
 !!! try "Try it in the game"
     1. Press 🗺️. Click a dot near Winnipeg, then one near Churchill. Write the slide name each one opens.
-    2. Open [[slide:sea-a]], then [[slide:sea-b]]. Use 📒 to list the top five microbes on each. What changed when oil was added?
+    2. Open [[slide:sea-a]], then [[slide:sea-b]]. Use 📒 to list the top five microbes on each.
+       Which shares differ most? Give two possible reasons.
     3. Compare [[slide:group-c]] and [[slide:sea-d]] with 🧩. Which slide has more, smaller boxes? Which has one giant box?
-    4. Find one microbe that appears on both a lake slide and a Hudson Bay slide. Its card may say so.
+    4. Find Fonny on [[slide:group-b]] and on [[slide:group-e]]. Read its card on each. Where is its share larger?
 
 !!! think "Think about it"
     Fonny is a lake microbe, but it is common in the Churchill water too. The Churchill River flows into Hudson Bay right there.
@@ -115,8 +124,9 @@ At each stop, write one thing that could add nutrients or pollution to the water
 ## Check your understanding
 
 1. Which river carries Lake Winnipeg's water to Hudson Bay?
-2. Why might the river slide be the most diverse slide in the game?
-3. Name one microbe that grew a lot when oil was spilled in the tanks.
+2. Which slide shows more kinds of microbes, Winnipeg Rivers or Hudson Bay Coast? What might we have missed in both places?
+3. Name a microbe whose share is bigger on an oil slide than the clean one.
+   Why can't the slides alone prove that oil caused it?
 4. What makes the Arctic green layer different from the deep Arctic water?
 5. What is a watershed? Name the watershed your school is in.
 

@@ -71,13 +71,13 @@ This tells you something about blooms. A bloom is a feast, and a whole crowd of 
 It belongs to the freshwater dataset, but it mixes fresh and salty water microbes.
 
 [[mag:dastool-maxbin_001]] is on top again, at about 30% of cells. Ocean microbes are here too.
-[[mag:dastool-metabat_6941]] belongs to the ocean SAR11 genus Pelagibacter. [[mag:dastool-metabat_9234]] is a
+[[mag:dastool-metabat_6941]] belongs to the ocean SAR11 genus *Pelagibacter*. [[mag:dastool-metabat_9234]] is a
 cold-loving seaweed-sugar eater. Churchill sits at the mouth of the Churchill River, and river water spreads out over the
 salty bay. That may explain the mix.
 
 !!! think "Think about it"
-    [[mag:dastool-maxbin_001]] is the top microbe on three slides, from prairie lakes to Hudson Bay. What features of
-    its genome might help it succeed in so many places? What would you need to measure to test your idea?
+    [[mag:dastool-maxbin_001]] is the top microbe on two slides, [[slide:group-b]] and [[slide:group-e]]. It is a close
+    second on [[slide:group-a]]. What features of its genome might help it succeed in so many places? What would you need to measure to test your idea?
 
 ## Salt water
 
@@ -95,8 +95,10 @@ a code-name genus. The second belongs to a group often found living with algae, 
 ### Oil Spill Tanks, 2024 and 2025
 
 The [[slide:sea-b|2024 oil slide]] and the [[slide:sea-g|2025 oil slide]] come from the same tanks.
-There, scientists tested a small, controlled oil spill under the ice. The communities changed sharply. [[mag:sea-binette_202]] took over, reaching about 39% of all cells in
-2025. You will look at these experiments closely in Chapter 10.
+There, scientists tested a small, controlled oil spill under the ice. The 2024 slide pools 46 samples from that
+experiment. The 2025 slide pools 19 samples from both oiled and clean tanks. On both slides, [[mag:sea-binette_202]]
+is the top microbe, at about 9% in 2024 and 39% in 2025. On the mostly clean [[slide:sea-a]] slide it is only
+about 0.2%. Chapter 10 looks at what these comparisons can and cannot show.
 
 ### Hudson Bay Coast
 
@@ -104,13 +106,15 @@ There, scientists tested a small, controlled oil spill under the ice. The commun
 seawater given a little oil. It is the most diverse slide in the game, with 206 microbes.
 
 Two fast-growing swimmers lead. [[mag:sea-binette_514]] makes up about 14% of cells. Its genome has 13 proteins for
-cutting a jelly found in brown seaweeds. [[mag:sea-binette_361]] makes up about 12.5%. Its genome is a single circle,
-100% complete. Its relatives have been found on oil-polluted beaches.
+cutting a jelly found in brown seaweeds. [[mag:sea-binette_361]] makes up about 12.5%. This MAG assembled into one contig and
+has an estimated completeness near 100%. Confirming that its ends join into a loop would need more evidence.
+Its relatives have been found on oil-polluted beaches.
 
 ### The High Arctic: ice, green layer and deep water
 
-Three slides come from a 2025 research cruise in the High Arctic, between Ellesmere Island and Greenland.
-Together they form a column, from the ice down to near the sea floor.
+Three slides come from a 2025 research cruise among the Queen Elizabeth Islands in Nunavut's High Arctic.
+Many stations lie west of Ellesmere Island, around Eureka and Nansen sounds, and others lie farther southwest.
+Together the slides form a column, from the ice down to near the sea floor.
 
 **[[slide:sea-d]]** pools 36 samples of sea ice and surface water. Some come from young ice, including slushy grease
 ice and plate-like pancake ice. [[mag:sea-binette_209]] dominates, at about 31% of cells. A second genome from the same
@@ -147,6 +151,11 @@ of its cells. Rare microbes are left off, though some of them may matter a great
 Hudson Bay freezes over every winter and melts every summer. Over recent decades, the ice has been forming later and
 melting earlier. A shorter ice season affects polar bears, seals and the people who travel on the ice.
 
+The land is changing too. Much of northern Manitoba sits on permafrost, ground that stays frozen all year.
+As it thaws, old plant material becomes food for soil microbes, which release carbon dioxide and methane.
+Rivers such as the Nelson and the Churchill carry fresh water, nutrients and soil from this land into Hudson Bay.
+Changes on land can therefore show up in the bay's microbes.
+
 It affects microbes too. Ice algae and the bacteria that live with them depend on the ice. Sea-ice samples like those
 on [[slide:sea-a]] and [[slide:sea-d]] give a baseline. Future scientists can compare against them to see what changes.
 Shipping through Hudson Bay and the Arctic is also increasing, which raises the risk of oil spills in ice.
@@ -160,11 +169,13 @@ Use the bar graph at the start of this chapter.
 3. On which slides does the same microbe top the list? Suggest why.
 4. Choose one slide. Write a short hypothesis about why its top microbe does well there. Use evidence from that
    microbe's card.
+5. Choose two slides with similar numbers of microbes. Compare their top shares. Which one is more evenly shared?
+   Explain what you can and cannot conclude about the sampled waters.
 
 !!! try "Try it in the game"
-    Open the 🗺️ map. Find the sample sites for [[slide:group-a]], [[slide:group-c]] and [[slide:sea-c]]. Measure
-    roughly how far apart they are. Then pick one microbe that appears on more than one slide. Use its card to list
-    every slide it is on. Is it found in both fresh and salt water?
+    Open the 🗺️ map. Find the sample sites for [[slide:group-a]], [[slide:group-c]] and [[slide:sea-c]].
+    Compare where they sit across Manitoba and Nunavut. Then find [[mag:dastool-maxbin_001]] on [[slide:group-b]] and on
+    [[slide:group-a]]. Read its card or its 📒 Microbe Log entry on each slide. Where is its share larger?
 
 !!! curriculum "Manitoba curriculum"
     **Legacy Senior 2 (S2-1-08):** document biodiversity in a local or regional ecosystem.
@@ -196,5 +207,6 @@ icebreaker cruises lasting weeks. Many of these jobs welcome people who grew up 
 - [Nelson River](https://en.wikipedia.org/wiki/Nelson_River)
 - [Hudson Bay](https://en.wikipedia.org/wiki/Hudson_Bay)
 - [Churchill, Manitoba](https://en.wikipedia.org/wiki/Churchill,_Manitoba)
-- [Ellesmere Island](https://en.wikipedia.org/wiki/Ellesmere_Island)
+- [Queen Elizabeth Islands](https://en.wikipedia.org/wiki/Queen_Elizabeth_Islands)
+- [Permafrost](https://en.wikipedia.org/wiki/Permafrost)
 - [Sea ice](https://en.wikipedia.org/wiki/Sea_ice)

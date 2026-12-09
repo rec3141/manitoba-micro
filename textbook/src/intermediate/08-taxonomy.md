@@ -13,14 +13,15 @@ Living things are sorted by how closely related they are.
 ## Ranks: groups inside groups
 
 Taxonomy uses ranks, like boxes inside boxes.
-The biggest box is the domain. Then come five more ranks, each one smaller.
-The smallest box is the [[term:species]], one kind of living thing.
+The biggest box is the domain. The smallest box is the [[term:species]], one kind of living thing.
+In between come five more ranks: phylum, class, order, family and genus. That makes seven ranks in all.
 
 ![The ranks of Accy, the top microbe in Lake Winnipeg, from domain down to species](figures/intermediate-08-ranks.svg)
 
-Here is how [[mag:dastool-semibin_040]] is sorted. It is in the domain Bacteria.
+Here is how [[mag:dastool-semibin_040]] is sorted. It is in the domain Bacteria and the phylum Acidobacteriota.
+Its class is Holophagae, and its order is Holophagales.
 Its family is Holophagaceae, and its genus is *Acidiparvus*.
-The figure shows its full two-part species name.
+Its species is *Acidiparvus lacustris*.
 Each step down, there are fewer members, and they are more alike.
 
 ## Two-part names
@@ -30,8 +31,8 @@ The second part names the species. The whole name is written in *italics*.
 
 Names often describe the microbe in Latin or Greek.
 
-- The second part of Accy's species name means "of lakes."
-- [[mag:sea-binette_384]] is a *Polaribacter*, which means "polar bacterium."
+- Accy's species is *Acidiparvus lacustris*. The second part, *lacustris*, means "of lakes."
+- [[mag:sea-binette_384]] is in the genus *Polaribacter*, which means "polar bacterium." Its phylum is Bacteroidota.
 - [[mag:sea-magscot_041]] is a *Cycloclasticus*, which means "ring breaker." It breaks ring-shaped chemicals in oil.
 - [[mag:dastool-metabat_810_sub]] is a *Cloacibacterium*, or "sewer bacterium." The first one was found in wastewater!
 
@@ -51,7 +52,8 @@ Then they began to compare DNA. They found that archaea and bacteria are very di
 Now most scientists use three domains. They are Bacteria, Archaea and Eukarya.
 The system changed because there was new evidence.
 
-DNA held other surprises. [[mag:dastool-comebin_443]] is in the cyanobacteria branch of the tree.
+DNA held other surprises. [[mag:dastool-comebin_443]] is in the phylum Cyanobacteriota, the cyanobacteria branch of the tree.
+Its class has a spooky name, Vampirovibrionia.
 But it has no genes for photosynthesis, so it must eat food made by others.
 Looks and habits can fool you. Genes show who is related to whom.
 
@@ -68,7 +70,8 @@ Look at the cards in the game. Many microbes have names like "UBA955" instead of
 These are code names. They belong to groups known only from their DNA.
 No one has grown them in a lab or described them properly yet.
 
-- [[mag:dastool-lorbin_084]] belongs to a group called UBA955. It is the second most common microbe in Winnipeg's rivers.
+- [[mag:dastool-lorbin_084]] is in the phylum Bacteroidota. Its family and its genus are both called UBA955.
+  It is the second most common microbe in Winnipeg's rivers.
 - [[mag:dastool-metabat_281]]'s genus is named SCGC-AAA076-P13. That is a lab code. It comes from one single cell whose DNA was read alone.
 - [[mag:sea-binette_422]], the top microbe in the clean Churchill sea-ice tanks, has a code-name genus too.
 
@@ -76,11 +79,13 @@ Some of the most common microbes in Manitoba waters still have no proper name.
 Someday a scientist might give them one. Maybe it will be you!
 
 !!! try "Try it in the game"
-    1. Open [[slide:group-c]] and press 🧩 for the taxonomy map. The microbes slide into boxes. Big boxes are big groups.
+    1. Open [[slide:group-b]] and press 🧩 for the taxonomy map. The microbes slide into boxes. The biggest boxes are phyla.
        Each box's size shows how many cells belong to it.
-    2. Which big group takes up the most space? Press 🧩 again to go back to the mixed-up drop.
-    3. The map only shows names for microbes you have already found. Find five new microbes, then look again.
-    4. Compare the taxonomy map of [[slide:group-b]] with [[slide:sea-c]]. Are the biggest boxes the same groups?
+    2. Which phylum takes up the most space? Estimate what fraction of the map its box covers.
+       Open the 📒 Log and find the percentage for that phylum. How close was your estimate?
+    3. Zoom in on a big phylum box. Watch smaller class, family and genus names appear as the boxes grow on screen.
+       Press 🧩 again to go back to the mixed-up drop.
+    4. Compare the taxonomy map of [[slide:group-b]] with [[slide:sea-d]]. Is the biggest phylum the same on both?
 
 !!! think "Think about it"
     Two microbes look exactly alike under the microscope, but their DNA is very different. Should they be in the same group? Why?
@@ -91,8 +96,12 @@ Someday a scientist might give them one. Maybe it will be you!
 ## Activity: sort the class's microbes
 
 Each student picks one game microbe and writes its full family tree on a card. Use the "Family tree" line on its card.
-As a class, sort the cards on the wall. First by domain, then by the next rank, and so on down.
+As a class, sort the cards on the wall. First by domain, then by phylum, and so on down.
 Which microbes are closest cousins? Which one is the loneliest, with no close relatives in the class?
+
+Then build a key. In pairs, pick four cards. Write either/or choices that lead to each one.
+For example: "Domain Archaea or domain Bacteria?" Then: "Phylum Bacteroidota or another phylum?"
+Swap keys with another pair. Write down the first choice that led anyone to a wrong card.
 
 ## Check your understanding
 
@@ -109,5 +118,5 @@ Which microbes are closest cousins? Which one is the loneliest, with no close re
 - [Kingdom (biology)](https://simple.wikipedia.org/wiki/Kingdom_(biology))
 - [Species](https://simple.wikipedia.org/wiki/Species)
 - [Carl Linnaeus](https://simple.wikipedia.org/wiki/Carl_Linnaeus)
-- [Tree of Life](https://simple.wikipedia.org/wiki/Tree_of_life)
+- [Tree of life (biology)](https://simple.wikipedia.org/wiki/Tree_of_life_(biology))
 - [Genome Taxonomy Database](https://en.wikipedia.org/wiki/Genome_Taxonomy_Database) (Wikipedia)

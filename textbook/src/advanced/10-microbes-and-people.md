@@ -65,15 +65,19 @@ beaches are tested for the toxins themselves, not just for the microbes.
 A [[term:pathogen]] is a microbe that causes disease. It is important to keep this in perspective. Almost all of the
 game's microbes are harmless to people. Many cannot even grow at body temperature.
 
+Your body is well defended against the few that can cause harm. Skin and mucus block most microbes. The immune system
+then recognizes invaders and makes antibodies against them. Vaccines train it ahead of time, without the illness.
+Public health work, such as clean water and vaccination programs, protects whole communities.
+
 Still, some genomes have interesting links to disease:
 
 - [[mag:sea-binette_260]] belongs to a species that causes disease in farmed salmon in cold seawater. It is not known
   to infect people. Hudson Bay has no salmon farms, so it probably lives here by eating shells.
-- [[mag:dastool-comebin_6265]] is an Acinetobacter from the bloom lakes. Its species is common in water and soil and
+- [[mag:dastool-comebin_6265]] is an *Acinetobacter* from the bloom lakes. Its species is common in water and soil and
   rarely causes illness. But its genome carries a gene resembling one that destroys last-resort antibiotics.
 
-That second example matters. [[term:antibiotic resistance|Antibiotic resistance]] develops when bacteria survive
-antibiotics and pass on the genes that saved them. Resistance genes can move between bacteria. Lakes and rivers
+That second example matters. [[term:antibiotic resistance|Antibiotic resistance]] starts when a random mutation
+or a borrowed gene lets a few bacteria survive an antibiotic. They then pass on the genes that saved them. Resistance genes can move between bacteria. Lakes and rivers
 can act as reservoirs, holding genes that may later reach bacteria that infect people.
 
 That gene needs checking, because this genome is nearly 10% contaminated. Even so, it shows why scientists monitor
@@ -94,25 +98,33 @@ Using living things to clean up pollution is called [[term:bioremediation]].
 At the Churchill Marine Observatory, scientists grew sea ice in outdoor tanks. In some tanks, they released a small,
 controlled amount of oil under the ice. Other tanks stayed clean, as a comparison. Then they sampled the microbes.
 
-![Five microbes in the mostly clean tanks and in the oil-spill tanks, 2024](figures/advanced-10-oil-tanks.svg)
+The game shows these samples as two slides. They are not a simple "before" and "after". The computer grouped samples
+by how alike their microbes were. [[slide:sea-a]] pools 48 samples, mostly from the clean tanks. [[slide:sea-b]] pools
+46 samples from the oil experiment. Each slide is a profile: every bar is a share of the cells the game draws.
 
-The results were striking.
+![Five microbes on two Churchill tank slides, the mostly clean Sea-Ice Tanks and the 2024 Oil Spill Tanks](figures/advanced-10-oil-tanks.svg)
 
-- **Winners.** [[mag:sea-magscot_041]] shows up only on the oil slide. Its name means "ring breaker". Its genome has a
-  complete set of genes for breaking down benzene, a ring-shaped oil compound. [[mag:sea-binette_849]] nearly doubled
-  its share. Its relatives were among the top oil-eaters after the 2010 Deepwater Horizon spill in the Gulf of Mexico.
-- **The biggest winner.** [[mag:sea-binette_202]] went from rare to the top microbe. It does not eat oil. It burns
-  sulfide and hydrogen and can breathe nitrate. Oil may have changed the chemistry under the ice in a way that suited it.
-- **Losers.** [[mag:sea-binette_422]] dropped from about 12% to 1.3% of cells. [[mag:sea-binette_250]] dropped from about
-  11% to 1.5%.
+The two profiles differ a lot.
 
-These are shares from pooled slides, and the clean slide includes a few other samples. So they show a strong
-pattern, not a final answer. Even so, microbes clearly respond fast to oil, and some of them are natural clean-up crews.
+- [[mag:sea-magscot_041]] appears on the oil slide but not on the clean one. Its genus name, *Cycloclasticus*, means
+  "ring breaker". Its genome has a complete set of genes for breaking down benzene, a ring-shaped oil compound.
+- [[mag:sea-binette_849]] has about twice the share on the oil slide. Its relatives were among the top oil-eaters after
+  the 2010 Deepwater Horizon spill in the Gulf of Mexico.
+- [[mag:sea-binette_202]] is rare on the clean slide and the top microbe on the oil slide. It does not eat oil.
+  It burns sulfide and hydrogen. Oil may have changed the chemistry under the ice in a way that suited it.
+- [[mag:sea-binette_422]] has about 12% on the clean slide and 1.3% on the oil slide. [[mag:sea-binette_250]] has
+  about 11% and 1.5%.
+
+Be careful about what these numbers mean. A share can fall even if a microbe's number of cells stays the same,
+because another microbe booms. The slides also mix tanks and dates. To test an oil effect, scientists need
+tank-by-tank data over time, with repeated tanks and real cell counts. Even so, the pattern fits other studies
+showing that some microbes respond quickly to oil.
 
 !!! try "Try it in the game"
-    Open [[slide:sea-a]] and [[slide:sea-b]] side by side, or one after the other. Find [[mag:sea-binette_422]] on both.
-    Then find [[mag:sea-magscot_041]] on the oil slide and try to find it on the clean slide. Write a paragraph
-    describing how oil changed the community. Name at least three microbes as evidence.
+    Open [[slide:sea-a]] and then [[slide:sea-b]]. Find [[mag:sea-binette_422]] on both, and record its share on each.
+    Then find [[mag:sea-magscot_041]] on the oil slide and look for it on the clean slide. Write a paragraph comparing
+    the two communities, using at least three microbes as evidence. Give two possible explanations for the
+    differences.
 
 ## Climate and greenhouse gases
 
@@ -139,15 +151,18 @@ Roles: grain farmer, city council member, commercial fisher, and member of a Fir
 2. As a group, propose a plan that shares the cost fairly.
 3. Explain which science evidence your plan relies on, and what evidence is still missing.
 
-## Data activity: an oil experiment
+## Data activity: comparing Churchill tank communities
 
-Use the bar graph of the oil-spill tanks.
+Use the bar graph of the two tank slides.
 
-1. Calculate how many times larger each microbe's share was in the oil tanks than in the clean tanks. For losers,
-   your answer will be less than one.
-2. Rank the five microbes from biggest winner to biggest loser.
-3. [[mag:sea-binette_202]] does not eat oil but still won big. Propose two hypotheses for why.
-4. Design a follow-up experiment to test one hypothesis. Name your independent, dependent and controlled variables.
+1. For each microbe, divide its share on the oil slide by its share on the clean slide. A result below one means a
+   smaller share on the oil slide.
+2. [[mag:sea-magscot_041]] is not shown on the clean slide. Why can't you calculate its ratio? What would you
+   report instead?
+3. Which shares differ most? Give two possible explanations for one of them.
+4. [[mag:sea-binette_202]] does not eat oil but has a much bigger share on the oil slide. Propose two hypotheses for why.
+5. What tank-level data would let you test an oil effect? Design a follow-up experiment. Name your independent,
+   dependent and controlled variables.
 
 !!! curriculum "Manitoba curriculum"
     **Grade 9 (SCI.9.E.22):** adaptation in infectious diseases, including antibiotics and antibiotic resistance.
@@ -178,7 +193,8 @@ these doors open. Coding is a big plus.
 1. List the main steps of water treatment and the purpose of each.
 2. Why does having a toxin gene not prove that a microbe is making toxin?
 3. Explain how antibiotic resistance genes can build up in lake and river bacteria.
-4. Use the oil-tank data to describe one winner and one loser. Suggest a reason for each.
+4. Name one microbe with a bigger share on the oil slide and one with a smaller share.
+   Why can't these two slides alone prove that oil caused the difference?
 5. Name three greenhouse gases and one game microbe that makes or destroys each.
 6. Choose one career from this chapter. What would you need to study to get there?
 

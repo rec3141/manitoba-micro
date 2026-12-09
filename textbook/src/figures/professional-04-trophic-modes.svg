@@ -1,36 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="inherit" font-size="13">
-  <title>Trophic modes and the number of game MAGs (freshwater / marine) with marker genes for each</title>
-  <rect x="0" y="0" width="640" height="400" fill="#ffffff"/>
-  <text x="380" y="24" text-anchor="middle" font-weight="bold">Carbon source</text>
-  <text x="250" y="48" text-anchor="middle">CO₂ (autotroph)</text>
-  <text x="510" y="48" text-anchor="middle">organic carbon (heterotroph)</text>
-  <text x="22" y="200" text-anchor="middle" font-weight="bold" transform="rotate(-90 22 200)">Energy source</text>
-  <text x="70" y="140" text-anchor="middle" transform="rotate(-90 70 140)">light</text>
-  <text x="70" y="300" text-anchor="middle" transform="rotate(-90 70 300)">chemicals</text>
-  <rect x="120" y="60" width="260" height="160" fill="#e6e6e6" stroke="#333" stroke-width="1.5"/>
-  <rect x="380" y="60" width="260" height="160" fill="#f5f5f5" stroke="#333" stroke-width="1.5"/>
-  <rect x="120" y="220" width="260" height="160" fill="#f5f5f5" stroke="#333" stroke-width="1.5"/>
-  <rect x="380" y="220" width="260" height="160" fill="#d9d9d9" stroke="#333" stroke-width="1.5"/>
-  <text x="250" y="85" text-anchor="middle" font-weight="bold">Photoautotrophs</text>
-  <text x="250" y="110" text-anchor="middle">oxygenic photosynthesis</text>
-  <text x="250" y="130" text-anchor="middle">(cyanobacteria): 11 / 2</text>
-  <text x="250" y="165" text-anchor="middle" font-style="italic">algae: screened out</text>
-  <text x="250" y="183" text-anchor="middle" font-style="italic">(Tiara eukaryote filter)</text>
-  <text x="510" y="85" text-anchor="middle" font-weight="bold">Photoheterotrophs</text>
-  <text x="510" y="110" text-anchor="middle">pump rhodopsin: 119 / 128</text>
-  <text x="510" y="132" text-anchor="middle">aerobic anoxygenic</text>
-  <text x="510" y="150" text-anchor="middle">phototrophs: 16 / 11</text>
-  <text x="510" y="175" text-anchor="middle">heliorhodopsin only: 12 / 9</text>
-  <text x="250" y="245" text-anchor="middle" font-weight="bold">Chemolithoautotrophs</text>
-  <text x="250" y="270" text-anchor="middle">ammonia oxidizers: 3 / 1</text>
-  <text x="250" y="292" text-anchor="middle">methane oxidizers*: 2 / 1</text>
-  <text x="250" y="314" text-anchor="middle">sulfur oxidation genes**: 22 / 103</text>
-  <text x="250" y="350" text-anchor="middle" font-size="11">* methanotrophs use CH₄ for carbon too</text>
-  <text x="250" y="366" text-anchor="middle" font-size="11">** many are heterotrophs using S on the side</text>
-  <text x="510" y="245" text-anchor="middle" font-weight="bold">Chemoorganoheterotrophs</text>
-  <text x="510" y="270" text-anchor="middle">the majority of all 939 MAGs</text>
-  <text x="510" y="292" text-anchor="middle">aerobic respiration, with</text>
-  <text x="510" y="312" text-anchor="middle">nitrate respiration: 1 / 28</text>
-  <text x="510" y="332" text-anchor="middle">and fermentation genes</text>
-  <text x="510" y="366" text-anchor="middle" font-size="11">counts = game chips (freshwater / marine)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="inherit" font-size="13.5" role="img" aria-label="Two-by-two grid of energy source (light or chemicals) against carbon source (CO2 or organic carbon), with examples and freshwater and marine counts of game marker chips; each marker addresses only one axis">
+  <title>Examples of four combinations of energy and carbon source, with game marker counts (freshwater / marine)</title>
+  <rect width="700" height="470" fill="#ffffff"/>
+  <text x="415" y="26" text-anchor="middle" font-weight="bold" font-size="15">Carbon source</text>
+  <text x="275" y="50" text-anchor="middle">CO₂ (autotroph)</text>
+  <text x="550" y="50" text-anchor="middle">organic carbon (heterotroph)</text>
+  <text x="28" y="232" text-anchor="middle" font-weight="bold" font-size="15" transform="rotate(-90 28 232)">Energy source</text>
+  <text x="90" y="148" text-anchor="middle" transform="rotate(-90 90 148)">light</text>
+  <text x="90" y="318" text-anchor="middle" transform="rotate(-90 90 318)">chemicals</text>
+  <g stroke="#222" stroke-width="1.6">
+    <rect x="136" y="64" width="274" height="168" fill="#e8e8e8"/>
+    <rect x="410" y="64" width="274" height="168" fill="#f7f7f7"/>
+    <rect x="136" y="232" width="274" height="168" fill="#f7f7f7"/>
+    <rect x="410" y="232" width="274" height="168" fill="#dadada"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="273" y="92" font-weight="bold">Photoautotrophy</text>
+    <text x="273" y="118">oxygenic marker rule: 11 / 2</text>
+    <text x="273" y="138" font-size="11.5" fill="#444">marine: one <tspan font-style="italic">Synechococcus</tspan> and one</text>
+    <text x="273" y="154" font-size="11.5" fill="#444">doubtful <tspan font-style="italic">Vicingus</tspan> (Bacteroidota) bin</text>
+    <text x="273" y="190" font-style="italic" font-size="12.5">algae: screened out</text>
+    <text x="273" y="208" font-style="italic" font-size="12.5">(Tiara eukaryote filter)</text>
+
+    <text x="547" y="92" font-weight="bold">Photoheterotrophy</text>
+    <text x="547" y="118">pump rhodopsin: 119 / 128</text>
+    <text x="547" y="142">aerobic anoxygenic</text>
+    <text x="547" y="160">phototrophs: 16 / 11</text>
+    <text x="547" y="190" font-size="11.5" fill="#444">markers show light-energy capture;</text>
+    <text x="547" y="206" font-size="11.5" fill="#444">organic carbon is assumed, not shown</text>
+
+    <text x="273" y="260" font-weight="bold">Chemolithoautotrophy</text>
+    <text x="273" y="286">ammonia oxidizers: 3 / 1</text>
+    <text x="273" y="306" font-size="12.5">(AmoABC; lineages known to fix CO₂)</text>
+    <text x="273" y="334">e.g. <tspan font-style="italic">Sulfurimonas</tspan> (Sully):</text>
+    <text x="273" y="352">sulfide oxidation + rTCA cycle</text>
+    <text x="273" y="378" font-size="11.5" fill="#444">sulfur-oxidation genes alone (22 / 103)</text>
+    <text x="273" y="393" font-size="11.5" fill="#444">do not show CO₂ fixation</text>
+
+    <text x="547" y="260" font-weight="bold">Chemoorganoheterotrophy</text>
+    <text x="547" y="286">the majority of all 939 MAGs</text>
+    <text x="547" y="308">aerobic respiration; denitrification</text>
+    <text x="547" y="326">module ≥ ¾ complete: 1 / 28</text>
+    <text x="547" y="352">methane oxidizers: 2 / 1</text>
+    <text x="547" y="378" font-size="11.5" fill="#444">CH₄ is an organic (C1) electron donor</text>
+    <text x="547" y="393" font-size="11.5" fill="#444">and carbon source</text>
+  </g>
+  <text x="410" y="424" text-anchor="middle" font-size="12" fill="#333">Counts are game marker chips (freshwater / marine). Each marker speaks to one axis:</text>
+  <text x="410" y="442" text-anchor="middle" font-size="12" fill="#333">energy capture, electron donor or carbon fixation. Heliorhodopsin-only MAGs</text>
+  <text x="410" y="460" text-anchor="middle" font-size="12" fill="#333">(12 / 9) are not placed: no energy-capturing function is known for heliorhodopsin.</text>
 </svg>

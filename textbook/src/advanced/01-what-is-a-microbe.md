@@ -1,7 +1,7 @@
 ---
 title: What is a microbe?
 chapter: 1
-curriculum: [SCI.9.E.15, SCI.9.E.21, SCI.9.E.23, S1-1-03, B12-4-04, B12-4-05, B11-5-02]
+curriculum: [SCI.9.E.15, SCI.9.E.21, SCI.9.E.23, S1-1-03, B12-4-04, B12-4-05]
 ---
 
 # What is a microbe?
@@ -23,8 +23,8 @@ Microbes are measured in micrometres. One [[term:micrometre]] (µm) is a million
 A typical bacterium is about 1 to 2 µm long. You could line up roughly 50 of them across the width of a human hair.
 
 Sizes in biology cover a huge range, so scientists use powers of ten. Each step on the scale below is ten times
-bigger than the one before. A virus is about a hundred times smaller than a bacterium. A protist can be a hundred
-times bigger than one.
+bigger than the one before. A 0.1 µm virus is one tenth the length of a 1 µm bacterium. Both groups span a range of
+sizes, so the gap can be smaller or larger. A protist can be a hundred times bigger than a bacterium.
 
 ![Sizes on a powers-of-ten scale, from a protein to one millimetre](figures/advanced-01-size-scale.svg)
 
@@ -48,7 +48,7 @@ compartments, such as mitochondria. Plants, animals, fungi, algae and protists a
 In a [[term:prokaryote]], there is no nucleus. The DNA floats in the cell's fluid, usually as one loop.
 Bacteria and archaea are prokaryotes. Their cells are usually much smaller than eukaryotic cells.
 
-Most of these cells reproduce by binary fission. The cell copies its DNA, grows, and splits into two identical cells.
+Most of these cells reproduce by binary fission. The cell copies its DNA, grows, and splits into two nearly identical cells.
 Under good conditions, some bacteria can divide every 20 to 30 minutes. That is why a lake can turn green within days
 during a summer bloom.
 
@@ -59,7 +59,8 @@ For a long time, scientists sorted living things by what they could see. Prokary
 [Carl Woese](https://en.wikipedia.org/wiki/Carl_Woese) compared a gene that every cell carries. It codes for part of
 the ribosome, the cell's protein-building machine.
 
-Woese found that some "bacteria" were as different from other bacteria as they were from us. He called them archaea.
+Woese found that some "bacteria" were as different from other bacteria as they were from us. He called them
+[[term:archaea]].
 Life now splits into three large groups called [[term:domain|domains]]: Bacteria, Archaea and Eukarya.
 This is the [three-domain system](https://en.wikipedia.org/wiki/Three-domain_system).
 
@@ -69,7 +70,7 @@ This is the [three-domain system](https://en.wikipedia.org/wiki/Three-domain_sys
 | Typical size | 0.5–5 µm | 0.5–5 µm | 10–100 µm |
 | Cell membrane fats | like ours | built in a different way | like bacteria |
 | DNA-reading machinery | bacterial type | closer to ours | eukaryotic type |
-| Examples in the game | Accy, Fonny, Plani | Nitrosopumilus, Tema | not yet in the game |
+| Examples in the game | Accy, Fonny, Plani | Archie (*Nitrosopumilus*), Tema | not yet in the game |
 
 Archaea were first found in hot springs and very salty pools. Textbooks often call them extreme-living organisms.
 Manitoba's water tells a more interesting story. Archaea live in our cold rivers and in the deep Arctic Ocean.
@@ -106,8 +107,8 @@ It lacks the pathways most cells use to breathe and to burn food completely. Its
 a bigger host cell and borrows what it needs. Its group, the
 [Patescibacteria](https://en.wikipedia.org/wiki/Patescibacteria), was discovered mainly by sequencing DNA from water.
 
-[[mag:sea-binette_904]] from the Hudson Bay coast is even smaller. Its genome is a single loop of about 639,000 letters,
-estimated 99% complete. Of its 730 proteins, 533 have no known function.
+[[mag:sea-binette_904]] from the Hudson Bay coast is even smaller. Its genome assembled into one piece of about
+639,000 letters, estimated 99% complete. Of its 730 proteins, 533 have no known function.
 
 !!! try "Try it in the game"
     Open [[slide:group-c]] and find [[mag:dastool-metabat_749]], a tiny hitchhiker. Then open [[slide:group-a]] and
@@ -150,7 +151,6 @@ lakes today, including [[mag:dastool-vamb_534]] and [[mag:dastool-lorbin_032]].
     **Grade 9 (SCI.9.E.15, S1-1-03):** asexual reproduction, including fission. **SCI.9.E.21:** structure, function
     and location of genetic material, including DNA, genes and genome. **SCI.9.E.23:** the timeline of life, with
     single-celled organisms appearing at least 3.5 billion years ago.
-    **Grade 11 Biology (B11-5-02):** the body's response to viruses and bacteria.
     **Grade 12 Biology (B12-4-05):** compare the characteristics of the domains Archaea, Bacteria and Eukarya.
     **B12-4-04:** evidence used to classify organisms, including DNA analysis.
 

@@ -1,7 +1,7 @@
 ---
 title: Looking closely
 chapter: 2
-curriculum: [SCI.5.E.13, SCI.8.E.20, SCI.7.D.3, 7-1-13, 8-1-04, 8-1-06, 8-2-12, 8-2-13]
+curriculum: [SCI.5.E.13, SCI.7.D.3, 7-1-13, 8-1-04, 8-1-06, 8-2-12, 8-2-13]
 ---
 
 # Looking closely
@@ -58,6 +58,7 @@ This is how you look at living microbes from a pond or lake.
     **Grade 8, 8-1-04:** the history of cell biology, including light and electron microscopes, Hooke and Leeuwenhoek.
     **8-1-06:** microscope use and indicating magnification. **8-2-12 and 8-2-13:** lenses in optical instruments.
     **SCI.5.E.13:** cells can be seen only with a microscope.
+    **Grade 7, SCI.7.D.3:** models are metaphorical representations of things in nature, like the game's cartoon cells.
 
 ## Stains and glowing dyes
 
@@ -79,9 +80,9 @@ But the sample must be dried and kept in a space with no air. You cannot watch l
 
 ## How the game's zoom compares
 
-The game lets you zoom from the whole glass slide (×4) to past ×1000.
+The game zooms from the whole glass slide (around ×2 to ×4) to past ×1000.
 At ×1000, the view is 180 µm wide. A real microscope would show a similar view.
-Past about ×1000, you enter the game's "magic" zone, up to about ×20,000.
+Past about ×1000, you enter the game's "magic" zone. Depending on your screen, it reaches ×40,000 or more.
 No light microscope could show cells that clearly. The game just lets you pretend.
 
 The game also draws microbes with colours, outlines and even faces.
@@ -104,10 +105,12 @@ The sizes, shapes and numbers come from real data. The faces and chat are made u
 
 ## Activity: a real wet mount
 
-Collect water from a pond, a puddle or a bucket of melted snow. Make a wet mount and look at ×40, ×100 and ×400.
+Your teacher brings fresh water from a clean pond, or a bucket of melted snow. Never use water with green scum.
+Wear gloves. Make a wet mount right away and look at ×40, ×100 and ×400. Do not keep the water to grow more microbes.
 Draw three things you see, with their magnification.
 Then open the game slide that best matches your water. What looks the same? What looks different?
 Remember that many real microbes are too small and clear to see without a stain.
+When you finish, pour the water back outside, clean the slides, and wash your hands.
 
 ## Check your understanding
 
@@ -122,7 +125,7 @@ Remember that many real microbes are too small and clear to see without a stain.
 - [Microscope](https://simple.wikipedia.org/wiki/Microscope)
 - [Optical microscope](https://simple.wikipedia.org/wiki/Optical_microscope)
 - [Electron microscope](https://simple.wikipedia.org/wiki/Electron_microscope)
-- [Lens](https://simple.wikipedia.org/wiki/Lens)
+- [Lens (optics)](https://simple.wikipedia.org/wiki/Lens_(optics))
 - [Antonie van Leeuwenhoek](https://simple.wikipedia.org/wiki/Antonie_van_Leeuwenhoek)
 - [Robert Hooke](https://simple.wikipedia.org/wiki/Robert_Hooke)
 - [Staining](https://simple.wikipedia.org/wiki/Staining)

@@ -1,0 +1,19 @@
+{
+  "name": "Manitoba Micro",
+  "short_name": "Manitoba Micro",
+  "description": "A microscope game with real microbes from Manitoba's lakes, rivers, Hudson Bay and the Arctic, with a textbook at four levels.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#3d2c7d",
+  "theme_color": "#3d2c7d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Textbook", "short_name": "Textbook", "url": "textbook/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

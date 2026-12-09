@@ -84,6 +84,8 @@ blockquote { margin: 1em 0; padding: .2em 1em; border-left: 5px solid #cbbfef; f
 .scrim { display: none; }
 
 main { margin-left: var(--side); padding: calc(var(--bar) + 24px) 32px 80px; }
+/* jumps to a chapter or heading land just below the fixed header (--bar is measured by the page script) */
+[id] { scroll-margin-top: calc(var(--bar) + 14px); }
 main > * { max-width: var(--measure); margin-left: auto; margin-right: auto; }
 
 /* ---------- title page / chapter openers ---------- */
@@ -222,6 +224,7 @@ figure.missing { border: 3px dashed #ccc; border-radius: 16px; padding: 2em 1em;
   body { orphans: 3; widows: 3; }
   /* ragged-right everywhere: headless Chrome does not hyphenate, so justified lines opened wide gaps */
   h1, h2, h3, h4, figcaption, .box-title, .opener, .linklist li, .glossary dd, .printtoc { text-align: left; }
+  .titlepage, .titlepage .tp-title { text-align: center; }   /* the cover stays centred */
   .bar, .sidebar, .scrim, .navtoggle, script { display: none !important; }
   main { margin: 0; padding: 0; }
   main > * { max-width: none; }

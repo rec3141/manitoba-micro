@@ -1,41 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="inherit" font-size="13">
-  <title>A simplified tree of life with phyla from the game</title>
-  <rect x="0" y="0" width="760" height="440" fill="#ffffff"/>
-  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">A simplified tree of life (branch lengths not to scale)</text>
-  <g stroke="#222" stroke-width="2.5" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="inherit" font-size="13.5" role="img" aria-label="Simplified tree of life showing Bacteria, Archaea, and Eukarya with example game microbes">
+  <title>A simplified tree of life (branch lengths not to scale)</title>
+  <rect width="760" height="440" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold">A simplified tree of life (branch lengths not to scale)</text>
+  <!-- Tree lines shifted slightly right so "first cells" sits cleanly to the left -->
+  <g stroke="#222" stroke-width="2.2" fill="none">
     <!-- root -->
-    <path d="M40 230 L90 230"/>
-    <path d="M90 120 L90 340"/>
-    <!-- bacteria -->
-    <path d="M90 120 L160 120"/>
-    <path d="M160 50 L160 190"/>
-    <path d="M160 50 L330 50"/><path d="M160 78 L330 78"/><path d="M160 106 L330 106"/>
-    <path d="M160 134 L330 134"/><path d="M160 162 L330 162"/><path d="M160 190 L330 190"/>
-    <!-- archaea + eukarya -->
-    <path d="M90 340 L180 340"/>
-    <path d="M180 280 L180 400"/>
-    <path d="M180 280 L240 280"/>
-    <path d="M240 255 L240 305"/>
-    <path d="M240 255 L330 255"/><path d="M240 305 L330 305"/>
-    <path d="M180 400 L330 400"/>
+    <line x1="48" y1="230" x2="108" y2="230"/>
+    <!-- main split -->
+    <path d="M108 122 V338"/>
+    <!-- Bacteria stem -->
+    <line x1="108" y1="122" x2="178" y2="122"/>
+    <path d="M178 52 V192"/>
+    <line x1="178" y1="52" x2="340" y2="52"/>
+    <line x1="178" y1="80" x2="340" y2="80"/>
+    <line x1="178" y1="108" x2="340" y2="108"/>
+    <line x1="178" y1="136" x2="340" y2="136"/>
+    <line x1="178" y1="164" x2="340" y2="164"/>
+    <line x1="178" y1="192" x2="340" y2="192"/>
+    <!-- Archaea + Eukarya stem -->
+    <line x1="108" y1="338" x2="196" y2="338"/>
+    <path d="M196 280 V396"/>
+    <!-- Archaea -->
+    <line x1="196" y1="280" x2="254" y2="280"/>
+    <path d="M254 256 V304"/>
+    <line x1="254" y1="256" x2="340" y2="256"/>
+    <line x1="254" y1="304" x2="340" y2="304"/>
+    <!-- Eukarya -->
+    <line x1="196" y1="396" x2="340" y2="396"/>
   </g>
-  <rect x="150" y="38" width="12" height="164" fill="none"/>
-  <g font-size="13">
-    <text x="340" y="55">Cyanobacteriota: Plani, Microcystis, Cappy</text>
-    <text x="340" y="83">Pseudomonadota: Fonny, Basil, Cyccy, Colly</text>
-    <text x="340" y="111">Bacteroidota: Mabo, Puff, Suno, Juri</text>
-    <text x="340" y="139">Actinomycetota: Luri, acI drifters</text>
-    <text x="340" y="167">Campylobacterota: Sully</text>
-    <text x="340" y="195">Patescibacteriota: Bubbles, Minny (tiny partners)</text>
-    <text x="340" y="260">Thermoproteota: Nitrosopumilus, Rite, Suju</text>
-    <text x="340" y="310">Thermoplasmatota: Tema (Marine Group II)</text>
-    <text x="340" y="405">algae, protists, fungi, plants, animals, you</text>
+  <!-- Domain and root labels, cleanly clear of lines -->
+  <text x="74" y="250" text-anchor="middle" font-size="12" fill="#444">common</text><text x="74" y="264" text-anchor="middle" font-size="12" fill="#444">ancestor</text>
+  <text x="168" y="112" text-anchor="end" font-size="15" font-weight="bold">BACTERIA</text>
+  <text x="204" y="246" font-size="15" font-weight="bold">ARCHAEA</text>
+  <text x="204" y="386" font-size="15" font-weight="bold">EUKARYA</text>
+  <!-- Tip labels using consistent game nicknames -->
+  <g fill="#222">
+    <text x="350" y="57">Cyanobacteriota: Plani, Misty, Cappy</text>
+    <text x="350" y="85">Pseudomonadota: Fonny, Basil, Cyccy, Colly</text>
+    <text x="350" y="113">Bacteroidota: Mabo, Puff, Suno, Juri</text>
+    <text x="350" y="141">Actinomycetota: Luri, Nano (acI drifters)</text>
+    <text x="350" y="169">Campylobacterota: Sully</text>
+    <text x="350" y="197">Patescibacteriota: Bubbles, Minny (tiny partners)</text>
+    <text x="350" y="261">Thermoproteota: Archie, Rite, Suju</text>
+    <text x="350" y="309">Thermoplasmatota: Tema (Marine Group II)</text>
+    <text x="350" y="401">algae, protists, fungi, plants, animals, you</text>
   </g>
-  <g font-weight="bold" font-size="15">
-    <text x="8" y="112">BACTERIA</text>
-    <text x="186" y="245">ARCHAEA</text>
-    <text x="186" y="392">EUKARYA</text>
-  </g>
-  <text x="40" y="250" font-size="11">first cells</text>
-  <text x="380" y="432" text-anchor="middle" font-size="12">Only a few of the game's phyla are shown. Viruses are not cells and are not on this tree.</text>
+  <text x="380" y="428" text-anchor="middle" font-size="12" fill="#444">Only a few of the game's phyla are shown. Viruses are not cells and are not on this tree.</text>
 </svg>

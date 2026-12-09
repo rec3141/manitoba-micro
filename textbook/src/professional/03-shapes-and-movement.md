@@ -45,7 +45,8 @@ thousands of cells sinks or floats as a unit and escapes grazers that eat single
     class, order, family and genus tables where the template would be wrong (the class Phycisphaerae as cocci; nine
     filamentous cyanobacterial families as threads; *Planktothrix* and three related genera as long filaments;
     *Prosthecobacter* as stalked; *Pelagibacter* as a thin curved rod). The result is that rods dominate the game:
-    186 of 335 freshwater and 493 of 604 marine MAGs are drawn as rods, partly because the two largest phylum
+    196 of 335 freshwater and 501 of 604 marine MAGs are drawn as rods (counting those that take a rod from a catalogue
+    entry), partly because the two largest phylum
     templates are rods. That is broadly realistic for bacterioplankton, but it is a model, not an observation. Some
     individual drawings are certainly wrong.
 
@@ -57,8 +58,10 @@ on an object moving through a fluid is the [[term:Reynolds number]],
 Re = ρ v L / μ
 
 where ρ is the fluid density, v the speed, L the size and μ the dynamic viscosity. A person swimming has
-Re ≈ 10⁴ to 10⁶. A 1 µm bacterium swimming at 30 µm s⁻¹ in water (ρ = 1,000 kg m⁻³, μ = 10⁻³ Pa s) has Re ≈ 3 × 10⁻⁵.
-In his lecture "Life at low Reynolds number", Edward Purcell drew out the consequences[^purcell1977]. Inertia is
+Re ≈ 10⁴ to 10⁶. Tracking of single *Escherichia coli* cells in three dimensions measured swimming runs at speeds of tens of
+micrometres per second[^berg1972]. A 1 µm bacterium swimming at 30 µm s⁻¹ in water (ρ = 1,000 kg m⁻³, μ = 10⁻³ Pa s) has Re ≈ 3 × 10⁻⁵.
+The consequences follow from these numbers, and Edward Purcell set them out in a well-known lecture, "Life at low
+Reynolds number" (a theoretical essay rather than an experiment). Inertia is
 irrelevant: a bacterium that stops pushing coasts for a distance smaller than the diameter of an atom. Motion is
 instantly proportional to force, and a stroke that is merely reversed (like a scallop opening and closing its shell)
 produces no net displacement, the so-called scallop theorem. Effective swimmers must therefore use non-reciprocal
@@ -172,7 +175,7 @@ are:
 
 The thresholds matter. The *Microcystis* MAG has 7 Bakta "flagellar" genes but no flagellin or motor and no KofamScan
 flagellum markers, so it is correctly drawn without a flagellum; cyanobacteria of this genus are not known to swim.
-In the other direction, an archaeon, [[mag:sea-binette_397]] (Marine Group II), has three Bakta hits to bacterial
+In the other direction, an archaeon, [[mag:sea-binette_397]] (Marine Group II), has four Bakta hits to three bacterial
 gliding proteins (GldK, GldM, GldN) and is therefore drawn as a glider. These may be misannotations or contamination;
 how this archaeon really moves is unknown. A rule tuned on typical cases will always misfire somewhere.
 
@@ -253,7 +256,7 @@ tied to a host cell in the same patch of coverslip; which host it really uses is
    "flagellar" genes. Explain both calls from the rules in `genotype()`, and say which you find more trustworthy.
 6. A drifter MAG is 70% complete. What can and cannot be concluded about its motility?
 
-<!--REFS-->
+
 ## References
 
 - Aramaki T, Blanc-Mathieu R, Endo H, et al. (2020). KofamKOALA: KEGG Ortholog assignment based on profile HMM and adaptive score threshold. *Bioinformatics* 36(7):2251-2252. [doi:10.1093/bioinformatics/btz859](https://doi.org/10.1093/bioinformatics/btz859)
@@ -261,11 +264,9 @@ tied to a host cell in the same patch of coverslip; which host it really uses is
 - Brown CT, Hug LA, Thomas BC, et al. (2015). Unusual biology across a group comprising more than 15% of domain Bacteria. *Nature* 523(7559):208-11. [doi:10.1038/nature14486](https://doi.org/10.1038/nature14486)
 - Luef B, Frischkorn KR, Wrighton KC, et al. (2015). Diverse uncultivated ultra-small bacterial cells in groundwater. *Nat Commun* 6:6372. [doi:10.1038/ncomms7372](https://doi.org/10.1038/ncomms7372)
 - Nakane D, Sato K, Wada H, et al. (2013). Helical flow of surface protein required for bacterial gliding motility. *Proc Natl Acad Sci U S A* 110(27):11145-50. [doi:10.1073/pnas.1219753110](https://doi.org/10.1073/pnas.1219753110)
-- Purcell EM (1977). Life at low Reynolds number. *Am J Phys* 45(1):3-11. [doi:10.1119/1.10903](https://doi.org/10.1119/1.10903)
 - Schwengers O, Jelonek L, Dieckmann MA, et al. (2021). Bakta: rapid and standardized annotation of bacterial genomes via alignment-free sequence identification. *Microb Genom* 7(11). [doi:10.1099/mgen.0.000685](https://doi.org/10.1099/mgen.0.000685)
 - Xie L, Altindal T, Chattopadhyay S, et al. (2011). Bacterial flagellum as a propeller and as a rudder for efficient chemotaxis. *Proc Natl Acad Sci U S A* 108(6):2246-2251. [doi:10.1073/pnas.1011953108](https://doi.org/10.1073/pnas.1011953108)
 
-[^purcell1977]: Purcell (1977). *Am J Phys*. [doi:10.1119/1.10903](https://doi.org/10.1119/1.10903)
 [^berg1972]: Berg and Brown (1972). *Nature*. [doi:10.1038/239500a0](https://doi.org/10.1038/239500a0)
 [^xie2011]: Xie et al. (2011). *Proc Natl Acad Sci U S A*. [doi:10.1073/pnas.1011953108](https://doi.org/10.1073/pnas.1011953108)
 [^nakane2013]: Nakane et al. (2013). *Proc Natl Acad Sci U S A*. [doi:10.1073/pnas.1219753110](https://doi.org/10.1073/pnas.1219753110)

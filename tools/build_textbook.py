@@ -549,6 +549,7 @@ def build_level(level, pdf=True):
 <title>{BOOK} textbook · {label}</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
 <link rel="stylesheet" href="../book.css">
+<link rel="manifest" href="../../manifest.webmanifest"><link rel="apple-touch-icon" href="../../icons/icon-180.png">
 <style>{''.join(pagecss)}</style>
 </head>
 <body class="level-{level}">
@@ -579,6 +580,12 @@ def build_level(level, pdf=True):
 {''.join(secs)}
 </main>
 <script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register(new URL('../../sw.js', location.href)).catch(() => {{}});
+// the header wraps differently on each phone: measure it, so the page, the contents drawer and jumps to a heading
+// all start just below it
+(() => {{ const bar = document.querySelector('.bar'); if (!bar) return;
+  const fit = () => document.documentElement.style.setProperty('--bar', bar.offsetHeight + 'px');
+  fit(); new ResizeObserver(fit).observe(bar); addEventListener('load', () => {{ fit(); if (location.hash) {{ const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }} }}); }})();
 // close the phone contents drawer after a jump
 document.querySelectorAll('.sidebar a[href^="#"]').forEach(a => a.addEventListener('click', () => {{ document.getElementById('navtoggle').checked = false; }}));
 </script>
@@ -676,6 +683,7 @@ def build_landing(counts):
 <title>{BOOK} textbook</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
 <link rel="stylesheet" href="book.css">
+<link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/icon-180.png">
 </head>
 <body class="landing">
 <header class="bar">
@@ -690,6 +698,12 @@ def build_landing(counts):
   <p class="small">Each book is one page you can read here, or download as a PDF to print.</p>
 </main>
 <script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register(new URL('../sw.js', location.href)).catch(() => {{}});
+// the header wraps differently on each phone: measure it, so the page, the contents drawer and jumps to a heading
+// all start just below it
+(() => {{ const bar = document.querySelector('.bar'); if (!bar) return;
+  const fit = () => document.documentElement.style.setProperty('--bar', bar.offsetHeight + 'px');
+  fit(); new ResizeObserver(fit).observe(bar); addEventListener('load', () => {{ fit(); if (location.hash) {{ const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }} }}); }})();
 // the game remembers its level as manitoba-micro.band; mark that book
 try {{ const b = JSON.parse(localStorage.getItem('manitoba-micro.band')); const c = document.querySelector('.levelcard[data-band="' + b + '"]'); if (c) c.classList.add('mine'); }} catch (e) {{}}
 </script>

@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="theme-color" content="#3d2c7d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Manitoba Micro">
 <title>Manitoba Micro · a drop of lake water</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="js/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -98,6 +103,7 @@
     <li>🗺️ The <b>map</b> shows where each slide's water came from.</li>
     <li>🧩 Press 🧩 for the <b>taxonomy map</b>: it sorts the microbes into boxes by family, sized by how many there are. Press it again to go back.</li>
   </ul>
+  <p id="installBox" class="install" hidden><button id="installBtn" type="button" class="pill">📲 Install Manitoba Micro</button> <span id="installHint">Play and read the textbooks offline, like an app.</span></p>
   <section id="settingsBox" class="settings">
   <h2>⚙️ Settings (for grown-ups)</h2>
   <p>Microbe chat works right away through a shared connection that uses the $ models (with daily limits). To use any model, paste your own <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> key. It stays in this browser only.</p>

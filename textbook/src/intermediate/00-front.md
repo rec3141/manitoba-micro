@@ -12,7 +12,8 @@ A science book for grades 5 to 8, to use with the Manitoba Micro game
 
 ## To students
 
-One drop of lake water holds about a million living things. You cannot see a single one with your eyes.
+One millilitre of lake water, about twenty drops, can hold about a million living things.
+You cannot see a single one with your eyes.
 This book is about those microbes. Every microbe in it is real.
 Scientists found them by reading the DNA in water from Manitoba and the Arctic.
 
@@ -41,7 +42,10 @@ The game's cartoons, faces and chat voices are models, not real behaviour. Chapt
 Each chapter has at least one hands-on activity. Most need only a microscope, jars, string or paper.
 The game works in any web browser. Chat needs an internet connection.
 
-Pond water is safe to handle with care. Students should wash their hands after, and stay away from water with green scum.
+Safety first. No activity in this book grows (cultures) microbes from pond, lake or soil samples.
+For fresh pond water, an adult collects it from a clean place. Never use water with green scum.
+Students wear gloves, keep hands away from their faces, and wash their hands after. Pour the water back outside the same day.
+The only microbe students grow is baker's yeast, a known, safe fungus.
 
 ## How the book fits the curriculum
 

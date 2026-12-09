@@ -276,6 +276,17 @@
     c.classList.toggle('chatting', on); c.scrollTop = 0;
     if (on) $('chatLog').scrollTop = $('chatLog').scrollHeight;
   }
+  // where a followed microbe should sit: the middle of the screen area the card leaves free
+  // (left of the card on wide screens, above it when it is a bottom sheet on phones)
+  F.focusOffset = () => {
+    const c = $('card');
+    if (!c.classList.contains('open')) return null;
+    const r = c.getBoundingClientRect(), hb = document.querySelector('header.top').getBoundingClientRect().bottom;
+    const W = innerWidth, H = innerHeight;
+    if (r.left > W * 0.3) return [r.left / 2 - W / 2, (hb + H) / 2 - H / 2];
+    if (r.top - hb > 90) return [0, (hb + r.top) / 2 - H / 2];
+    return null;
+  };
   function closeCard() { cardCell = -1; $('card').classList.remove('open'); F.sel = -1; F.follow = false; }
   function drawPortrait() {
     const c = $('portrait'), dpr = Math.min(devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight;
@@ -295,6 +306,17 @@
   }
   function appendSources(el, s) { el.insertAdjacentHTML('beforeend', srcHtml(s)); }
   function chatKey() { return W.sample.id + ':' + cardCell; }
+  // the model ends each reply with "FOLLOWUPS: q1 | q2 | q3": split it off (also while it is still streaming in)
+  function splitFollowups(c) {
+    const m = c.match(/\n?[ \t]*\**FOLLOW[- ]?UPS?\**:?([\s\S]*)$/i);
+    if (!m) return { text: c.replace(/\s*F(?:O(?:L(?:L(?:O(?:W(?:U(?:P(?:S)?)?)?)?)?)?)?)?$/, ''), qs: [] };
+    const qs = m[1].split(/\s*\|\s*|\n+/).map(q => q.replace(/^[\s\-*•\d.)"]+|["\s]+$/g, '')).filter(q => q.length > 2 && q.length < 120).slice(0, 3);
+    return { text: c.slice(0, m.index).trimEnd(), qs };
+  }
+  function showFollowups(reply) {
+    const box = $('chatStarters'); box.innerHTML = '';
+    (reply && reply.followups || []).forEach(q => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip ask'; b.textContent = q; b.onclick = () => send(q); box.appendChild(b); });
+  }
   function renderChat() {
     const box = $('chatLog'), T = W.taxa[W.tax[cardCell]], msgs = chats[chatKey()] || [];
     const B = bandInfo(T);
@@ -303,6 +325,7 @@
     const I = magInfo(T), qs = I && I.questions && I.questions[band] || [];
     $('chatStarters').innerHTML = '';
     if (!msgs.length) qs.forEach(q => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip ask'; b.textContent = q; b.onclick = () => send(q); $('chatStarters').appendChild(b); });
+    else if (msgs[msgs.length - 1].role === 'assistant') showFollowups(msgs[msgs.length - 1]);
   }
   function systemPrompt(T) {
     const I = magInfo(T);
@@ -355,7 +378,8 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
 - Be scientifically accurate. Separate what your genome shows from what is known about relatives, and say plainly when scientists don't know. Never invent facts, numbers or studies.
 - Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate. Do not say that you are searching; just answer. Never put links or URLs in your reply: the sources are shown to the student separately.' : ''}
 - If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji. Write plain text only: no Markdown, asterisks, headings or bullet lists.
-- Remember the LENGTH limit: ${LENGTH[band]}`;
+- Remember the LENGTH limit: ${LENGTH[band]}
+- After your reply, add one last line that the student will see as tap-to-ask buttons, not as text: FOLLOWUPS: then three short questions the student might want to ask you next, separated by " | ". Write them in the student's voice ("What do you eat?"), at the same reading level, each under ${band === 'k4' ? 6 : band === 'g58' ? 9 : 12} words, about you, your life in the water or what you just said. This line does not count toward LENGTH.`;
   }
   const webOn = () => store.get('orWeb', true);
   const LENGTH = { k4: 'at most 2 short sentences, under 30 words.', g58: 'at most 4 sentences, under 80 words.', g912: 'at most 6 sentences, under 150 words.', pro: 'at most 2 short paragraphs, under 220 words.' };
@@ -384,7 +408,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     // with a key: straight to OpenRouter, any model. Without: the shared relay on cryomics.org (cheap models, rate-limited)
     const apiKey = store.get('orKey', '').trim().replace(/^["']|["']$/g, ''), model = store.get('orModel', DEFAULT_MODEL) || DEFAULT_MODEL;
     const history = [{ role: 'system', content: systemPrompt(T) }, ...msgs.slice(0, -1).slice(-12).map(m => ({ role: m.role, content: m.content }))];
-    const maxTok = { k4: 250, g58: 450, g912: 800, pro: 1100 }[band];
+    const maxTok = { k4: 250, g58: 450, g912: 800, pro: 1100 }[band] + 80; // + the hidden follow-up line
     const viaRelay = () => fetch(RELAY, { method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ model: RELAY_MODELS.includes(model) ? model : DEFAULT_MODEL, web: webOn(), max_tokens: maxTok, messages: history }) });
     // thinking off keeps replies quick and cheap; models that insist on it (e.g. Claude Opus 5.5) get low effort,
@@ -420,14 +444,16 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
             const ch0 = JSON.parse(data).choices?.[0] || {}, delta = ch0.delta || {};
             if (ch0.finish_reason) finish = ch0.finish_reason;
             for (const a of delta.annotations || []) if (a.type === 'url_citation' && a.url_citation?.url && !srcs.some(s => s.url === a.url_citation.url)) srcs.push(a.url_citation);
-            if (delta.content) { reply.content += delta.content; bubble.textContent = reply.content; box.scrollTop = box.scrollHeight; }
+            if (delta.content) { reply.content += delta.content; bubble.textContent = splitFollowups(reply.content).text; box.scrollTop = box.scrollHeight; }
           } catch { }
         }
       }
-      reply.content = tidy(reply.content, srcs, finish === 'length');
+      const fu = splitFollowups(reply.content); reply.followups = fu.qs;
+      reply.content = tidy(fu.text, srcs, finish === 'length');
       if (!reply.content) reply.content = "Hmm, that's not something I can talk about. Ask me about my life in the water instead!"; // e.g. a model's safety filter returned nothing
       bubble.textContent = reply.content;
       if (srcs.length) { reply.sources = srcs.slice(0, 4); appendSources(bubble, reply.sources); }
+      showFollowups(reply);
     } catch (err) {
       reply.content = '📡 Oops, my signal got lost. ' + err.message + ` Meanwhile, here's a fact: ${T.facts[Math.floor(Math.random() * T.facts.length)]}`;
       bubble.classList.remove('typing'); bubble.textContent = reply.content;
@@ -499,4 +525,20 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     if (h.meet) setTimeout(() => { const k = W.taxa.findIndex(T => T.id === h.meet); if (k >= 0) { findOne(k, true); markFound(W.taxa[k]); } }, 100);
   }
   addEventListener('DOMContentLoaded', init);
+})();
+// installable app and offline play (sw.js caches the game and the textbooks)
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+// "Install" in the ? dialog: the browser's own prompt where there is one; on iPhone and iPad, the Share-menu steps
+(() => {
+  const box = $('installBox'), btn = $('installBtn');
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (standalone || !box) return;
+  let ask = null;
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; box.hidden = false; });
+  addEventListener('appinstalled', () => { box.hidden = true; });
+  btn.onclick = () => { if (ask) { ask.prompt(); ask = null; } };
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+    box.hidden = false; btn.hidden = true;
+    $('installHint').textContent = '📲 To install: tap Share, then "Add to Home Screen". The game and textbooks then work offline.';
+  }
 })();

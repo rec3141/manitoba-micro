@@ -284,3 +284,7 @@ section.settings h2 { font-size: 20px; margin: 0 0 6px; }
 form.xform { position: sticky; top: 0; height: 0; z-index: 3; display: flex; justify-content: flex-end; }
 form.xform .dlgx { transform: translate(10px, -6px); }
 dialog > h2:first-of-type { padding-right: 48px; }
+
+/* install offer in the ? dialog */
+.install { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 14px 0; padding: 10px 12px; background: #e9fff4; border: 2px solid var(--ink); border-radius: 14px; font-size: 14px; }
+.install[hidden] { display: none; }

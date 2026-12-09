@@ -12,14 +12,14 @@ There are rivers. There is a salty sea up north. It is Hudson Bay.
 Each place has its own microbes.
 Let's take a trip!
 
-![Our trip north, from Winnipeg to the far Arctic](figures/basic-09-map.svg)
+![A map of our trip north, from Winnipeg to the far Arctic](figures/basic-09-map.svg)
 
 ## Lake Winnipeg
 
 [Lake Winnipeg](https://simple.wikipedia.org/wiki/Lake_Winnipeg) is huge.
 You can't see across it!
-[[mag:dastool-semibin_040]] is the most common microbe here.
-Look for it on [[slide:group-a]].
+Look at [[slide:group-a]].
+[[mag:dastool-semibin_040]] is the most common microbe on this slide.
 
 ## Lakes all over Manitoba
 
@@ -32,7 +32,7 @@ It makes food from sunlight.
 
 Two rivers meet in the city of Winnipeg.
 They are the Red River and the Assiniboine River.
-[[slide:group-c]] has the most kinds of microbes of all!
+[[slide:group-c]] has the most kinds of our freshwater slides!
 Look for [[mag:dastool-vamb_534]] and its long green threads.
 
 ## Green summer lakes
@@ -59,6 +59,7 @@ See [[slide:sea-a]].
 
 Scientists also took a big ship far north.
 They went near the top of the world.
+That is far north of Manitoba!
 [[mag:sea-dastool-metabat_11623]] lives in the sea ice there.
 It has little bubbles inside that help it float.
 Find it on [[slide:sea-d]].
@@ -82,6 +83,12 @@ See [[slide:sea-f]].
     The water in Winnipeg's rivers flows north.
     It goes all the way to Lake Winnipeg!
 
+!!! note "A poem to share"
+    We start where two big rivers meet.  
+    Then on to lakes in summer heat.  
+    Up north is Hudson Bay, so wide.  
+    Then Arctic ice, with microbes inside!
+
 !!! curriculum "Manitoba curriculum"
     Grade 2 SCI.2.E.4: "the important role water plays in Earth's environment. Include: surface coverage, recycling
     through the water cycle, forms of precipitation, fresh water, oceans, groundwater"; legacy 2-4-06: water in the
@@ -89,10 +96,15 @@ See [[slide:sea-f]].
     habitat"; legacy 4-1-07: local and regional habitats. Grade 1 SCI.1.E.8: how seasonal changes affect living
     organisms (summer blooms, winter ice).
 
+!!! curriculum "For teachers: background"
+    Each slide is a model built from many water samples. Winnipeg Rivers shows 136 kinds of microbes, the most of the
+    five freshwater slides; the Hudson Bay Coast slide shows the most of all (206). The High Arctic cruise sampled sea
+    ice and seawater among the Queen Elizabeth Islands in Nunavut, around Eureka and Nansen sounds.
+
 ## Check your understanding
 
 1. Name two kinds of water in Manitoba.
-2. Which slide has the most kinds of microbes?
+2. Which freshwater slide shows the most kinds of microbes?
 3. What does Occy have that helps it float?
 
 ## Learn more

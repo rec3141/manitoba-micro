@@ -36,9 +36,12 @@ But most living things cannot use nitrogen gas. It has to be changed first, and 
 - **Catching nitrogen gas.** [[mag:dastool-comebin_2991]] has genes to turn nitrogen gas from the air into ammonia.
   Ammonia is a natural fertilizer that other living things can use.
 - **The first step.** [[mag:dastool-semibin_449]], an archaeon, turns ammonia into nitrite. It gets energy from this.
-- **All the way to nitrate.** [[mag:dastool-comebin_303|This Nitrospira]] turns ammonia into [[term:nitrate]], a nitrogen salt that algae use.
-  It does both steps by itself, which most microbes cannot do.
-- **Back to the air.** When oxygen runs low, [[mag:dastool-semibin_090]] breathes nitrate and turns it into nitrogen gas.
+- **On to nitrate.** Other microbes turn nitrite into [[term:nitrate]], a nitrogen salt that algae use.
+  A few kinds of *Nitrospira* can do both steps by themselves.
+  [[mag:dastool-comebin_303|This Nitrospira]] has genes for the first step. Scientists have not yet found its genes for the second step.
+- **Back to the air.** When oxygen runs low, some microbes breathe nitrate. Step by step, they turn it back into nitrogen gas.
+  [[mag:dastool-semibin_090]] has genes for some of the steps that change nitrate.
+  It has no genes for the last step, so other microbes can finish the work.
   The gas floats away, and the loop starts again.
 
 !!! fact "Did you know?"
@@ -92,12 +95,13 @@ The fix starts on land. Keeping fertilizer and manure out of streams, protecting
 !!! think "Think about it"
     If all the decomposers in a lake vanished, what would happen to the nutrients? What would happen to the producers?
 
-## Activity: feed a jar
+## Activity: graph a bloom
 
-Fill three clear jars with the same pond water. Add nothing to jar 1. Add a pinch of plant fertilizer to jar 2.
-Add a bigger pinch to jar 3. Set all three in the same sunny window. Look at them every two days for two weeks.
-Which jar turns greenest? Draw or photograph each jar. Wash your hands after handling pond water.
-How does this model what happens to Lake Winnipeg?
+These are made-up class data, not a real experiment.
+A class looked at green algae in tanks, under a grid of 20 equal squares.
+With no added phosphorus, algae covered 2 squares. With a small amount, they covered 6. With a larger amount, they covered 12.
+Plot the results as a bar graph. Which other conditions should stay the same in a fair test?
+Why would you want several tanks at each level? How does this model what happens to Lake Winnipeg?
 
 ## Check your understanding
 

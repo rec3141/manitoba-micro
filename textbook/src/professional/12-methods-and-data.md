@@ -12,17 +12,17 @@ This chapter documents how the game's microbes were made, from water samples to 
 
 ## 1. Samples and sequencing
 
-The two datasets, `freshwater` and `marine`, are registered in `tools/datasets.json`. The freshwater dataset holds samples from Lake Winnipeg, lakes across Manitoba, the Red and Assiniboine rivers in Winnipeg, prairie lakes with cyanobacterial blooms, and nine December 2024 samples from the Churchill Marine Observatory. The marine dataset holds samples from the outdoor sea-ice tanks at the Churchill Marine Observatory (clean and oiled, 2024 and 2025), the Hudson Bay coast near Churchill and Chesterfield Inlet, and a 2025 High Arctic cruise between Ellesmere Island and Greenland (sea ice, surface water, the subsurface chlorophyll layer and deep water to about 200 m). Each sample was sequenced on Oxford Nanopore flow cells with barcoding. Flow-cell and barcode identifiers form the private sample keys. The per-sample depth tables contain 232 freshwater and 276 marine samples. Samples labelled as soil were excluded from slide building (`exclude_habitats`).
+The two datasets, `freshwater` and `marine`, are registered in `tools/datasets.json`. The freshwater dataset holds samples from Lake Winnipeg, lakes across Manitoba, the Red and Assiniboine rivers in Winnipeg, prairie lakes with cyanobacterial blooms, and nine December 2024 samples from the Churchill Marine Observatory. The marine dataset holds samples from the outdoor sea-ice tanks at the Churchill Marine Observatory (clean and oiled, 2024 and 2025), the Hudson Bay coast near Churchill and Chesterfield Inlet, and a 2025 High Arctic cruise among the Queen Elizabeth Islands in Nunavut, west and southwest of Ellesmere Island around Eureka and Nansen sounds (sea ice, surface water, the subsurface chlorophyll layer and deep water to about 200 m). Each sample was sequenced on Oxford Nanopore flow cells with barcoding. Flow-cell and barcode identifiers form the private sample keys. The per-sample depth tables contain 232 freshwater and 276 marine samples. Samples labelled as soil were excluded from slide building (`exclude_habitats`).
 
-Long nanopore reads matter for this kind of work. Reads of several kilobases span repeats and conserved regions that break short-read assemblies, and with current chemistries and basecallers nanopore-only metagenomes can give near-finished bacterial genomes.[^sereika2022] Circular, closed genomes have been assembled from complex microbiomes with nanopore reads alone.[^moss2020] Nine marine MAGs in the game are single contigs, among them the 639 kb *Minusculum* genome [[mag:sea-binette_904]] and the 3.9 Mb *Halopseudomonas* genome [[mag:sea-binette_361]], which is the second most common microbe on [[slide:sea-c]]. One freshwater MAG, [[mag:dastool-comebin_272]], is also a single contig.
+Long nanopore reads matter for this kind of work. Reads of several kilobases span repeats and conserved regions that break short-read assemblies, and with current chemistries and basecallers nanopore-only metagenomes can give near-finished bacterial genomes without short-read or reference polishing.[^sereika2022] Earlier, closed genomes from complex microbiomes were obtained from long-read assemblies polished with short reads.[^moss2020] Nine marine MAGs in the game are single contigs, among them the 639 kb *Minusculum* genome [[mag:sea-binette_904]] and the 3.9 Mb *Halopseudomonas* genome [[mag:sea-binette_361]], which is the second most common microbe on [[slide:sea-c]]. One freshwater MAG, [[mag:dastool-comebin_272]], is also a single contig. A single contig is not by itself a closed genome: showing that its ends join needs the assembly graph or other evidence, which the game's tables do not record.
 
 ## 2. Assembly, mapping and binning
 
-All processing up to annotated MAGs was done by the `mag_analysis` stage of the danaSeq pipeline, running in an Apptainer container on the Grex cluster. That container provides Flye, minimap2, samtools, CheckM2, GTDB-Tk, barrnap, tRNAscan-SE, skani and other tools.
+All processing up to annotated MAGs was done by the `mag_analysis` stage of the danaSeq pipeline, running in an Apptainer container on the Grex cluster. The runbook names the assembler (Flye, in the assembly's label), the bin refiners (DAS Tool, Binette, MAGScoT), CheckM2 and GTDB-Tk, and the annotation and screening tools (Bakta, KofamScan, KEGG-Decoder, antiSMASH, dbCAN, geNomad, Tiara). It does not name the read aligner or give software versions.
 
 **[[term:Co-assembly]].** All reads of a dataset were pooled and assembled together with Flye, a repeat-graph assembler designed for long, error-prone reads.[^flye] The assembly's label in the project's data portal (`freshwater-coassembly-flye-nanoraw`) records a Flye co-assembly of raw nanopore reads. Co-assembly raises the coverage of rare populations, because every sample contributes reads. The price is that closely related strains from different samples can merge into one consensus or break the assembly graph.
 
-**Mapping and depth.** Reads from each sample were mapped back to the co-assembly, and the per-contig depth table (`mapping/depths.txt`, one column per sorted BAM file) feeds both binning and abundance. minimap2[^minimap2] and samtools[^samtools] are the container's tools for this step. `tools/mag_sample_depths.py` reduces the table to a MAG × sample matrix of [[term:length-weighted mean depth]]: the sum over a MAG's contigs of depth × length, divided by the MAG's total length.
+**Mapping and depth.** Reads from each sample were mapped back to the co-assembly, and the per-contig depth table (`mapping/depths.txt`, one column per sorted BAM file) feeds both binning and abundance. The runbook does not record which aligner produced the BAM files; minimap2 is the usual long-read aligner.[^minimap2] `tools/mag_sample_depths.py` reduces the table to a MAG × sample matrix of [[term:length-weighted mean depth]]: the sum over a MAG's contigs of depth × length, divided by the MAG's total length.
 
 **Binning.** Contigs were grouped into bins by several independent binners that use tetranucleotide composition and differential coverage across samples. The representative MAG identifiers show which binners contributed: MetaBAT 2,[^metabat2] VAMB,[^vamb] SemiBin,[^semibin] COMEBin,[^comebin] MaxBin 2[^maxbin2] and LorBin, a binner designed for long-read metagenomes.[^lorbin]
 
@@ -43,9 +43,9 @@ Table 1. Counts computed from `tools/data/<dataset>/` and `js/data-real.js`.
 
 ## 3. Quality and taxonomy
 
-**[[term:Completeness]] and [[term:contamination]]** were estimated with CheckM2, which predicts both from the annotated gene content using machine-learning models trained on reference genomes, rather than from fixed lineage marker sets.[^checkm2] Every representative in both datasets has completeness of at least 50% and contamination below 10%. That corresponds to at least the medium-quality tier of the MIMAG standard.[^mimag] (MIMAG's high-quality tier also requires rRNA and tRNA genes, which the game's tables do not report.) Among the 939 on-slide MAGs, 368 have more than 90% completeness and less than 5% contamination. The median completeness is 85.3% (freshwater) and 89.7% (marine). The median contig count is 59 (freshwater) and 37.5 (marine).
+**[[term:Completeness]] and [[term:contamination]]** were estimated with CheckM2, which predicts both from the annotated gene content using machine-learning models trained on reference genomes, rather than from fixed lineage marker sets.[^checkm2] Every representative in both datasets has completeness of at least 50% and contamination below 10%. That corresponds to at least the medium-quality tier of the MIMAG standard.[^mimag] (MIMAG's high-quality tier also requires rRNA and tRNA genes, which the game's tables do not report.) Among the 939 on-slide MAGs, 367 have more than 90% completeness and less than 5% contamination (368 at 90% or more; one marine MAG is exactly 90.0%). The median completeness is 85.3% (freshwater) and 89.7% (marine). The median contig count is 59 (freshwater) and 37.5 (marine).
 
-**Taxonomy** was assigned with GTDB-Tk,[^gtdbtk2] which places genomes in the Genome Taxonomy Database reference tree.[^gtdb2022] It assigns species by [[term:average nucleotide identity]] to reference genomes, using the roughly 95% boundary that separates most prokaryotic species.[^jain2018] Lineage strings in the game (`d__…;p__…;…;s__…`) are GTDB's. An empty `s__` means no reference species fell within the species boundary. That holds for 462 of the 939 on-slide MAGs (168 freshwater, 294 marine).
+**Taxonomy** was assigned with GTDB-Tk,[^gtdbtk2] which places genomes in the Genome Taxonomy Database reference tree.[^gtdb2022] It assigns species by [[term:average nucleotide identity]] to reference genomes, using the roughly 95% boundary that separates most prokaryotic species.[^jain2018] Lineage strings in the game (`d__…;p__…;…;s__…`) are GTDB's. An empty `s__` means the MAG received no species assignment in this run: 462 of the 939 on-slide MAGs (168 freshwater, 294 marine). Some may represent species with no reference genome, but incomplete sequence or an inadequate alignment to the closest reference can also prevent assignment. The game's tables keep only the lineage string, not GTDB-Tk's ANI, alignment fraction or placement statistics.
 
 !!! caveat "Caveat: CheckM2 can score a virus as a genome"
     Quality estimators look for the genes of a cellular genome. A large phage or giant-virus bin can carry enough of them, such as replication, nucleotide-metabolism and translation-related genes, to pass. In the marine dataset, 79 representatives with CheckM2 completeness between 50.5% and 87.1% (median 61%) had at least half their DNA on contigs that geNomad calls viral. For example, one 1.87 Mb bin, 87.1% "complete", had 99.5% of its DNA on four viral contigs. All 79 were unclassified by GTDB-Tk at domain or phylum level, a second warning sign. They are excluded from the slides (Section 5). They are real, interesting viral genomes, but they are not cells.
@@ -54,11 +54,11 @@ Table 1. Counts computed from `tools/data/<dataset>/` and `js/data-real.js`.
 
 Gene calling and functional annotation used several complementary tools. Each answers a different question, and each has its own thresholds.
 
-- **Bakta** annotated the co-assembly's contigs with standardised gene products, Pfam-based hits and database cross-references.[^bakta] `tools/mag_bakta_traits.py` assigns contigs to MAGs and counts product names and Pfam hits for marker sets (flagellin, motor, chemotaxis, pili, gliding, nitrogenase, photosystem, reaction centre, rhodopsin, gas vesicle, magnetosome, CRISPR, S-layer and others). Bakta's protein and "hypothetical or unknown" counts give the dossier fields `proteins` and `hypothetical_or_unknown`.
+- **Bakta** annotated the co-assembly's contigs with standardized gene products, Pfam-based hits and database cross-references.[^bakta] `tools/mag_bakta_traits.py` assigns contigs to MAGs and counts product names and Pfam hits for marker sets (flagellin, motor, chemotaxis, pili, gliding, nitrogenase, photosystem, reaction centre, rhodopsin, gas vesicle, magnetosome, CRISPR, S-layer and others). Bakta's protein and "hypothetical or unknown" counts give the dossier fields `proteins` and `hypothetical_or_unknown`.
 - **KofamScan** assigned KEGG orthologues with profile HMMs and adaptive score thresholds.[^kofam] `tools/mag_ko_traits.py` reports, for each marker set, how many of its KOs are present (for example `flagellum: 10/10`).
 - **[[term:KEGG module]] completeness** (0–1) for each MAG comes from the danaSeq metabolism stage (`kegg_module_completeness.py`), shown in the project's KEGG heatmap.[^kegg]
-- **KEGG-Decoder** summarises KOs into the completeness of biogeochemical functions and pathways, such as "thiosulfate oxidation" or "nitrous-oxide reduction".[^kdecoder] Because danaSeq's metabolism tables originally covered only the original binners' bins, `tools/run-reps-metabolism-grex.sh` re-ran the annotation mapping, module completeness and KEGG-Decoder for the dereplicated representatives. For the marine data this raised KEGG-Decoder coverage from 106 to 800 of 821 MAGs.
-- **antiSMASH** detected biosynthetic gene clusters and their similarity to characterised clusters in MIBiG.[^antismash7] A "76% similar to microcystin-LR" call means that share of the reference cluster's genes have hits, not that the products are 76% alike.
+- **KEGG-Decoder** summarizes KOs into the completeness of biogeochemical functions and pathways, such as "thiosulfate oxidation" or "nitrous-oxide reduction".[^kdecoder] Because danaSeq's metabolism tables originally covered only the original binners' bins, `tools/run-reps-metabolism-grex.sh` re-ran the annotation mapping, module completeness and KEGG-Decoder for the dereplicated representatives. For the marine data this raised KEGG-Decoder coverage from 106 to 800 of 821 MAGs.
+- **antiSMASH** detected biosynthetic gene clusters and their similarity to characterized clusters in MIBiG.[^antismash7] A "76% similar to microcystin-LR" call means that share of the reference cluster's genes have hits, not that the products are 76% alike.
 - **dbCAN** assigned carbohydrate-active enzyme families[^dbcan3] from the CAZy classification[^cazy] and predicted substrates.
 - **geNomad** classified contigs as chromosomal, plasmid or viral.[^genomad] **Tiara** classified contigs as prokaryotic, eukaryotic or organellar with a deep-learning model.[^tiara]
 
@@ -72,7 +72,7 @@ Gene calling and functional annotation used several complementary tools. Each an
 
 **Clustering.** Relative abundances were [[term:Hellinger transformation|Hellinger-transformed]] (square root),[^legendre2001] and samples were clustered by Ward's minimum-variance hierarchical method.[^ward1963] `cluster_samples.py` reports, for k = 2–10, the cluster sizes and the silhouette width[^rousseeuw1987] computed on Bray–Curtis dissimilarities.[^braycurtis1957] The code notes that average linkage chained almost every sample into one cluster, which is why Ward's method was used. k was chosen by hand where clusters were balanced and geographically sensible: k = 5 for freshwater and k = 7 for marine. Clusters with fewer than five samples (`MIN_CLUSTER = 5`) were not made into slides.
 
-**Screening.** Before a slide was drawn, three kinds of bin were removed and the slide profile renormalised:
+**Screening.** Clustering used every representative MAG. Afterwards, in each cluster's mean profile, three kinds of bin were set to zero and the profile renormalized (`tools/build_slides.py`):
 
 - [[term:viral bin|viral bins]]: half or more of the bin's DNA on geNomad viral contigs (`tools/viral_frac.py`, threshold `VIRAL_MAX = 0.5`);
 - eukaryotic bins: half or more on Tiara eukaryotic contigs (`tools/euk_frac.py`, `EUK_MAX = 0.5`), applied after the viral screen because Tiara also calls giant-virus contigs eukaryotic (giant viruses carry many eukaryote-like genes and can be integrated in algal genomes[^moniruzzaman2020]);
@@ -80,24 +80,24 @@ Gene calling and functional annotation used several complementary tools. Each an
 
 The 10 marine eukaryotic bins range from 1.2 to 32.9 Mb. The runbook flags them as future game creatures once a eukaryote-aware quality tool (BUSCO, compleasm or EukCC) is available.
 
-**The 95% cut.** Each slide is the cluster's mean relative-abundance profile, cut to the most abundant MAGs that together reach 95% (`TOP = 0.95`) and renormalised. A MAG's "percent of cells" on its card is its share of that cut profile. Slides therefore show between 49 and 206 microbes.
+**The 95% cut.** Each slide is the cluster's screened mean relative-abundance profile, cut to the most abundant MAGs that together reach 95% (`TOP = 0.95`) and renormalized. A MAG's "percent of cells" on its card is its share of that cut profile. Slides therefore show between 49 and 206 microbes.
 
 **Phenotypes.** `build_slides.py` gives each microbe a cartoon from two sources. Shape and default movement come from lineage tables (`GENUS`, `FAMILY_MORPH`, `ORDER_MORPH`, `CLASS_MORPH`), for example filaments for Microcoleaceae and Nostocaceae. Gene-based traits come from `genotype()`, which applies lineage-gated rules to the Bakta and KofamScan counts and KEGG module completeness. Examples:
 
 | Trait | Rule (abridged) |
 |---|---|
-| flagellum | ≥ 6 of 10 flagellar KOs (≥ 8 in Bacteroidota), or ≥ 6 Bakta flagellar products plus flagellin or motor |
+| flagellum | ≥ 6 of 10 flagellar KOs (≥ 8 in Bacteroidota), or, outside Bacteroidota, ≥ 6 Bakta flagellar products plus flagellin or motor |
 | gliding | ≥ 3 Bakta gliding-motility products (overrides flagellum in Bacteroidota) |
 | gas vesicles | ≥ 3 Bakta gas-vesicle products |
 | pump rhodopsin | a rhodopsin KO, or a Bakta rhodopsin product that is not a heliorhodopsin |
 | oxygenic photosynthesis | Photosystem II module M00161 ≥ 0.5, ≥ 5 photosystem products, or a PSII KO |
 | nitrogen fixation | ≥ 2 of NifH, NifD, NifK products, or ≥ 3 nitrogen-fixation KOs |
 | ammonia vs methane oxidation | *amo/pmo* KOs or modules, decided by lineage and product names |
-| sulfate reduction | Dsr module or KOs **and** a known sulfate-reducing lineage; otherwise "sulfur oxidiser" |
+| sulfate reduction | Dsr module (M00596 ≥ 0.66) or KOs **and** a known sulfate-reducing lineage; otherwise, or with Sox module M00595 ≥ 0.66, "sulfur oxidizer" |
 | denitrification | module M00529 ≥ 0.75 |
 | drifter | none of flagellum, gliding or pili |
 
-Lineage gates guard against known traps. Dissimilatory sulfite reductase runs in reverse in sulfur oxidisers. *amo* and *pmo* share KEGG orthologues. Stray flagellin annotations turn up in gliding Bacteroidota. Rules still err: Chapter 10 shows how the "methane eater" label on [[mag:sea-magscot_041]] is likely an alkane oxidiser.
+Lineage gates guard against known traps. Dissimilatory sulfite reductase runs in reverse in sulfur oxidizers. *amo* and *pmo* share KEGG orthologues. Stray flagellin annotations turn up in gliding Bacteroidota. Rules still err: Chapter 10 shows how the "methane eater" label on [[mag:sea-magscot_041]] is likely an alkane oxidizer.
 
 **Names.** Each microbe gets a nickname, made unique across the game. The most abundant microbe keeps a shared name and others are renamed, with renames recorded in `tools/nick_renames.json`. Genus names that are GTDB placeholders (such as `UBA955`) are shown in quotation marks.
 
@@ -116,7 +116,7 @@ Lineage gates guard against known traps. Dissimilatory sulfite reductase runs in
 
 **MAGs are incomplete and composite.** A 75%-complete MAG lacks about a quarter of its genes. A missing pathway is absence of evidence, not evidence of absence. Contamination up to 10% can add genes from other organisms, and a MAG is a consensus of a population, not one cell's genome. Genome size estimates and gene counts inherit both errors.
 
-**Annotation is transfer.** Every function is inferred by similarity to characterised proteins. A gene labelled "nitrate reductase" may reduce nitrate, belong to a related family, or be a fragment. In the freshwater dossiers, a median of about 73% of proteins carry hypothetical or unknown labels (54% in marine), so most of each genome's biology is not reflected in its traits.
+**Annotation is transfer.** Every function is inferred by similarity to characterized proteins. A gene labelled "nitrate reductase" may reduce nitrate, belong to a related family, or be a fragment. In the freshwater dossiers, a median of about 73% of proteins carry hypothetical or unknown labels (54% in marine), so most of each genome's biology is not reflected in its traits.
 
 **Clusters are averages.** Slides pool 9 to 48 samples from different places, dates and depths. Within-cluster variation, seasonality and single-site events are averaged away. Because clusters were formed from the communities themselves, comparing slides is descriptive. It is not a test of an external factor.
 
@@ -140,7 +140,7 @@ The repository is public, so `docs/PIPELINE.md` restricts what may be published.
 
 **What is not public, and why.** Sample-level abundances, sequence data and the full annotation tables are not in the repository. Analyses needing them, such as differential abundance between individual oiled and control tanks, require the original data holders. Contact the project through its repository (`rec3141/manitoba-micro`).
 
-**How to cite.** Cite the game and repository for derived data, and the primary tools listed here for the methods: Flye, minimap2, samtools, the binners, DAS Tool, Binette, MAGScoT, CheckM2, GTDB-Tk and GTDB, Bakta, KofamScan and KEGG, KEGG-Decoder, antiSMASH, dbCAN and CAZy, geNomad and Tiara. Report the quality tier of any MAG you use, and state that abundances are cluster-mean relative abundances cut at 95%.
+**How to cite.** Cite the game and repository for derived data, and the primary tools listed here for the methods: Flye, the binners, DAS Tool, Binette, MAGScoT, CheckM2, GTDB-Tk and GTDB, Bakta, KofamScan and KEGG, KEGG-Decoder, antiSMASH, dbCAN and CAZy, geNomad and Tiara. Report the quality tier of any MAG you use, and state that abundances are cluster-mean relative abundances cut at 95%.
 
 **Good practice for reuse.**
 
@@ -151,7 +151,7 @@ The repository is public, so `docs/PIPELINE.md` restricts what may be published.
 
 !!! curriculum "Manitoba curriculum"
     **Grade 9.** SCI.9.E.21 (DNA, genes, genome) and S1-1-13 ("relationships among DNA, chromosomes, genes, and the expression of traits"): the step from gene annotation to trait in Section 5 is a concrete example of genotype to phenotype, with its uncertainties.
-    **Grade 10.** SCI.10.C.2: "use scientific notation and metric prefixes to represent large and small SI measurements". Genome sizes (6.39 × 10⁵ to 9.24 × 10⁶ bp) and coordinate rounding (0.01° ≈ 1 km) are good exercises. SCI.10.D.2: correlation is not causation; Section 7.
+    **Grade 10.** SCI.10.C.2: "use scientific notation and metric prefixes to represent large and small SI measurements". Genome sizes (5.04 × 10⁵ to 9.24 × 10⁶ bp) and coordinate rounding (0.01° ≈ 1 km) are good exercises. SCI.10.D.2: correlation is not causation; Section 7.
     **Grade 11 Chemistry.** C11-4-13, concentration units: relative abundance is a proportion, like ppm, and needs a total to become a concentration.
     **Grade 12 Biology.** B12-4-04 (evidence used to classify organisms, including "DNA analysis"): GTDB taxonomy from genome phylogeny. B12-5-03 (tools to "determine and monitor biodiversity"): metagenomics as a monitoring tool and its limits.
     **Interdisciplinary Topics in Science 40S (draft).** C7, data reliability and precision vs accuracy: CheckM2 estimates, the 95% cut and compositional effects.
@@ -170,14 +170,13 @@ The repository is public, so `docs/PIPELINE.md` restricts what may be published.
 
 ## References
 
-- Blin K, Shaw S, Augustijn HE, et al. (2023). antiSMASH 7.0: new and improved predictions for detection, regulation, chemical structures and visualisation. *Nucleic Acids Res* 51(W1):W46-W50. [doi:10.1093/nar/gkad344](https://doi.org/10.1093/nar/gkad344)
 - Aramaki T, Blanc-Mathieu R, Endo H, et al. (2020). KofamKOALA: KEGG Ortholog assignment based on profile HMM and adaptive score threshold. *Bioinformatics* 36(7):2251-2252. [doi:10.1093/bioinformatics/btz859](https://doi.org/10.1093/bioinformatics/btz859)
+- Blin K, Shaw S, Augustijn HE, et al. (2023). antiSMASH 7.0: new and improved predictions for detection, regulation, chemical structures and visualisation. *Nucleic Acids Res* 51(W1):W46-W50. [doi:10.1093/nar/gkad344](https://doi.org/10.1093/nar/gkad344)
 - Bowers RM, Kyrpides NC, Stepanauskas R, et al. (2017). Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea. *Nat Biotechnol* 35(8):725-731. [doi:10.1038/nbt.3893](https://doi.org/10.1038/nbt.3893)
 - Bray JR, Curtis JT (1957). An ordination of the upland forest communities of southern Wisconsin. *Ecol Monogr* 27(4):325-349. [doi:10.2307/1942268](https://doi.org/10.2307/1942268)
 - Camargo AP, Roux S, Schulz F, et al. (2024). Identification of mobile genetic elements with geNomad. *Nat Biotechnol* 42(8):1303-1312. [doi:10.1038/s41587-023-01953-y](https://doi.org/10.1038/s41587-023-01953-y)
 - Chaumeil PA, Mussig AJ, Hugenholtz P, et al. (2022). GTDB-Tk v2: memory friendly classification with the genome taxonomy database. *Bioinformatics* 38(23):5315-5316. [doi:10.1093/bioinformatics/btac672](https://doi.org/10.1093/bioinformatics/btac672)
 - Chklovski A, Parks DH, Woodcroft BJ, et al. (2023). CheckM2: a rapid, scalable and accurate tool for assessing microbial genome quality using machine learning. *Nat Methods* 20(8):1203-1212. [doi:10.1038/s41592-023-01940-w](https://doi.org/10.1038/s41592-023-01940-w)
-- Danecek P, Bonfield JK, Liddle J, et al. (2021). Twelve years of SAMtools and BCFtools. *Gigascience* 10(2):giab008. [doi:10.1093/gigascience/giab008](https://doi.org/10.1093/gigascience/giab008)
 - Drula E, Garron ML, Dogan S, et al. (2022). The carbohydrate-active enzyme database: functions and literature. *Nucleic Acids Res* 50(D1):D571-D577. [doi:10.1093/nar/gkab1045](https://doi.org/10.1093/nar/gkab1045)
 - Graham ED, Heidelberg JF, Tully BJ (2018). Potential for primary productivity in a globally-distributed bacterial phototroph. *ISME J* 12(7):1861-1866. [doi:10.1038/s41396-018-0091-3](https://doi.org/10.1038/s41396-018-0091-3)
 - Jain C, Rodriguez-R LM, Phillippy AM, et al. (2018). High throughput ANI analysis of 90K prokaryotic genomes reveals clear species boundaries. *Nat Commun* 9(1):5114. [doi:10.1038/s41467-018-07641-9](https://doi.org/10.1038/s41467-018-07641-9)
@@ -205,12 +204,12 @@ The repository is public, so `docs/PIPELINE.md` restricts what may be published.
 - Weiss S, Xu ZZ, Peddada S, et al. (2017). Normalization and microbial differential abundance strategies depend upon data characteristics. *Microbiome* 5(1):27. [doi:10.1186/s40168-017-0237-y](https://doi.org/10.1186/s40168-017-0237-y)
 - Wu YW, Simmons BA, Singer SW (2016). MaxBin 2.0: an automated binning algorithm to recover genomes from multiple metagenomic datasets. *Bioinformatics* 32(4):605-607. [doi:10.1093/bioinformatics/btv638](https://doi.org/10.1093/bioinformatics/btv638)
 - Xue W, Liu Z, Zhang Y, et al. (2025). LorBin: efficient binning of long-read metagenomes by multiscale adaptive clustering and evaluation. *Nat Commun* 16. [doi:10.1038/s41467-025-64916-8](https://doi.org/10.1038/s41467-025-64916-8)
+- Zheng J, Ge Q, Yan Y, et al. (2023). dbCAN3: automated carbohydrate-active enzyme and substrate annotation. *Nucleic Acids Res* 51(W1):W115-W121. [doi:10.1093/nar/gkad328](https://doi.org/10.1093/nar/gkad328)
 
 [^sereika2022]: Sereika et al. (2022). *Nat Methods*. [doi:10.1038/s41592-022-01539-7](https://doi.org/10.1038/s41592-022-01539-7)
 [^moss2020]: Moss et al. (2020). *Nat Biotechnol*. [doi:10.1038/s41587-020-0422-6](https://doi.org/10.1038/s41587-020-0422-6)
 [^flye]: Kolmogorov et al. (2019). *Nat Biotechnol*. [doi:10.1038/s41587-019-0072-8](https://doi.org/10.1038/s41587-019-0072-8)
 [^minimap2]: Li (2018). *Bioinformatics*. [doi:10.1093/bioinformatics/bty191](https://doi.org/10.1093/bioinformatics/bty191)
-[^samtools]: Danecek et al. (2021). *Gigascience*. [doi:10.1093/gigascience/giab008](https://doi.org/10.1093/gigascience/giab008)
 [^metabat2]: Kang et al. (2019). *PeerJ*. [doi:10.7717/peerj.7359](https://doi.org/10.7717/peerj.7359)
 [^vamb]: Nissen et al. (2021). *Nat Biotechnol*. [doi:10.1038/s41587-020-00777-4](https://doi.org/10.1038/s41587-020-00777-4)
 [^semibin]: Pan et al. (2022). *Nat Commun*. [doi:10.1038/s41467-022-29843-y](https://doi.org/10.1038/s41467-022-29843-y)

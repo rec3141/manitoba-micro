@@ -34,7 +34,8 @@ change together. It does not prove that one causes the other.
 
 Maybe nutrients cause blooms, and blooms feed decomposers. Maybe both are caused by warm weather. Maybe the samples
 were taken in different years. To show cause, scientists usually need an experiment, where they change one variable
-and hold the rest steady. The oil tanks at Churchill were exactly that kind of experiment.
+and hold the rest steady. The oil tanks at Churchill were that kind of experiment. The game's slides, though, pool
+many samples by how alike they are. So the slides alone show differences, not proof of cause.
 
 !!! think "Think about it"
     On the Churchill winter slide, [[mag:dastool-maxbin_001]] is very common. On the bloom-lake slide, it is very rare.
@@ -61,13 +62,15 @@ Many of the most common microbes have small genomes, like [[mag:dastool-semibin_
 Pick one slide. Record the genome size and share of cells for 15 microbes, including common and rare ones.
 Make a scatter plot. Describe the correlation, if there is one. What other factor could explain your result?
 
-### Investigation 3: Before and after oil
+### Investigation 3: Comparing Churchill tank communities
 
-Use [[slide:sea-a]] and [[slide:sea-b]]. Find ten microbes that appear on both. Record each one's share on each slide.
-Calculate the ratio of oil share to clean share. Sort the microbes into winners and losers.
+Use [[slide:sea-a]], which is mostly clean tanks, and [[slide:sea-b]], from the 2024 oil experiment. These are two
+profiles built from groups of similar samples, not a before-and-after series. Find ten microbes that appear on both.
+Record each one's share on each slide, and calculate the ratio of the two shares.
 
-Look at their traits. Do the winners share any traits, such as swimming or breathing nitrate? Propose a
-hypothesis for why oil favours them.
+Which shares differ most? Give two possible explanations. Look at the traits of the microbes with bigger shares on
+the oil slide. Do they share any traits, such as swimming? Finally, list the tank-level data you would need to test
+an oil effect.
 
 ### Investigation 4: Rivers versus lakes
 
@@ -152,8 +155,8 @@ Every measurement has some uncertainty. In the game, a microbe's share of cells 
 samples. Those counts depend on how well each cell's DNA was extracted and sequenced. Some cells break open easily,
 and some resist. So a share of 13% might really be 10% or 16%.
 
-That does not make the data useless. It means you should focus on big differences, not small ones. A microbe that goes
-from 0.2% to 39% of cells has clearly changed. One that goes from 3.1% to 3.4% may not have changed at all.
+That does not make the data useless. It means you should focus on big differences, not small ones. A microbe with 0.2% of
+cells on one slide and 39% on another shows a real difference. Shares of 3.1% and 3.4% may not differ at all.
 
 When you report a result, say how sure you are and why. Scientists respect a careful "probably" more than a
 confident claim that turns out wrong.

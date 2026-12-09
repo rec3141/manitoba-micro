@@ -9,7 +9,7 @@
   <g text-anchor="middle">
     <text x="115" y="48" font-size="16" font-weight="bold">Light</text>
     <text x="330" y="48" font-size="16" font-weight="bold">Food</text>
-    <text x="545" y="48" font-size="16" font-weight="bold">Chemicals</text>
+    <text x="545" y="48" font-size="16" font-weight="bold">Other chemicals</text>
   </g>
   <!-- sun -->
   <circle cx="115" cy="100" r="22" fill="#fff176" stroke="#333" stroke-width="2"/>
@@ -20,9 +20,9 @@
   <g fill="#ffffff" stroke="#333" stroke-width="2"><circle cx="525" cy="100" r="12"/><circle cx="560" cy="88" r="9"/><circle cx="555" cy="118" r="7"/></g>
   <text x="525" y="105" text-anchor="middle" font-size="12">S</text>
   <g font-size="13" text-anchor="middle">
-    <text x="115" y="165">photosynthesis:</text>
-    <text x="115" y="183">makes sugar and oxygen</text>
-    <text x="115" y="205">e.g. Lumen</text>
+    <text x="115" y="165">Lumen uses light</text>
+    <text x="115" y="183">to make sugar.</text>
+    <text x="115" y="205">It releases oxygen.</text>
     <text x="115" y="235">light-powered pump:</text>
     <text x="115" y="253">bonus energy only</text>
     <text x="115" y="271">e.g. Accy, Luri</text>

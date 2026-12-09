@@ -61,9 +61,10 @@ It usually takes two different microbes, each doing one step.
   in the deep Arctic.
 - Step two, nitrite to nitrate: [[mag:dastool-comebin_3630]], a cold-loving bacterium from Lake Winnipeg.
 
-Then there is [[mag:dastool-comebin_303]] from the rivers. Its genome carries the genes for both steps. It may do
-the whole job alone, a lifestyle called comammox that was only discovered in 2015. Its genome is about 6% contaminated,
-so a few of those genes might belong to another microbe.
+Then there is [[mag:dastool-comebin_303]] from the rivers. Its genome carries the genes for step one, and its genus is
+famous for step two. It may do the whole job alone, a lifestyle called comammox that was only discovered in 2015.
+The main gene for step two was not found, and the genome is about 6% contaminated. So its comammox status still
+needs confirming.
 
 **4. Uptake.** Algae and cyanobacteria take up nitrate and ammonium to build proteins. [[mag:dastool-lorbin_032]]
 has transporters for nitrate, ammonium and urea.
@@ -167,12 +168,14 @@ Use the numbers below, taken from the game's microbe cards.
 ## Lab: testing for nutrients
 
 Use a school nitrate and phosphate test kit on water from two places. One could be a ditch beside a farm field,
-and one a lake or river away from farms. Record results in parts per million (ppm).
+and one a lake or river away from farms. Record results in parts per million (ppm) or milligrams per litre (mg/L).
 
 1. Predict which sample will have more nutrients, and why.
 2. Run each test three times. Report the mean and the range.
 3. Compare your results. Did they match your prediction?
 4. Suggest one school or community action that could reduce nutrients reaching your local water.
+5. A made-up lake sample contains 0.050 mg of phosphorus per litre. Express that in micrograms per litre, and
+   then in parts per billion by mass. What did you assume about the mass of one litre of water?
 
 Wear gloves, and follow the kit's safety instructions. Some reagents are hazardous.
 
@@ -194,10 +197,13 @@ treatment plants that catch phosphorus before it reaches the lake.
 ## Check your understanding
 
 1. Draw the nitrogen cycle from memory. Place at least four game microbes on it.
-2. Why is phosphorus often the limiting nutrient in lakes, while carbon is not?
-3. Explain each step of eutrophication, from fertilizer on a field to fish dying in deep water.
-4. How does a methanotroph like [[mag:dastool-vamb_617]] help slow climate change?
-5. Why do nitrogen-fixing cyanobacteria make it important to control phosphorus in Lake Winnipeg?
+2. Draw three paths through a lake. Trace carbon from carbon dioxide into a cell and back. Trace nitrogen from the air
+   into living cells and back. Trace oxygen from water into oxygen gas during photosynthesis, and back into water
+   during respiration. Label one exchange with the air.
+3. Why is phosphorus often the limiting nutrient in lakes, while carbon is not?
+4. Explain each step of eutrophication, from fertilizer on a field to fish dying in deep water.
+5. How does a methanotroph like [[mag:dastool-vamb_617]] help slow climate change?
+6. Why do nitrogen-fixing cyanobacteria make it important to control phosphorus in Lake Winnipeg?
 
 ## Learn more
 

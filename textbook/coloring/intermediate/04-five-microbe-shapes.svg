@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Five microbe shapes</title>
+  <desc id="desc">Five sketches show 🦠 Boko the coccus, 🦠 Fonny the rod, 🦠 Sully the spiral, 🦠 Miccy the filament and 🦠 Prosi the stalked cell.</desc>
+  <rect width="1000" height="1294" fill="white"/>
+  <text x="62" y="126" font-size="58" font-weight="800" text-anchor="start" fill="black" stroke="none">Five microbe shapes</text>
+  <text x="65" y="182" font-size="27" font-weight="400" text-anchor="start" fill="black" stroke="none">Use each drawing to see what makes the shape different.</text>
+  <g fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <text x="73" y="284" font-size="40" font-weight="700" text-anchor="start" fill="black" stroke="none">Coccus</text>
+    <g aria-label="🦠 Boko">
+      <title>🦠 Boko</title>
+      <g transform="translate(91 325)">
+        <g stroke-width="2.6">
+          <path d="M-11 -5 l-5 -3 M-3 -10 l-2 -4 M7 -12 l1 -4 M13 -7 l4 -2 M12 1 l5 1 M6 7 l3 4 M-4 9 l-1 4 M-10 6 l-4 2" fill="none"/>
+          <rect x="-14" y="-8" width="28" height="16" rx="8" transform="rotate(-32)"/>
+          <circle cx="-4" cy="1" r="2" fill="black" stroke="none"/>
+          <circle cx="5" cy="-2" r="1.5" fill="black" stroke="none"/>
+        </g>
+      </g>
+      <text x="121" y="333" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Boko</text>
+    </g>
+    <text x="75" y="378" font-size="23" font-weight="400" text-anchor="start" fill="black" stroke="none">A single round cell.</text>
+    <path d="M74 411 H927" fill="none" stroke-width="3"/>
+    <text x="73" y="478" font-size="40" font-weight="700" text-anchor="start" fill="black" stroke="none">Rod</text>
+    <g aria-label="🦠 Fonny">
+      <title>🦠 Fonny</title>
+      <g transform="translate(91 519)">
+        <g stroke-width="2.6">
+          <path d="M-11 -5 l-5 -3 M-3 -10 l-2 -4 M7 -12 l1 -4 M13 -7 l4 -2 M12 1 l5 1 M6 7 l3 4 M-4 9 l-1 4 M-10 6 l-4 2" fill="none"/>
+          <rect x="-14" y="-8" width="28" height="16" rx="8" transform="rotate(-32)"/>
+          <circle cx="-4" cy="1" r="2" fill="black" stroke="none"/>
+          <circle cx="5" cy="-2" r="1.5" fill="black" stroke="none"/>
+        </g>
+      </g>
+      <text x="121" y="527" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Fonny</text>
+    </g>
+    <text x="75" y="572" font-size="23" font-weight="400" text-anchor="start" fill="black" stroke="none">A cell with rounded ends.</text>
+    <path d="M74 605 H927" fill="none" stroke-width="3"/>
+    <text x="73" y="672" font-size="40" font-weight="700" text-anchor="start" fill="black" stroke="none">Spiral</text>
+    <g aria-label="🦠 Sully">
+      <title>🦠 Sully</title>
+      <g transform="translate(91 713)">
+        <g stroke-width="2.6">
+          <path d="M-11 -5 l-5 -3 M-3 -10 l-2 -4 M7 -12 l1 -4 M13 -7 l4 -2 M12 1 l5 1 M6 7 l3 4 M-4 9 l-1 4 M-10 6 l-4 2" fill="none"/>
+          <rect x="-14" y="-8" width="28" height="16" rx="8" transform="rotate(-32)"/>
+          <circle cx="-4" cy="1" r="2" fill="black" stroke="none"/>
+          <circle cx="5" cy="-2" r="1.5" fill="black" stroke="none"/>
+        </g>
+      </g>
+      <text x="121" y="721" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Sully</text>
+    </g>
+    <text x="75" y="766" font-size="23" font-weight="400" text-anchor="start" fill="black" stroke="none">A cell that twists like a corkscrew.</text>
+    <path d="M74 799 H927" fill="none" stroke-width="3"/>
+    <text x="73" y="866" font-size="40" font-weight="700" text-anchor="start" fill="black" stroke="none">Filament</text>
+    <g aria-label="🦠 Miccy">
+      <title>🦠 Miccy</title>
+      <g transform="translate(91 907)">
+        <g stroke-width="2.6">
+          <path d="M-11 -5 l-5 -3 M-3 -10 l-2 -4 M7 -12 l1 -4 M13 -7 l4 -2 M12 1 l5 1 M6 7 l3 4 M-4 9 l-1 4 M-10 6 l-4 2" fill="none"/>
+          <rect x="-14" y="-8" width="28" height="16" rx="8" transform="rotate(-32)"/>
+          <circle cx="-4" cy="1" r="2" fill="black" stroke="none"/>
+          <circle cx="5" cy="-2" r="1.5" fill="black" stroke="none"/>
+        </g>
+      </g>
+      <text x="121" y="915" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Miccy</text>
+    </g>
+    <text x="75" y="960" font-size="23" font-weight="400" text-anchor="start" fill="black" stroke="none">A chain of joined cells.</text>
+    <path d="M74 993 H927" fill="none" stroke-width="3"/>
+    <text x="73" y="1060" font-size="40" font-weight="700" text-anchor="start" fill="black" stroke="none">Stalked</text>
+    <g aria-label="🦠 Prosi">
+      <title>🦠 Prosi</title>
+      <g transform="translate(91 1101)">
+        <g stroke-width="2.6">
+          <path d="M-11 -5 l-5 -3 M-3 -10 l-2 -4 M7 -12 l1 -4 M13 -7 l4 -2 M12 1 l5 1 M6 7 l3 4 M-4 9 l-1 4 M-10 6 l-4 2" fill="none"/>
+          <rect x="-14" y="-8" width="28" height="16" rx="8" transform="rotate(-32)"/>
+          <circle cx="-4" cy="1" r="2" fill="black" stroke="none"/>
+          <circle cx="5" cy="-2" r="1.5" fill="black" stroke="none"/>
+        </g>
+      </g>
+      <text x="121" y="1109" font-size="29" font-weight="700" text-anchor="start" fill="black" stroke="none">Prosi</text>
+    </g>
+    <text x="75" y="1154" font-size="23" font-weight="400" text-anchor="start" fill="black" stroke="none">A cell with a narrow extension.</text>
+    <circle cx="704" cy="325" r="65"/>
+    <g transform="translate(704 328)">
+      <g stroke-width="4">
+        <ellipse cx="-23.76" cy="0" rx="11.07" ry="14.85"/>
+        <ellipse cx="-21.87" cy="0.65" rx="6.75" ry="10.53" fill="black" stroke="none"/>
+        <circle cx="-23.49" cy="-3.24" r="2.7" fill="white" stroke="none"/>
+        <ellipse cx="23.76" cy="0" rx="11.07" ry="14.85"/>
+        <ellipse cx="25.65" cy="0.65" rx="6.75" ry="10.53" fill="black" stroke="none"/>
+        <circle cx="24.03" cy="-3.24" r="2.7" fill="white" stroke="none"/>
+        <path d="M-10.8 17.28 Q0 33.48 10.8 17.28" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(705 520) rotate(-10)">
+      <g stroke-width="4">
+        <rect x="-127" y="-49.5" width="254" height="99" rx="49.5"/>
+      </g>
+    </g>
+    <g transform="translate(710.94 520)">
+      <g stroke-width="3">
+        <ellipse cx="-22.65" cy="0" rx="10.55" ry="14.16"/>
+        <ellipse cx="-20.85" cy="0.62" rx="6.44" ry="10.04" fill="black" stroke="none"/>
+        <circle cx="-22.39" cy="-3.09" r="2.57" fill="white" stroke="none"/>
+        <ellipse cx="22.65" cy="0" rx="10.55" ry="14.16"/>
+        <ellipse cx="24.45" cy="0.62" rx="6.44" ry="10.04" fill="black" stroke="none"/>
+        <circle cx="22.91" cy="-3.09" r="2.57" fill="white" stroke="none"/>
+        <path d="M-10.3 16.47 Q0 31.92 10.3 16.47" fill="none"/>
+      </g>
+    </g>
+    <path d="M579 715 Q560 689 534 705 T480 697" fill="none" stroke-width="4"/>
+    <path d="M568.79,721.7 L572.53,726.14 L576.42,730.59 L580.49,734.91 L584.82,738.97 L589.5,742.62 L594.68,745.7 L600.44,747.92 L606.69,748.96 L613.06,748.58 L619.08,746.87 L624.52,744.16 L629.42,740.75 L633.9,736.86 L638.09,732.65 L642.05,728.24 L645.86,723.78 L649.52,719.4 L653.04,715.28 L656.39,711.56 L659.53,708.42 L662.36,705.99 L664.77,704.33 L666.62,703.42 L667.9,703.06 L668.86,703.01 L669.97,703.22 L671.57,703.87 L673.76,705.21 L676.44,707.33 L679.46,710.19 L682.73,713.69 L686.19,717.66 L689.79,721.95 L693.54,726.4 L697.43,730.85 L701.52,735.16 L705.87,739.2 L710.58,742.82 L715.78,745.85 L721.58,748.02 L727.85,748.98 L734.21,748.51 L740.2,746.73 L745.61,743.97 L750.48,740.53 L754.94,736.62 L759.11,732.4 L763.07,727.98 L766.86,723.51 L770.52,719.15 L774.03,715.04 L777.37,711.36 L780.49,708.26 L783.3,705.87 L785.68,704.26 L787.49,703.38 L788.75,703.05 L789.7,703.01 L790.83,703.24 L792.47,703.93 L794.69,705.31 L797.39,707.48 L800.43,710.38 L803.71,713.91 L807.18,717.91 L810.79,722.21 L814.55,726.67 L818.45,731.11 L822.55,735.41 L826.92,739.42 L831.65,743.02 L836.89,746.01 L842.72,748.11 L849.01,748.99 L855.36,748.44 L861.32,746.6 L866.69,743.79 L871.54,740.31 L875.98,736.38 L880.13,732.14 L884.08,727.72 L887.87,723.25 L891.51,718.9 L895.01,714.81 A12 12 0 0 0 876.99,698.97 L873.15,703.44 L869.47,707.84 L865.92,712.02 L862.54,715.82 L859.36,719.07 L856.46,721.64 L853.97,723.44 L852.02,724.47 L850.64,724.91 L849.66,725 L848.61,724.85 L847.11,724.29 L845.01,723.08 L842.42,721.1 L839.45,718.36 L836.21,714.97 L832.79,711.07 L829.21,706.82 L825.49,702.39 L821.62,697.93 L817.57,693.58 L813.28,689.49 L808.64,685.78 L803.53,682.63 L797.84,680.28 L791.63,679.09 L785.25,679.3 L779.17,680.87 L773.66,683.48 L768.7,686.82 L764.18,690.66 L759.96,694.84 L755.97,699.23 L752.15,703.7 L748.47,708.09 L744.93,712.26 L741.56,716.03 L738.39,719.24 L735.52,721.77 L733.06,723.52 L731.14,724.51 L729.79,724.92 L728.82,725 L727.75,724.83 L726.22,724.24 L724.09,722.99 L721.47,720.96 L718.48,718.18 L715.23,714.75 L711.8,710.83 L708.21,706.56 L704.48,702.12 L700.6,697.67 L696.54,693.33 L692.23,689.26 L687.57,685.58 L682.43,682.46 L676.7,680.18 L670.47,679.06 L664.1,679.36 L658.05,681 L652.57,683.66 L647.64,687.04 L643.14,690.9 L638.94,695.09 L634.96,699.5 L631.15,703.96 L627.47,708.35 L623.95,712.49 L620.58,716.23 L617.43,719.41 L614.58,721.89 L612.14,723.6 L610.26,724.55 L608.94,724.93 L607.98,724.99 L606.89,724.81 L605.32,724.19 L603.16,722.89 L600.52,720.82 L597.51,717.99 L594.25,714.53 L590.8,710.58 L587.21,706.3 A12 12 0 0 0 568.79,721.7Z"/>
+    <g transform="translate(886 706)">
+      <g stroke-width="2.5">
+        <ellipse cx="-5.72" cy="0" rx="2.67" ry="3.58"/>
+        <ellipse cx="-5.26" cy="0.16" rx="1.62" ry="2.54" fill="black" stroke="none"/>
+        <circle cx="-5.65" cy="-0.78" r="0.65" fill="white" stroke="none"/>
+        <ellipse cx="5.72" cy="0" rx="2.67" ry="3.58"/>
+        <ellipse cx="6.17" cy="0.16" rx="1.62" ry="2.54" fill="black" stroke="none"/>
+        <circle cx="5.79" cy="-0.78" r="0.65" fill="white" stroke="none"/>
+        <path d="M-2.6 4.16 Q0 8.06 2.6 4.16" fill="none"/>
+      </g>
+    </g>
+    <g stroke-width="4">
+      <circle cx="510" cy="931" r="29"/>
+      <circle cx="563" cy="913" r="29"/>
+      <circle cx="617" cy="897" r="29"/>
+      <circle cx="672" cy="894" r="29"/>
+      <circle cx="727" cy="904" r="29"/>
+      <circle cx="781" cy="919" r="29"/>
+      <circle cx="836" cy="927" r="29"/>
+      <circle cx="890" cy="921" r="29"/>
+    </g>
+    <g transform="translate(890 921)">
+      <g stroke-width="3.12">
+        <ellipse cx="-10.97" cy="0" rx="8.48" ry="6.48"/>
+        <path d="M-14.22 1.5 l4.74 -3.99" fill="none" stroke-width="2.28"/>
+        <ellipse cx="10.97" cy="0" rx="8.48" ry="6.48"/>
+        <path d="M7.73 1.5 l4.74 -3.99" fill="none" stroke-width="2.28"/>
+        <path d="M-2.49 0 Q0 -2.12 2.49 0" fill="none"/>
+        <path d="M-4.99 7.98 Q0 15.46 4.99 7.98" fill="none"/>
+      </g>
+    </g>
+    <circle cx="880" cy="865" r="9"/>
+    <circle cx="899" cy="844" r="6"/>
+    <path d="M666 1093 C621 1099 617 1160 571 1167 L574 1181 C633 1173 637 1118 679 1112Z"/>
+    <g transform="translate(764 1090) rotate(11)">
+      <g stroke-width="4">
+        <path d="M-92.5 0 Q0 -86.95 92.5 0 Q122.9 34.2 79.2 53.96 Q60.2 60.8 41.2 39.9 Q0 -31.45 -41.2 39.9 Q-92.5 76 -100.86 25.84 Q-104.66 11.4 -92.5 0Z"/>
+      </g>
+    </g>
+    <g transform="translate(767 1074)">
+      <g stroke-width="3">
+        <ellipse cx="-13.38" cy="0" rx="6.23" ry="8.36"/>
+        <ellipse cx="-12.31" cy="0.36" rx="3.8" ry="5.93" fill="black" stroke="none"/>
+        <circle cx="-13.22" cy="-1.82" r="1.52" fill="white" stroke="none"/>
+        <ellipse cx="13.38" cy="0" rx="6.23" ry="8.36"/>
+        <ellipse cx="14.44" cy="0.36" rx="3.8" ry="5.93" fill="black" stroke="none"/>
+        <circle cx="13.53" cy="-1.82" r="1.52" fill="white" stroke="none"/>
+        <path d="M-6.08 9.73 Q0 18.85 6.08 9.73" fill="none"/>
+      </g>
+    </g>
+    <ellipse cx="569" cy="1176" rx="15" ry="9" transform="rotate(-22 569 1176)"/>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 ---
 title: Energy and food
 chapter: 4
-curriculum: [B11-1-09, B11-2-05, B11-3-13, SCI.10.E.14]
+curriculum: [B11-1-09, B11-2-05, B11-3-13]
 ---
 
 # Energy and food
@@ -25,7 +25,7 @@ matter. Put the two questions together and you get the grid below.
 
 ![Two questions sort most microbes, with game examples in each box](figures/advanced-04-energy-grid.svg)
 
-Whatever the source, cells store energy for short-term use in a molecule called ATP. Think of ATP as a battery that
+Whatever the source, cells store energy for short-term use in a molecule called [[term:ATP]]. Think of ATP as a battery that
 can be charged again and again. Most cells charge it the same clever way. They pump charged particles called protons across a membrane.
 When the protons flow back, they spin a tiny turbine that makes ATP. Light, food or chemicals are just different ways
 to run the pump.
@@ -73,9 +73,10 @@ Light-driven pumps are everywhere in the game's data:
 
 - [[mag:dastool-semibin_040]], the top microbe in Lake Winnipeg, keeps a rhodopsin in its tiny genome.
 - [[mag:sea-binette_209]], the top microbe in Arctic sea ice, carries four rhodopsin genes. That is a lot for a genome of
-  only 1.4 million letters. During the midnight sun, light is free energy.
-- [[mag:sea-binette_384]] and [[mag:dastool-metabat_6941]] both carry a light pump. Close relatives of Polaribacter
-  grew better in light because of this pump.
+  only 1.4 million letters. At least one is a known light-driven pump. Another is a heliorhodopsin, a newer kind
+  whose job is still unknown. During the midnight sun, light is free energy.
+- [[mag:sea-binette_384]], a *Polaribacter*, and [[mag:dastool-metabat_6941]] both carry a light pump. Close relatives
+  of [[mag:sea-binette_384]] in the genus *Polaribacter* grew better in light because of this pump.
 
 Rhodopsins need a pigment made from the same orange molecules found in carrots. That is why many of these microbes are
 yellow or orange.
@@ -96,7 +97,7 @@ oxygen. Under ice, deep in sediment or inside a sinking clump of dead algae, oxy
 to other "breathing" chemicals.
 
 - **Nitrate.** [[mag:sea-binette_849]] from the Churchill oil tanks can breathe nitrate all the way to nitrogen gas.
-  [[mag:sea-binette_202]] can also use nitrate when oxygen is scarce.
+  So can [[mag:sea-binette_143]], a rarer relative of [[mag:sea-binette_202]] from the same tanks.
 - **Sulfate.** [[mag:sea-magscot_651]] breathes sulfate and releases hydrogen sulfide, the gas that smells like rotten
   eggs. It lives without oxygen.
 
@@ -149,29 +150,26 @@ These microbes are central to the nitrogen and sulfur cycles, which you will exp
     traits on each card as your evidence. Which box has the most microbes on your slide? Compare with a classmate
     who chose a different slide.
 
-## Lab: a Winogradsky column
+## Data activity: reading a Winogradsky column
 
-A Winogradsky column is a tall jar of mud and water. Over a few weeks, it grows its own layers of microbes.
+A Winogradsky column is a tall, sealed tube of mud and water left in the light for weeks. Different microbes
+grow at different depths, so coloured bands appear. Scientists set these up in labs with safety equipment.
+Your class will study one from photographs instead, because a column grows unknown microbes from the environment.
 
-**You need:** a clear plastic bottle, pond or lake-shore mud, and water from the same place.
-You also need a spoon of crushed eggshell, some shredded newspaper and a raw egg yolk. Wear gloves.
+Your teacher will give you a dated series of photographs of an established column. The Wikipedia article in the
+list below also has examples.
 
-1. Mix the mud with the newspaper, eggshell and yolk. The paper is food for decomposers. The yolk supplies sulfur.
-2. Pack the mixture into the bottom third of the bottle. Add plain mud above it, then water near the top.
-3. Cover loosely with plastic wrap. Place it near a bright window, but out of direct hot sun.
-4. Photograph it every few days for six weeks.
+1. Mark each colour boundary on the photographs. Note the date when each band first appears.
+2. Propose which resources change with depth. Think about light, oxygen and sulfide.
+3. Label each band with a lifestyle from this chapter that could fit there.
+4. Colour alone cannot identify a metabolism. Name one measurement you would need to test your labels.
 
-Over time, coloured bands may appear. Green layers near the top are often cyanobacteria and algae. Purple or
-red layers lower down may be bacteria doing photosynthesis without oxygen. Black mud at the bottom shows sulfate
-breathers making sulfide.
-
-Draw your column and label each layer with a lifestyle from this chapter. What chemical gradient do you think
-sets up the layers? When you finish, seal the bottle and give it to your teacher for safe disposal.
+Green bands near the top are often cyanobacteria and algae. Purple or red bands lower down may be bacteria doing
+photosynthesis without oxygen. Black mud at the bottom often shows sulfate breathers making sulfide.
 
 !!! curriculum "Manitoba curriculum"
     **Grade 11 Biology (B11-1-09):** energy and internal balance in the cell. **B11-2-05:** enzymes.
     **B11-3-13:** cellular respiration compared with internal and external respiration.
-    **Grade 10 (SCI.10.E.14):** human-induced climate change, including carbon cycling.
     **Grade 12 Chemistry, Topic 6 (Electrochemistry):** the electron transfers that power chemolithotrophs and
     respiration on nitrate or sulfate.
 
@@ -199,3 +197,4 @@ sewage before it reaches the Red River.
 - [Fermentation](https://en.wikipedia.org/wiki/Fermentation)
 - [Lithotroph](https://en.wikipedia.org/wiki/Lithotroph)
 - [Decomposer](https://en.wikipedia.org/wiki/Decomposer)
+- [Winogradsky column](https://en.wikipedia.org/wiki/Winogradsky_column)

@@ -45,13 +45,13 @@ Proteorhodopsin was discovered in an uncultured marine bacterium's genome fragme
 
 | Slide | MAGs with a pump rhodopsin | Share of cells in rhodopsin carriers | Share without the top microbe |
 |---|---|---|---|
-| Arctic Sea Ice | 48 / 98 (49%) | 65% | 50% (without Luri) |
+| Arctic Sea Ice | 48 / 98 (49%) | 65% | 50% (without [[mag:sea-binette_209]]) |
 | Prairie Bloom Lakes | 35 / 76 (46%) | 49% | 42% |
 | Arctic Green Layer | 42 / 137 (31%) | 46% | 41% |
 | Winnipeg Rivers | 42 / 136 (31%) | 32% | 34% |
 | Lake Winnipeg | 32 / 91 (35%) | 31% | 36% |
 | Sea-Ice Tanks, Churchill | 35 / 153 (23%) | 29% | 19% |
-| Deep Arctic Ocean | 15 / 107 (14%) | 22% | 10% (without Mabo) |
+| Deep Arctic Ocean | 15 / 107 (14%) | 22% | 10% (without [[mag:sea-binette_384]]) |
 | Hudson Bay Coast | 45 / 206 (22%) | 9% | 10% |
 
 The pattern looks tidy: sea ice and surface layers high, the deep ocean low. Three checks show why it must be read with care.
@@ -89,9 +89,9 @@ Two stories hide in this table. Small free-living genomes, such as the 0.93 Mb f
 !!! caveat "Caveat: MAG size is an estimate"
     A MAG's length is the sum of its contigs. True genome size is roughly length ÷ completeness, but CheckM2 estimates completeness from the genes it expects to find, and lineages with reduced genomes, like Patescibacteriota, are where those expectations are weakest. Contamination adds foreign DNA. Compare sizes between groups, not single genomes to the nearest kilobase.
 
-## Investigation 4: a natural experiment with controls
+## Investigation 4: comparing Churchill tank communities
 
-The Churchill sea-ice tanks are the closest the game comes to a controlled experiment: oiled tanks next to clean controls, under the same ice and weather. Students can compare [[slide:sea-a]] (mostly controls) with [[slide:sea-b]] and [[slide:sea-g]] (oiled). Sulfurimonas rises from 0.16% to 9.1% and 39.3% of cells. That is a striking effect. Chapter 10 lays out why it is probably an indirect, secondary response. Discussion questions for a design lesson: What is the experimental unit (a tank, a sample, a slide)? How many units are in each group? What would replication look like? Why does clustering samples by community similarity, then comparing clusters, risk circular reasoning if the oil changed the community? (The clusters were defined by the communities themselves, so "oiled" and "control" slides are not independent groups chosen in advance.)
+The Churchill sea-ice tanks held oiled and clean tanks under the same ice and weather, but the game's slides are not that experiment. They are composition-based clusters: [[slide:sea-a]] (48 samples) is mostly control tanks, [[slide:sea-b]] (46 samples) comes from the 2024 oil experiment, and [[slide:sea-g]] (19 samples) pools oiled and clean tanks from 2025. There is no paired before-and-after series. *Sulfurimonas* ([[mag:sea-binette_202]]) holds 0.16%, 9.1% and 39.3% of the three cut profiles. Students can record each microbe's share on each slide, ask which shares differ most, and give two possible explanations. A displayed share can rise even when the organism's absolute abundance falls, and a microbe missing from a slide's bars has only fallen outside the displayed set. Chapter 10 lays out why the *Sulfurimonas* signal, if it is an oil effect, is probably an indirect, secondary response. Testing an oil effect would need treatment, tank identity, sampling time, biological replicates and an independent absolute-abundance measurement for each sample. Discussion questions for a design lesson: What is the experimental unit (a tank, a sample, a slide)? How many units are in each group? What would replication look like? Why does clustering samples by community similarity, then comparing clusters, risk circular reasoning if the oil changed the community? (The clusters were defined by the communities themselves, so "oiled" and "control" slides are not independent groups chosen in advance.)
 
 ## Investigation 5: a lake microbe on the shore of Hudson Bay
 
@@ -129,7 +129,7 @@ Science identity grows when students:
 - **connect science to places they care about**: a home lake, a beach, the river through town.
 
 !!! curriculum "Manitoba curriculum"
-    **Kindergarten–Grade 2.** SCI.K.D.1: "everyone can ask questions about the world and try to explain what is happening." Legacy 1-1-15: recognise information that is "not scientific in nature", such as talking animals. Frame the chat as pretend.
+    **Kindergarten–Grade 2.** SCI.K.D.1: "everyone can ask questions about the world and try to explain what is happening." Legacy 1-1-15: recognize information that is "not scientific in nature", such as talking animals. Frame the chat as pretend.
     **Grades 3–6.** SCI.3.D.2 (data from observations and measurements) and SCI.3.D.3 ("a hypothesis is a prediction"); legacy 4-1-05 and 4-1-17 on traditional knowledge.
     **Grades 7–9.** SCI.7.D.1 (collect data systematically "to detect potential errors and minimize bias"); SCI.7.D.3 ("models are metaphorical representations of phenomena").
     **Grade 10.** SCI.10.D.2/3, correlation is not causation (Investigation 1); SCI.10.D.11, collaboration among scientists, governments and Indigenous Peoples; S2-1-08, document biodiversity (Investigation 2).

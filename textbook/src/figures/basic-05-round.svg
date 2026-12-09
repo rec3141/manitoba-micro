@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-label="A circle: plants grow, plants die, microbes eat the dead plants, the bits feed new plants">
-<title>Stuff goes round and round</title>
-<defs><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
-<g fill="none" stroke="#333" stroke-width="4" marker-end="url(#c)">
-<path d="M300 60 A130 130 0 0 1 380 160"/>
-<path d="M370 230 A130 130 0 0 1 280 300"/>
-<path d="M200 300 A130 130 0 0 1 120 210"/>
-<path d="M120 140 A130 130 0 0 1 200 60"/>
-</g>
-<g font-family="inherit" font-size="20" text-anchor="middle" fill="#222">
-<text x="250" y="55">plants grow</text>
-<text x="420" y="200">leaves fall</text>
-<text x="250" y="335">microbes eat them</text>
-<text x="75" y="180">bits feed</text><text x="75" y="203">new plants</text>
-</g>
-<g stroke="#222" stroke-width="2.5"><path d="M250 210 V150" fill="none"/><ellipse cx="232" cy="160" rx="18" ry="9" fill="#9bd27a"/><ellipse cx="268" cy="175" rx="18" ry="9" fill="#9bd27a"/><circle cx="235" cy="230" r="9" fill="#ffd27a"/><circle cx="262" cy="232" r="7" fill="#c9b8f0"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" role="img" aria-label="A circle of arrows: plants grow, leaves fall, microbes eat them, roots take up nutrients">
+  <title>Nature's recycling circle</title>
+  <rect width="540" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="cy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- Four smooth arcs well clear of text labels -->
+  <g fill="none" stroke="#333" stroke-width="3" marker-end="url(#cy)">
+    <path d="M332 54 A118 118 0 0 1 384 148"/>
+    <path d="M384 214 A118 118 0 0 1 334 300"/>
+    <path d="M206 300 A118 118 0 0 1 156 214"/>
+    <path d="M156 148 A118 118 0 0 1 208 54"/>
+  </g>
+  <!-- Centre sprout and microbes -->
+  <g stroke="#222" stroke-width="2.5">
+    <line x1="270" y1="205" x2="270" y2="136"/>
+    <ellipse cx="250" cy="152" rx="20" ry="10" fill="#9bd27a"/>
+    <ellipse cx="290" cy="168" rx="20" ry="10" fill="#9bd27a"/>
+    <circle cx="252" cy="226" r="10" fill="#ffd27a"/>
+    <circle cx="286" cy="228" r="8" fill="#c7b5f5"/>
+  </g>
+  <!-- Labels cleanly positioned outside the arcs -->
+  <g font-family="inherit" font-size="18" fill="#222" text-anchor="middle">
+    <text x="270" y="42">plants grow</text>
+    <text x="454" y="186">leaves fall</text>
+    <text x="270" y="330">microbes eat them</text>
+    <text x="80" y="176">roots take</text>
+    <text x="80" y="200">up nutrients</text>
+  </g>
 </svg>

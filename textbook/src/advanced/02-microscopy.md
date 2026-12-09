@@ -8,8 +8,10 @@ curriculum: [SCI.10.C.2, 8-1-06]
 
 In the 1670s, a Dutch cloth merchant named
 [Antonie van Leeuwenhoek](https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek) ground tiny glass lenses by hand.
-He looked at a drop of pond water and saw it swarming with what he called "little animals". Nobody had seen
-microbes before. For the next 350 years, the microscope was the main tool of microbiology.
+He looked at a drop of pond water and saw it swarming with what he called "little animals".
+About ten years earlier, in 1665, [Robert Hooke](https://en.wikipedia.org/wiki/Robert_Hooke) had published a drawing of
+mould seen through his microscope. Van Leeuwenhoek went further. He described living single-celled organisms,
+including bacteria. For the next 350 years, the microscope was the main tool of microbiology.
 
 This chapter explains how microscopes work and what they can and cannot show. It also compares the game's
 microscope with a real one.
@@ -53,6 +55,8 @@ of what light can show.
 
 Two features of a lens set its resolution. One is the wavelength of light used. The other is how wide a cone of
 light the objective collects. A drop of oil between the lens and the slide widens that cone.
+Lens makers describe the width of that cone with a number called the numerical aperture. A bigger number means
+finer detail. The best oil lenses reach about 1.4, which is why 0.2 µm is close to the real limit.
 
 ## Making a wet mount
 
@@ -73,6 +77,10 @@ lower a thin coverslip over it. Then you look before the drop dries.
 
 Most of what you see in a wet mount will be protists, algae and cyanobacteria. Ordinary bacteria are clear and tiny,
 so they are hard to see without help. That help comes from stains and special lighting.
+
+One kind of special lighting is phase contrast. Light slows down a little as it passes through a cell. A phase
+contrast microscope turns that tiny delay into light and dark. Living, unstained cells then stand out against
+the bright background.
 
 ## Stains
 
@@ -108,20 +116,20 @@ water can hold around a million bacterial cells.
 
 To see smaller things, you need a shorter wave. An
 [electron microscope](https://en.wikipedia.org/wiki/Electron_microscope) uses a beam of electrons instead of light.
-Electron waves are thousands of times shorter, so the resolution can reach a few nanometres. That is enough to see
-viruses, flagella and the gas-filled bubbles inside cyanobacteria.
+Electron waves are thousands of times shorter. The best machines can separate details less than a nanometre apart.
+That is enough to see viruses, flagella and the gas-filled bubbles inside cyanobacteria.
 
 There are two main kinds. A transmission electron microscope sends electrons through a very thin slice of a cell
 to show its inside. A scanning electron microscope bounces electrons off the surface to give 3D-looking pictures.
 
-The cost is high. Samples must be dried and placed in a vacuum, so the cells are dead. The machines cost millions
-of dollars. Images are black and white; colour is added later.
+The cost is high. Samples must be dried and placed in a vacuum, so the cells are dead. The machines cost hundreds
+of thousands to millions of dollars. Images are black and white; colour is added later.
 
 | Tool | Best resolution | Living cells? | Good for |
 |---|---|---|---|
 | School light microscope | about 0.2 µm | yes | shapes, movement, protists |
 | Fluorescence microscope | about 0.2 µm | sometimes | counting cells, finding pigments |
-| Electron microscope | a few nm | no | viruses, flagella, cell insides |
+| Electron microscope | under 1 nm to a few nm | no | viruses, flagella, cell insides |
 
 ## The game's microscope
 
@@ -142,8 +150,9 @@ Nobody photographed these cells. Most of them have never been grown in a lab or 
 one of the big ideas of this book: today, a microbe can be known from its DNA alone.
 
 !!! try "Try it in the game"
-    Open [[slide:group-d]] at 40×. Count the microbes you can see in one field. Zoom to 400× and count again.
-    By what factor did the field's area shrink? Did your count shrink by the same factor? Explain any difference.
+    Open [[slide:group-d]] at 40×. Read the "microbes in view" counter on the screen. Zoom to 400×
+    without moving, and read it again. By what factor did the field's area shrink? Did the count shrink by the same
+    factor? Explain any difference.
     Then switch to ✨ magic and find [[mag:dastool-lorbin_032]]. Write one sentence on why this view is a model
     and not a real image.
 
@@ -164,6 +173,8 @@ about 0.05 mL.
    be in that drop?
 3. Your count has an uncertainty of ±10%. Write your answer to question 2 with its uncertainty.
 4. A microscope can only show cells that land in the field of view. Why do scientists count many fields, not one?
+5. Would one drop give a reliable estimate for the whole lake? Name two places or times you would sample again,
+   and explain why.
 
 ## Careers
 
@@ -188,3 +199,5 @@ microscopists run some of the most advanced instruments at universities. All of 
 - [Fluorescence microscope](https://en.wikipedia.org/wiki/Fluorescence_microscope)
 - [Electron microscope](https://en.wikipedia.org/wiki/Electron_microscope)
 - [Antonie van Leeuwenhoek](https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek)
+- [Robert Hooke](https://en.wikipedia.org/wiki/Robert_Hooke)
+- [Phase-contrast microscopy](https://en.wikipedia.org/wiki/Phase-contrast_microscopy)

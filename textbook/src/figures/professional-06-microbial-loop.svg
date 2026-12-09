@@ -1,48 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="inherit" font-size="13">
-  <title>The microbial loop and viral shunt; shaded boxes are the parts represented by game MAGs</title>
-  <defs>
-    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
-    </marker>
-  </defs>
-  <rect width="640" height="380" fill="#ffffff"/>
-  <g stroke="#333" stroke-width="1.5">
-    <rect x="30" y="40" width="150" height="50" rx="8" fill="#f5f5f5"/>
-    <rect x="245" y="40" width="150" height="50" rx="8" fill="#f5f5f5"/>
-    <rect x="460" y="40" width="150" height="50" rx="8" fill="#f5f5f5"/>
-    <rect x="30" y="200" width="150" height="50" rx="8" fill="#f5f5f5"/>
-    <rect x="245" y="200" width="150" height="50" rx="8" fill="#cfcfcf"/>
-    <rect x="460" y="200" width="150" height="50" rx="8" fill="#f5f5f5"/>
-    <rect x="245" y="310" width="150" height="50" rx="8" fill="#f5f5f5" stroke-dasharray="5 4"/>
-  </g>
-  <text x="105" y="62" text-anchor="middle" font-weight="bold">Phytoplankton</text>
-  <text x="105" y="80" text-anchor="middle" font-size="11">algae (screened out),</text>
-  <text x="105" y="94" text-anchor="middle" font-size="11">cyanobacteria (in game)</text>
-  <text x="320" y="70" text-anchor="middle" font-weight="bold">Zooplankton</text>
-  <text x="535" y="70" text-anchor="middle" font-weight="bold">Fish</text>
-  <text x="105" y="222" text-anchor="middle" font-weight="bold">Dissolved organic</text>
-  <text x="105" y="240" text-anchor="middle" font-weight="bold">matter (DOM)</text>
-  <text x="320" y="222" text-anchor="middle" font-weight="bold">Heterotrophic</text>
-  <text x="320" y="240" text-anchor="middle" font-weight="bold">bacteria and archaea</text>
-  <text x="535" y="222" text-anchor="middle" font-weight="bold">Flagellates and</text>
-  <text x="535" y="240" text-anchor="middle" font-weight="bold">ciliates (grazers)</text>
-  <text x="320" y="340" text-anchor="middle" font-weight="bold">Viruses (screened out)</text>
-  <g stroke="#333" stroke-width="1.6" fill="none" marker-end="url(#m)">
-    <path d="M180,65 L241,65"/>
-    <path d="M395,65 L456,65"/>
-    <path d="M105,90 L105,196"/>
-    <path d="M180,225 L241,225"/>
-    <path d="M395,225 L456,225"/>
-    <path d="M535,200 C520,150 420,120 360,94"/>
-    <path d="M300,250 L300,306"/>
-    <path d="M245,335 C150,335 105,300 105,254"/>
-  </g>
-  <text x="112" y="150" font-size="11">exudation, lysis,</text>
-  <text x="112" y="164" font-size="11">sloppy feeding</text>
-  <text x="200" y="215" font-size="11">uptake</text>
-  <text x="408" y="215" font-size="11">grazing</text>
-  <text x="440" y="130" font-size="11">eaten by zooplankton</text>
-  <text x="308" y="285" font-size="11">infection</text>
-  <text x="130" y="330" font-size="11">viral shunt: lysis</text>
-  <text x="20" y="25" font-size="11">Classic food chain (top row) and microbial loop (bottom row); shaded = drawn in the game.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 414" font-family="inherit">
+<title>The microbial loop and viral shunt</title>
+<desc>Algal organic matter can reach fish via microbes and grazers. Viral lysis returns host material to the dissolved pool.</desc>
+<rect width="720" height="414" fill="white"/>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#173441"/></marker></defs>
+<text x="20" y="27" font-size="23" font-weight="700" text-anchor="start" fill="#173441">Routes from plankton to fish</text>
+<rect x="20" y="62" width="199" height="62" rx="8" fill="#e4f2ed" stroke="#173441" stroke-width="1.4"/>
+<text x="119.5" y="88" font-size="18" font-weight="700" text-anchor="middle" fill="#173441">Producers</text>
+<text x="119.5" y="108" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">algae, cyanobacteria</text>
+<rect x="284" y="62" width="187" height="62" rx="8" fill="#fff0cf" stroke="#173441" stroke-width="1.4"/>
+<text x="377.5" y="88" font-size="18" font-weight="700" text-anchor="middle" fill="#173441">Zooplankton</text>
+<text x="377.5" y="108" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">animal grazers</text>
+<rect x="548" y="62" width="150" height="62" rx="8" fill="#fff0cf" stroke="#173441" stroke-width="1.4"/>
+<text x="623.0" y="100" font-size="18" font-weight="700" text-anchor="middle" fill="#173441">Fish</text>
+<rect x="20" y="207" width="199" height="62" rx="8" fill="#e5eff7" stroke="#173441" stroke-width="1.4"/>
+<text x="119.5" y="233" font-size="17" font-weight="700" text-anchor="middle" fill="#173441">Dissolved organics</text>
+<text x="119.5" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">sugars, amino acids</text>
+<rect x="284" y="207" width="187" height="62" rx="8" fill="#e4f2ed" stroke="#173441" stroke-width="1.4"/>
+<text x="377.5" y="233" font-size="18" font-weight="700" text-anchor="middle" fill="#173441">Microbial cells</text>
+<text x="377.5" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">bacteria and archaea</text>
+<rect x="548" y="207" width="150" height="62" rx="8" fill="#f0eaf5" stroke="#173441" stroke-width="1.4"/>
+<text x="623.0" y="233" font-size="16" font-weight="700" text-anchor="middle" fill="#173441">Protist grazers</text>
+<text x="623.0" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">e.g. ciliates</text>
+<path d="M221 93 H280" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="none" marker-end="url(#tip)"/>
+<path d="M473 93 H545" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="none" marker-end="url(#tip)"/>
+<path d="M120 126 V204" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="none" marker-end="url(#tip)"/>
+<text x="130" y="164" font-size="15" font-weight="400" text-anchor="start" fill="#173441">release</text>
+<path d="M221 238 H280" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="none" marker-end="url(#tip)"/>
+<text x="252" y="226" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">uptake</text>
+<path d="M473 238 H545" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="none" marker-end="url(#tip)"/>
+<text x="510" y="225" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">grazing</text>
+<path d="M622 205 V158 H381 V128" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="none" marker-end="url(#tip)"/>
+<text x="499" y="147" font-size="15" font-weight="400" text-anchor="middle" fill="#173441">grazing</text>
+<path d="M377 272 V314 H118 V274" fill="none" stroke="#173441" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#tip)"/>
+<text x="246" y="337" font-size="17" font-weight="400" text-anchor="middle" fill="#173441">Viral lysis releases cell contents</text>
+<text x="21" y="372" font-size="16" font-weight="400" text-anchor="start" fill="#173441">Arrows follow organic matter. Some carbon returns to the water as CO₂.</text>
+<text x="21" y="397" font-size="16" font-weight="400" text-anchor="start" fill="#173441">The game draws cyanobacteria, other bacteria and archaea; not algae or viruses.</text>
 </svg>

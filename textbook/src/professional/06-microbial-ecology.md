@@ -18,23 +18,24 @@ habitats.
 
 Each slide is built by clustering samples on Hellinger-transformed relative abundances[^legendre2001] with Ward's
 minimum-variance linkage[^ward1963], averaging the samples within a cluster, and keeping the MAGs that make up the
-top 95 % of that average (Chapter 12 gives the details). The number of MAGs needed to reach 95 % is itself an ecological
+top 95% of that average (Chapter 12 gives the details). The number of MAGs needed to reach 95% is itself an ecological
 statistic, a crude inverse of dominance. It ranges from 49 on the December Churchill slide of the freshwater data set
 ([[slide:group-e]]) and 76 in the prairie bloom lakes ([[slide:group-d]]) to 200 in the oil-spill tanks
 ([[slide:sea-b]]) and 206 on the Hudson Bay coast ([[slide:sea-c]]).
 
 Like almost all microbial communities, these have steep rank-abundance curves: a few populations make up a large
 share and a long tail makes up the rest. The extremes are telling. The freshwater SAR11 bacterium
-[[mag:dastool-maxbin_001]] makes up 27 % of [[slide:group-b]] and 30 % of [[slide:group-e]]. The actinobacterium
-[[mag:sea-binette_209]] makes up 31 % of the High Arctic sea-ice slide ([[slide:sea-d]]). The *Sulfurimonas*
-[[mag:sea-binette_202]] makes up 39 % of the 2025 oil-spill tank slide ([[slide:sea-g]]). Such dominance means that
+[[mag:dastool-maxbin_001]] makes up 27% of [[slide:group-b]] and 30% of [[slide:group-e]]. The actinobacterium
+[[mag:sea-binette_209]] makes up 31% of the High Arctic sea-ice slide ([[slide:sea-d]]). The *Sulfurimonas*
+[[mag:sea-binette_202]] makes up 39% of the 2025 oil-spill tank slide ([[slide:sea-g]]). Such dominance means that
 the "average" trait of a slide is often the trait of one organism.
 
-Phylum composition shifts with habitat. Weighted by abundance, Pseudomonadota make up 63 to 77 % of the Churchill
+Phylum composition shifts with habitat. Weighted by abundance, Pseudomonadota make up 63 to 77% of the Churchill
 tank and Hudson Bay coast slides ([[slide:sea-a]], [[slide:sea-b]], [[slide:sea-c]]), while Bacteroidota make up
-54 % of the prairie bloom lakes and 56 % of the Arctic green layer ([[slide:sea-e]]), and Actinomycetota make up
-22 to 30 % of the large-lake slides ([[slide:group-a]], [[slide:group-b]]) and 38 % of the sea-ice slide. The number of
-phyla per slide varies from 4 (sea ice) to 13 (Winnipeg rivers and deep Arctic Ocean), echoing the familiar result that
+54% of the prairie bloom lakes and 56% of the Arctic green layer ([[slide:sea-e]]), and Actinomycetota make up
+22 to 30% of the large-lake slides ([[slide:group-a]], [[slide:group-b]]) and 38% of the sea-ice slide. The number of
+phyla per slide varies from 4 (sea ice) to 12 in the deep Arctic Ocean (plus two bins unclassified at phylum level)
+and 13 in the Winnipeg rivers, echoing the familiar result that
 nutrient-rich, physically mixed habitats such as rivers support broader phylogenetic diversity than extreme ones such as
 sea ice.
 
@@ -64,7 +65,7 @@ abundant genomes are small: 1.98 versus 2.59 Mb on [[slide:group-a]], 1.93 versu
 1.69 versus 2.39 Mb on [[slide:group-e]]. In the prairie bloom lakes and on the Hudson Bay coast the reverse holds
 (3.55 versus 3.16 Mb, and 3.40 versus 2.73 Mb), as expected where large blooms or coastal inputs supply abundant organic
 matter to copiotrophs. [[mag:dastool-maxbin_001]], the LD12 member that dominates the large lakes, has a 0.93 Mb MAG
-encoding 1,103 proteins at 29 % GC.
+encoding 1,103 proteins at 29% GC.
 
 Why lose genes? The Black Queen hypothesis proposes that when a function is "leaky" (its product diffuses out of the
 cell and benefits neighbours, as with hydrogen peroxide detoxification or vitamin synthesis), selection favours cells
@@ -72,7 +73,7 @@ that stop performing it, until the last providers are protected because the func
 community[^bqh2012]. Streamlining thus creates dependencies, a theme we return to below.
 
 !!! caveat "Caveat: MAG size is not genome size"
-    The sizes above are assembled MAG lengths. A MAG that is 87 % complete is missing roughly 13 % of its genome, and
+    The sizes above are assembled MAG lengths. A MAG that is 87% complete is missing roughly 13% of its genome, and
     contamination adds sequence. For streamlined, low-GC, microdiverse populations such as LD12 and acI, assembly and
     binning also tend to break or drop variable regions. Comparisons between slides are fair only if these biases are
     similar across slides, which is plausible but not guaranteed.
@@ -87,8 +88,10 @@ best understood as a consensus of a population cloud, not a clone.
 
 In the classical food chain, algae are eaten by zooplankton and zooplankton by fish. A large fraction of primary
 production does not take this route: it is released as dissolved organic matter (DOM) by exudation, cell lysis and
-"sloppy feeding", and only bacteria can use it. The [[term:microbial loop]][^azam1983] describes how heterotrophic
-bacteria take up DOM, turning it back into particulate biomass, which is then grazed by heterotrophic nanoflagellates
+"sloppy feeding". Heterotrophic bacteria and archaea take up dissolved organic compounds: autoradiography combined
+with FISH showed that marine planktonic archaea, like bacteria, take up dissolved amino acids at natural nanomolar
+concentrations[^ouverney2000]. The [[term:microbial loop]], a concept set out by Azam and colleagues in a synthesis
+of water-column measurements[^azam1983], describes how these heterotrophs take up DOM, turning it back into particulate biomass, which is then grazed by heterotrophic nanoflagellates
 and ciliates, which are in turn eaten by larger zooplankton. Through the loop, carbon that would otherwise be lost
 returns to the food web, while much of it is respired along the way.
 
@@ -100,7 +103,7 @@ peptidases, which hydrolyze polymers outside the cell. Summed across all MAGs, t
 laminarin, and chitin, the polymer of crustacean exoskeletons and diatom spines. The grazers that complete the loop
 (nanoflagellates and ciliates) are eukaryotes and are not drawn in the game.
 
-![The microbial loop and viral shunt, with the parts represented by game MAGs shaded](figures/professional-06-microbial-loop.svg)
+![The microbial loop and viral shunt: bacteria and archaea take up dissolved organics, and viral lysis of those cells returns their contents to the dissolved pool](figures/professional-06-microbial-loop.svg)
 
 ## Viruses: lysis, shunts and defence
 
@@ -117,12 +120,12 @@ thermophilus*[^barrangou2007]. In the game, 66 MAGs (32 freshwater, 34 marine) m
 CRISPR features), and 109 carry at least one Cas protein. CRISPR carriers have a median MAG size of 4.7 Mb, against
 2.8 Mb for all MAGs: the system is more common in large-genome, bloom-forming or particle-associated bacteria such as
 the *Planktothrix* [[mag:dastool-vamb_534]] (20 CRISPR features) than in streamlined oligotrophs, which may rely instead
-on sheer population size and surface-receptor variation. Prophage remnants are everywhere: 616 of 939 MAGs carry at
+on sheer population size and surface-receptor variation. Prophage remnants are everywhere: more than 600 of the 939 MAGs carry at
 least one phage-related protein (integrases, portal, tail and holin proteins).
 
 The viruses themselves are absent from the game by design. geNomad[^genomad] identified viral contigs in the
 metagenomes, and any bin with half or more of its DNA on viral contigs was removed before slides were built. This
-matters because CheckM2 can score phage and giant-virus bins as 50 to 70 % "complete" genomes; 79 marine Binette bins
+matters because CheckM2 can score phage and giant-virus bins as "complete" genomes (50.5 to 87.1% here, median 61%); 79 marine Binette bins
 were viral and would otherwise have passed. Giant viruses, with genomes over a megabase and many translation-system
 genes[^schulz2017], blur the line further, and some are integrated into algal genomes[^moniruzzaman2020]. Giant-virus
 contigs also look eukaryotic to Tiara, which is why the viral screen runs before the eukaryote screen.
@@ -131,15 +134,15 @@ contigs also look eukaryotic to Tiara, which is why the viral screen runs before
 
 Some bacteria prey on other bacteria. *Bdellovibrio* enters the periplasm of Gram-negative cells, consumes them from
 within and divides inside the empty shell. The game has ten freshwater MAGs from Bdellovibrionota and related GTDB phyla.
-[[mag:dastool-semibin_057]] (Bdellovibrionota_C, family OMII01) is 89 % complete, ranks 40th on [[slide:group-a]] and
-carries a complete flagellar gene set, but 3,267 of its 3,692 proteins (88 %) have no known function. GTDB places
+[[mag:dastool-semibin_057]] (Bdellovibrionota_C, family OMII01) is 89% complete, ranks 40th on [[slide:group-a]] and
+carries a complete flagellar gene set, but 3,267 of its 3,692 proteins (88%) have no known function. GTDB places
 Bdellovibrionota_C apart from the phylum containing *Bdellovibrio*, and whether this lineage is predatory is unknown:
 phylogenetic proximity to predators is a hypothesis, not a phenotype.
 
 The candidate phyla radiation (Patescibacteriota) is a vast group of bacteria with tiny cells and reduced genomes that
 lack many biosynthetic pathways[^brown2015]; cryo-electron microscopy shows that their cells are among the smallest known[^luef2015], and
 most are thought to be episymbionts or parasites of other microbes. The marine MAG [[mag:sea-binette_904]] (*Minusculum*, family
-Phycocordibacteraceae) is a complete, circular-quality example: a single 639 kb contig, 99 % complete, encoding 730
+Phycocordibacteraceae) is a complete, circular-quality example: a single 639 kb contig, 99% complete, encoding 730
 proteins, with an F-type ATPase but no TCA cycle or respiratory chain. Its host on the Hudson Bay coast is unknown.
 
 ## Partners: the phycosphere and shared vitamins
@@ -148,8 +151,8 @@ The [[term:phycosphere]] is the microenvironment around an algal cell, enriched 
 interact intimately. In a model system, a *Sulfitobacter* species promoted diatom cell division by secreting the
 auxin indole-3-acetic acid, made from tryptophan supplied by the diatom, and received organic carbon and sulfur in
 return[^amin2015]. The game's [[mag:sea-binette_250]], also a *Sulfitobacter*, is the second most abundant microbe of the
-Churchill sea-ice tanks (11.1 % of [[slide:sea-a]]). Its 99.96 %-complete genome carries a complete tryptophan
-biosynthesis pathway, an auxin efflux carrier, complete DMSP demethylation and 88 % of KEGG-Decoder's cobalamin
+Churchill sea-ice tanks (11.1% of [[slide:sea-a]]). Its 99.96%-complete genome carries a complete tryptophan
+biosynthesis pathway, an auxin efflux carrier, complete DMSP demethylation and 88% of KEGG-Decoder's cobalamin
 biosynthesis function. These genes are consistent with a phycosphere lifestyle; whether it signals to algae in the tanks
 is untested.
 
@@ -169,7 +172,7 @@ peptidases as the substrate pool changed[^teeling2012]. Bacteroidota are the pol
 bind polysaccharides at the cell surface, cut them into oligomers and import them, minimizing loss to competitors.
 
 [[mag:sea-binette_384]], a *Polaribacter* (Flavobacteriaceae), is the most abundant microbe of both the Arctic green layer
-(9.0 % of [[slide:sea-e]]) and the deep Arctic (13.6 % of [[slide:sea-f]]). Its genome carries 80 CAZyme genes in its top
+(9.0% of [[slide:sea-e]]) and the deep Arctic (13.6% of [[slide:sea-f]]). Its genome carries 80 CAZyme genes in its top
 families, including predicted β-glucanases, xylanases, an alginate lyase and a chitinase, 12 gliding-motility genes and
 a proteorhodopsin. That profile fits a cell that glides over algal aggregates as they form at the subsurface
 chlorophyll maximum and sink into deeper water. On land-locked bloom lakes the equivalent role is played by
@@ -204,7 +207,7 @@ the season, ice algae can sink en masse; in the record-low ice year of 2012, alg
 ice covered parts of the deep Arctic sea floor[^boetius2013].
 
 The game captures several of these states. [[slide:group-e]] is a December community from Churchill, dominated by the
-freshwater SAR11 [[mag:dastool-maxbin_001]] (30 %); why a freshwater clade dominates samples taken on the Hudson
+freshwater SAR11 [[mag:dastool-maxbin_001]] (30%); why a freshwater clade dominates samples taken on the Hudson
 Bay coast is one of the questions Chapter 9 takes up.
 [[slide:sea-a]] samples seawater and ice from the outdoor tanks at the Churchill Marine Observatory, and
 [[slide:sea-d]] is High Arctic sea ice, dominated by a rhodopsin-carrying actinobacterium. The ice-associated genomes
@@ -233,13 +236,13 @@ have adaptations that can be read in their annotations, such as cold-shock prote
     in this chapter.
 
 !!! think "Think about it"
-    [[mag:sea-binette_202]] makes up 9 % of one oil-spill tank slide and 39 % of the next year's. Propose two
+    [[mag:sea-binette_202]] makes up 9% of one oil-spill tank slide and 39% of the next year's. Propose two
     ecological mechanisms that could end such dominance, and say what data (for example a time series, viral
     metagenomes or cell counts) would let you tell them apart.
 
 ## Check your understanding
 
-1. What does the number of MAGs needed to reach 95 % of a slide's abundance tell you, and why is it only a crude
+1. What does the number of MAGs needed to reach 95% of a slide's abundance tell you, and why is it only a crude
    measure of diversity?
 2. Explain why the abundance-weighted mean genome size is smaller than the unweighted mean on [[slide:group-a]] but
    larger on [[slide:group-d]].
@@ -274,6 +277,7 @@ have adaptations that can be read in their annotations, such as cold-shock prote
 - Morris JJ, Lenski RE, Zinser ER (2012). The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss. *mBio* 3(2):e00036-12. [doi:10.1128/mBio.00036-12](https://doi.org/10.1128/mBio.00036-12)
 - Morris RM, Rappé MS, Connon SA, et al. (2002). SAR11 clade dominates ocean surface bacterioplankton communities. *Nature* 420(6917):806-810. [doi:10.1038/nature01240](https://doi.org/10.1038/nature01240)
 - Neuenschwander SM, Ghai R, Pernthaler J, et al. (2018). Microdiversification in genome-streamlined ubiquitous freshwater Actinobacteria. *ISME J* 12(1):185-198. [doi:10.1038/ismej.2017.156](https://doi.org/10.1038/ismej.2017.156)
+- Ouverney CC, Fuhrman JA (2000). Marine planktonic archaea take up amino acids. *Appl Environ Microbiol* 66(11):4829-4833. [doi:10.1128/AEM.66.11.4829-4833.2000](https://doi.org/10.1128/AEM.66.11.4829-4833.2000)
 - Props R, Kerckhof FM, Rubbens P, et al. (2017). Absolute quantification of microbial taxon abundances. *ISME J* 11(2):584-587. [doi:10.1038/ismej.2016.117](https://doi.org/10.1038/ismej.2016.117)
 - Rappé MS, Connon SA, Vergin KL, et al. (2002). Cultivation of the ubiquitous SAR11 marine bacterioplankton clade. *Nature* 418(6898):630-633. [doi:10.1038/nature00917](https://doi.org/10.1038/nature00917)
 - Schulz F, Yutin N, Ivanova NN, et al. (2017). Giant viruses with an expanded complement of translation system components. *Science* 356(6333):82-85. [doi:10.1126/science.aal4657](https://doi.org/10.1126/science.aal4657)
@@ -313,3 +317,4 @@ have adaptations that can be read in their annotations, such as cold-shock prote
 [^blais2024]: Blais et al. (2024). *Microbiol Spectr*. [doi:10.1128/spectrum.04160-23](https://doi.org/10.1128/spectrum.04160-23)
 [^jacquemot2022]: Jacquemot et al. (2022). *ISME Commun*. [doi:10.1038/s43705-022-00192-7](https://doi.org/10.1038/s43705-022-00192-7)
 [^boetius2013]: Boetius et al. (2013). *Science*. [doi:10.1126/science.1231346](https://doi.org/10.1126/science.1231346)
+[^ouverney2000]: Ouverney and Fuhrman (2000). *Appl Environ Microbiol*. [doi:10.1128/AEM.66.11.4829-4833.2000](https://doi.org/10.1128/AEM.66.11.4829-4833.2000)

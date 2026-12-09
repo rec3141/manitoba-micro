@@ -25,7 +25,8 @@ A good question is one you can check.
 ## Things to try in the game
 
 !!! try "Try it in the game: Count the shapes"
-    Open [[slide:group-a]] and press ⏸.
+    Open [[slide:group-a]] and make it big.
+    Then press ⏸.
     Count the round microbes you see.
     Count the long ones too.
     Which shape did you find more of?
@@ -33,7 +34,8 @@ A good question is one you can check.
 !!! try "Try it in the game: Collect them all"
     Open your Microbe Log 📒.
     Microbes you have not found look like shadows.
-    Rare microbes have stars. Can you find a rare one?
+    Rare microbes have more stars. Can you find a rare one?
+    Tap 🔍 if you need help!
 
 !!! try "Try it in the game: Two slides"
     Guess first. Does a lake or the sea have more swimmers?
@@ -67,6 +69,12 @@ Be kind to living things, big and tiny.
 !!! fact "Did you know?"
     Kids have helped scientists find new things!
     Your questions matter.
+
+!!! note "A poem to share"
+    Wonder, guess, then look and see.  
+    Write it down, and share with me!  
+    Young or old, from far or near!  
+    You belong in science here!
 
 !!! curriculum "Manitoba curriculum"
     Kindergarten SCI.K.D.1: "everyone can ask questions about the world and try to explain what is happening."

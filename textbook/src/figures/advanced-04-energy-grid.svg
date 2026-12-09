@@ -1,33 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="inherit" font-size="13">
-  <title>Where microbes get energy and carbon, with game examples</title>
-  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
-  <text x="380" y="24" text-anchor="middle" font-size="16" font-weight="bold">Two questions sort most microbes</text>
-  <text x="440" y="56" text-anchor="middle" font-weight="bold">Where does the carbon come from?</text>
-  <text x="310" y="80" text-anchor="middle">CO₂ (makes its own food)</text>
-  <text x="590" y="80" text-anchor="middle">Organic food (eats)</text>
-  <text x="40" y="205" font-weight="bold" transform="rotate(-90 40 205)" text-anchor="middle">Where does the energy come from?</text>
-  <text x="110" y="150" text-anchor="middle">Light</text>
-  <text x="110" y="260" text-anchor="middle">Chemicals</text>
-  <g stroke="#222" stroke-width="1.5">
-    <rect x="170" y="90" width="280" height="110" fill="#e3f4e3"/>
-    <rect x="450" y="90" width="280" height="110" fill="#fff4d6"/>
-    <rect x="170" y="200" width="280" height="110" fill="#e6eefc"/>
-    <rect x="450" y="200" width="280" height="110" fill="#f1f1f1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 365" font-family="inherit" font-size="13.5" role="img" aria-label="Two-by-two grid sorting microbes by energy source (light or chemicals) and carbon source (CO2 or organic food)">
+  <title>Two questions sort most microbes</title>
+  <rect width="770" height="365" fill="#ffffff"/>
+  <text x="440" y="28" text-anchor="middle" font-size="17" font-weight="bold">Two questions sort most microbes</text>
+  <text x="458" y="58" text-anchor="middle" font-size="14" font-weight="bold">Where does the carbon come from?</text>
+  <text x="305" y="82" text-anchor="middle">CO₂ (makes its own food)</text>
+  <text x="598" y="82" text-anchor="middle">Organic food (eats)</text>
+  <!-- Rotated y-axis label centered vertically with generous top/bottom margin -->
+  <text x="30" y="218" text-anchor="middle" font-size="14" font-weight="bold" transform="rotate(-90 30 218)">Where does the energy come from?</text>
+  <text x="112" y="158" text-anchor="middle">Light</text>
+  <text x="112" y="284" text-anchor="middle">Chemicals</text>
+  <!-- 2x2 grid -->
+  <g stroke="#222" stroke-width="1.6">
+    <rect x="165" y="94" width="280" height="124" fill="#e6f5e6"/>
+    <rect x="445" y="94" width="308" height="124" fill="#fff5d6"/>
+    <rect x="165" y="218" width="280" height="124" fill="#e8effc"/>
+    <rect x="445" y="218" width="308" height="124" fill="#f2f2f2"/>
   </g>
-  <g font-size="12">
-    <text x="180" y="112" font-weight="bold">Photoautotrophs</text>
-    <text x="180" y="134">Plani, Microcystis: make oxygen</text>
-    <text x="180" y="154">Cappy: also fixes nitrogen gas</text>
-    <text x="460" y="112" font-weight="bold">Light helps, but they still eat</text>
-    <text x="460" y="134">Accy, Luri, Mabo: light-driven pumps</text>
-    <text x="460" y="154">Terry: light without making oxygen</text>
-    <text x="180" y="222" font-weight="bold">Chemolithoautotrophs</text>
-    <text x="180" y="244">Basil: ammonia as fuel</text>
-    <text x="180" y="264">Vife: nitrite as fuel</text>
-    <text x="180" y="284">Sully: sulfide and hydrogen</text>
-    <text x="460" y="222" font-weight="bold">Chemoheterotrophs</text>
-    <text x="460" y="244">Fonny: sips tiny dissolved molecules</text>
-    <text x="460" y="264">Puff, Sprocket: bloom decomposers</text>
-    <text x="460" y="284">Cyccy: eats ring-shaped oil compounds</text>
+  <g fill="#222">
+    <text x="180" y="120" font-weight="bold">Photoautotrophs</text>
+    <text x="180" y="148">Plani, Misty: make oxygen</text>
+    <text x="180" y="174">Cappy: also fixes nitrogen gas</text>
+
+    <text x="460" y="120" font-weight="bold">Photoheterotrophs</text>
+    <text x="460" y="142" font-size="12.5" fill="#444">(light helps, but they still eat)</text>
+    <text x="460" y="168">Accy, Luri, Mabo: light-driven pumps</text>
+    <text x="460" y="192">Terry: light without making oxygen</text>
+
+    <text x="180" y="244" font-weight="bold">Chemolithoautotrophs</text>
+    <text x="180" y="272">Basil: ammonia as fuel</text>
+    <text x="180" y="296">Vife: nitrite as fuel</text>
+    <text x="180" y="320">Sully: sulfide and hydrogen</text>
+
+    <text x="460" y="244" font-weight="bold">Chemoheterotrophs</text>
+    <text x="460" y="272">Fonny: sips tiny dissolved molecules</text>
+    <text x="460" y="296">Puff, Sprocket: bloom decomposers</text>
+    <text x="460" y="320">Cyccy: eats ring-shaped oil compounds</text>
   </g>
 </svg>

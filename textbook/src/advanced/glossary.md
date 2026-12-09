@@ -15,10 +15,11 @@ binning: Sorting the contigs from a mixed assembly into groups, each one represe
 biofilm: A community of microbes stuck to a surface and wrapped in slime they make themselves.
 biogeochemical cycle: The path an element such as carbon, nitrogen, phosphorus or sulfur takes as it moves between living things, water, air and rock.
 bioremediation: Using living things, often microbes, to break down or remove pollution such as oil.
+carrying capacity: The largest population of a living thing that a habitat's food, space and other resources can support.
 chemolithotroph: A microbe that gets energy by reacting simple inorganic chemicals, such as ammonia, nitrite, sulfide or hydrogen.
 chemotaxis: Moving toward or away from a chemical, such as swimming toward food.
 community: All the populations of different species living together in one place.
-completeness: An estimate of how much of a genome was recovered in a MAG, based on genes almost every cell carries.
+completeness: An estimate, made by CheckM2 from gene patterns, of how much of a genome a MAG recovered.
 contamination: In a MAG, an estimate of how much DNA came from other microbes by mistake.
 contig: A continuous stretch of DNA sequence built by joining overlapping reads.
 correlation: A pattern in which two things change together. A correlation does not by itself show that one causes the other.
@@ -46,7 +47,7 @@ marine snow: Flakes of dead algae, waste and other material that sink slowly thr
 metagenomics: Studying the DNA of a whole community of microbes at once, straight from the environment.
 methanotroph: A bacterium that eats methane, using it for energy and carbon.
 microbe: Any living thing too small to see with the unaided eye. Also called a microorganism.
-microbial loop: The path by which dissolved food leaked by algae is taken up by bacteria, which are eaten by protists and then by larger animals.
+microbial loop: The path by which dissolved food leaked by algae feeds bacteria and archaea, which protists and then larger animals eat.
 micrometre: One millionth of a metre (10⁻⁶ m), written µm. Most bacteria are one to a few micrometres long.
 nanopore sequencing: A way to read DNA by threading a single strand through a tiny hole and measuring changes in an electric current.
 nitrification: Turning ammonium into nitrite and then nitrate. It is done by microbes that use ammonia or nitrite as fuel.

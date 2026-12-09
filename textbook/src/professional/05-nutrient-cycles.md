@@ -15,7 +15,7 @@ phosphorus-driven eutrophication of Lake Winnipeg and the cyanobacterial blooms 
 
 Two warnings frame everything that follows. A MAG records the genetic capacity for a transformation, not its rate;
 rates are measured with incubations, isotope tracers and mass balances. And the 939 genomes in the game are the
-dominant, well-assembled members of plankton communities: the top 95 % of each slide's abundance, after dereplication
+dominant, well-assembled members of plankton communities: the top 95% of each slide's abundance, after dereplication
 and after viral and eukaryotic bins were removed. Sediment, anoxic bottom water and particle-attached communities,
 where much of the nitrogen and sulfur cycling happens, are under-represented.
 
@@ -50,11 +50,13 @@ matters a great deal for which methanotrophs are found.
 ## Nitrogen
 
 Nitrogen exists in nine oxidation states, from ammonium (−3) to nitrate (+5), and microbes move it among nearly all of
-them. Figure 5.1 shows the main transformations with the number of game MAGs carrying marker genes for each.
+them. Figure 5.1 tabulates the main transformations with the number of game MAGs carrying marker genes for each. Each
+row is a reaction or pathway, not an organism: a MAG can appear in several rows, and one genome rarely carries a whole
+cycle.
 
-![The nitrogen cycle, with counts of game MAGs (freshwater / marine) carrying genes for each step](figures/professional-05-nitrogen-cycle.svg)
+![Nitrogen transformations and the genomic evidence for each, with counts of game MAGs (freshwater / marine)](figures/professional-05-nitrogen-cycle.svg)
 
-**Nitrogen fixation.** [[term:nitrogen fixation]] reduces N₂ to NH₃ with nitrogenase, an oxygen-sensitive enzyme
+**Nitrogen fixation.** [[term:nitrogen fixation|Nitrogen fixation]] reduces N₂ to NH₃ with nitrogenase, an oxygen-sensitive enzyme
 that costs 16 ATP per N₂. The structural genes are *nifH* (the iron protein) and *nifD*/*nifK* (the
 molybdenum–iron protein). Because the iron protein has look-alikes (the ChlL/BchL subunits of light-independent
 protochlorophyllide reductase share its fold), the game requires at least two of the three structural proteins by
@@ -72,34 +74,35 @@ metagenomes in which heterotrophic Proteobacteria and Planctomycetes are abundan
     nitrogen fixer in the game is a minor member of [[slide:group-b]]. This is a textbook case of absence of
     evidence. Possible reasons include the season and stations sampled, size fractionation and filtration (bloom
     colonies and filaments can be large and patchy), the difficulty of assembling and binning highly microdiverse
-    bloom populations, and the 95 % abundance cut used to draw slides. The data cannot distinguish these
+    bloom populations, and the 95% abundance cut used to draw slides. The data cannot distinguish these
     explanations, and they cannot show that nitrogen fixation was unimportant.
 
 **Nitrification and anammox.** Ammonia oxidation by bacteria and archaea and complete ammonia oxidation by
 *Nitrospira* were introduced in Chapter 4; the game has three freshwater and one marine ammonia oxidizer
-([[mag:dastool-vamb_595]], [[mag:dastool-semibin_449]], [[mag:dastool-comebin_303|the *Nitrospira* MAG]],
-[[mag:sea-binette_518|a deep-water *Nitrosopumilus*]]). Low numbers are expected: nitrifiers are slow-growing and
-usually make up a small percentage of cells. [[term:anammox]] (anaerobic ammonium oxidation with nitrite to N₂) was
+([[mag:dastool-vamb_595]], [[mag:dastool-semibin_449]], [[mag:dastool-comebin_303|the comammox-candidate *Nitrospira* MAG]],
+[[mag:sea-binette_518|a deep-water *Nitrosopumilus*]]). Nitrite oxidation can also be a separate step: the freshwater
+*Nitrotoga* [[mag:dastool-comebin_3630]] carries a nitrite oxidoreductase α subunit. Low numbers are expected: nitrifiers are slow-growing and
+usually make up a small percentage of cells. [[term:anammox|Anammox]] (anaerobic ammonium oxidation with nitrite to N₂) was
 predicted from thermodynamics and mass balance long before its catalysts were found: a planctomycete identified from a
 wastewater bioreactor[^strous1999], later shown to remove fixed nitrogen in the anoxic water of the Black
 Sea[^kuypers2003]. No anammox bacterium (Brocadiales) is among the game's MAGs, consistent with the scarcity of
 anoxic water in the samples.
 
-**Denitrification.** [[term:denitrification]] is the stepwise respiratory reduction of nitrate to N₂ via nitrite,
+**Denitrification.** [[term:denitrification|Denitrification]] is the stepwise respiratory reduction of nitrate to N₂ via nitrite,
 nitric oxide and nitrous oxide (NO₃⁻ → NO₂⁻ → NO → N₂O → N₂), carried out by facultative anaerobes when oxygen runs
 out. It returns fixed nitrogen to the atmosphere and, when the last step is missing, releases the greenhouse gas N₂O.
 The contrast between data sets is striking: the denitrification module is at least three-quarters complete in one
 freshwater MAG but 28 marine ones, and KEGG-Decoder finds a complete nitrous-oxide reductase in 14 and 66. Most of the
 marine denitrifiers are psychrophilic Alteromonadaceae (*Colwellia*, *Cognaticolwellia*) and Rhodobacteraceae from
-the Churchill sea-ice tanks. [[mag:sea-binette_849]], a *Colwellia* that is 99.96 % complete in 12 contigs and the
-fifth most abundant microbe on [[slide:sea-b]] (3.6 %), carries periplasmic and membrane nitrate reductases, nitrite
+the Churchill sea-ice tanks. [[mag:sea-binette_849]], a *Colwellia* that is 99.96% complete in 12 contigs and the
+fifth most abundant microbe on [[slide:sea-b]] (3.6%), carries periplasmic and additional nitrate reductases, nitrite
 reductase, nitric-oxide reductase and nitrous-oxide reductase. Many genomes carry only part of the pathway, so
 denitrification in nature is often a relay among organisms, and partial denitrifiers that lack nitrous-oxide
 reductase are a source of N₂O.
 
 **Organic nitrogen.** Urea, a product of animal excretion and of fertilizer runoff, is a nitrogen source for
-phytoplankton and bacteria. A urease is annotated in 27 freshwater and 109 marine MAGs, and a urea transporter in 20
-and 116. Amino acids and peptides are the other major organic nitrogen pool, taken up by the many peptidase-rich
+phytoplankton and bacteria. The catalytic urease α subunit is annotated in 27 freshwater and 109 marine MAGs, and KEGG-Decoder scores a complete
+urea transporter in 20 and 116. Amino acids and peptides are the other major organic nitrogen pool, taken up by the many peptidase-rich
 heterotrophs described in Chapter 6.
 
 ## Phosphorus
@@ -109,7 +112,7 @@ dissolved, particulate, organic and mineral pools. That makes it the element mos
 time scales in fresh water, and the one whose supply humans most easily change.
 
 The genomic signature of phosphorus scarcity is high-affinity uptake. The phosphate-specific ABC transporter
-(PstSCAB) is complete in 246 of 335 freshwater MAGs (73 %) and 322 of 604 marine MAGs (53 %), and polyphosphate
+(PstSCAB) is complete in 246 of 335 freshwater MAGs (73%) and 322 of 604 marine MAGs (53%), and polyphosphate
 kinase, which lets cells store phosphate as polyphosphate when it is plentiful, is annotated in 195 and 288. Genes
 for phosphonate transport or metabolism (C–P compounds that some microbes can break down to scavenge phosphorus) are
 annotated in 110 and 340 MAGs. Note that the full CP-lyase operon, the classic phosphonate-cleaving pathway, is not
@@ -146,7 +149,7 @@ particles can host sulfate reduction, so a few sulfate reducers in plankton samp
 
 !!! caveat "Caveat: relative abundance cannot show a flux"
     A slide's profile is a cluster-mean of relative abundances (each sample's MAG depths divided by their total).
-    If ammonia oxidizers make up 1.5 % of one slide and 0.5 % of another, that does not mean three times more
+    If ammonia oxidizers make up 1.5% of one slide and 0.5% of another, that does not mean three times more
     nitrification: the total number of cells may differ, the cells may differ in activity, and an increase in one
     taxon necessarily lowers the share of all others. Relative data are compositional; absolute abundance needs an
     independent measurement such as flow cytometry or a spike-in standard[^props2017], and process rates need
@@ -196,10 +199,10 @@ In a 2013 survey of Lake Winnipeg, microcystins were the most abundant cyanotoxi
 north basin, and sequencing of *mcyA* in fall samples showed that the potential toxin producers were *Planktothrix*
 and *Microcystis*[^mckindles2019]. Both genera are in the game. The *Microcystis* MAG
 [[mag:dastool-lorbin_032|*Microcystis* sp. from the prairie bloom lakes]], sixth most abundant on
-[[slide:group-d]] (3.5 %), has an antiSMASH cluster 76 % similar to the microcystin-LR reference and Bakta annotations
+[[slide:group-d]] (3.5%), has an antiSMASH cluster 76% similar to the microcystin-LR reference and Bakta annotations
 of microcystin synthetases D, I and J. The *Planktothrix agardhii* MAG [[mag:dastool-vamb_534]], the top microbe of
 the Winnipeg rivers ([[slide:group-c]]), has a gene annotated "microcystin synthetase" and an anabaenopeptin cluster
-with 100 % similarity to its reference. Cyanobacterial blooms in Lake Winnipeg also contain non-protein amino acids such
+with 100% similarity to its reference. Cyanobacterial blooms in Lake Winnipeg also contain non-protein amino acids such
 as β-methylamino-L-alanine (BMAA) and its isomers, at concentrations that vary with depth and nutrient
 status[^bishop2018]. Sediment records from lakes along a human-impact gradient suggest that microcystin-producing
 potential rose around the 1980s with climate warming, even in less-impacted lakes[^erratt2023].
@@ -208,7 +211,7 @@ potential rose around the 1980s with climate warming, even in less-impacted lake
     Searching the game's annotations for "microcystin" returns over a hundred MAGs, but almost all hits are
     "Microcystinase C" or "MlrC" homologues, enzymes associated with microcystin *degradation*, carried by
     heterotrophs. Only two MAGs carry synthetase genes. antiSMASH similarity scores also need care: a flavobacterial
-    cluster that is 11 % similar to the microcystin reference ([[mag:sea-binette_266]]) shares a few generic domains,
+    cluster that is 11% similar to the microcystin reference ([[mag:sea-binette_266]]) shares a few generic domains,
     not a toxin pathway. Finally, having *mcy* genes does not mean producing toxin; strains with and without intact
     clusters coexist, and production depends on conditions.
 
@@ -216,7 +219,7 @@ The ecology of these blooms illustrates many of the themes of this book. Gas ves
 *Microcystis* and *Planktothrix* regulate buoyancy and form surface scums in calm weather. Nitrogen fixation lets
 heterocystous genera grow when phosphorus is abundant but nitrogen is not, which is why nitrogen control alone fails.
 The heterotrophs that dominate the bloom lakes, such as the gliding, protein-degrading Saprospiraceae
-[[mag:dastool-metabat_6681]] (12.3 % of [[slide:group-d]]), recycle the bloom's organic matter. And when the bloom
+[[mag:dastool-metabat_6681]] (12.3% of [[slide:group-d]]), recycle the bloom's organic matter. And when the bloom
 collapses, respiration can deplete oxygen in bottom water and release phosphorus from sediments, feeding the next
 bloom.
 

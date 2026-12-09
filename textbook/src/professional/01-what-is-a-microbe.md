@@ -183,7 +183,8 @@ marker genes. Neither has been checked by looking at the organism. Chapter 2 dis
 these inferences.
 
 Third, the community composition on a slide is relative, not absolute. Each slide is the mean profile of a cluster of
-samples, cut to the most abundant microbes that together make up 95% of mapped reads, and renormalized to sum to one
+samples, cut to the most abundant microbes that together make up 95% of the cluster-mean relative abundance (from
+length-weighted read depth), and renormalized to sum to one
 (Chapter 9). The game displays a million cells per millilitre for every slide, a typical order of magnitude for lake
 and coastal water, but that number is a convention, not a measurement.
 
@@ -209,7 +210,7 @@ typical game microbe at least half of the genes have no known role. Every statem
 "does" rests on the minority of genes that resemble characterized proteins.
 
 **Quality.** All MAGs on the slides are at least 50% complete with less than 10% contamination, the MIMAG threshold
-for a medium-quality draft[^mimag]. Ninety-six freshwater and 272 marine MAGs reach the high-quality completeness and
+for a medium-quality draft[^mimag]. Ninety-six freshwater and 271 marine MAGs reach the high-quality completeness and
 contamination thresholds (more than 90% complete, less than 5% contaminated), though MIMAG's full high-quality
 standard also requires rRNA and tRNA genes, which were not checked for this summary. Nine marine MAGs and one
 freshwater MAG assembled as a single contig, a direct benefit of long nanopore reads (Chapter 7).
@@ -256,7 +257,7 @@ freshwater MAG assembled as a single contig, a direct benefit of long nanopore r
 5. Name two traits of a game microbe that are inferred from its lineage and two that are inferred from its genes.
    Which kind of inference do you trust more, and why?
 
-<!--REFS-->
+
 ## References
 
 - Bowers RM, Kyrpides NC, Stepanauskas R, et al. (2017). Minimum information about a single amplified genome (MISAG) and a metagenome-assembled genome (MIMAG) of bacteria and archaea. *Nat Biotechnol* 35(8):725-731. [doi:10.1038/nbt.3893](https://doi.org/10.1038/nbt.3893)

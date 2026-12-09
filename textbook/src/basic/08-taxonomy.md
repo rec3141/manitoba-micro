@@ -28,13 +28,16 @@ You can read about [sorting living things](https://simple.wikipedia.org/wiki/Tax
 
 ## What's in a name?
 
-Every kind of microbe gets a real name.
+Many kinds of microbes have a real name.
 Real names are often in an old language.
 They can tell you something about the microbe.
 
 [[mag:dastool-comebin_1186]] has a name that means "yellow."
-The name of [[mag:sea-binette_023]] means "from the Arctic."
-The family name of [[mag:sea-binette_869]] means "water moon."
+Part of [[mag:sea-binette_023]]'s name means "from the Arctic."
+
+[[mag:sea-binette_869]] is our nickname for one microbe.
+Its real group name is Aquiluna.
+That name means "water moon."
 
 ## Code names
 
@@ -62,11 +65,22 @@ They are much easier to say!
     Scientists find new kinds of microbes all the time.
     Most kinds of microbes still have no real name!
 
+!!! note "A poem to share"
+    Round ones here and long ones there.  
+    We sort the microbes with great care.  
+    Some have real names, long and old.  
+    Some have codes, so we are told!
+
 !!! curriculum "Manitoba curriculum"
     Grade 3 SCI.3.E.14: "classification systems help science make sense of the large diversity of life on Earth."
     Kindergarten legacy K-1-04: sort and classify leaves "using their own classification system"; Grade 2 legacy
     2-1-12: classify animals by characteristics. Grade 1 SCI.1.E.11: "the large diversity of organisms on Earth."
     Looking ahead to Grade 6 SCI.6.E.14 (taxonomy, dichotomous key).
+
+!!! curriculum "For teachers: science words to say aloud"
+    "Sorting by instruction books" means comparing DNA. Mife is a *Luteolibacter* (*luteus*, yellow). Koha is
+    *Maribacter arcticus*; the species name *arcticus* means "from the Arctic". Habo's genus is *Aquiluna* ("water
+    moon"), in the family Microbacteriaceae. A nickname is the game's name; genus and species are scientific names.
 
 ## Check your understanding
 

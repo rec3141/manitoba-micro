@@ -49,7 +49,8 @@ Where the flagella sit changes how a cell swims.
 **One tail at one end.** [[mag:sea-binette_202]] has a single flagellum at one end.
 In the game it swims out, stops and backs up. Then it flicks its tail and turns.
 It can sense chemicals in the water and steer toward the ones it likes.
-In the 2025 oil-spill tanks at Churchill, about one cell in three was Sully.
+Sully is common in the 2025 tank experiment at Churchill.
+On the [[slide:sea-g]] slide, almost four cells in ten are Sully.
 
 **Tails all over.** [[mag:dastool-metabat_10050]] belongs to a group with flagella all around the body.
 Its tails bundle together and push it in a straight line. This is called a *run*.
@@ -90,7 +91,8 @@ The game draws them riding along with their host.
 
 !!! try "Try it in the game"
     1. Open [[slide:group-c]] and zoom to ×1000 or more. Find one rod, one curved cell, one ball and one filament.
-    2. Press ⏸ to pause. Tap a swimmer and press 🎥 **Follow**. Press ▶ to play. Does it swim in runs and tumbles, or back up and flick?
+    2. Open [[slide:group-d]]. Press ⏸ to pause. Tap [[mag:dastool-metabat_10050]] and press 🎥 **Follow**. Press ▶ to play.
+       Then follow a swimmer with one tail, like [[mag:dastool-lorbin_118]]. Which one runs and tumbles? Which one backs up and flicks?
     3. Find a glider on [[slide:group-d]]. How is its movement different from a swimmer's?
     4. Make a table with three columns: swims, glides, drifts. Sort ten microbes from one slide. Which group is biggest?
 

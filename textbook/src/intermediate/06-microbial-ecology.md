@@ -28,9 +28,9 @@ But a lot of energy takes a side path through microbes.
 ![The microbial loop: how leaked food gets back into the food web](figures/intermediate-06-loop.svg)
 
 1. Algae and cyanobacteria leak some of the sugar they make into the water.
-2. Bacteria take up this leaked food. [[mag:dastool-lorbin_153]] grows fast on it.
-3. [[term:protist|Protists]] eat the bacteria. Protists are single cells with a nucleus that hunt or graze.
-   They eat lots of Havi and its relatives.
+2. Bacteria and archaea take up this leaked food. [[mag:dastool-lorbin_153]] grows fast on it.
+3. Tiny grazers eat the bacteria. These grazers are [[term:protist|protists]]. Their cells have a nucleus.
+   Some other protists use sunlight instead. The grazers eat lots of Havi and its relatives.
 4. Tiny animals eat the protists, and fish eat the tiny animals.
 
 This side path is called the microbial loop. Without it, the leaked food would be lost to the food web.
@@ -50,7 +50,7 @@ Hunters like Pari stop any one kind of bacterium from taking over. Wolves do the
 
 Viruses attack bacteria too. A virus gets inside a cell and turns it into a virus factory.
 When the cell bursts, its insides spill out as food for other microbes.
-Bacteria defend themselves. [[mag:sea-binette_594]] stores bits of virus DNA so it can recognise and fight them later.
+Bacteria defend themselves. [[mag:sea-binette_594]] stores bits of virus DNA so it can recognize and fight them later.
 
 ## Partners and borrowers
 
@@ -84,8 +84,8 @@ Each microbe has ideal conditions. Cold-lovers grow best near freezing, and stal
 
 !!! try "Try it in the game"
     1. Open [[slide:group-a]] and press 📒. Count how many kinds of microbes the log lists. That is the community.
-    2. Find a hunter (look for "hunter" or "predator" on the cards) and a hitchhiker. How rare is each one?
-    3. Compare [[slide:sea-d]] with [[slide:group-b]] using 🧩. Which slide has one microbe that takes up much more space?
+    2. Open [[slide:group-d]]. Find a hunter, like [[mag:dastool-comebin_008]], and a hitchhiker riding on another cell. How rare is each one?
+    3. Compare [[slide:sea-d]] with [[slide:group-c]] using 🧩. Which slide has one microbe that takes up much more space?
     4. Tap three microbes and look at their chips. Draw a food web that links them to algae, protists and fish.
 
 !!! think "Think about it"

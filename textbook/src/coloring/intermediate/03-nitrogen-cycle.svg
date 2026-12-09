@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 1000 1294" font-family="Nunito, Arial Rounded MT Bold, Arial, sans-serif" role="img" aria-labelledby="title desc">
   <title id="title">The nitrogen cycle</title>
-  <desc id="desc">Clockwise from nitrogen gas, Cappy fixes nitrogen to ammonia, Subo changes ammonia to nitrite, and Nitro can oxidize nitrite to nitrate. Other microbes reduce nitrate to nitrous oxide in several steps. Sprocket can reduce nitrous oxide to nitrogen gas.</desc>
+  <desc id="desc">Clockwise from nitrogen gas, Cappy fixes nitrogen to ammonia, Subo changes ammonia to nitrite, and nitrifying microbes oxidize nitrite to nitrate. Other microbes reduce nitrate to nitrous oxide in several steps. Sprocket can reduce nitrous oxide to nitrogen gas.</desc>
   <rect width="1000" height="1294" fill="white"/>
   <text x="62" y="126" font-size="58" font-weight="800" text-anchor="start" fill="black" stroke="none">The nitrogen cycle</text>
   <text x="65" y="182" font-size="27" font-weight="400" text-anchor="start" fill="black" stroke="none">Match each numbered form of nitrogen to a pencil in the key.</text>
@@ -122,7 +122,7 @@
         <path d="M-3.6 5.76 Q0 11.16 3.6 5.76" fill="none"/>
       </g>
     </g>
-    <text x="502" y="993" font-size="25" font-weight="700" text-anchor="middle" fill="black" stroke="none">Nitro</text>
+    <text x="502" y="993" font-size="25" font-weight="700" text-anchor="middle" fill="black" stroke="none">Nitrifiers</text>
     <path d="M490 641 Q431 630 419 586 Q461 586 490 625 Q472 581 474 550 Q503 572 508 615 Q523 552 566 534 Q566 590 516 628 Q554 598 587 603 Q559 637 515 643 Z"/>
     <path d="M431 649 Q463 629 493 640 Q514 630 538 638 Q552 637 572 650 Q520 661 431 649 Z"/>
     <text x="500" y="706" text-anchor="middle" font-size="23" fill="black" stroke="none">Water plants use ammonia</text>

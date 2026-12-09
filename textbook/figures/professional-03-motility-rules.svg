@@ -1,42 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="inherit" font-size="12">
-  <title>How Manitoba Micro turns a genome into a drawn shape and motion</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" font-family="inherit" font-size="13" role="img" aria-label="Flowchart showing how GTDB lineage determines body template and marker-gene rules in genotype() determine drawn motility">
+  <title>How the game assigns motility: lineage gives the template, marker-gene rules give the motion</title>
+  <rect width="820" height="350" fill="#ffffff"/>
   <defs>
-    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0,0 L10,5 L0,10 z" fill="#000"/>
+    <marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#222"/>
     </marker>
   </defs>
-  <rect width="720" height="300" fill="#fff"/>
-  <g fill="#f2f2f2" stroke="#000">
-    <rect x="20" y="30" width="190" height="60" rx="6"/>
-    <rect x="20" y="180" width="190" height="80" rx="6"/>
-    <rect x="270" y="30" width="200" height="60" rx="6"/>
-    <rect x="270" y="180" width="200" height="80" rx="6"/>
-    <rect x="530" y="100" width="170" height="110" rx="6" fill="#dddddd"/>
+  <!-- Boxes generously sized so zero text touches borders -->
+  <g stroke="#222" stroke-width="1.5" fill="#f3f3f3">
+    <rect x="20" y="26" width="210" height="68" rx="9"/>
+    <rect x="282" y="26" width="236" height="68" rx="9"/>
+    <rect x="20" y="198" width="210" height="86" rx="9"/>
+    <rect x="282" y="198" width="236" height="86" rx="9"/>
+    <rect x="572" y="102" width="230" height="122" rx="9" fill="#e2e2e2"/>
   </g>
-  <g fill="#000">
-    <text x="115" y="55" text-anchor="middle" font-weight="bold">GTDB lineage</text>
-    <text x="115" y="73" text-anchor="middle">phylum → class → … → genus</text>
-    <text x="115" y="203" text-anchor="middle" font-weight="bold">Annotated genes</text>
-    <text x="115" y="221" text-anchor="middle">KofamScan markers (x of n)</text>
-    <text x="115" y="239" text-anchor="middle">Bakta product counts</text>
-    <text x="370" y="55" text-anchor="middle" font-weight="bold">Body template</text>
-    <text x="370" y="73" text-anchor="middle">shape, length, width (µm)</text>
-    <text x="370" y="200" text-anchor="middle" font-weight="bold">genotype() rules</text>
-    <text x="370" y="218" text-anchor="middle">flagellum ≥6/10 (≥8 Bacteroidota)</text>
-    <text x="370" y="234" text-anchor="middle">gliding ≥3 · pili ≥3/5 · gas ≥3</text>
-    <text x="370" y="250" text-anchor="middle">none of these → drifter</text>
-    <text x="615" y="122" text-anchor="middle" font-weight="bold">Drawn microbe</text>
-    <text x="615" y="142" text-anchor="middle">polar flagellum: run–reverse–flick</text>
-    <text x="615" y="158" text-anchor="middle">peritrichous: run and tumble</text>
-    <text x="615" y="174" text-anchor="middle">glide · drift · hitch</text>
-    <text x="615" y="190" text-anchor="middle">gas vesicles, pili shown</text>
+  <!-- Arrows -->
+  <g stroke="#222" stroke-width="1.8" fill="none" marker-end="url(#mr)">
+    <line x1="230" y1="60" x2="278" y2="60"/>
+    <line x1="230" y1="241" x2="278" y2="241"/>
+    <path d="M518 60 C550 60 546 138 568 144"/>
+    <path d="M518 241 C550 241 546 186 568 180"/>
   </g>
-  <g stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#a3)">
-    <line x1="210" y1="60" x2="268" y2="60"/>
-    <line x1="210" y1="220" x2="268" y2="220"/>
-    <path d="M470,60 C505,60 505,130 528,130"/>
-    <path d="M470,220 C505,220 505,175 528,175"/>
+  <!-- Text -->
+  <g text-anchor="middle" fill="#222">
+    <text x="125" y="54" font-weight="bold">GTDB lineage</text>
+    <text x="125" y="75" font-size="12">phylum → class → … → genus</text>
+
+    <text x="400" y="54" font-weight="bold">Body template</text>
+    <text x="400" y="75" font-size="12">shape, length, width (µm)</text>
+    <text x="368" y="116" font-size="11.5" fill="#444">size scaled by (genome Mb / 3.5)^0.3, clamped 0.75–1.4</text>
+
+    <text x="125" y="224" font-weight="bold">Annotated genes</text>
+    <text x="125" y="246" font-size="12">KofamScan markers (x of n)</text>
+    <text x="125" y="266" font-size="12">Bakta product counts</text>
+
+    <text x="400" y="220" font-weight="bold">genotype() rules</text>
+    <text x="400" y="240" font-size="11.5">flagellum ≥ 6/10 (≥ 8 Bacteroidota)</text>
+    <text x="400" y="257" font-size="11.5">gliding ≥ 3 · pili ≥ 3/5 · gas ≥ 3</text>
+    <text x="400" y="274" font-size="11.5">none of these → drifter</text>
+
+    <text x="687" y="128" font-weight="bold">Drawn microbe</text>
+    <text x="687" y="150" font-size="12">polar flagellum: run–reverse–flick</text>
+    <text x="687" y="170" font-size="12">peritrichous: run and tumble</text>
+    <text x="687" y="190" font-size="12">glide · drift · hitch</text>
+    <text x="687" y="210" font-size="12">gas vesicles, pili shown</text>
   </g>
-  <text x="370" y="120" text-anchor="middle" fill="#333">size scaled by (genome Mb / 3.5)^0.3, 0.75–1.4</text>
-  <text x="360" y="290" text-anchor="middle" fill="#333">Neither step is an observation: both are inferences that microscopy could test.</text>
+  <text x="410" y="328" text-anchor="middle" font-size="12.5" fill="#444">Neither step is an observation: both are inferences that microscopy could test.</text>
 </svg>

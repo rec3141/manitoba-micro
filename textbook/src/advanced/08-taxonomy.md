@@ -1,12 +1,12 @@
 ---
 title: Naming and sorting microbes
 chapter: 8
-curriculum: [B12-4-02, B12-4-03, B12-4-04, B12-4-05, SCI.9.E.24, SCI.9.E.27]
+curriculum: [B12-4-02, B12-4-03, B12-4-04, B12-4-05, SCI.9.E.24]
 ---
 
 # Naming and sorting microbes
 
-Open a game card and you might meet Acidiparvus lacustris, a microbe with a proper Latin name. Open the next card and
+Open a game card and you might meet *Acidiparvus lacustris*, a microbe with a proper Latin name. Open the next card and
 you might meet "UBA955" or "MAG-120531". Why do some microbes get real names and others only codes? This chapter
 explains how scientists name living things and how the tree of life is built.
 It also explains why most microbes are still waiting for names.
@@ -25,8 +25,8 @@ Here is the full address of [[mag:dastool-semibin_040]], the top microbe in Lake
 | Class | Holophagae | a smaller branch of that phylum |
 | Order | Holophagales | |
 | Family | Holophagaceae | |
-| Genus | Acidiparvus | its closest named group |
-| Species | Acidiparvus lacustris | "lacustris" means "of lakes" |
+| Genus | *Acidiparvus* | its closest named group |
+| Species | *Acidiparvus lacustris* | "lacustris" means "of lakes" |
 
 A species name has two parts, the genus and a species word. This two-part system comes from the Swedish
 naturalist [Carl Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus). Names are written in italics in print, with
@@ -47,11 +47,14 @@ recent ancestor.
 
 ![A simplified tree of life, with phyla from the game](figures/advanced-08-tree.svg)
 
-Trees used to be built from shapes and chemistry. Today they are built from DNA. The more two genomes differ, the
-longer ago their lineages split. In the 1970s, Carl Woese's DNA trees revealed archaea as a separate domain.
+Trees used to be built from shapes and chemistry. Today they are built from DNA. Differences in DNA help scientists
+infer how lineages are related. Genes change at different rates, though, so dating a split needs extra assumptions.
+In the 1970s, Carl Woese's team compared ribosomal RNA and revealed archaea as a separate domain.
 
-In recent trees, the eukaryotes branch from within or beside the archaea. So, oddly, an archaeon like
-[[mag:sea-binette_518]] is in some ways a closer relative of yours than of [[mag:dastool-maxbin_001]].
+In recent trees, the eukaryotes branch from within or beside the archaea. Their closest known archaeal relatives
+are a group called the Asgard archaea. Your mitochondria, though, came from a bacterium that moved into that early
+cell. So, oddly, an archaeon like [[mag:sea-binette_518]] is in some ways a closer relative of yours than of
+[[mag:dastool-maxbin_001]].
 
 ## One gene that changed everything
 
@@ -78,7 +81,7 @@ hypothesis about relationships. Better data lead to a better hypothesis.
 ## GTDB: a tree built from genomes
 
 Most of the game's microbes have never been grown, so they cannot be studied the old way. Instead, the team used the
-[Genome Taxonomy Database](https://en.wikipedia.org/wiki/Genome_Taxonomy_Database), or GTDB.
+Genome Taxonomy Database, or [[term:GTDB]].
 
 GTDB is a tree built from hundreds of thousands of genomes. It uses about 120 genes that nearly all bacteria share.
 A program called GTDB-Tk finds those genes in a new MAG, then places it on the tree. The MAG gets the name of the
@@ -86,8 +89,8 @@ group it lands in.
 
 GTDB made big changes. It renamed whole phyla, so that names follow consistent rules. The phylum once called
 Proteobacteria is now Pseudomonadota. Cyanobacteria became Cyanobacteriota. It also split large groups that DNA
-showed were not one branch. That is why some game cards show genus names with letters, like Nitrospira_D or
-Methylobacter_C. The letter marks one branch of an old genus that was split.
+showed were not one branch. That is why some game cards show genus names with letters, like *Nitrospira_D* or
+*Methylobacter_C*. The letter marks one branch of an old genus that was split.
 
 !!! fact "Did you know?"
     The archaea that oxidize ammonia used to have their own phylum, Thaumarchaeota. In GTDB they are now a class
@@ -110,7 +113,7 @@ or genome where the group was first found. Here are some codes you will see in t
 These are not minor microbes. Several are among the most common on their slides. A code name tells you
 something important: scientists know this group exists, but have barely studied it.
 
-Since 2022, a new set of rules lets scientists name microbes from high-quality genome sequences alone. Someday many
+Since 2022, a new set of rules called SeqCode has been in use. It lets a high-quality genome sequence anchor a name. Someday many
 of these codes may get real names. Who knows, maybe a Manitoba student will name one.
 
 ## When genes jump between branches
@@ -138,7 +141,7 @@ The 95% line is a convenient rule, not a law of nature. Some groups blur across 
 species is so hard, especially for microbes.
 
 !!! note "Two microbes, one name"
-    The game has many genomes from the same genus: 24 named Polaribacter and 8 named Yoonia. Each is a different
+    The game has many genomes from the same genus: 24 named *Polaribacter* and 8 named *Yoonia*. Each is a different
     MAG, and many are different species. The game gives each its own nickname so you can tell them apart.
 
 ## The game's taxonomy map 🧩
@@ -146,12 +149,16 @@ species is so hard, especially for microbes.
 Press 🧩 on any slide to switch to the taxonomy map. It sorts the slide's microbes into nested boxes by
 phylum, then class, then family. The area of each box shows that group's share of all the cells.
 
-The map only names microbes you have already found. That makes it a guide to what you have yet to discover.
+The map names groups and microbes whether you have found them or not. A name appears once its box is big enough
+on screen, so zoom in to read smaller groups. The Microbe Log is different: it hides the names of microbes you
+have not found yet.
 
 !!! try "Try it in the game"
     Open [[slide:group-a]] and press 🧩. Which phylum has the biggest box? Now open [[slide:sea-b]] and press 🧩
     again. Which phylum is biggest there? Find [[mag:sea-binette_202]]. Which phylum holds it?
-    How big is its own box compared with the box for its whole group?
+    How big is its own box compared with the box for its whole group? Estimate what share of the map the largest
+    phylum box covers. Compare your estimate with that phylum's percentage in the 📒 Microbe Log. A phylum box adds
+    up many genomes, while a card describes just one.
 
 ## Data activity: phyla across slides
 
@@ -188,7 +195,7 @@ Why might a key built on traits split up relatives, or join strangers?
     **B12-4-03:** the dynamic nature of classification. **B12-4-04:** evidence used to classify organisms,
     including DNA analysis. **B12-4-05:** compare the characteristics of the domains Archaea, Bacteria and Eukarya.
     **Grade 9 (SCI.9.E.24):** evidence for early life, including molecular biological evidence.
-    **SCI.9.E.27:** common ancestor.
+    **SCI.9.E.25–28 (grouped in the crosswalk):** speciation and common ancestors.
 
 ## Careers
 
@@ -203,6 +210,8 @@ tools like GTDB, which thousands of researchers use every day.
 3. Explain how GTDB-Tk gives a name to a MAG that has never been grown.
 4. Why do so many common lake microbes have only code names?
 5. Why is the "can they breed together?" definition of species not useful for bacteria? What is used instead?
+6. Explain how speciation could produce two separate lineages from one common ancestor. Where would that split
+   appear on a phylogenetic tree?
 
 ## Learn more
 

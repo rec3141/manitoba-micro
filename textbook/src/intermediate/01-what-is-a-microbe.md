@@ -1,13 +1,13 @@
 ---
 title: What is a microbe?
 chapter: 1
-curriculum: [SCI.5.E.13, SCI.5.E.14, SCI.5.E.15, SCI.8.E.18, SCI.8.E.21, 6-1-06, 6-1-07, 8-1-02, 8-1-08]
+curriculum: [SCI.5.E.13, SCI.5.E.14, SCI.5.E.15, SCI.6.C.2, SCI.8.E.18, SCI.8.E.21, 6-1-06, 6-1-07, 8-1-02, 8-1-08]
 ---
 
 # What is a microbe?
 
-Scoop up one drop of water from Lake Winnipeg. It looks clear, but it is crowded.
-About a million tiny living things could be swimming and drifting in it.
+Scoop up one millilitre of water from Lake Winnipeg. That is about twenty drops. It looks clear, but it is crowded.
+About a million tiny living things could be swimming and drifting in it. Even one drop holds tens of thousands.
 A [[term:microbe]] is a living thing too small to see without a [[term:microscope]].
 This book is about the microbes that live in Manitoba's lakes, rivers and northern seas.
 
@@ -100,7 +100,8 @@ The game does not show viruses as creatures yet, but they are always there.
     1. Open the [[slide:group-b]] slide. Press 📒 **Microbe Log**. Which microbe has the most cells?
     2. Zoom out until you see the whole glass slide. Can you see any single microbe? Now zoom in to ×1000.
        At what zoom can you first tell one cell from another?
-    3. Find [[mag:dastool-semibin_449]] on the [[slide:group-c]] slide. Tap it. Does the card say it is a bacterium or an archaeon?
+    3. Find [[mag:dastool-semibin_449]] on the [[slide:group-c]] slide. It is rare, so look for it in the 📒 Log and press 🔍.
+       Tap it. Does the card say it is a bacterium or an archaeon?
 
 !!! think "Think about it"
     A microbe is one cell, and you are trillions of cells. Your body shares out jobs among
@@ -108,7 +109,8 @@ The game does not show viruses as creatures yet, but they are always there.
 
 ## Activity: how big is a million?
 
-Every slide in the game holds about a million microbes in 1 mL of water.
+The game draws about one million cells for one millilitre (1 mL) of water.
+At that density, a 0.05 mL drop would hold about 50,000 cells.
 To picture a million, work with a partner.
 Draw a square 1 centimetre wide on graph paper. Count how many fine pen dots fit inside it.
 Then work out how many squares you would need to draw a million dots.
