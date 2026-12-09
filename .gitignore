@@ -1,2 +1,4 @@
 tools/data/
 __pycache__/
+textbook/review/pages/
+textbook/review/figures-png/

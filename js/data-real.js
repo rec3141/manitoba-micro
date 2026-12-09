@@ -282,7 +282,7 @@ window.MM_REAL = {
    "nickname": "Lutty",
    "group": "Verrucomicrobiota",
    "domain": "Bacteria",
-   "color": "#68ed62",
+   "color": "#f8cb36",
    "mag": "dastool-metabat_783",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Luteolibacter;s__",
    "hello": "Hey, I'm Lutty, a Luteolibacter from Lake Winnipeg, where I'm about 3% of the cells. I grab particles with sticky hairs and break down knotted sugars from algae and plants.",
@@ -318,7 +318,8 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-vamb_3861": {
    "like": "nanopel",
@@ -444,7 +445,7 @@ window.MM_REAL = {
    "nickname": "Aurry",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#d062ed",
+   "color": "#f6a966",
    "mag": "dastool-lorbin_054",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__B-17B0;f__Aurantibacillaceae;g__Aurantibacillus;s__Aurantibacillus sp945887955",
    "hello": "Hey, I'm Aurry, an Aurantibacillus from Lake Winnipeg. I glide without a flagellum and top up energy with a light-powered pump. I recycle proteins and sugars from algae. Ask me about gliding!",
@@ -480,7 +481,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_8338": {
    "name": "\"UBA967\"",
@@ -532,7 +534,7 @@ window.MM_REAL = {
    "nickname": "Pano",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed7f62",
+   "color": "#ecd869",
    "mag": "dastool-comebin_687",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__Daejeonella;s__Daejeonella schmidteae_B",
    "hello": "Slide on over! I'm Pano, a Daejeonella. I'm one of the more common bacteria in Lake Winnipeg, and I glide instead of swimming.",
@@ -568,14 +570,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_4216": {
    "name": "\"M0103\"",
    "nickname": "Domino",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#626eed",
+   "color": "#efbe5e",
    "mag": "dastool-comebin_4216",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__M0103 sp947491305",
    "hello": "Hi, I'm Domino, from a lineage known only by its code name M0103. I glide, I use a light-powered pump, and I break down algae sugars in Lake Winnipeg.",
@@ -610,7 +613,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6626": {
    "like": "nanopel",
@@ -808,7 +812,7 @@ window.MM_REAL = {
    "name": "Polynucleobacter",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62ed79",
+   "color": "#c166f6",
    "mag": "dastool-comebin_4228",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Polynucleobacter;s__Polynucleobacter sp037139315",
    "genomeMb": 2.5,
@@ -842,7 +846,8 @@ window.MM_REAL = {
     "I make up about 1% of cells on the Lake Winnipeg slide, ranking 21st out of 91.",
     "I have genes to get energy from a sulfur compound in the water."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_3630": {
    "name": "Nitrotoga",
@@ -1051,7 +1056,7 @@ window.MM_REAL = {
    "nickname": "Mife",
    "group": "Verrucomicrobiota",
    "domain": "Bacteria",
-   "color": "#ed9c62",
+   "color": "#f9eb4c",
    "mag": "dastool-comebin_1186",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Luteolibacter;s__",
    "hello": "Hi, I'm Mife, a Luteolibacter from Lake Winnipeg. I can't swim, but I'm a busy decomposer that breaks down many kinds of sugar chains, and I have CRISPR to fight viruses.",
@@ -1086,14 +1091,15 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_004": {
    "name": "\"M2408\"",
    "nickname": "Kori",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#533df4",
+   "color": "#f4cc3a",
    "mag": "dastool-comebin_004",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M2408;s__",
    "hello": "Hey, I'm Kori, a gliding bacterium from Lake Winnipeg. I'm a decomposer that chops up proteins from dead plankton. I also carry a light-catching pump for bonus energy.",
@@ -1128,14 +1134,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_6405": {
    "name": "\"JABMMZ01\"",
    "nickname": "Hasu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7aed62",
+   "color": "#f19246",
    "mag": "dastool-comebin_6405",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__JABMMZ01;s__JABMMZ01 sp044341025",
    "hello": "Hello, I'm Hasu, from a group so new it only has code names (UBA955). I drift in Lake Winnipeg and use a light-powered pump for extra energy.",
@@ -1169,7 +1176,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_7335": {
    "name": "Ferruginibacter",
@@ -1262,7 +1270,7 @@ window.MM_REAL = {
    "nickname": "Robo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ede762",
+   "color": "#f6b366",
    "mag": "dastool-comebin_5793",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Ignavibacteria;o__Kapaibacteriales;f__UBA961;g__UBA961;s__UBA961 sp049317525",
    "hello": "Hey, I'm Robo, a Kapaibacteriales bacterium from Lake Winnipeg. I'm a consumer that eats sugars, but my light pump turns sunlight into a little bonus energy.",
@@ -1296,7 +1304,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6693": {
    "name": "Pollutibacter",
@@ -1507,7 +1516,7 @@ window.MM_REAL = {
    "nickname": "Perry",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed62d1",
+   "color": "#f9ae45",
    "mag": "dastool-lorbin_028",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_D;g__Pernthalerella;s__Pernthalerella communis",
    "hello": "A little bit of everything! I'm Perry, a Pernthalerella. I swim, I eat food from the water, and I can catch sunlight with a purple-bacteria style light kit.",
@@ -1543,7 +1552,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_074": {
    "name": "\"CAIRTT01\"",
@@ -1630,7 +1640,7 @@ window.MM_REAL = {
    "nickname": "Piju",
    "group": "Verrucomicrobiota",
    "domain": "Bacteria",
-   "color": "#9062ed",
+   "color": "#f1da73",
    "mag": "dastool-comebin_5984",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Luteolibacter;s__Luteolibacter sp044354135",
    "hello": "Hey, I'm Piju, a Luteolibacter from Lake Winnipeg and Winnipeg's rivers. I'm a round drifter that grabs bits with tiny hairs. I break down plant sugars and make many special chemicals.",
@@ -1664,7 +1674,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-vamb_045": {
    "name": "Fimbriimonas",
@@ -1754,7 +1765,7 @@ window.MM_REAL = {
    "nickname": "Piha",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62aeed",
+   "color": "#eec176",
    "mag": "dastool-comebin_1281",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__M0103 sp945868555",
    "hello": "Hey, I'm Piha, a gliding bacterium in Lake Winnipeg. I have two light-catching proteins for extra energy and many color genes, but I still eat leftovers from algae.",
@@ -1786,7 +1797,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_1414": {
    "name": "Pernthalerella",
@@ -1836,7 +1848,7 @@ window.MM_REAL = {
    "nickname": "Fema",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#dc3df4",
+   "color": "#f7a86d",
    "mag": "dastool-semibin_022",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
    "hello": "I'm Fema, from Lake Winnipeg. Orange colours paint my body. I glide on surfaces. I catch light for extra energy. I break down shells and starch as a decomposer.",
@@ -1872,14 +1884,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_337": {
    "name": "Rhodoferax",
    "nickname": "Mivi",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62edb3",
+   "color": "#d163fa",
    "mag": "dastool-comebin_337",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Rhodoferax;s__Rhodoferax sp945861195",
    "hello": "Hi, I'm Mivi, a Rhodoferax from Lake Winnipeg. I'm a decomposer with a bonus: a purple pigment that captures light. And I swim toward food using a flagellum and chemical 'smell'.",
@@ -1920,7 +1933,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_5024": {
    "like": "nanopel",
@@ -1963,7 +1977,7 @@ window.MM_REAL = {
    "nickname": "Bean",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#3d3ef4",
+   "color": "#f8a436",
    "mag": "dastool-comebin_272",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__UBA12327;f__UBA12327;g__AcAMD-2;s__",
    "hello": "Hey, I'm Bean. My genome is small and came out in one piece. I drift in Lake Winnipeg and Hudson Bay, using a light-powered pump for bonus energy.",
@@ -2000,7 +2014,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-semibin_028": {
    "name": "\"REEB421\"",
@@ -2175,7 +2190,7 @@ window.MM_REAL = {
    "nickname": "Zami",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ad62ed",
+   "color": "#f25498",
    "mag": "dastool-semibin_041",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__JAIPAN01;s__JAIPAN01 sp947458775",
    "hello": "Hello, I'm Zami, a bacterium in Lake Winnipeg. I glide without a flagellum, a whip-like tail. I catch light for energy. I can break up the signals other bacteria use to talk.",
@@ -2210,7 +2225,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "dastool-comebin_389": {
    "like": "limnocyl",
@@ -2504,7 +2520,7 @@ window.MM_REAL = {
    "nickname": "Miko",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7e62ed",
+   "color": "#f49c3a",
    "mag": "dastool-comebin_3336",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA952;s__",
    "hello": "Hey, I'm Miko, a drifting bacterium from Lake Winnipeg. I have a light-powered pump and orange pigments. Most of my genes are a mystery, so you can help me wonder!",
@@ -2539,14 +2555,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_9360": {
    "name": "Lacustribacter",
    "nickname": "Laccy",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#6fed62",
+   "color": "#b747e8",
    "mag": "dastool-metabat_9360",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Lacustribacter;s__Lacustribacter communis",
    "hello": "Hey, I'm Laccy! My science name means 'common lake microbe'. I'm one of the most common microbes in Manitoba lakes and rivers. I catch light with a purple colour.",
@@ -2580,7 +2597,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_6291": {
    "name": "\"QWPT01\"",
@@ -2672,7 +2690,7 @@ window.MM_REAL = {
    "nickname": "Femi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#e9ed62",
+   "color": "#eeae76",
    "mag": "dastool-comebin_1314",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__CAIKLP01;s__CAIKLP01 sp044349915",
    "hello": "Hey, I'm Femi! I'm a gliding bacterium from Lake Winnipeg and other Manitoba lakes. I eat starch and sugars, catch a little light energy, and pump out arsenic.",
@@ -2708,7 +2726,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-vamb_295_sub": {
    "name": "\"UBA953\"",
@@ -2882,7 +2901,7 @@ window.MM_REAL = {
    "name": "Planktophila",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#9ded62",
+   "color": "#f9914c",
    "mag": "dastool-lorbin_261",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Nanopelagicales;f__Nanopelagicaceae;g__Planktophila;s__",
    "genomeMb": 1.3,
@@ -2909,7 +2928,8 @@ window.MM_REAL = {
     "We can't make some vitamins and building blocks. We depend on other microbes, so labs struggle to grow us.",
     "I break down starch-like sugars with special enzymes, and algae often release that food."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_621": {
    "name": "Phenylobacterium",
@@ -3206,7 +3226,7 @@ window.MM_REAL = {
    "nickname": "Juza",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c8f43d",
+   "color": "#f54988",
    "mag": "dastool-lorbin_145",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Aquirufa;s__Aquirufa fluvialis_A",
    "hello": "Hi! I'm Juza, an Aquirufa from Lake Winnipeg. My relatives are red freshwater bacteria. I glide over surfaces, eat sugars from algae, and catch extra energy from sunlight.",
@@ -3241,7 +3261,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "dastool-comebin_216": {
    "name": "\"JJ008\"",
@@ -3291,7 +3312,7 @@ window.MM_REAL = {
    "nickname": "Viha",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62edbd",
+   "color": "#efb55e",
    "mag": "dastool-comebin_3731",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Ignavibacteria;o__Kapaibacteriales;f__Kapaibacteriaceae;g__UBA10438;s__UBA10438 sp030830285",
    "hello": "Hey, I'm Viha! I drift in Winnipeg's rivers and Lake Winnipeg. I use a light-powered pump, breathe oxygen and keep a CRISPR memory of viruses.",
@@ -3325,7 +3346,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6443": {
    "name": "\"SXXZ01\"",
@@ -3571,7 +3593,7 @@ window.MM_REAL = {
    "nickname": "Terry",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ad3df4",
+   "color": "#c75bf2",
    "mag": "dastool-comebin_458",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__Terripilifer;s__Terripilifer sp945878875",
    "hello": "Hello, I'm Terry, a Terripilifer. I swim with a flagellum and catch light with a purple pigment. I can also pull phosphorus out of tough chemicals.",
@@ -3608,14 +3630,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_3782": {
    "name": "Stagnihabitans",
    "nickname": "Stagi",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62ed8f",
+   "color": "#f14dc5",
    "mag": "dastool-comebin_3782",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Stagnihabitans;s__Stagnihabitans antarcticus_A",
    "hello": "Hello! I'm Stagi. I eat food like an animal, but I also have a purple light-catching system to boost my energy. I don't make oxygen, unlike plants and cyanobacteria.",
@@ -3653,7 +3676,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can make vitamin B12, which many of my neighbours need but cannot make."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "red"
   },
   "dastool-comebin_6457": {
    "name": "\"CAIMNF01\"",
@@ -3923,7 +3947,7 @@ window.MM_REAL = {
    "nickname": "Zephyr",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#8962ed",
+   "color": "#f6c45f",
    "mag": "dastool-comebin_3982",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__UBA5976;g__AcAMD-5;s__AcAMD-5 sp002293025",
    "hello": "Hey, I'm Zephyr, one of the most common bacteria in lakes. I have two kinds of light-catching proteins and a golden pigment. I'm a top-20 microbe in Manitoba lakes. Ask me why tiny genomes win!",
@@ -3958,7 +3982,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "golden"
   },
   "dastool-comebin_6621_sub": {
    "name": "Ferruginibacter",
@@ -4007,7 +4032,7 @@ window.MM_REAL = {
    "nickname": "Jubo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed628d",
+   "color": "#e88f47",
    "mag": "dastool-metabat_10997_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__UBA4408;f__UBA4408;g__CAIKXD01;s__",
    "hello": "Hey, I'm Jubo, a common lake bacterium in Manitoba. I pump with sunlight, glide on surfaces and carry lots of lock-and-key defence systems. Ask me about any of them!",
@@ -4042,14 +4067,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6225": {
    "like": "synecho",
    "name": "Cyanobium",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#62b5ed",
+   "color": "#49f5d0",
    "mag": "dastool-comebin_6225",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Cyanobium;s__Cyanobium sp044235655",
    "genomeMb": 2.7,
@@ -4078,14 +4104,15 @@ window.MM_REAL = {
     "I collect light with antenna packs full of a blue pigment.",
     "I am about 0.75% of cells in the Manitoba Lakes slide, ranking 20th of 120 microbes there."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-comebin_2991": {
    "name": "Capilliphycus",
    "nickname": "Cappy",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#e0f43d",
+   "color": "#62ebe0",
    "mag": "dastool-comebin_2991",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcoleaceae;g__Capilliphycus;s__Capilliphycus robustus",
    "hello": "Hey, I'm Cappy, a cyanobacterium that does photosynthesis and nitrogen fixation, turning nitrogen gas from the air into ammonia that living things can use. I also float on gas vesicles!",
@@ -4129,7 +4156,8 @@ window.MM_REAL = {
     "I have nitrogenase genes, so I can turn nitrogen gas from the air into food.",
     "I make gas vesicles, tiny protein balloons that help me float up toward the light."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-semibin_030": {
    "name": "\"JAIBBG01\"",
@@ -4178,7 +4206,7 @@ window.MM_REAL = {
    "nickname": "Twig",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62edac",
+   "color": "#faa763",
    "mag": "dastool-comebin_5317",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__Pollutibacter sp046317915",
    "hello": "Hey, I'm Twig, a Pollutibacter! I'm a decomposer in Manitoba's prairie lakes, especially where cyanobacteria blooms happen. I glide, catch a bit of sunlight, and chop up gooey sugars other microbes leave behind.",
@@ -4214,7 +4242,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_084": {
    "name": "\"UBA955\"",
@@ -4301,7 +4330,7 @@ window.MM_REAL = {
    "name": "Synechococcus",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#93ed62",
+   "color": "#33f4ca",
    "mag": "dastool-comebin_998",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Synechococcus_D;s__Synechococcus_D lacustris",
    "genomeMb": 2.5,
@@ -4332,7 +4361,8 @@ window.MM_REAL = {
     "My orange protein protects me from too much sunlight, like sunglasses.",
     "I'm a producer at the base of the lake food web; tiny grazers eat me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-lorbin_231": {
    "name": "\"JBKCUI01\"",
@@ -4504,7 +4534,7 @@ window.MM_REAL = {
    "nickname": "Sprinkle",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#62ed7d",
+   "color": "#eeb876",
    "mag": "dastool-comebin_4125_sub",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__UBA2093;s__UBA2093 sp044342185",
    "hello": "Hello! I'm Sprinkle, a lake and river bacterium. I carry two light-catching proteins, which help me gather energy from sunlight while I eat food in Manitoba's lakes and rivers.",
@@ -4538,7 +4568,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6223": {
    "name": "\"JBKCUI01\"",
@@ -4845,7 +4876,7 @@ window.MM_REAL = {
    "nickname": "Plani",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#56f43d",
+   "color": "#4de9c7",
    "mag": "dastool-vamb_534",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcoleaceae;g__Planktothrix;s__Planktothrix agardhii",
    "hello": "Hey, I'm Plani, a Planktothrix cyanobacterium. I'm 6.5% of cells in Winnipeg's rivers, top of the list. I use photosynthesis, making food from light. I float on gas bubbles. I make many special chemicals.",
@@ -4889,7 +4920,8 @@ window.MM_REAL = {
     "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-comebin_4284": {
    "name": "\"CAIWHF01\"",
@@ -5025,7 +5057,7 @@ window.MM_REAL = {
    "nickname": "Kipa",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c362ed",
+   "color": "#f57a50",
    "mag": "dastool-comebin_6520",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
    "hello": "Hey, I'm Kipa, a Ferruginibacter in Manitoba lakes. I glide on surfaces and catch light with a light-powered pump. Special enzymes help me cut up slime made by algae and bacteria.",
@@ -5061,7 +5093,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "rusty"
   },
   "dastool-metabat_902": {
    "name": "\"UBA956\"",
@@ -5147,7 +5180,7 @@ window.MM_REAL = {
    "nickname": "Phnomi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#627ced",
+   "color": "#f59842",
    "mag": "dastool-comebin_1368",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Phnomibacter;s__",
    "hello": "Hi, I'm Phnomi, a gliding bacterium from lakes across Manitoba. I break down tough shell material and many plant sugars, recycling them for the rest of the lake.",
@@ -5182,7 +5215,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_2308": {
    "name": "Aureliella",
@@ -5361,7 +5395,7 @@ window.MM_REAL = {
    "nickname": "Rovi",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#7e3df4",
+   "color": "#eebc76",
    "mag": "dastool-metabat_769",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Rhodoluna;s__",
    "hello": "Hey, I'm Rovi, a Rhodoluna from Manitoba lakes. I have a small streamlined genome and a light-powered proton pump.",
@@ -5396,14 +5430,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_101_sub": {
    "name": "Hahnella",
    "nickname": "Pago",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62ed6c",
+   "color": "#c96df7",
    "mag": "dastool-lorbin_101_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp018401615",
    "hello": "Hello! I'm Pago, a Hahnella. I catch light with a purple pigment. I carry RuBisCO, the enzyme plants use to turn carbon dioxide into sugar. I swim with a flagellum.",
@@ -5438,7 +5473,8 @@ window.MM_REAL = {
     "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
     "My genome has the genes to build a flagellum, a tail that spins like a propeller."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-lorbin_103": {
    "name": "\"F1-60-MAGs027\"",
@@ -5526,7 +5562,7 @@ window.MM_REAL = {
    "nickname": "Suma",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#d3ed62",
+   "color": "#f9ac54",
    "mag": "dastool-metabat_796",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__CAIKAF01;f__CAIKAF01;g__CAIKAF01;s__CAIKAF01 sp903837495",
    "hello": "Hey, I'm Suma! My genome is 100% complete, yet my group has only a code name, CAIKAF01. I drift, use a light-powered pump, and make mystery chemicals.",
@@ -5561,14 +5597,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6142": {
    "name": "\"UBA5976\"",
    "nickname": "Boba",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#df62ed",
+   "color": "#eda670",
    "mag": "dastool-comebin_6142",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__UBA5976;g__UBA5976;s__UBA5976 sp903951185",
    "hello": "I'm Boba, a thrifty lake bacterium. I drift in Manitoba lakes and rivers. In prairie bloom lakes I'm one of the top ten most common microbes. Two light-catching proteins boost my energy.",
@@ -5603,7 +5640,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_2570": {
    "name": "\"OMIW01\"",
@@ -5654,7 +5692,7 @@ window.MM_REAL = {
    "nickname": "Piza",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed8e62",
+   "color": "#f59842",
    "mag": "dastool-comebin_5557",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__",
    "hello": "Hey, I'm Piza, a Pollutibacter from Manitoba lakes. My name sounds like pollution, but I'm a decomposer with a huge set of sugar-cutting enzymes and a light pump.",
@@ -5690,7 +5728,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_817": {
    "name": "Luteolibacter",
@@ -5738,7 +5777,7 @@ window.MM_REAL = {
    "name": "Limnohabitans",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#6ef43d",
+   "color": "#b35eef",
    "mag": "dastool-comebin_4029_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Limnohabitans;s__Limnohabitans simekii",
    "genomeMb": 2.6,
@@ -5770,7 +5809,8 @@ window.MM_REAL = {
     "I have genes for an enzyme that breaks urea apart to get nitrogen, a nutrient every cell needs.",
     "Protists (single-celled hunters) graze on me, passing algae food up the food web."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_1399": {
    "name": "\"CALRBF01\"",
@@ -5946,7 +5986,7 @@ window.MM_REAL = {
    "nickname": "Patty",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed88",
+   "color": "#eec576",
    "mag": "dastool-metabat_738",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Patiriisocius;s__",
    "hello": "Hello! I'm Patty, a gliding bacterium. My genus was first found on a sea star, but I live in Manitoba lakes. I glide, break down proteins and clean up a greenhouse gas.",
@@ -5978,7 +6018,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_296": {
    "name": "Verrucolacustris",
@@ -6024,7 +6065,7 @@ window.MM_REAL = {
    "name": "Cyanobium",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#628eed",
+   "color": "#33f4ed",
    "mag": "dastool-comebin_6412",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Cyanobium_A;s__Cyanobium_A usitatum",
    "genomeMb": 2.8,
@@ -6055,14 +6096,15 @@ window.MM_REAL = {
     "I have an orange protein that acts like sunscreen. It safely gets rid of extra light energy.",
     "Some of my genes let me use urea, a nitrogen-containing waste, as a nitrogen source."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-lorbin_039": {
    "name": "Hahnella",
    "nickname": "Haju",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#b6ed62",
+   "color": "#cb62eb",
    "mag": "dastool-lorbin_039",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp039800345",
    "hello": "Hello! I'm Haju, a Hahnella. I catch light with a purple pigment, a cousin of chlorophyll, but I don't make oxygen. I also eat food and get energy from sulfur.",
@@ -6099,7 +6141,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-lorbin_079": {
    "name": "Hydrogenophaga",
@@ -6148,7 +6191,7 @@ window.MM_REAL = {
    "nickname": "Feju",
    "group": "Planctomycetota",
    "domain": "Bacteria",
-   "color": "#62edd3",
+   "color": "#f59550",
    "mag": "dastool-comebin_738",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__BJ22;s__",
    "hello": "Hey, I'm Feju, a Planctomycete. Most bacteria split in half, but my relatives reproduce by budding. I also carry a light-powered pump and a set of unusual chemical recipes in my genes.",
@@ -6186,7 +6229,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_046": {
    "name": "Fimbriimonas",
@@ -6321,7 +6365,7 @@ window.MM_REAL = {
    "nickname": "Gloeoci",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#ed6293",
+   "color": "#5eefe5",
    "mag": "dastool-lorbin_146",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Gloeocapsaceae;g__Gloeocapsa;s__",
    "hello": "Hi, I'm Gloeoci, a Gloeocapsa, one of the cyanobacteria. I do photosynthesis with blue-green colours. I keep time with a daily clock. Ask me about making oxygen!",
@@ -6358,14 +6402,15 @@ window.MM_REAL = {
     "I carry photosystem genes, so I make food from sunlight and give off oxygen.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-metabat_8400_sub": {
    "name": "\"OMII01\"",
    "nickname": "Rota",
    "group": "Bdellovibrionota",
    "domain": "Bacteria",
-   "color": "#3db3f4",
+   "color": "#eae35b",
    "mag": "dastool-metabat_8400_sub",
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMII01;g__OMII01;s__",
    "hello": "Hey, I'm Rota from a group so new it only has code names. I swim with a flagellum, catch light with a pump, and most of my genes are a mystery.",
@@ -6400,14 +6445,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "My genome has the genes to build a flagellum, a tail that spins like a propeller."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_4689": {
    "name": "\"JJ008\"",
    "nickname": "Zaju",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#e4ed62",
+   "color": "#f9a04c",
    "mag": "dastool-comebin_4689",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__",
    "hello": "Hey, I'm Zaju, a gliding bacterium from Manitoba lakes. I break down the hard shells of tiny water animals and use a light pump for extra energy. Ask me about recycling shells!",
@@ -6443,14 +6489,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_7721": {
    "name": "Hahnella",
    "nickname": "Pino",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#cd62ed",
+   "color": "#c570ed",
    "mag": "dastool-metabat_7721",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp945877235",
    "hello": "Hello! I'm Pino, a rod-shaped bacterium that breathes oxygen but also catches light with a purple pigment. I'm a rare member of the Manitoba Lakes water community.",
@@ -6489,14 +6536,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-vamb_691": {
    "name": "Hahnella",
    "nickname": "Tako",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#3df495",
+   "color": "#c570ed",
    "mag": "dastool-vamb_691",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp018402635",
    "hello": "Hello! I'm Tako, a Hahnella that breathes oxygen but also catches light with a purple pigment. I carry RuBisCO, the same enzyme plants use to turn carbon dioxide into sugar.",
@@ -6533,14 +6581,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_4473": {
    "name": "\"UKL13-2\"",
    "nickname": "Mate",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed7d62",
+   "color": "#c25bea",
    "mag": "dastool-comebin_4473",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Usitatibacteraceae;g__UKL13-2;s__UKL13-2 sp001602455",
    "hello": "Hello, I'm Mate from Manitoba lakes! I swim with a flagellum, steer toward food, and carry genes for a purple light-catching pigment. Only part of my genome was found, so I'm a puzzle.",
@@ -6578,7 +6627,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_6552": {
    "name": "\"JAGRPD01\"",
@@ -6747,7 +6797,7 @@ window.MM_REAL = {
    "nickname": "Mita",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f4c33d",
+   "color": "#fae863",
    "mag": "dastool-metabat_10163",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__",
    "hello": "Hey, I'm Mita from the Crocinitomicaceae family! I glide instead of swimming, cut up proteins and sugars, and carry a sunlight pump. I'm rare but busy in Manitoba lakes.",
@@ -6782,7 +6832,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_6207": {
    "name": "\"OMII01\"",
@@ -6875,7 +6926,7 @@ window.MM_REAL = {
    "nickname": "Vigo",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#f43d58",
+   "color": "#47e8c2",
    "mag": "dastool-comebin_706",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Vampirovibrionia;o__LMEP-6097;f__LMEP-6097;g__JAJTHA01;s__",
    "hello": "I'm Vigo, a rare swimmer in Manitoba lakes. I belong to a branch of the cyanobacteria family tree that lost photosynthesis. No sunshine needed, I find my food instead!",
@@ -6909,14 +6960,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-comebin_6288": {
    "name": "Pollutibacter",
    "nickname": "Tapi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#629fed",
+   "color": "#f6a157",
    "mag": "dastool-comebin_6288",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__Pollutibacter sp041167815",
    "hello": "Hello, I'm Tapi, a Pollutibacter. I glide over surfaces and break down tough plant and algae sugars like pectin. I also use a light-driven pump for bonus energy.",
@@ -6951,14 +7003,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_3730": {
    "name": "\"UBA952\"",
    "nickname": "Goza",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c8ed62",
+   "color": "#f89d2f",
    "mag": "dastool-comebin_3730",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA952;s__UBA952 sp947500755",
    "hello": "Hi, I'm Goza, a gliding bacterium in the Bacteroidota group. No flagellum for me: I slide along surfaces. I break down proteins and sugars left over from other living things.",
@@ -6994,14 +7047,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_117": {
    "name": "\"JBBRCC01\"",
    "nickname": "Zavi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f03df4",
+   "color": "#f9923e",
    "mag": "dastool-comebin_117",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Flexibacteraceae;g__JBBRCC01;s__",
    "hello": "Hey, I'm Zavi, a gliding bacterium living in the water of the game's Manitoba Lakes slide. I slide on surfaces and chop up big sugar molecules from plants and algae.",
@@ -7037,7 +7091,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_057": {
    "name": "Aquiluna",
@@ -7615,7 +7670,7 @@ window.MM_REAL = {
    "nickname": "Kernel",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f4ab3d",
+   "color": "#f9f154",
    "mag": "dastool-metabat_403",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylopumilus_A;s__Methylopumilus_A sp040383445",
    "hello": "Hey, I'm Kernel, a Methylopumilus from the Red and Assiniboine rivers. I live on molecules with just one carbon atom, and my genome is tiny and streamlined.",
@@ -7647,7 +7702,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_1113": {
    "name": "\"JAFLCP01\"",
@@ -7791,7 +7847,7 @@ window.MM_REAL = {
    "nickname": "Mochi",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#62b1ed",
+   "color": "#69f3d8",
    "mag": "dastool-comebin_443",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Vampirovibrionia;o__LMEP-6097;f__LMEP-6097;g__CAIYXB01;s__",
    "hello": "Hey, I'm Mochi, a Vampirovibrionia bacterium. I'm related to cyanobacteria, the green bloom-makers, but my genome has no photosynthesis genes. I swim and eat leftover food in Winnipeg's rivers.",
@@ -7823,7 +7879,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome has the genes to build a flagellum, a tail that spins like a propeller."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-lorbin_168": {
    "name": "\"TMED14\"",
@@ -7872,7 +7929,7 @@ window.MM_REAL = {
    "nickname": "Glimmer",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#d93df4",
+   "color": "#f59e42",
    "mag": "dastool-comebin_1249",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__CAIKAF01;f__CAIKAF01;g__JANWKQ01;s__",
    "hello": "Hello, I'm Glimmer, a Bacteroidota bacterium from Winnipeg's rivers. My order and genus have code names because scientists have only read my DNA, never grown me. I recycle proteins from dead cells.",
@@ -7904,7 +7961,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-vamb_6479": {
    "name": "Pollutibacter",
@@ -8119,7 +8177,7 @@ window.MM_REAL = {
    "nickname": "Kino",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#3de2f4",
+   "color": "#f59349",
    "mag": "dastool-comebin_6258",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Steroidobacterales;f__Steroidobacteraceae;g__UBA964;s__UBA964 sp039799645",
    "hello": "Hello, I'm Kino, a Steroidobacteraceae bacterium from the Red and Assiniboine rivers. I swim with a flagellum and get energy from sulfur. I also carry genes for a purple light-catching pigment.",
@@ -8154,7 +8212,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_2573": {
    "name": "\"Arctic95D-9\"",
@@ -8201,7 +8260,7 @@ window.MM_REAL = {
    "nickname": "Zaro",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#aa62ed",
+   "color": "#f1a44d",
    "mag": "dastool-comebin_1127",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Lutibacter;s__",
    "hello": "Hey, I'm Zaro, a gliding Lutibacter from the Red and Assiniboine rivers. I carry lots of enzymes for cutting up plant and algae sugars, and most of my relatives live in the sea!",
@@ -8234,14 +8293,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_5111": {
    "name": "\"GCA-2747695\"",
    "nickname": "Mipi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df466",
+   "color": "#e99c54",
    "mag": "dastool-comebin_5111",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-2747695;s__",
    "hello": "Hey, I'm Mipi, a gliding bacterium in the Red and Assiniboine rivers. I break down starch and other sugars, and I can turn a planet-warming gas into nitrogen gas.",
@@ -8274,7 +8334,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_7060": {
    "name": "\"TH5893\"",
@@ -8648,7 +8709,7 @@ window.MM_REAL = {
    "nickname": "Pisu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62c3ed",
+   "color": "#f1b446",
    "mag": "dastool-comebin_6523",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Parvicellaceae;g__JBKHVV01;s__",
    "hello": "I'm Pisu, a gliding bacterium in the Red and Assiniboine rivers. I recycle leftover proteins and sugars. I make pigments that may protect me from sunlight.",
@@ -8681,7 +8742,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-lorbin_174": {
    "name": "Arenimonas",
@@ -8849,7 +8911,7 @@ window.MM_REAL = {
    "nickname": "Zalu",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#3d59f4",
+   "color": "#bc57ee",
    "mag": "dastool-lorbin_047",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_E;g__UBA3064;s__UBA3064 sp005787245",
    "hello": "Hey, I'm Zalu from Winnipeg's rivers! I catch light with a purple pigment but make no oxygen. I still eat food from the water. I swim, store food pearls, and snack on sulfur.",
@@ -8887,14 +8949,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_5303": {
    "name": "\"CAYPEC01\"",
    "nickname": "Zama",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#a0ed62",
+   "color": "#f0bb3e",
    "mag": "dastool-comebin_5303",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__CAYPEC01;f__CAYPEC01;g__CAYPEC01;s__",
    "hello": "Hello, I'm Zama, a gliding Bacteroidota from the Red and Assiniboine rivers. My whole order is known only as CAYPEC01. I glide with special motor proteins and eat proteins using enzymes that cut them.",
@@ -8927,7 +8990,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_6538": {
    "name": "\"UBA967\"",
@@ -9018,7 +9082,7 @@ window.MM_REAL = {
    "nickname": "Misu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#edc162",
+   "color": "#f1a74d",
    "mag": "dastool-maxbin_368",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Rhodothermia;o__Balneolales;f__HLUCCA01;g__CAMTWZ01;s__",
    "hello": "I'm Misu, a river drifter from Winnipeg. I break down starch and plant gums that algae and plants leave behind. That recycles food for the river.",
@@ -9051,7 +9115,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_2588": {
    "name": "\"JABMMZ01\"",
@@ -9097,7 +9162,7 @@ window.MM_REAL = {
    "nickname": "Felu",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#3df44e",
+   "color": "#f9ad5b",
    "mag": "dastool-comebin_243_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp041171045",
    "hello": "Hey, I'm Felu from Winnipeg's rivers. I catch light with a purple cousin of chlorophyll, but unlike plants and algae my kind of photosynthesis does not make oxygen.",
@@ -9134,7 +9199,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_224": {
    "name": "\"UBA953\"",
@@ -9351,7 +9417,7 @@ window.MM_REAL = {
    "name": "Microcystis",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#f47c3d",
+   "color": "#57eee9",
    "mag": "dastool-lorbin_032",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcystaceae;g__Microcystis;s__Microcystis sp002282935",
    "genomeMb": 5.4,
@@ -9386,7 +9452,8 @@ window.MM_REAL = {
     "I carry genes for a toxin that can harm the liver of animals and people. That is why green scummy water should be avoided.",
     "Too much phosphorus and nitrogen from farms, lawns and sewage feeds blooms like mine in Lake Winnipeg."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-metabat_11499": {
    "name": "\"JAIETH01\"",
@@ -9561,7 +9628,7 @@ window.MM_REAL = {
    "nickname": "Feha",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#eddd62",
+   "color": "#f7d96d",
    "mag": "dastool-comebin_090",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__JJ008 sp041738795",
    "hello": "Hey, I'm Feha, a gliding bacterium from the Red and Assiniboine rivers. I recycle tough plant and insect material. I catch a bit of light energy with a light-powered pump.",
@@ -9596,7 +9663,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-lorbin_301": {
    "name": "\"MWH-TA3\"",
@@ -9682,7 +9750,7 @@ window.MM_REAL = {
    "nickname": "Rivi",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed6462",
+   "color": "#bb70ed",
    "mag": "dastool-comebin_1100",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__UBA5518;g__UBA5518;s__",
    "hello": "Hey, I'm Rivi from the Red and Assiniboine rivers. I swim with a flagellum, catch light with a purple colour, and keep a CRISPR record of past virus attacks.",
@@ -9723,7 +9791,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-lorbin_141": {
    "name": "\"JABMMZ01\"",
@@ -9892,7 +9961,7 @@ window.MM_REAL = {
    "nickname": "Pigo",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#edaf62",
+   "color": "#f3ad62",
    "mag": "dastool-comebin_246",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingorhabdus_B;s__Sphingorhabdus_B sp027490455",
    "hello": "Hey, I'm Pigo, a drifting bacterium from the Red and Assiniboine rivers. I have a light pump, store a fat-like fuel for later, and break down tough plant sugars.",
@@ -9929,14 +9998,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_5962": {
    "name": "Rubrivivax",
    "nickname": "Rubby",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#8762ed",
+   "color": "#c345f9",
    "mag": "dastool-comebin_5962",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Rubrivivax;s__",
    "hello": "Hello, I'm Rubby, a Rubrivivax. I can use light for energy without making oxygen. I can also breathe oxygen and eat food from the water. I swim around Winnipeg's rivers.",
@@ -9975,14 +10045,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_362": {
    "name": "Terripilifer",
    "nickname": "Febo",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#42f43d",
+   "color": "#ad4de9",
    "mag": "dastool-comebin_362",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__Terripilifer;s__",
    "hello": "Hey, I'm Febo, a river drifter with lots of tricks. I catch light with a purple pigment and get energy from sulfur. I break tough molecules for nutrients and send chemical messages to neighbours.",
@@ -10021,14 +10092,15 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-lorbin_160": {
    "name": "Aurantimicrobium",
    "nickname": "Tavi",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#ed628f",
+   "color": "#e9914d",
    "mag": "dastool-lorbin_160",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aurantimicrobium;s__",
    "hello": "I'm Tavi, an orange Aurantimicrobium drifting in Winnipeg's rivers. I break down starch and the tough stuff in shells. My orange colours may protect me from bright sun.",
@@ -10060,14 +10132,15 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_1015": {
    "name": "\"ELB16-189\"",
    "nickname": "Luro",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62b8ed",
+   "color": "#f0973e",
    "mag": "dastool-comebin_1015",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Cyclobacteriaceae;g__ELB16-189;s__",
    "hello": "Hey, I'm Luro, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer with dozens of sugar-cutting enzymes. I can also turn laughing gas, which traps heat, into plain nitrogen gas.",
@@ -10100,7 +10173,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-semibin_090": {
    "name": "Methylotenera",
@@ -10232,7 +10306,7 @@ window.MM_REAL = {
    "nickname": "Kivi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f4653d",
+   "color": "#fab863",
    "mag": "dastool-maxbin_673_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__CAMDTE01;s__",
    "hello": "Hey, I'm Kivi, a river bacterium from Winnipeg. Almost 9 out of 10 of my proteins are unknown to science. Want to help me crack the case?",
@@ -10265,7 +10339,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_2085": {
    "name": "Holosporaceae family",
@@ -10351,7 +10426,7 @@ window.MM_REAL = {
    "nickname": "Vimi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43db5",
+   "color": "#f4b23a",
    "mag": "dastool-metabat_862_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__BACL12;g__UBA11426;s__",
    "hello": "Hey, I'm Vimi, a river microbe with a code-name group, UBA11426. I break down starch, make an orange colour, and float through Winnipeg's rivers.",
@@ -10384,7 +10459,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_5857": {
    "name": "\"DASUFP01\"",
@@ -10514,7 +10590,7 @@ window.MM_REAL = {
    "nickname": "Julu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed7b",
+   "color": "#efa265",
    "mag": "dastool-lorbin_080",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Ignavibacteria;o__Kapaibacteriales;f__UBA961;g__UBA961;s__UBA961 sp002293005",
    "hello": "Hi! I'm Julu, from a bacterial group so little-studied it only has code names. I drift in Winnipeg's rivers, breathe oxygen and eat sugars. Most of my genes are still unsolved puzzles.",
@@ -10546,7 +10622,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_118": {
    "name": "\"SXXK01\"",
@@ -10718,7 +10795,7 @@ window.MM_REAL = {
    "nickname": "Rita",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df4c0",
+   "color": "#f1ad4d",
    "mag": "dastool-comebin_6505",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__JAEYZM01;s__JAEYZM01 sp046305595",
    "hello": "Hello! I'm Rita, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer that breaks down proteins and sugars, but only about half of my genome has been found so far.",
@@ -10750,7 +10827,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_6999": {
    "name": "Pontimonas",
@@ -10832,7 +10910,7 @@ window.MM_REAL = {
    "nickname": "Zaki",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#5af43d",
+   "color": "#f0bb6c",
    "mag": "dastool-comebin_449",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__CAMDTE01;s__",
    "hello": "Hey, I'm Zaki from the Red and Assiniboine rivers. My group only has a code name, CAMDTE01, and half my genome is missing, so help me solve my own mystery!",
@@ -10867,14 +10945,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_639": {
    "name": "\"M0103\"",
    "nickname": "Hano",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62a1",
+   "color": "#f99045",
    "mag": "dastool-comebin_639",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__",
    "hello": "Hello, I'm Hano, a gliding Crocinitomicaceae bacterium. I live in Prairie bloom lakes and Winnipeg's rivers. I glide with special surface proteins and eat proteins left over from algal blooms.",
@@ -10907,7 +10986,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_6681": {
    "name": "\"OLB9\"",
@@ -10959,7 +11039,7 @@ window.MM_REAL = {
    "nickname": "Exxy",
    "group": "Bacillota",
    "domain": "Bacteria",
-   "color": "#f4ee3d",
+   "color": "#f9a845",
    "mag": "dastool-metabat_10050",
    "lineage": "d__Bacteria;p__Bacillota;c__Bacilli;o__Exiguobacteriales;f__Exiguobacteriaceae;g__Exiguobacterium_A;s__Exiguobacterium_A undae",
    "hello": "Hey, I'm Exxy, an Exiguobacterium! My cousins survive frozen ground and hot springs. I'm the 2nd most common microbe in Manitoba's prairie bloom lakes.",
@@ -10994,7 +11074,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_810_sub": {
    "name": "Cloacibacterium",
@@ -11041,7 +11122,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed97",
+   "color": "#eec076",
    "mag": "dastool-comebin_1381",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp044368625",
    "genomeMb": 4.2,
@@ -11074,14 +11155,15 @@ window.MM_REAL = {
     "I have a light-powered pump that helps me make energy in sunlight.",
     "I'm about 5.6% of cells in prairie bloom lakes, ranked 4th of 76 microbes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_246_sub": {
    "name": "Polaromonas",
    "nickname": "Pickle",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f44d3d",
+   "color": "#d463fa",
    "mag": "dastool-lorbin_246_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Polaromonas;s__",
    "hello": "Hey, I'm Pickle, a Polaromonas! I'm the 5th most common genome in prairie bloom lakes. I catch light in two ways, and I make vitamin B12.",
@@ -11121,7 +11203,8 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "dastool-comebin_6265": {
    "name": "Acinetobacter",
@@ -11169,7 +11252,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#a7ed62",
+   "color": "#f0d76c",
    "mag": "dastool-comebin_2091",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 3.2,
@@ -11200,14 +11283,15 @@ window.MM_REAL = {
     "I have a light-powered pump; it helps me make energy when the sun shines.",
     "I can turn laughing gas, a heat-trapping gas, into harmless nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-metabat_7979": {
    "like": "flavo",
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43dcd",
+   "color": "#eed576",
    "mag": "dastool-metabat_7979",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp964566045",
    "genomeMb": 3.4,
@@ -11238,14 +11322,15 @@ window.MM_REAL = {
     "I am a decomposer: I break down starch, shell material and proteins from dead algae and tiny animals.",
     "I carry an enzyme with copper that turns nitrite into a gas, one step in removing nitrogen from water."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-metabat_768": {
    "name": "Phormidesmis",
    "nickname": "Phori",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#62ede3",
+   "color": "#70f4de",
    "mag": "dastool-metabat_768",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Leptolyngbyales;f__Leptolyngbyaceae;g__Phormidesmis_A;s__Phormidesmis_A priestleyi_B",
    "hello": "Hey, I'm Phori, a thread-shaped cyanobacterium from Manitoba's bloom lakes. I photosynthesize, keep a 24-hour clock, and use CRISPR to remember viruses. Ask me how I feed the lake!",
@@ -11291,7 +11376,8 @@ window.MM_REAL = {
     "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-lorbin_049": {
    "name": "Pollutibacter",
@@ -11337,7 +11423,7 @@ window.MM_REAL = {
    "name": "Cyanobium",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#7b3df4",
+   "color": "#2ff8d3",
    "mag": "dastool-comebin_3565",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Cyanobium;s__Cyanobium sp947458155",
    "genomeMb": 2.3,
@@ -11364,14 +11450,15 @@ window.MM_REAL = {
     "I have a KaiC clock protein that keeps a 24-hour rhythm, so I can prepare for sunrise and sunset.",
     "An orange protein protects me from too much light, like sunscreen."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-comebin_1282": {
    "name": "Namhaeicola",
    "nickname": "Nammy",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed69",
+   "color": "#f9b74c",
    "mag": "dastool-comebin_1282",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Namhaeicola;s__Namhaeicola sp041303035",
    "hello": "Hi, I'm Nammy, a gliding bacterium with no flagellum. I break down the sugars left behind when blooms of algae and cyanobacteria die off.",
@@ -11403,7 +11490,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_666": {
    "name": "Pinibacter",
@@ -11537,7 +11625,7 @@ window.MM_REAL = {
    "nickname": "Pudding",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#dd62ed",
+   "color": "#f3d369",
    "mag": "dastool-comebin_555",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Usitatibacteraceae;g__UKL13-2;s__UKL13-2 sp025359985",
    "hello": "Hey, I'm Pudding! I live in Manitoba's green bloom lakes. I can't swim, but I'm a sulfur-snacking, virus-fighting bacterium. Ask me how I move without a tail!",
@@ -11576,14 +11664,15 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_3913": {
    "name": "Pseudopedobacter",
    "nickname": "Pseudi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df4a9",
+   "color": "#fa7363",
    "mag": "dastool-comebin_3913",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__Pseudopedobacter;s__",
    "hello": "Hello, I'm Pseudi, a Pseudopedobacter. I glide over surfaces, break down algae sugars, and use a light-driven pump to collect extra energy in prairie bloom lakes.",
@@ -11618,7 +11707,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_2659": {
    "name": "Ferruginibacter",
@@ -11704,7 +11794,7 @@ window.MM_REAL = {
    "nickname": "Vibo",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#71f43d",
+   "color": "#ef9f5e",
    "mag": "dastool-metabat_10516",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Lacisediminihabitans;s__",
    "hello": "Hey, I'm Vibo, a tiny bacterium from prairie lakes with algal blooms. I swim, stick, catch a bit of light and keep a pantry of stored food.",
@@ -11743,14 +11833,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_10963": {
    "name": "Arcicella",
    "nickname": "Arry",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62b3",
+   "color": "#fabd63",
    "mag": "dastool-metabat_10963",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Arcicella;s__",
    "hello": "I'm Arry, an Arcicella from lakes that get cyanobacteria blooms. I glide without a flagellum, use a light-powered pump for bonus energy, and decompose the starch, slime and proteins left by blooms.",
@@ -11788,7 +11879,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_10796": {
    "name": "\"JAAFJT01\"",
@@ -11839,7 +11931,7 @@ window.MM_REAL = {
    "nickname": "Tari",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#f4d73d",
+   "color": "#65efe2",
    "mag": "dastool-metabat_8124",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Leptolyngbyales;f__Leptolyngbyaceae;g__JAAFJU01;s__JAAFJU01 sp043787035",
    "hello": "Hey, I'm Tari, a cyanobacterium in Manitoba's bloom lakes. I photosynthesise, float with gas bubbles and keep time with a daily clock. Ask me how I protect myself from too much sun!",
@@ -11881,7 +11973,8 @@ window.MM_REAL = {
     "I make gas vesicles, tiny protein balloons that help me float up toward the light.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-comebin_045": {
    "name": "\"CAYOFF01\"",
@@ -12098,7 +12191,7 @@ window.MM_REAL = {
    "nickname": "Ripa",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43de4",
+   "color": "#fa8663",
    "mag": "dastool-comebin_2226",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
    "hello": "Hey, I'm Ripa, a Ferruginibacter. I glide without a flagellum, eat sugars and proteins in bloom lakes, and I can break down the signal molecules other bacteria use to talk to each other.",
@@ -12130,7 +12223,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "rusty"
   },
   "dastool-comebin_6672": {
    "name": "Sediminibacterium",
@@ -12180,7 +12274,7 @@ window.MM_REAL = {
    "nickname": "Fibby",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#eda862",
+   "color": "#f08e3e",
    "mag": "dastool-comebin_513",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Fibrella;s__",
    "hello": "I'm Fibby, a Fibrella. I live in bloom-filled prairie lakes, glide on surfaces, break down starch and other sugars, and catch a little extra energy from light.",
@@ -12218,14 +12312,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_3451": {
    "name": "Sphingomicrobium",
    "nickname": "Sphini",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#643df4",
+   "color": "#f3a069",
    "mag": "dastool-comebin_3451",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingomicrobium;s__",
    "hello": "Hey, I'm Sphini! I live in prairie lakes that turn green. I catch light with a pump protein, make orange pigments, and store food as tiny plastic-like grains.",
@@ -12264,7 +12359,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-vamb_6201": {
    "name": "Leadbetterella",
@@ -12393,7 +12489,7 @@ window.MM_REAL = {
    "nickname": "Mano",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#e7ed62",
+   "color": "#f9a454",
    "mag": "dastool-metabat_5707",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingorhabdus_B;s__",
    "hello": "Hey, I'm Mano from Manitoba's bloom lakes. I have a light pump, store food as a natural plastic, and carry enzymes that break down tricky chemicals. Ask me about my toolkit!",
@@ -12430,7 +12526,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_5974": {
    "name": "\"JBBRLW01\"",
@@ -12694,7 +12791,7 @@ window.MM_REAL = {
    "nickname": "Luha",
    "group": "Deinococcota",
    "domain": "Bacteria",
-   "color": "#62eded",
+   "color": "#f7c06d",
    "mag": "dastool-metabat_5169",
    "lineage": "d__Bacteria;p__Deinococcota;c__Deinococci;o__Deinococcales;f__Deinococcaceae;g__JACMOA01;s__JACMOA01 sp014378225",
    "hello": "Hey! I'm Luha, from the Deinococcus family, famous for surviving radiation. I use a light pump that borrows light from a pigment, and I take up nitrate from bloom lakes.",
@@ -12730,14 +12827,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_7417": {
    "name": "Sphingomonas",
    "nickname": "Juki",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f4bf3d",
+   "color": "#f58942",
    "mag": "dastool-metabat_7417",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingomonas_O;s__",
    "hello": "Hey, I'm Juki, a Sphingomonas. My family breaks down tricky chemicals, and I carry a light pump with a built-in colour antenna.",
@@ -12774,7 +12872,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_4891": {
    "name": "\"GCA-2737665\"",
@@ -12986,7 +13085,7 @@ window.MM_REAL = {
    "nickname": "Miccy",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#ed3df4",
+   "color": "#57f6e1",
    "mag": "dastool-comebin_1579_sub",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcoleaceae;g__Microcoleus;s__",
    "hello": "Hey, I'm Miccy, a cyanobacterium. I do photosynthesis like plants, making sugar from sunlight, water and carbon dioxide, and releasing oxygen into prairie lakes.",
@@ -13027,7 +13126,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "dastool-comebin_008": {
    "name": "Peredibacter",
@@ -13076,7 +13176,7 @@ window.MM_REAL = {
    "nickname": "Pama",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed9762",
+   "color": "#e8a747",
    "mag": "dastool-comebin_3994",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__OLB11;s__",
    "hello": "Hey, I'm Pama! I glide through Manitoba's prairie bloom lakes, where cyanobacteria turn the water green. I make protective pigments and recycle proteins and sugars.",
@@ -13109,7 +13209,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "dastool-comebin_6205_sub": {
    "name": "\"VGCI01\"",
@@ -13237,7 +13338,7 @@ window.MM_REAL = {
    "nickname": "Biscuit",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3dcef4",
+   "color": "#fac06a",
    "mag": "dastool-metabat_9234",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "I'm Biscuit, a Polaribacter from Hudson Bay at Churchill, sampled in December. I'm a cold-loving sea bacterium. I glide on surfaces and eat the slimy sugar in brown seaweed.",
@@ -13270,7 +13371,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-metabat_6941": {
    "name": "Pelagibacter",
@@ -13730,7 +13832,7 @@ window.MM_REAL = {
    "nickname": "Aqqy",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#f43d72",
+   "color": "#f08137",
    "mag": "dastool-comebin_6525",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp905182225",
    "hello": "Hey, I'm Aqqy, an Aquiluna from Hudson Bay at Churchill. I'm a small, drifting consumer with a light-powered pump. It helps me squeeze energy from weak winter light.",
@@ -13764,7 +13866,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-comebin_765": {
    "name": "Ascidiaceihabitans",
@@ -13812,7 +13915,7 @@ window.MM_REAL = {
    "nickname": "Hafe",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#dced62",
+   "color": "#f9b454",
    "mag": "dastool-comebin_271",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__IMCC26256;f__IMCC26256;g__IMCC26256;s__IMCC26256 sp037132095",
    "hello": "Hey, I'm Hafe! I drift in Hudson Bay near Churchill, sampled in December. I'm built for cold water and use a light-powered pump for extra energy.",
@@ -13847,7 +13950,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "dastool-lorbin_165": {
    "name": "\"UBA966\"",
@@ -14198,7 +14302,7 @@ window.MM_REAL = {
    "nickname": "Kiju",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#a762ed",
+   "color": "#eed876",
    "mag": "sea-binette_594",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Colwellia;s__",
    "hello": "Hi, I'm Kiju! I'm a cold-loving bacterium and one of the top ten microbes in the Churchill sea-ice tanks. I swim, sniff and eat seaweed jelly.",
@@ -14237,7 +14341,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_238": {
    "name": "Cognaticolwellia",
@@ -14289,7 +14394,7 @@ window.MM_REAL = {
    "nickname": "Maha",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed626e",
+   "color": "#f3e162",
    "mag": "sea-magscot_002",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Patiriisocius;s__",
    "hello": "Hey, I'm Maha! I was one of the most common bacteria on the Hudson Bay coast. I glide, make yellow pigments, and my whole genome was read as one complete circle.",
@@ -14324,7 +14429,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_265": {
    "name": "\"UBA9145\"",
@@ -14373,7 +14479,7 @@ window.MM_REAL = {
    "nickname": "Juri",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#b8f43d",
+   "color": "#f8dd2f",
    "mag": "sea-binette_128",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hello, I'm Juri, a Polaribacter from Churchill's ice tanks and Hudson Bay coast. I glide over algae and ice, eating proteins and sugars that algae leave behind.",
@@ -14405,7 +14511,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_849": {
    "name": "Colwellia",
@@ -14582,7 +14689,7 @@ window.MM_REAL = {
    "nickname": "Bomi",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#74ed62",
+   "color": "#f1a146",
    "mag": "sea-binette_142",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pontimonas;s__Pontimonas sp017857245",
    "hello": "Hello, I'm Bomi, a tiny sea microbe found in Churchill's ice tanks and the High Arctic. I float with no tail and catch light with a special protein.",
@@ -14616,7 +14723,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_257": {
    "name": "Sulfitobacter",
@@ -14669,7 +14777,7 @@ window.MM_REAL = {
    "nickname": "Kiro",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62c5ed",
+   "color": "#eee657",
    "mag": "sea-binette_057",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Shewanellaceae;g__Shewanella;s__Shewanella psychromarinicola",
    "hello": "Hey, I'm Kiro, a cold-loving Shewanella from the Churchill sea-ice tanks. I swim toward food with my flagellum, breathe nitrate when oxygen runs low, and make omega-3 oils.",
@@ -14706,7 +14814,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_232": {
    "name": "\"BACL14\"",
@@ -14957,7 +15066,7 @@ window.MM_REAL = {
    "nickname": "Haza",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62cb",
+   "color": "#ebad62",
    "mag": "sea-magscot_063",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__CAJJDF01;g__CAJJDF01;s__CAJJDF01 sp018609055",
    "hello": "Hey, I'm Haza, from the sea-ice tanks at Churchill. My group doesn't even have a real name yet, just a code, and most of my proteins are still a mystery.",
@@ -14992,7 +15101,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_186": {
    "name": "Gymnodinialimonas",
@@ -15217,7 +15327,7 @@ window.MM_REAL = {
    "nickname": "Wusu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62a9ed",
+   "color": "#fabc6a",
    "mag": "sea-binette_216",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Aquaticitalea;s__",
    "hello": "Hey, I'm Wusu, a gliding bacterium from the sea-ice tanks at Churchill. I wear a yellow-orange pigment and use enzymes to break down seaweed jelly and starch.",
@@ -15249,14 +15359,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_154": {
    "name": "Winogradskyella",
    "nickname": "Winny",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#cff43d",
+   "color": "#f9cf3e",
    "mag": "sea-binette_154",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Winogradskyella;s__",
    "hello": "Hi, I'm Winny! I glide over ice and algae in the Churchill sea-ice tanks. I have many tools for chopping up proteins from dead plankton.",
@@ -15290,14 +15401,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_211": {
    "name": "Litorimonas",
    "nickname": "Litty",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#e162ed",
+   "color": "#eeac76",
    "mag": "sea-binette_211",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Maricaulaceae;g__Litorimonas;s__",
    "hello": "Hey, I'm Litty, a swimming bacterium from the sea-ice tanks at Churchill on Hudson Bay. I break down seaweed slime, and I was extra common in the oil-spill test tanks.",
@@ -15332,7 +15444,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_749": {
    "name": "\"UBA5078\"",
@@ -15381,7 +15494,7 @@ window.MM_REAL = {
    "nickname": "Jupa",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f4793d",
+   "color": "#edb44a",
    "mag": "sea-binette_549",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Parasphingorhabdus;s__Parasphingorhabdus sp036964675",
    "hello": "Hey, I'm Jupa, from the Churchill oil-spill tanks. When oil was added, I grew and grew. I became the second most common microbe there.",
@@ -15420,14 +15533,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "golden"
   },
   "sea-binette_101": {
    "name": "Hanstruepera",
    "nickname": "Hanny",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#6762ed",
+   "color": "#f1ca73",
    "mag": "sea-binette_101",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Hanstruepera;s__",
    "hello": "Hey, I'm Hanny, a gliding bacterium from the sea-ice tanks at Churchill on Hudson Bay. I wear a yellow pigment and clean up a greenhouse gas.",
@@ -15462,14 +15576,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_383": {
    "name": "\"UBA9320\" family",
    "nickname": "Noza",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#86ed62",
+   "color": "#f6a966",
    "mag": "sea-binette_383",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA9320;g__;s__",
    "hello": "Hey, I'm Noza, a bacterium from the icy sea tanks at Churchill. I store bits of virus DNA so I can recognise and cut up those viruses if they attack again.",
@@ -15502,7 +15617,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_074": {
    "name": "Pseudorhodobacter",
@@ -15594,7 +15710,7 @@ window.MM_REAL = {
    "nickname": "Noro",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#eddb62",
+   "color": "#f1d673",
    "mag": "sea-binette_283",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__CAJQLB01;s__",
    "hello": "Hey, I'm Noro, a gliding microbe from the Hudson Bay coast. My genome was read almost perfectly, in just two pieces. I eat sugars and pump out toxic metals.",
@@ -15626,14 +15742,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_161": {
    "name": "\"CAJQLB01\"",
    "nickname": "Lake",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#a73df4",
+   "color": "#f0b06c",
    "mag": "sea-binette_161",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__CAJQLB01;s__CAJQLB01 sp937916035",
    "hello": "Hello, I'm Lake, a gliding sea microbe from the Churchill ice tanks. I nibble leftovers from algae and use a light pump to grab extra energy.",
@@ -15668,7 +15785,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_123": {
    "name": "Tateyamaria",
@@ -15852,7 +15970,7 @@ window.MM_REAL = {
    "nickname": "Halu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62dd",
+   "color": "#ebad62",
    "mag": "sea-magscot_016",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Winogradskyella;s__",
    "hello": "Hey, I'm Jiha, a gliding bacterium from the Churchill sea-ice tanks. I have 23 gliding genes and lots of enzymes for eating the slimy sugar in seaweed.",
@@ -15887,7 +16005,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-lorbin_081": {
    "name": "\"BACL14\"",
@@ -16101,7 +16220,7 @@ window.MM_REAL = {
    "nickname": "Maza",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#62baed",
+   "color": "#f08a37",
    "mag": "sea-binette_273",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__S36-B12;g__UBA4592;s__UBA4592 sp002365735",
    "hello": "Hey, I'm Maza, a curved bacterium in the Churchill sea-ice tanks. I carry a mystery light protein that scientists only found in 2018.",
@@ -16136,7 +16255,8 @@ window.MM_REAL = {
     "I have a heliorhodopsin, a light-catching protein whose job scientists are still trying to figure out.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_521": {
    "name": "Cognaticolwellia",
@@ -16187,7 +16307,7 @@ window.MM_REAL = {
    "nickname": "Gabe",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#cf62ed",
+   "color": "#e79140",
    "mag": "sea-binette_069",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA4466;s__UBA4466 sp913009205",
    "hello": "Hey, I'm Gabe, a gliding bacterium from the Churchill sea-ice tanks. I break down proteins from dead plankton, and a light-catching protein gives me bonus energy.",
@@ -16222,14 +16342,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_105": {
    "name": "Sneathiella",
    "nickname": "Sneati",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62eda7",
+   "color": "#f5e642",
    "mag": "sea-binette_105",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sneathiellales;f__Sneathiellaceae;g__Sneathiella;s__",
    "hello": "Hey, I'm Sneati, a swimming bacterium from the Churchill sea-ice tanks. I make my own salt shield and vitamin B12, and I can breathe nitrate when air runs low.",
@@ -16265,14 +16386,15 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can make vitamin B12, which many of my neighbours need but cannot make."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-dastool-metabat_3409": {
    "name": "\"UBA4466\"",
    "nickname": "Wade",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f4613d",
+   "color": "#edd250",
    "mag": "sea-dastool-metabat_3409",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA4466;s__",
    "hello": "Hey, I'm Wade, a yellow gliding bacterium from the Churchill sea-ice tanks. My group is so new to science that it only has a code name.",
@@ -16304,7 +16426,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-dastool-vamb_2848_sub": {
    "name": "Fontibacterium",
@@ -16389,7 +16512,7 @@ window.MM_REAL = {
    "nickname": "Tino",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43db9",
+   "color": "#ed984a",
    "mag": "sea-binette_329",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Maribacter_C;s__",
    "hello": "Hey, I'm Tino, a Maribacter from the Churchill sea-ice tanks. I glide nonstop on more than twenty gliding proteins, and I nibble the sugary coats of algae and other cells.",
@@ -16424,14 +16547,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_356": {
    "name": "Arcticibacterium",
    "nickname": "Hese",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62e9ed",
+   "color": "#f59542",
    "mag": "sea-binette_356",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Arcticibacterium;s__",
    "hello": "Hey, I'm Hese, a bacterium from the Churchill sea-ice tanks. I drift, I carry a light-catching protein for bonus energy, and I'm an expert at breaking down plant-like sugars.",
@@ -16465,7 +16589,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-comebin_1957": {
    "name": "Acinetobacter",
@@ -16514,7 +16639,7 @@ window.MM_REAL = {
    "nickname": "Xanny",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#8f3df4",
+   "color": "#ead25b",
    "mag": "sea-magscot_620",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Xanthomarina;s__",
    "hello": "Hey, I'm Xanny, a yellow Xanthomarina from the Churchill sea-ice tanks. When oxygen runs low, I can breathe nitrate instead, turning it into nitrogen gas.",
@@ -16548,14 +16673,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_463": {
    "name": "Oceanihabitans",
    "nickname": "Kera",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed78",
+   "color": "#e9b354",
    "mag": "sea-binette_463",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Oceanihabitans;s__",
    "hello": "Hello! I'm Kera, a gliding bacterium from the Churchill sea-ice tanks. I catch sunlight with a special protein. I can also destroy laughing gas, a greenhouse gas.",
@@ -16590,7 +16716,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_045": {
    "name": "Urechidicola",
@@ -16684,7 +16811,7 @@ window.MM_REAL = {
    "nickname": "Mizo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c6ed62",
+   "color": "#f43373",
    "mag": "sea-binette_816",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Cyclobacteriaceae;g__Roseivirga;s__",
    "hello": "Hey, I'm Zona, a rosy bacterium from Churchill's sea-ice tanks. I glide without a flagellum, catch sunlight with a special protein, and chop up proteins for food.",
@@ -16719,7 +16846,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "sea-binette_311": {
    "name": "Verrucolacustris",
@@ -16849,7 +16977,7 @@ window.MM_REAL = {
    "nickname": "Liki",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7262ed",
+   "color": "#eeac76",
    "mag": "sea-binette_282",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Ulvibacter;s__",
    "hello": "Hey, I'm Liki, an Ulvibacter from Hudson Bay. I glide over seaweed scraps and ice slime, cutting long sugar chains into food. Slide, snip, share!",
@@ -16881,14 +17009,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_030": {
    "name": "Polaribacter",
    "nickname": "Lute",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#5df43d",
+   "color": "#f2a75b",
    "mag": "sea-binette_030",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey there! I'm a gliding bacterium from the Churchill sea-ice tanks. I break down sugars made by algae, and a light-catching protein gives me bonus energy.",
@@ -16922,14 +17051,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_411": {
    "name": "\"UBA4466\"",
    "nickname": "Guti",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62a4",
+   "color": "#f6bf5f",
    "mag": "sea-binette_411",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA4466;s__",
    "hello": "Hey, I'm Guti! I glide through the clean sea-ice tanks at Churchill. When oxygen runs low, I can breathe nitrate instead. Scientists know very little about my group.",
@@ -16966,14 +17096,15 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_763": {
    "name": "Polaribacter",
    "nickname": "Supi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62cced",
+   "color": "#f29c5b",
    "mag": "sea-binette_763",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__Polaribacter sp913061165",
    "hello": "Hey, I'm Supi, a Polaribacter! I live in sea ice, coastal water and the Arctic green layer. I catch light with a special protein and eat seaweed sugars.",
@@ -17007,7 +17138,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_869": {
    "name": "Aquiluna",
@@ -17267,7 +17399,7 @@ window.MM_REAL = {
    "nickname": "Sully",
    "group": "Campylobacterota",
    "domain": "Bacteria",
-   "color": "#f43dd0",
+   "color": "#eda34a",
    "mag": "sea-binette_202",
    "lineage": "d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurimonadaceae;g__Sulfurimonas;s__",
    "hello": "Hey, I'm Sully, a swimming bacterium that ruled the Churchill oil-spill tanks. I make my own food from carbon dioxide, using energy from sulfur instead of sunlight.",
@@ -17304,7 +17436,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_742": {
    "name": "Pelagibacter",
@@ -17389,7 +17522,7 @@ window.MM_REAL = {
    "nickname": "Tusi",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#783df4",
+   "color": "#f9615b",
    "mag": "sea-binette_456",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Maricaulaceae;g__Litorimonas;s__",
    "hello": "Hello! I'm Tusi, a Litorimonas from the sea-ice tanks at Churchill. I swim with a flagellum, stick to surfaces with tiny hairs, and make an orange-red pigment.",
@@ -17424,14 +17557,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "red"
   },
   "sea-binette_171": {
    "name": "Gilvirhabdus",
    "nickname": "Gilly",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed66",
+   "color": "#eeac76",
    "mag": "sea-binette_171",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Gilvirhabdus;s__",
    "hello": "Hey, I'm Gilly! I glide over ice and food bits near Churchill. I break down seaweed jelly and use a light-catching protein for extra energy.",
@@ -17463,7 +17597,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_129": {
    "name": "\"MAG-121220-bin8\"",
@@ -17512,7 +17647,7 @@ window.MM_REAL = {
    "nickname": "Hudu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3da2f4",
+   "color": "#e8ae47",
    "mag": "sea-binette_452",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marinirhabdus;s__",
    "hello": "Hello! I'm Hudu, a Marinirhabdus from the clean sea-ice tanks at Churchill. I have no flagellum. I glide over surfaces using moving parts in my outer coat.",
@@ -17543,7 +17678,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_511": {
    "name": "Yoonia",
@@ -17591,7 +17727,7 @@ window.MM_REAL = {
    "nickname": "Poja",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#da62ed",
+   "color": "#efa165",
    "mag": "sea-dastool-vamb_2926",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_E;f__Vicingaceae;g__NORP294;s__",
    "hello": "Hey, I'm Poja, a gliding bacterium from the Churchill sea-ice tanks. I catch light with a special protein and eat the sugar that algae store for energy.",
@@ -17626,7 +17762,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_727": {
    "name": "\"UBA7434\"",
@@ -17882,7 +18019,7 @@ window.MM_REAL = {
    "nickname": "Bossy",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f4d33d",
+   "color": "#bc42f5",
    "mag": "sea-binette_059",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Boseongicola;s__Boseongicola sp905479635",
    "hello": "Hey, I'm Bossy, from the Churchill sea-ice tanks on Hudson Bay. I catch sunlight with a purple pigment for extra energy, but I still eat food, and I never make oxygen.",
@@ -17918,7 +18055,8 @@ window.MM_REAL = {
     "I catch sunlight with a purple pigment called bacteriochlorophyll, without making oxygen.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-binette_476": {
    "name": "Sediminicola",
@@ -18004,7 +18142,7 @@ window.MM_REAL = {
    "nickname": "Gaba",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f43d47",
+   "color": "#ed8b4a",
    "mag": "sea-binette_236",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Allopontixanthobacter;s__",
    "hello": "Hey there, I'm from the Hudson Bay coast! I use a special light-catching protein and make the same orange pigment found in shrimp. I can also clean up mercury.",
@@ -18041,14 +18179,15 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_328": {
    "name": "Maribacter",
    "nickname": "Data",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#6293ed",
+   "color": "#ebb23c",
    "mag": "sea-binette_328",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Maribacter;s__Maribacter sp965367705",
    "hello": "Hello, I'm Data, a Maribacter. I glide over seaweed and algae in the Churchill sea-ice tanks. I break down their sugars, and I catch light for extra energy.",
@@ -18083,7 +18222,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_105": {
    "name": "Sulfitobacter",
@@ -18172,7 +18312,7 @@ window.MM_REAL = {
    "nickname": "Pukky",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62edce",
+   "color": "#f0b83e",
    "mag": "sea-binette_527",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Pukyongia;s__",
    "hello": "Hey, I'm Pukky, a gliding bacterium from the Churchill sea-ice tanks. I crawl without a flagellum, eat many sugars and even break down a greenhouse gas.",
@@ -18204,7 +18344,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_041": {
    "name": "\"MED-G09\"",
@@ -18664,7 +18805,7 @@ window.MM_REAL = {
    "nickname": "Dabu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62c7",
+   "color": "#f5e642",
    "mag": "sea-binette_079",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marifrigoribacter;s__",
    "hello": "Hey, I'm Dabu, a yellow gliding bacterium from the Churchill sea-ice tanks. When oxygen runs low, I breathe nitrogen gases and turn a greenhouse gas into plain nitrogen.",
@@ -18698,14 +18839,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_165": {
    "name": "Paraglaciecola",
    "nickname": "Faso",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62edeb",
+   "color": "#f5a549",
    "mag": "sea-binette_165",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Paraglaciecola;s__Paraglaciecola sp913020055",
    "hello": "Hello, I'm Faso, a swimming microbe from the Churchill ice tanks. I follow the smell of food, eat seaweed sugars and may catch light with orange pigments.",
@@ -18745,7 +18887,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_126": {
    "name": "\"BACL27\"",
@@ -18877,7 +19020,7 @@ window.MM_REAL = {
    "nickname": "Viko",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43d5e",
+   "color": "#f5aa42",
    "mag": "sea-binette_738",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA2040;s__UBA2040 sp002384725",
    "hello": "Hey, I'm Viko from the Churchill sea-ice tanks! I glide on surfaces, catch light with a special protein, and I grew well in the 2025 oil-spill tanks.",
@@ -18912,14 +19055,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_226": {
    "name": "Polaribacter",
    "nickname": "Regu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62a4ed",
+   "color": "#eb933c",
    "mag": "sea-binette_226",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Regu, a Polaribacter from the Hudson Bay coast. I glide over algae, use a light-catching pump on sunny days, and eat the slippery jelly that seaweeds make.",
@@ -18951,14 +19095,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_632": {
    "name": "Aquiluna",
    "nickname": "Maju",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#cded62",
+   "color": "#f28454",
    "mag": "sea-binette_632",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp905182225",
    "hello": "Hello, I'm Maju, a tiny curved bacterium found on six slides, from Churchill to the High Arctic. I catch light with a special pump.",
@@ -18991,7 +19136,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_147": {
    "name": "\"SW10\"",
@@ -19292,7 +19438,7 @@ window.MM_REAL = {
    "nickname": "Muga",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#eddf62",
+   "color": "#f4943a",
    "mag": "sea-binette_861",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Sediminibacterium;s__Sediminibacterium sp937911175",
    "hello": "Hi, I'm Hisi, a Sediminibacterium. My family usually lives in lakes and rivers, but I was found in the salty water near Churchill. Maybe a river carried me there!",
@@ -19324,7 +19470,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_072": {
    "name": "\"Mf105b01\"",
@@ -19661,7 +19808,7 @@ window.MM_REAL = {
    "nickname": "Saka",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#8862ed",
+   "color": "#fad963",
    "mag": "sea-binette_926",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Ulvibacter;s__",
    "hello": "Hey, I'm Saka, a gliding bacterium from the Churchill sea-ice tanks. I have a light-catching protein that pumps out tiny charged bits, giving me bonus energy from sunlight.",
@@ -19696,7 +19843,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_913": {
    "name": "Colwellia",
@@ -19874,7 +20022,7 @@ window.MM_REAL = {
    "nickname": "Kosa",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#d23df4",
+   "color": "#f1914d",
    "mag": "sea-binette_266",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Dokdonia;s__",
    "hello": "Hey, I'm Kosa, a Dokdonia from the Churchill sea-ice tanks. I glide, catch light for extra energy, cut seaweed slime and remember viruses I've beaten.",
@@ -19913,7 +20061,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_536": {
    "name": "Porticoccus",
@@ -20086,7 +20235,7 @@ window.MM_REAL = {
    "nickname": "Hura",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62bc",
+   "color": "#f49733",
    "mag": "sea-magscot_455",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Eudoraea;s__",
    "hello": "Hey, I'm Hura, a gliding Eudoraea from Hudson Bay. I catch light with a special protein, eat sugars from seaweed and cells, and mark my DNA to fight viruses.",
@@ -20121,7 +20270,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_295": {
    "name": "\"RS62\"",
@@ -20331,7 +20481,7 @@ window.MM_REAL = {
    "nickname": "Taki",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#6299ed",
+   "color": "#be6afa",
    "mag": "sea-dastool-lorbin_032",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Sulfitobacter;s__Sulfitobacter sp024636495",
    "hello": "Hey, I'm Taki, a Sulfitobacter and one of the top four microbes in the Churchill oil tanks. I catch light, use sulfur compounds and team up with algae.",
@@ -20368,7 +20518,8 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-magscot_041": {
    "name": "Cycloclasticus",
@@ -20505,7 +20656,7 @@ window.MM_REAL = {
    "nickname": "Juta",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f48d3d",
+   "color": "#e9547b",
    "mag": "sea-binette_316",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Maricaulaceae;g__Litorimonas;s__",
    "hello": "Hey, I'm Juta, a Litorimonas! I swim in the Churchill oil spill tanks. Scientists found my whole genome in one perfect circle. One circle, no gaps!",
@@ -20540,7 +20691,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "sea-dastool-metabat_1070_sub": {
    "name": "Litorimonas",
@@ -20589,7 +20741,7 @@ window.MM_REAL = {
    "nickname": "Joto",
    "group": "Myxococcota",
    "domain": "Bacteria",
-   "color": "#77ed62",
+   "color": "#edbe50",
    "mag": "sea-binette_087",
    "lineage": "d__Bacteria;p__Myxococcota_A;c__Polyangia;o__Haliangiales;f__Haliangiaceae;g__NORP324;s__",
    "hello": "Hey, I'm Joto, a crawling bacterium from the Churchill sea-ice tanks. My genome is huge, and scientists don't know what most of my genes do yet!",
@@ -20627,7 +20779,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_150": {
    "name": "\"GCA-2401735\"",
@@ -20973,7 +21126,7 @@ window.MM_REAL = {
    "nickname": "Deti",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed62ce",
+   "color": "#e8a547",
    "mag": "sea-binette_616",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__UBA9145;s__",
    "hello": "Hello, I'm Deti! I live in the oiled sea-ice tanks at Churchill. I swim, catch light with a special pump and make vitamin B12.",
@@ -21013,14 +21166,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_416": {
    "name": "Sanyastnellaceae family",
    "nickname": "Sanny",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df4e8",
+   "color": "#f19546",
    "mag": "sea-binette_416",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__;s__",
    "hello": "Hey, I'm Sanny! I glide in Churchill's oiled sea-ice tanks. My genome was read as one complete circle, which is rare for a microbe found in the wild.",
@@ -21055,7 +21209,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_018": {
    "name": "\"RS62\"",
@@ -21151,7 +21306,7 @@ window.MM_REAL = {
    "nickname": "Luko",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#3df448",
+   "color": "#f29d54",
    "mag": "sea-binette_368",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Ascidiaceihabitans;s__Ascidiaceihabitans sp023955215",
    "hello": "Hey, I'm Luko, a drifting bacterium from the Churchill sea-ice tanks. I make vitamin B12, which algae need but cannot make, so I help feed the base of the food web.",
@@ -21184,7 +21339,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I can make vitamin B12, which many of my neighbours need but cannot make."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_889": {
    "name": "Porticoccus",
@@ -21233,7 +21389,7 @@ window.MM_REAL = {
    "nickname": "Johe",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62abed",
+   "color": "#e84787",
    "mag": "sea-binette_253",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Maricaulaceae;g__Litorimonas;s__",
    "hello": "Hey, I'm Johe, a Litorimonas from the Churchill sea-ice tanks! I swim with a flagellum, catch light with a special protein, and can make a pink pigment.",
@@ -21268,7 +21424,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "sea-binette_450": {
    "name": "Sneathiella",
@@ -21399,7 +21556,7 @@ window.MM_REAL = {
    "nickname": "Nogi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f4753d",
+   "color": "#f9ae3e",
    "mag": "sea-binette_115",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Psychroserpens;s__",
    "hello": "Hey, I'm Nogi, a cold-loving glider from the Churchill sea-ice tanks. My enzymes eat brown seaweed slime, and orange pigments shield me from bright light.",
@@ -21434,14 +21591,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_505": {
    "name": "\"GCA-002793235\"",
    "nickname": "Nipa",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#6562ed",
+   "color": "#e8a547",
    "mag": "sea-binette_505",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_E;f__Vicingaceae;g__GCA-002793235;s__",
    "hello": "Hello! I'm Nipa, a gliding bacterium from the Churchill oil-spill tanks. I move without a tail, and I can clean up a gas that warms the planet.",
@@ -21473,7 +21631,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_143": {
    "name": "Sulfurimonas",
@@ -21658,7 +21817,7 @@ window.MM_REAL = {
    "nickname": "Goro",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#a33df4",
+   "color": "#f89d2f",
    "mag": "sea-magscot_093",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__UBA10364;s__UBA10364 sp905182675",
    "hello": "Hey, I'm Goro! I glide around the sunny upper layers of the High Arctic Ocean. I catch light with a special protein, so I stay where the sunshine is.",
@@ -21693,7 +21852,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_386": {
    "name": "\"GCA-2746425\"",
@@ -21789,7 +21949,7 @@ window.MM_REAL = {
    "nickname": "Koma",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3d77f4",
+   "color": "#f9ae3e",
    "mag": "sea-magscot_224",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__Polaribacter sp028336245",
    "hello": "Hey, I'm Koma, a Polaribacter from High Arctic sea ice. I mark my DNA with a special code so I can spot and destroy viruses that sneak in.",
@@ -21824,14 +21984,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_560": {
    "name": "\"UBA4466\"",
    "nickname": "Seju",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#b7ed62",
+   "color": "#f6b75f",
    "mag": "sea-binette_560",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA4466;s__",
    "hello": "Hey, I'm Seju, a gliding bacterium from the Churchill oil-spill tanks. Scientists have almost my whole genome. But most of my genes do jobs nobody understands yet.",
@@ -21866,14 +22027,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_287": {
    "name": "\"GCA-001735895\"",
    "nickname": "Husu",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed62df",
+   "color": "#f4e433",
    "mag": "sea-binette_287",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__GCA-001735895;f__GCA-001735895;g__GCA-001735895;s__GCA-001735895 sp963976575",
    "hello": "Hey, I'm Husu, a swimmer from the oil-spill tanks at Churchill. I spin a flagellum, grab surfaces with tiny hairs, and burn sulfur for energy. Zoom, grab, snack!",
@@ -21910,7 +22072,8 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-magscot_568": {
    "name": "Oleispira",
@@ -22002,7 +22165,7 @@ window.MM_REAL = {
    "nickname": "Fenu",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#8162ed",
+   "color": "#f95488",
    "mag": "sea-binette_036",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Oceaniglobus;s__",
    "hello": "Hey, I'm Fenu, a swimming bacterium from the Churchill oil-spill tanks. I catch light with pink pigments, use sulfur for energy, and send chemical messages to my neighbours!",
@@ -22042,7 +22205,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "sea-binette_960": {
    "name": "\"UBA9145\"",
@@ -22133,7 +22297,7 @@ window.MM_REAL = {
    "nickname": "Henny",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62bded",
+   "color": "#f7e96d",
    "mag": "sea-binette_971",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Hyphomonadaceae;g__Henriciella;s__Henriciella sp029238175",
    "hello": "Hey, I'm Henny, a bacterium from the Churchill oil-spill tanks. I carry Cas9, the virus-cutting protein that scientists turned into a famous gene-editing tool.",
@@ -22170,7 +22334,8 @@ window.MM_REAL = {
     "I get energy by turning sulfur compounds like thiosulfate into sulfate.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_118": {
    "name": "\"RHLJ01\"",
@@ -22389,7 +22554,7 @@ window.MM_REAL = {
    "nickname": "Heda",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#9aed62",
+   "color": "#e79140",
    "mag": "sea-binette_225",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Rhodothermia;o__Rhodothermales;f__UBA10348;g__CAYXSE01;s__",
    "hello": "Hey, I'm Heda, a bacterium from the Churchill sea-ice tanks. My cousins love hot springs, but I live in ice, cutting up tough sugars from algae.",
@@ -22424,7 +22589,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_222": {
    "name": "Fuerstiella",
@@ -22555,7 +22721,7 @@ window.MM_REAL = {
    "nickname": "Piku",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#8c3df4",
+   "color": "#f6b566",
    "mag": "sea-binette_230",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__JABDMH01;s__",
    "hello": "Hello, I'm Piku! I glide over surfaces in the Churchill sea-ice tanks. My genome holds hundreds of enzymes for breaking down tough sugars from algae, shells and other cells.",
@@ -22587,7 +22753,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_197": {
    "name": "\"OLB19\"",
@@ -22881,7 +23048,7 @@ window.MM_REAL = {
    "nickname": "Magu",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#7062ed",
+   "color": "#e9d74d",
    "mag": "sea-binette_247",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Rhizobiaceae;g__Hoeflea_A;s__",
    "hello": "Hey, I'm Magu, a Hoeflea from the Churchill sea-ice tanks! I swim toward food, make vitamin B12, and eat DMSP, the chemical behind the smell of the sea.",
@@ -22917,7 +23084,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can make vitamin B12, which many of my neighbours need but cannot make."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_493": {
    "name": "Maricaulis",
@@ -22968,7 +23136,7 @@ window.MM_REAL = {
    "nickname": "Jeha",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62a6",
+   "color": "#eaaf5b",
    "mag": "sea-binette_221",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Aureisphaera;s__",
    "hello": "Hey, I'm Jeha, a gliding bacterium from the sea-ice tanks in Churchill, Manitoba. I chop up proteins from dead plankton and pump harmful metals out of my body.",
@@ -23006,7 +23174,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_341": {
    "name": "Henriciella",
@@ -23054,7 +23223,7 @@ window.MM_REAL = {
    "nickname": "Nelo",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f4e73d",
+   "color": "#d170f4",
    "mag": "sea-binette_584",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Ascidiaceihabitans;s__Ascidiaceihabitans sp028388995",
    "hello": "Hi, I'm Nelo! I live in the sea-ice tanks at Churchill. I use sunlight for extra energy, but I still eat food like an animal does.",
@@ -23090,14 +23259,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-binette_512": {
    "name": "Aquiluna",
    "nickname": "Mafi",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#bb62ed",
+   "color": "#ee9457",
    "mag": "sea-binette_512",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp028822985",
    "hello": "Hello! I'm Mafi, an Aquiluna from Arctic sea ice and the Churchill tanks. I have a small genome, no tail, and a light-sensing protein.",
@@ -23130,7 +23300,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a heliorhodopsin, a light-catching protein whose job scientists are still trying to figure out."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_229": {
    "name": "Njordibacter",
@@ -23227,7 +23398,7 @@ window.MM_REAL = {
    "nickname": "Wuri",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#6284ed",
+   "color": "#b769ec",
    "mag": "sea-dastool-comebin_4646_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Tateyamaria;s__",
    "hello": "Hey, I'm Wuri, a swimming bacterium from the Churchill sea-ice tanks. I catch light with a purple pigment, eat food, use sulfur compounds and make vitamin B12.",
@@ -23264,7 +23435,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-binette_244": {
    "name": "\"GCA-2746425\"",
@@ -23486,7 +23658,7 @@ window.MM_REAL = {
    "nickname": "Gabi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed64",
+   "color": "#ec9743",
    "mag": "sea-binette_210",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__CAJQLB01;s__",
    "hello": "Hey, I'm Gabi, a gliding bacterium from the sea-ice tanks at Churchill. I break down seaweed and algae sugars, and I can turn a heat-trapping gas into harmless nitrogen.",
@@ -23521,14 +23693,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_367": {
    "name": "\"JAUIAI01\"",
    "nickname": "Zene",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed6289",
+   "color": "#b54de9",
    "mag": "sea-binette_367",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_E;g__JAUIAI01;s__",
    "hello": "Hey, I'm Zene, a swimming bacterium from the Churchill oil-spill tanks. I catch light with purple pigments, steer toward food, and can even make my own food from carbon dioxide.",
@@ -23568,7 +23741,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-binette_314": {
    "name": "\"JAJOIW01\" family",
@@ -24042,7 +24216,7 @@ window.MM_REAL = {
    "nickname": "Vipa",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#62ed81",
+   "color": "#ebb262",
    "mag": "sea-binette_391",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp000257665",
    "hello": "Hey, I'm Vipa, a tiny curved microbe from the High Arctic. I am the second most common one on the sea ice slide, and I use a light-catching protein for energy.",
@@ -24076,7 +24250,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_558": {
    "name": "\"JL08\"",
@@ -24125,7 +24300,7 @@ window.MM_REAL = {
    "nickname": "Romo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#6295ed",
+   "color": "#f1ac73",
    "mag": "sea-binette_184",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_G;f__Salibacteraceae;g__JAAZVO01;s__JAAZVO01 sp905181855",
    "hello": "Hey, I'm Romo, a gliding bacterium from the sea-ice tanks at Churchill, where scientists tested a small oil spill. I'm rare there, but I recycle shells and proteins.",
@@ -24156,7 +24331,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_427": {
    "name": "\"UBA4582\"",
@@ -24406,7 +24582,7 @@ window.MM_REAL = {
    "nickname": "Ziro",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed629b",
+   "color": "#efea5e",
    "mag": "sea-binette_871",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__BMS3Bbin11;f__BMS3Bbin11;g__BMS3Bbin11;s__BMS3Bbin11 sp033791885",
    "hello": "Hey, I'm Jihe, from the Hudson Bay coast. I get energy from sulfur and hydrogen, and I use it to turn carbon dioxide into food, all without sunlight.",
@@ -24443,7 +24619,8 @@ window.MM_REAL = {
     "I get energy by turning sulfur compounds like thiosulfate into sulfate.",
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_556": {
    "name": "Rhodococcoides",
@@ -24530,7 +24707,7 @@ window.MM_REAL = {
    "nickname": "Nepi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c662ed",
+   "color": "#fab663",
    "mag": "sea-binette_653",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Pukyongia;s__",
    "hello": "Hey, I'm Nepi, a gliding bacterium from the Churchill sea-ice tanks. I am rare there, but my protein-cutting enzymes let me find food others miss.",
@@ -24561,7 +24738,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_100": {
    "name": "Yoonia",
@@ -25001,7 +25179,7 @@ window.MM_REAL = {
    "nickname": "Hally",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62a7ed",
+   "color": "#f5db49",
    "mag": "sea-binette_361",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas sabulinigri_A",
    "hello": "Hey, I'm Hally, a salt-loving swimmer from the Hudson Bay coast. I was the second most common microbe there, and my whole genome was found in one complete piece.",
@@ -25039,7 +25217,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_095": {
    "name": "Marinomonas",
@@ -25091,7 +25270,7 @@ window.MM_REAL = {
    "nickname": "Noju",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#e63df4",
+   "color": "#eacb5b",
    "mag": "sea-binette_460",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Alteromonadaceae;g__Paraglaciecola;s__Paraglaciecola polaris",
    "hello": "Hello! I'm Noju, the fourth most common microbe on the Hudson Bay coast. I'm a decomposer with a giant toolkit for eating seaweed and algae.",
@@ -25130,7 +25309,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_327": {
    "name": "Shewanella",
@@ -25226,7 +25406,7 @@ window.MM_REAL = {
    "nickname": "Teza",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#453df4",
+   "color": "#ecc443",
    "mag": "sea-binette_032",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Aquipseudomonas;s__Aquipseudomonas gregormendelii",
    "hello": "Hey, I'm Teza, a swimming bacterium from the Hudson Bay coast. My genome is big, so I carry tools for almost every job, from sniffing out food to making vitamin B12!",
@@ -25264,7 +25444,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_503": {
    "name": "Pseudoalteromonas",
@@ -25315,7 +25496,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62ad",
+   "color": "#faec6a",
    "mag": "sea-magscot_359",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 3.2,
@@ -25343,7 +25524,8 @@ window.MM_REAL = {
     "I am the 14th most common microbe in the Hudson Bay coast samples.",
     "Most Flavobacterium live in fresh water, so river water may carry us into the bay."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_658": {
    "name": "Psychromonas",
@@ -25605,7 +25787,7 @@ window.MM_REAL = {
    "nickname": "Vibby",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#a7f43d",
+   "color": "#e9d154",
    "mag": "sea-dastool-lorbin_014",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Vibrio;s__Vibrio splendidus",
    "hello": "Hey, I'm Vibby, a Vibrio from the Hudson Bay coast. I swim fast, steer toward food and eat shell bits from crabs and tiny animals called copepods.",
@@ -25641,14 +25823,15 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-magscot_150": {
    "name": "Algoriphagus",
    "nickname": "Mefi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62db",
+   "color": "#f17396",
    "mag": "sea-magscot_150",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Cyclobacteriaceae;g__Algoriphagus;s__",
    "hello": "Hey, I'm Mefi, an Algoriphagus from the Hudson Bay coast. I glide around making a pink pigment, and I have about 150 enzymes for eating different sugars.",
@@ -25680,7 +25863,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "pink"
   },
   "sea-dastool-lorbin_055": {
    "name": "Thioglobus",
@@ -25726,7 +25910,7 @@ window.MM_REAL = {
    "name": "Synechococcus",
    "group": "Cyanobacteriota",
    "domain": "Bacteria",
-   "color": "#f4a13d",
+   "color": "#6cf0d3",
    "mag": "sea-binette_670",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Synechococcus_D;s__Synechococcus_D lacustris",
    "genomeMb": 1.6,
@@ -25756,7 +25940,8 @@ window.MM_REAL = {
     "My species usually lives in lakes, so rivers may have carried me into Hudson Bay.",
     "An orange protein works like sunglasses, protecting me from too much light."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "blue-green"
   },
   "sea-binette_324": {
    "name": "\"UBA3006\"",
@@ -26116,7 +26301,7 @@ window.MM_REAL = {
    "nickname": "Guho",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3d4cf4",
+   "color": "#eca869",
    "mag": "sea-dastool-comebin_165",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Arcticibacterium;s__",
    "hello": "Hey, I'm Guho, a gliding bacterium from the Hudson Bay coast. My genes hold lots of enzymes, proteins that cut food, so I can chop up the tough sugars in seaweed and algae.",
@@ -26150,7 +26335,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_149": {
    "name": "\"D2472\"",
@@ -26196,7 +26382,7 @@ window.MM_REAL = {
    "nickname": "Migu",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed62bf",
+   "color": "#ecd043",
    "mag": "sea-binette_541",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Photobacterium;s__",
    "hello": "Hey, I'm Migu, a bacterium from the Hudson Bay coast. My cousins glow inside fish, and I can breathe nitrate when oxygen runs out.",
@@ -26233,7 +26419,8 @@ window.MM_REAL = {
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-dastool-lorbin_098": {
    "name": "\"MAG-121220-bin8\"",
@@ -26326,7 +26513,7 @@ window.MM_REAL = {
    "nickname": "Bogo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#a262ed",
+   "color": "#f59850",
    "mag": "sea-binette_317",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marifrigoribacter;s__",
    "hello": "Hey, I'm Bogo! I'm one of the most common microbes in the Arctic green layer, and I ride sinking algae bits into the deep. Up in the green, down in the deep!",
@@ -26361,7 +26548,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_757": {
    "name": "Polaromonas",
@@ -26449,7 +26637,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#629ced",
+   "color": "#f3df62",
    "mag": "sea-binette_775",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 2.2,
@@ -26477,14 +26665,15 @@ window.MM_REAL = {
     "When oxygen runs low, I can breathe nitrite instead and turn it into a gas.",
     "Rivers like the Churchill River may carry my relatives into Hudson Bay."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-magscot_719": {
    "name": "\"UBA2040\"",
    "nickname": "Riza",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#bef43d",
+   "color": "#faa963",
    "mag": "sea-magscot_719",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA2040;s__UBA2040 sp963977135",
    "hello": "Hey, I'm Riza, from the Hudson Bay coast. Many of my enzymes break down sugars from land plants, so I may eat leaves and wood that rivers wash into the bay.",
@@ -26516,14 +26705,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_233": {
    "name": "Patiriisocius",
    "nickname": "Goma",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62ed",
+   "color": "#f69e5f",
    "mag": "sea-binette_233",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Patiriisocius;s__Patiriisocius sp905182755",
    "hello": "Hello, I'm Goma! I glide over Arctic sea ice and the algae that grow on it. I eat the sugar algae store and catch sunlight with special proteins.",
@@ -26555,7 +26745,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_550": {
    "like": "nanopel",
@@ -26597,7 +26788,7 @@ window.MM_REAL = {
    "nickname": "Mifi",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#f4893d",
+   "color": "#f1e673",
    "mag": "sea-magscot_422",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodospirillales;f__Thalassospiraceae;g__Thalassospira;s__Thalassospira lucentensis",
    "hello": "Hey, I'm Mifi, a Thalassospira. My species was first found in the warm Mediterranean Sea, but here I am swimming along the chilly Hudson Bay coast.",
@@ -26633,7 +26824,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can make vitamin B12, which many of my neighbours need but cannot make."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-dastool-vamb_2261_sub": {
    "like": "nanopel",
@@ -26829,7 +27021,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#b73df4",
+   "color": "#f99e3e",
    "mag": "sea-binette_908",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 1.9,
@@ -26857,14 +27049,15 @@ window.MM_REAL = {
     "Most of my genus lives in fresh water and soil, not the sea.",
     "As a decomposer, I help turn dead plants into nutrients other living things can use."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_638": {
    "name": "\"MAG-120531\"",
    "nickname": "Miju",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed96",
+   "color": "#f6b657",
    "mag": "sea-binette_638",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MAG-120531;s__MAG-120531 sp963934855",
    "hello": "Hello, I'm Miju! I'm one of the top six microbes in High Arctic sea ice. I glide, catch light, and eat algae sugars.",
@@ -26898,14 +27091,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_414": {
    "name": "Aliivibrio",
    "nickname": "Negi",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#ed6e62",
+   "color": "#f2e454",
    "mag": "sea-binette_414",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Aliivibrio;s__",
    "hello": "Hey, I'm Negi, a speedy swimmer from the Hudson Bay coast. I sniff out food, stick to tiny shells, and keep a memory of viruses that attacked me.",
@@ -26943,14 +27137,15 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_188": {
    "name": "Lacinutrix",
    "nickname": "Rapu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3d63f4",
+   "color": "#e8a247",
    "mag": "sea-binette_188",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Lacinutrix;s__Lacinutrix sp029238095",
    "hello": "Hey, I'm Rapu, a gliding bacterium from the Hudson Bay coast and the Churchill sea-ice tanks. I break down the slimy sugars of brown seaweed and catch light for bonus energy.",
@@ -26984,7 +27179,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_080": {
    "name": "Planktomarina",
@@ -27363,7 +27559,7 @@ window.MM_REAL = {
    "nickname": "Zudo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#dc62ed",
+   "color": "#f1c173",
    "mag": "sea-binette_064",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Croceibacter;s__",
    "hello": "Hey, I'm Zudo, a yellow gliding bacterium from the Hudson Bay coast near Churchill and Chesterfield Inlet. My family likes to stick to algae that live inside glass shells.",
@@ -27395,14 +27591,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_650": {
    "name": "\"SYAC01\"",
    "nickname": "Tude",
    "group": "Planctomycetota",
    "domain": "Bacteria",
-   "color": "#62edb3",
+   "color": "#f9ef5b",
    "mag": "sea-binette_650",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__SYAC01;s__",
    "hello": "Hey, I'm Tude, a round bacterium from the Hudson Bay coast. I have no flagellum, but my tiny hairs let me stick to bits of food in the water.",
@@ -27434,7 +27631,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_275": {
    "name": "Telluria",
@@ -27737,7 +27935,7 @@ window.MM_REAL = {
    "nickname": "Hidi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ed85",
+   "color": "#eaab5b",
    "mag": "sea-binette_381",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Lutimonas;s__",
    "hello": "Hey, I'm Hidi, a gliding bacterium from the Hudson Bay coast. I eat seaweed and algae slime. When oxygen runs low, I breathe nitrate instead.",
@@ -27771,7 +27969,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_285": {
    "name": "Pseudothioglobus",
@@ -27818,7 +28017,7 @@ window.MM_REAL = {
    "nickname": "Mabo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3d7af4",
+   "color": "#f1ba73",
    "mag": "sea-binette_384",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__Polaribacter sp000383355",
    "hello": "Hey, I'm Mabo, a Polaribacter from the High Arctic. I glide over algae, break down their sugars, and catch extra energy with a light-catching protein.",
@@ -27853,7 +28052,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_404": {
    "name": "\"MGIIa-L1\"",
@@ -28030,7 +28230,7 @@ window.MM_REAL = {
    "nickname": "Kibo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7f62ed",
+   "color": "#eaa05b",
    "mag": "sea-binette_430",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__SGZJ01;s__SGZJ01 sp905182835",
    "hello": "Hey, I'm Kibo! I'm one of the most common bacteria in the deep, dark Arctic Ocean. I glide over sinking bits of algae and break down their sugars.",
@@ -28062,14 +28262,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_254": {
    "name": "Octadecabacter",
    "nickname": "Hede",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#4df43d",
+   "color": "#b82ff8",
    "mag": "sea-binette_254",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Octadecabacter;s__Octadecabacter sp018608045",
    "hello": "Hi, I'm Hede, an Octadecabacter from the Hudson Bay coast. I eat food from seawater, but I also catch sunlight with a purple pigment for a little extra energy.",
@@ -28107,14 +28308,15 @@ window.MM_REAL = {
     "I get energy by turning sulfur compounds like thiosulfate into sulfate.",
     "I can make vitamin B12, which many of my neighbours need but cannot make."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-binette_321": {
    "name": "\"UBA974\"",
    "nickname": "Luta",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed6297",
+   "color": "#f9b754",
    "mag": "sea-binette_321",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__UBA974;s__UBA974 sp963932755",
    "hello": "Hey, I'm Luta! Scientists only know my group by a code name. I glide on surfaces and eat shell crumbs and proteins in cold seas and the Churchill tanks.",
@@ -28146,14 +28348,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_863": {
    "name": "Polaribacter",
    "nickname": "Nifu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62bfed",
+   "color": "#ebb062",
    "mag": "sea-binette_863",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Ropu, a Polaribacter from the Hudson Bay coast. I glide without a flagellum, and I use a light-catching protein to get extra energy from sunlight.",
@@ -28185,14 +28388,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_127": {
    "name": "\"UBA10364\"",
    "nickname": "Sowo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#edf43d",
+   "color": "#efa95e",
    "mag": "sea-magscot_127",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__UBA10364;s__UBA10364 sp003045825",
    "hello": "Hey, I'm Sowo, a gliding bacterium from the Churchill sea-ice tanks. My genome is tiny, but it still has a light-catching pump and tools to eat starch.",
@@ -28227,7 +28431,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_569": {
    "name": "Arcobacter",
@@ -28704,7 +28909,7 @@ window.MM_REAL = {
    "nickname": "Hase",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3d92f4",
+   "color": "#f7bb6d",
    "mag": "sea-binette_722",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marisimplicoccus;s__Marisimplicoccus framensis",
    "hello": "Hey, I'm Hase from the Hudson Bay coast! I have a light-catching protein that works like a tiny solar panel, and I glide instead of swimming.",
@@ -28739,7 +28944,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_685": {
    "name": "\"SZUA-36\"",
@@ -29034,7 +29240,7 @@ window.MM_REAL = {
    "nickname": "Teda",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62d1ed",
+   "color": "#efad65",
    "mag": "sea-dastool-metabat_10647",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA9320;g__;s__",
    "hello": "Hey, I'm Teda, a drifting bacterium from the Hudson Bay coast. I carry a big toolbox of enzymes for breaking down plant and algae sugars, and lots of mystery genes.",
@@ -29066,7 +29272,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_409": {
    "name": "Yoonia",
@@ -29194,7 +29401,7 @@ window.MM_REAL = {
    "nickname": "Tisu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f4433d",
+   "color": "#ef9d5e",
    "mag": "sea-binette_137",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA4466;s__",
    "hello": "Hello, I'm Tisu, a sea microbe from the Churchill ice tanks. I glide without a tail, eat proteins, and may make orange pigment.",
@@ -29226,7 +29433,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_431": {
    "like": "nanopel",
@@ -29308,7 +29516,7 @@ window.MM_REAL = {
    "nickname": "Luri",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#f43dd7",
+   "color": "#eda670",
    "mag": "sea-binette_209",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp913057795",
    "hello": "Hey, I'm Luri, the most common bacterium in High Arctic sea ice near Greenland. I have a small genome, no flagellum and four light-catching proteins for using sunlight.",
@@ -29342,14 +29550,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_070": {
    "name": "Nonlabens",
    "nickname": "Nonny",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62eddb",
+   "color": "#f98d45",
    "mag": "sea-binette_070",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Nonlabens;s__Nonlabens sp047636915",
    "hello": "Hey, I'm Nonny, a gliding bacterium from High Arctic sea ice. I use a light-catching protein for bonus energy, and I'm one of the most common microbes in the ice.",
@@ -29384,7 +29593,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-metabat_11623": {
    "name": "Octadecabacter",
@@ -29479,7 +29689,7 @@ window.MM_REAL = {
    "nickname": "Kolu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#64ed62",
+   "color": "#f89c2f",
    "mag": "sea-binette_470",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hello! I'm Kolu, a Polaribacter from High Arctic sea ice. I glide instead of swimming, and I eat the sugars made by ice algae.",
@@ -29511,14 +29721,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_081": {
    "like": "flavo",
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed628c",
+   "color": "#f2e454",
    "mag": "sea-binette_081",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp047635475",
    "genomeMb": 3.1,
@@ -29549,7 +29760,8 @@ window.MM_REAL = {
     "My enzymes, proteins that speed up reactions, break down starch stored by ice algae.",
     "In the Arctic sea ice samples I ranked 13th of 110 microbes, about 1 in 65 cells."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_052": {
    "name": "Loktanella",
@@ -29820,7 +30032,7 @@ window.MM_REAL = {
    "nickname": "Haro",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7cf43d",
+   "color": "#f5aa42",
    "mag": "sea-binette_249",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Patiriisocius;s__Patiriisocius sp047616265",
    "hello": "Hey, I'm Haro, a Patiriisocius from High Arctic sea ice! I glide without a tail and catch sunlight with a special light-catching protein.",
@@ -29855,14 +30067,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_180": {
    "name": "\"ASP10-05a\"",
    "nickname": "Maro",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62ba",
+   "color": "#eca843",
    "mag": "sea-binette_180",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__ASP10-05a;s__ASP10-05a sp905182895",
    "hello": "Hey, I'm Maro, a gliding bacterium from the High Arctic Ocean near Greenland. I live from the sea ice down to 200 metres, and I use sunlight for a little bonus energy.",
@@ -29897,14 +30110,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_193": {
    "name": "\"HTCC2207\"",
    "nickname": "Miro",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62e3ed",
+   "color": "#efa25e",
    "mag": "sea-binette_193",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Porticoccaceae;g__HTCC2207;s__HTCC2207 sp905182855",
    "hello": "Hey, I'm Miro, a swimming bacterium from the High Arctic Ocean. I live mostly in sea ice and surface water, where I use sunlight for bonus energy.",
@@ -29942,7 +30156,8 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_185": {
    "name": "\"SCGC-AAA076-P13\"",
@@ -30205,7 +30420,7 @@ window.MM_REAL = {
    "nickname": "Kilu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43def",
+   "color": "#f1bf73",
    "mag": "sea-binette_637",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hello, I'm Paje, a gliding bacterium from High Arctic sea ice. I catch light with a special pump and eat sugars made by ice algae.",
@@ -30239,14 +30454,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_589": {
    "name": "\"UBA9320\"",
    "nickname": "Weda",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62edc9",
+   "color": "#f88436",
    "mag": "sea-binette_589",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA9320;g__UBA9320;s__",
    "hello": "Hello, I'm Weda, a gliding bacterium from High Arctic sea ice in Nunavut. My family has only a code name, so I'm still a mystery to science.",
@@ -30278,7 +30494,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_684": {
    "name": "\"UBA9320\"",
@@ -30323,7 +30540,7 @@ window.MM_REAL = {
    "nickname": "Luvi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#593df4",
+   "color": "#f09337",
    "mag": "sea-binette_462",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hello! I'm Luvi, a Polaribacter from High Arctic sea ice. I glide over surfaces, catch sunlight with a special protein, and eat what the ice algae leave behind.",
@@ -30357,7 +30574,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_159": {
    "name": "Lentimonas",
@@ -30442,7 +30660,7 @@ window.MM_REAL = {
    "nickname": "Rigo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3dc1f4",
+   "color": "#f69e5f",
    "mag": "sea-binette_277",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Hel1-33-131;s__",
    "hello": "Hi, I'm a bacterium living in Arctic sea ice and the green layer. I glide on surfaces and break down the sugars that algae store and leak.",
@@ -30474,7 +30692,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_342": {
    "name": "Urechidicola",
@@ -30523,7 +30742,7 @@ window.MM_REAL = {
    "nickname": "Vita",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c362ed",
+   "color": "#eea676",
    "mag": "sea-binette_436",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm a Polaribacter! My name means 'pole bacterium'. I live in Arctic sea ice and the green layer, eating sugars that algae store.",
@@ -30555,7 +30774,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_200": {
    "name": "\"HTCC2207\"",
@@ -30687,7 +30907,7 @@ window.MM_REAL = {
    "nickname": "Seki",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#93f43d",
+   "color": "#f9985b",
    "mag": "sea-binette_376",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__",
    "hello": "Hey, I'm Seki, a drifting bacterium from High Arctic sea ice near Greenland. I eat small sugars and store phosphate. My pigments may protect me from sunlight.",
@@ -30718,7 +30938,8 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_213": {
    "name": "Octadecabacter",
@@ -30770,7 +30991,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62ede6",
+   "color": "#e8e247",
    "mag": "sea-binette_438",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp047636275",
    "genomeMb": 3.6,
@@ -30801,7 +31022,8 @@ window.MM_REAL = {
     "A light-catching protein lets me make extra energy from sunlight.",
     "Most Flavobacterium live in fresh water or soil, but I live in salty sea ice."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-magscot_099": {
    "name": "\"NORP294\"",
@@ -31062,7 +31284,7 @@ window.MM_REAL = {
    "nickname": "Paku",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#e33df4",
+   "color": "#f8a82f",
    "mag": "sea-binette_099",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__UBA9145;s__",
    "hello": "Hey, I'm Paku, an Arctic sea-ice bacterium from near Greenland. I carry a light-catching protein that may work with an orange pigment, so sunny summer days give me bonus energy.",
@@ -31102,14 +31324,15 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-metabat_10897": {
    "like": "flavo",
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62edb7",
+   "color": "#f3a569",
    "mag": "sea-dastool-metabat_10897",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 3.5,
@@ -31140,7 +31363,8 @@ window.MM_REAL = {
     "CRISPR is a gene memory system that stores bits of viruses so I can fight them later.",
     "My relatives are mostly found in lakes and soil, but I live in salty sea ice."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_131": {
    "name": "\"HTCC2207\"",
@@ -31192,7 +31416,7 @@ window.MM_REAL = {
    "nickname": "Wure",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#423df4",
+   "color": "#f8a736",
    "mag": "sea-binette_051",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__JANQUM01;s__JANQUM01 sp047630355",
    "hello": "Hey, I'm Wure, a gliding bacterium from Arctic sea ice. I break down slimy sugars made by ice algae, and a light-catching protein gives me bonus energy.",
@@ -31229,7 +31453,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_227": {
    "name": "Methylotenera",
@@ -31542,7 +31767,7 @@ window.MM_REAL = {
    "name": "Flavobacterium",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#628ded",
+   "color": "#e7cd40",
    "mag": "sea-binette_565",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__",
    "genomeMb": 1.8,
@@ -31570,14 +31795,15 @@ window.MM_REAL = {
     "My enzymes, proteins that cut food, break down starch and other algae sugars.",
     "My yellow pigment works like sunscreen in the bright Arctic summer."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-magscot_151": {
    "name": "Croceimicrobium",
    "nickname": "Croci",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#aaf43d",
+   "color": "#f9dc3e",
    "mag": "sea-magscot_151",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__Croceimicrobium;s__Croceimicrobium sp051277025",
    "hello": "Hey, I'm Croci, a gliding bacterium from High Arctic sea ice. I have pumps that throw out harmful metals like lead and mercury, and I catch light too.",
@@ -31612,14 +31838,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_207": {
    "name": "\"UA16\"",
    "nickname": "Bowi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed62de",
+   "color": "#e89747",
    "mag": "sea-binette_207",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__UA16;s__UA16 sp002390615",
    "hello": "Hey, I'm Bowi, a gliding bacterium from High Arctic sea ice. I catch summer sunlight with a light-catching protein and wear orange pigments as sunscreen.",
@@ -31654,7 +31881,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_315": {
    "name": "Amylibacter",
@@ -31740,7 +31968,7 @@ window.MM_REAL = {
    "nickname": "Bowa",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#8362ed",
+   "color": "#e99754",
    "mag": "sea-binette_194",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA952;s__UBA952 sp905182495",
    "hello": "Hey, I'm Bowa, a gliding bacterium from Arctic sea ice. I catch sunlight with a special pump and probably wear orange pigment to block bright light.",
@@ -31775,14 +32003,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_421": {
    "name": "Polaribacter",
    "nickname": "Hode",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#6aed62",
+   "color": "#e9ab54",
    "mag": "sea-binette_421",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Hode, a Polaribacter from the High Arctic Ocean. I live in sea ice, the green layer and deep water. I glide, eat algae sugars and catch sunlight with a special protein.",
@@ -31817,7 +32046,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_048": {
    "name": "Alpinimonas",
@@ -31865,7 +32095,7 @@ window.MM_REAL = {
    "nickname": "Sake",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#62bbed",
+   "color": "#f99e3e",
    "mag": "sea-binette_860",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__UBA9145;s__",
    "hello": "Hey, I'm Rogu, a gadget-packed bacterium from High Arctic sea ice. I can swim, float with gas bubbles, catch light with a special protein, and make vitamin B12.",
@@ -31906,7 +32136,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "My genome has the genes to build a flagellum, a tail that spins like a propeller."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-semibin_093": {
    "name": "Arcticimaribacter",
@@ -31955,7 +32186,7 @@ window.MM_REAL = {
    "nickname": "Illy",
    "group": "Actinomycetota",
    "domain": "Bacteria",
-   "color": "#cb3df4",
+   "color": "#e9a154",
    "mag": "sea-dastool-lorbin_183",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__Ilumatobacter_A;s__Ilumatobacter_A sp905182555",
    "hello": "Hey, I'm Illy, a curved bacterium from the Arctic green layer and sea ice. I carry three light proteins, and one of them is a mystery protein found only recently.",
@@ -31987,7 +32218,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_457": {
    "name": "Planktomarina",
@@ -32210,7 +32442,7 @@ window.MM_REAL = {
    "nickname": "Riki",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df0f4",
+   "color": "#f1974d",
    "mag": "sea-binette_482",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marifrigoribacter;s__Marifrigoribacter sp913061205",
    "hello": "Hello! I'm Riki, a gliding bacterium and one of the most common microbes in the Arctic green layer, where algae gather. I use sunlight for extra energy.",
@@ -32245,14 +32477,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_1004": {
    "name": "Polaribacter",
    "nickname": "Fepi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#edc862",
+   "color": "#f8ac36",
    "mag": "sea-binette_1004",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__Polaribacter marinivivus",
    "hello": "Hey, I'm Fepi, a gliding bacterium from the Arctic green layer. I eat sugars from algae and use a light-catching protein for bonus energy.",
@@ -32287,7 +32520,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_049": {
    "name": "Njordibacter",
@@ -32339,7 +32573,7 @@ window.MM_REAL = {
    "nickname": "Zari",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df458",
+   "color": "#f69957",
    "mag": "sea-binette_116",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__CAJJDF01;g__CAJJDF01;s__CAJJDF01 sp905182785",
    "hello": "Hey, I'm Zari, a microbe from the Arctic green layer, where algae gather 10 to 40 metres down. I use a light-catching protein for bonus energy and eat algae leftovers.",
@@ -32374,14 +32608,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_068": {
    "name": "Polaribacter",
    "nickname": "Piko",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed6276",
+   "color": "#f9a04c",
    "mag": "sea-binette_068",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Piko, a gliding bacterium from the High Arctic Ocean. I live where algae crowd together in a green layer, and I recycle the sugars they make.",
@@ -32413,7 +32648,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_270": {
    "name": "Ascidiaceihabitans",
@@ -32465,7 +32701,7 @@ window.MM_REAL = {
    "nickname": "Pevo",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#c2f43d",
+   "color": "#f29f5b",
    "mag": "sea-binette_043",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__Polaribacter sp034110665",
    "hello": "Hey, I'm Pevo, a Polaribacter from the Arctic green layer. I use a light-catching protein for bonus energy and feed on sugars stored by algae.",
@@ -32500,7 +32736,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_073": {
    "name": "\"Hel1-33-131\"",
@@ -32588,7 +32825,7 @@ window.MM_REAL = {
    "nickname": "Putty",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f4863d",
+   "color": "#fab76a",
    "mag": "sea-binette_572",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__Putridiphycobacter;s__",
    "hello": "Hey, I'm Putty, a gliding bacterium from the Arctic green layer. I carry Cas9, the same kind of DNA scissors scientists use to edit genes!",
@@ -32625,14 +32862,15 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_507": {
    "name": "Polaribacter",
    "nickname": "Hise",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7162ed",
+   "color": "#ec8943",
    "mag": "sea-binette_507",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__Polaribacter sp051277175",
    "hello": "Hello! I'm Hise, a Polaribacter from the Arctic Ocean's green layer. I use a light-catching protein for extra energy and eat sugars made by algae.",
@@ -32667,14 +32905,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_649": {
    "name": "\"CAYUNA01\"",
    "nickname": "Nape",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#7ced62",
+   "color": "#f9bf54",
    "mag": "sea-binette_649",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__CAYUNA01;s__",
    "hello": "Hey, I'm Nape, a gliding bacterium from the Arctic Ocean green layer. My genome, my full set of genes, is huge and complete, packed with tools for eating algae.",
@@ -32708,7 +32947,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_357": {
    "name": "Sulfurimonas",
@@ -32837,7 +33077,7 @@ window.MM_REAL = {
    "nickname": "Urry",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#b43df4",
+   "color": "#f6b457",
    "mag": "sea-binette_056",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Urechidicola;s__Urechidicola sp963933045",
    "hello": "Hey, I'm Urry, a gliding bacterium from the Arctic Ocean's green layer. I eat the sugar that algae store, and a light-catching protein gives me bonus energy.",
@@ -32872,7 +33112,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_882": {
    "name": "Ascidiaceihabitans",
@@ -32925,7 +33166,7 @@ window.MM_REAL = {
    "nickname": "Jito",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed6b62",
+   "color": "#faae63",
    "mag": "sea-binette_189",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Arenitalea;s__",
    "hello": "Hey, I'm Jito, a gliding bacterium from the Arctic green layer, where algae gather 10 to 40 metres down. I chop up algae sugars and catch light for bonus energy.",
@@ -32960,14 +33201,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_538": {
    "name": "Polaribacter",
    "nickname": "Bawe",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3d66f4",
+   "color": "#eaaf5b",
    "mag": "sea-binette_538",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Bawe, a gliding bacterium from the High Arctic Ocean. I live in the green layer where algae gather. I carry a whole knife block of sugar-cutting enzymes.",
@@ -32999,14 +33241,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_058": {
    "name": "Polaribacter",
    "nickname": "Hago",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#aaed62",
+   "color": "#f0b36c",
    "mag": "sea-magscot_058",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Hago, a gliding bacterium from the High Arctic Ocean. I ride sinking bits of dead algae down into deep, dark water and eat their sugars on the way.",
@@ -33041,7 +33284,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_204": {
    "name": "Ascidiaceihabitans",
@@ -33093,7 +33337,7 @@ window.MM_REAL = {
    "nickname": "Wada",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df4e1",
+   "color": "#ea9e5b",
    "mag": "sea-binette_040",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Aquaticitalea;s__Aquaticitalea lipolytica",
    "hello": "Hey, I'm Wada, a gliding bacterium from the Arctic Ocean's green layer. I eat sugars from algae and keep a genetic memory of the viruses that attacked me.",
@@ -33130,7 +33374,8 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along.",
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_102": {
    "name": "\"OLB19\"",
@@ -33176,7 +33421,7 @@ window.MM_REAL = {
    "nickname": "Nufe",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#8e62ed",
+   "color": "#f4bb70",
    "mag": "sea-binette_179",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Pontimicrobium;s__Pontimicrobium sp963975205",
    "hello": "Hey, I'm Nufe! I glide in the Arctic green layer, where algae gather. I eat their leftovers and keep a DNA memory of viruses that attack me.",
@@ -33213,7 +33458,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "When oxygen runs out I can breathe nitrate and turn it into nitrogen gas."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_927": {
    "name": "\"UBA2100\"",
@@ -33260,7 +33506,7 @@ window.MM_REAL = {
    "nickname": "Wesa",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed6288",
+   "color": "#f19246",
    "mag": "sea-binette_011",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
    "hello": "Hey, I'm Wesa, a gliding bacterium from the High Arctic Ocean. I live in the green layer where algae gather, and my enzymes, tools that cut food, chop up their sugars.",
@@ -33292,14 +33538,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_307": {
    "name": "\"GCA-2733415\"",
    "nickname": "Nefu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62b0ed",
+   "color": "#eda950",
    "mag": "sea-binette_307",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-2733415;s__",
    "hello": "Hey, I'm Nefu, a gliding microbe from the Arctic Ocean's green layer, where algae gather. I nibble protein crumbs. Scientists only know my group by a code!",
@@ -33331,7 +33578,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-metabat_7088": {
    "name": "Polaribacter",
@@ -33547,7 +33795,7 @@ window.MM_REAL = {
    "nickname": "Kudi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#8eed62",
+   "color": "#f6bd66",
    "mag": "sea-dastool-lorbin_363_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Aurantibacter;s__",
    "hello": "Hey, I'm Kudi, an orange gliding bacterium from the Arctic Ocean. I live in the green layer, where algae gather, and I chew up leftover proteins from dead cells.",
@@ -33579,14 +33827,15 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_389": {
    "name": "\"GCA-2733415\"",
    "nickname": "Juhu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43dac",
+   "color": "#f4b733",
    "mag": "sea-binette_389",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-2733415;s__",
    "hello": "Hey, I'm Juhu, a gliding bacterium from the Arctic green layer where algae gather. My genes make a golden pigment, and I snack on algae sugars and shell bits.",
@@ -33621,14 +33870,15 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "golden"
   },
   "sea-binette_390": {
    "name": "Sabulilitoribacter",
    "nickname": "Sabby",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62dfed",
+   "color": "#f9e24c",
    "mag": "sea-binette_390",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Sabulilitoribacter;s__",
    "hello": "Hey, I'm Sabby! I glide through the Arctic Ocean's green layer, where algae gather. I break down their sugary goo and use a light-catching protein for bonus energy.",
@@ -33663,14 +33913,15 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_274": {
    "name": "Sulfitobacter",
    "nickname": "Jato",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#edd362",
+   "color": "#b650ed",
    "mag": "sea-binette_274",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Sulfitobacter;s__",
    "hello": "Hi, I'm a Sulfitobacter in the Arctic Ocean's green layer. I swim to algae, eat the sulfur food they leak, and catch extra light energy.",
@@ -33709,7 +33960,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "purple"
   },
   "sea-binette_343": {
    "name": "\"OLB19\"",
@@ -33877,7 +34129,7 @@ window.MM_REAL = {
    "nickname": "Vahu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#bced62",
+   "color": "#eca669",
    "mag": "sea-binette_347",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Dokdonia;s__Dokdonia donghaensis",
    "hello": "Hey, I'm Vahu, a gliding bacterium from the Arctic Ocean. I recycle dead algae, and I carry a light-catching protein that gives me bonus energy when the sun shines.",
@@ -33912,7 +34164,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-semibin_149_sub": {
    "name": "Sulfurovum",
@@ -33959,7 +34212,7 @@ window.MM_REAL = {
    "nickname": "Kude",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df4ca",
+   "color": "#f3df62",
    "mag": "sea-binette_038",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__CAJQQY01;s__",
    "hello": "Hey, I'm Kude, a gliding bacterium from the High Arctic Ocean. I recycle dead algae and carry a light-catching protein that gives me bonus energy.",
@@ -33994,7 +34247,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_339": {
    "name": "Sulfitobacter",
@@ -34091,7 +34345,7 @@ window.MM_REAL = {
    "nickname": "Pikky",
    "group": "Pseudomonadota",
    "domain": "Bacteria",
-   "color": "#50f43d",
+   "color": "#f3ee62",
    "mag": "sea-binette_215",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Pikeienuella;s__",
    "hello": "Hey, I'm Pikky, a swimming bacterium from the Arctic green layer, where algae gather. I get energy from sulfur compounds and recycle leftovers the algae make.",
@@ -34124,7 +34378,8 @@ window.MM_REAL = {
     "My genome has the genes to build a flagellum, a tail that spins like a propeller.",
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_426": {
    "name": "\"JAACSU01\"",
@@ -34418,7 +34673,7 @@ window.MM_REAL = {
    "nickname": "Siki",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#9fed62",
+   "color": "#f5a142",
    "mag": "sea-binette_417",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__Aureispira;s__",
    "hello": "Hey, I'm Siki, an Aureispira from the Arctic Ocean's green layer. I glide toward food I can smell, and I break down shells and the sugary walls of other cells.",
@@ -34455,7 +34710,8 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "golden"
   },
   "sea-binette_399": {
    "name": "Arcticimaribacter",
@@ -34501,7 +34757,7 @@ window.MM_REAL = {
    "nickname": "Vuhe",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62edea",
+   "color": "#f9bb4c",
    "mag": "sea-binette_306",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Dokdonia;s__Dokdonia sp963974305",
    "hello": "Hey, I'm Vuhe, a Dokdonia from the High Arctic green layer, where algae gather. I glide over algae and break down their starches and proteins. Glide in, tidy up!",
@@ -34533,7 +34789,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_132": {
    "name": "Saprospiraceae family",
@@ -34955,7 +35212,7 @@ window.MM_REAL = {
    "nickname": "Megu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#68f43d",
+   "color": "#f0e937",
    "mag": "sea-dastool-comebin_3633_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__UBA974;s__",
    "hello": "Hey, I'm Megu, a gliding bacterium from deep Arctic water. I was the rarest microbe on my slide, and I carry a light-catching protein even though I live in the dark.",
@@ -34988,7 +35245,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "yellow"
   },
   "sea-binette_325": {
    "name": "\"JASMHC01\"",
@@ -36770,7 +37028,7 @@ window.MM_REAL = {
    "nickname": "Ruge",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#9262ed",
+   "color": "#f6a157",
    "mag": "sea-binette_993",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__CAWVWD01;s__CAWVWD01 sp963933585",
    "hello": "Hey, I'm Ruge, a gliding bacterium from deep Arctic water. I eat sugars stored by algae, and I carry a light-catching protein even though my home is mostly dark.",
@@ -36809,7 +37067,8 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_859": {
    "like": "archie",
@@ -37323,7 +37582,7 @@ window.MM_REAL = {
    "nickname": "Fonu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df46c",
+   "color": "#f58f42",
    "mag": "sea-binette_640",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__UBA974;s__UBA974 sp963934745",
    "hello": "Hello, I'm Fonu, a gliding bacterium from the deep Arctic Ocean near Nunavut. I crawl over sinking bits of dead plankton and eat their sugars.",
@@ -37354,7 +37613,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_671": {
    "name": "\"SW10\"",
@@ -37683,7 +37943,7 @@ window.MM_REAL = {
    "nickname": "Nomi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#f43d80",
+   "color": "#eda150",
    "mag": "sea-binette_258",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__UBA10329;f__UBA10329;g__UBA10329;s__",
    "hello": "Hi, I'm Nomi! Scientists only know me by a code name, UBA10329. I glide over surfaces in the Churchill sea-ice tanks, and most of my genes are a mystery.",
@@ -37715,7 +37975,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_037": {
    "name": "\"UBA1994\"",
@@ -38103,7 +38364,7 @@ window.MM_REAL = {
    "nickname": "Kadu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#edc662",
+   "color": "#f9a545",
    "mag": "sea-binette_058",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_G;f__Salibacteraceae;g__SHAN690;s__",
    "hello": "Hey, I'm Kadu, a gliding bacterium from the Churchill sea-ice tanks on Hudson Bay. I carry a light-catching protein and a memory system that helps me fight viruses.",
@@ -38138,7 +38399,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-magscot_530": {
    "name": "Cycloclasticus",
@@ -38189,7 +38451,7 @@ window.MM_REAL = {
    "nickname": "Zasu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#3df455",
+   "color": "#e86a47",
    "mag": "sea-binette_949",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_G;f__Salibacteraceae;g__SHAN690;s__SHAN690 sp938091155",
    "hello": "Hey, I'm Zasu, a gliding bacterium from the 2025 Churchill sea-ice tanks. I have a light-powered pump for bonus energy and genes that may paint me with pigment.",
@@ -38224,7 +38486,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "red"
   },
   "sea-binette_319": {
    "name": "\"JABDJT01\"",
@@ -38271,7 +38534,7 @@ window.MM_REAL = {
    "nickname": "Mepu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#62a1ed",
+   "color": "#eeb876",
    "mag": "sea-binette_303",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Parvicellaceae;g__CALSMU01;s__",
    "hello": "Hey, I'm Mepu, from the 2025 Churchill sea-ice tank experiment. I glide over ice and bits of stuff, nibbling proteins. Scientists know me only by the code CALSMU01.",
@@ -38303,7 +38566,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-dastool-comebin_3874": {
    "name": "Francisella",
@@ -38678,7 +38942,7 @@ window.MM_REAL = {
    "nickname": "Jihi",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#b03df4",
+   "color": "#f59550",
    "mag": "sea-binette_178",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__UBA10329;f__UBA10329;g__UBA10329;s__",
    "hello": "Hey, I'm Jihi! I glide through the Churchill oil-spill test tanks. My group is so new it has no real name, and most of my genes are a mystery.",
@@ -38710,7 +38974,8 @@ window.MM_REAL = {
    "geneFacts": [
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_394": {
    "name": "\"UBA4588\"",
@@ -38756,7 +39021,7 @@ window.MM_REAL = {
    "nickname": "Dutu",
    "group": "Bacteroidota",
    "domain": "Bacteria",
-   "color": "#ed6962",
+   "color": "#f0b06c",
    "mag": "sea-binette_166",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_G;f__Salibacteraceae;g__UBA4419;s__",
    "hello": "Hello, I'm Dutu, a quiet microbe from the 2025 Churchill ice tanks. I chop up tiny protein crumbs and use a light pump for extra energy.",
@@ -38791,7 +39056,8 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes.",
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
-   "ownText": true
+   "ownText": true,
+   "pigment": "orange"
   },
   "sea-binette_028": {
    "name": "\"HIMB30\"",
