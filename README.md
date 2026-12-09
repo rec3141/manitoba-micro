@@ -16,11 +16,12 @@ A mirror runs on GitHub Pages (https://rec3141.github.io/manitoba-micro/), and `
 - **Slide label map:** the frosted end of each slide is a real map (OpenStreetMap tiles) of where its water came from. Zooming into it works like a map, and the scale bar then reads in map distance too.
 - **📏 Compare sizes:** drag a dime, a ladybug, a grain of rice, a snowflake, sand, salt, a tardigrade, a hair, a diatom, pollen, a red blood cell, a bacterium or a virus onto the slide or anywhere around it. Each lands at true size, with texture detail at every zoom, and the view flies in on it. Drop as many as you like; ✕ on a label removes one.
 - **📒 Microbe Log:** a collection book per slide, with rarity stars from each microbe's share of cells. 🔍 flies to one. Progress is saved in `localStorage`.
-- **🧩 Taxonomy map** sorts the slide's microbes into boxes by family tree.
+- **🧩 Sort by family tree** cycles three views: the mixed-up drop; a taxonomy map with boxes sized by abundance; and a circular **tree of life** from each microbe's GTDB lineage. In the tree, each microbe's tip is a wedge of its own cells, and the rest of its cells sit along the branches from the root to its tip. Each branch is therefore a mixture of every microbe beyond it, and the trunk is the whole drop.
+- **Mixture slides:** All Waters, All Fresh Waters and All Salt Waters mix the real slides in equal parts, cut like the others to the commonest microbes that make up 95% of cells (All Waters has about 600 kinds).
 - **🎒 Level** (Kindergarten–Grade 4, Grades 5–8, 9–12, university) changes how much detail cards and chats give.
 - **Chat with a microbe:** each microbe answers in character from its own genome dossier, at the chosen level, with sources when it searches the web. Every reply ends with three tap-to-ask follow-up questions written by the model. Chat goes through the shared relay (below), or straight to OpenRouter with a key pasted in ⚙️ Settings, kept only in that browser.
 
-Deep links (handy for teachers and testing): `#slide=group-c&mag=1000&x=3000&y=3000`, `#meet=dastool-vamb_534` (fly to a microbe and open its card), `#band=k4|g58|g912|pro`, `#log=1`, `#tray=1`, `#layout=tree`, `#size=3` (cells drawn 3× life size), `#bench=1` (logs ms per frame).
+Deep links (handy for teachers and testing): `#slide=group-c&mag=1000&x=3000&y=3000`, `#meet=dastool-vamb_534` (fly to a microbe and open its card), `#band=k4|g58|g912|pro`, `#log=1`, `#tray=1`, `#layout=tree|phylo`, `#slide=mix-all|mix-fresh|mix-salt`, `#size=3` (cells drawn 3× life size), `#bench=1` (logs ms per frame).
 
 ## Textbook
 

@@ -135,11 +135,13 @@
     if (!F.W) return;
     const DF = dotFull(), SF = shapeFull(), dA = Math.max(0, Math.min(1, (SF - s) / (SF - DF)));
     const ap = World.animProgress(F.W);
+    if (F.W.phylo) drawPhyloLines(s, F.W.phylo, ap);
     if (F.W.tree) drawTreeBoxes(s, F.W.tree, ap);
     else if (F.W.anim && F.W.anim.oldTree) drawTreeBoxes(s, F.W.anim.oldTree, 1 - ap); // fading out
     if (dA > 0.02) drawDots(dA, s);
     if (dA < 0.98) drawShapes(1 - dA, s);
     if (F.W.tree) drawTreeLabels(s, dA * ap);
+    if (F.W.phylo) drawPhyloLabels(s, F.W.phylo, ap);
     drawEyepiece(s);
     drawMarkers(s);
     for (const p of F.confetti) {
@@ -349,6 +351,58 @@
       if (n.k != null) { ctx.globalAlpha = 0.2 * fade; ctx.fillStyle = n.tint; ctx.fillRect(x, y, w, h); }
       if (n.level === 2) { ctx.globalAlpha = 0.25 * fade; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.35); ctx.lineWidth = Math.max(0.5, Math.min(1.5, 3 * s)); ctx.strokeRect(x, y, w, h); }
       if (n.level === 1) { ctx.globalAlpha = 0.55 * fade; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.35); ctx.lineWidth = Math.max(1, Math.min(3, 6 * s)); ctx.strokeRect(x, y, w, h); }
+    }
+    ctx.restore();
+  }
+  // ---------- tree of life (#layout=phylo) ----------
+  // Branch lines: each node's stem is an arc at its parent's radius, then a radial run to its own radius.
+  function drawPhyloLines(s, P, fade) {
+    const cx = sx(P.C), cy = sy(P.C);
+    ctx.save(); ctx.lineCap = 'round'; ctx.strokeStyle = Draw.INK;
+    for (const n of P.nodes) {
+      ctx.globalAlpha = (n.leaf ? 0.25 : 0.45) * fade; ctx.lineWidth = Math.max(0.6, Math.min(4, n.hw * s * 0.12));
+      ctx.beginPath();
+      if (n.arc > 0) ctx.arc(cx, cy, n.pr * s, Math.min(n.pa, n.a), Math.max(n.pa, n.a));
+      ctx.moveTo(cx + Math.cos(n.a) * n.pr * s, cy + Math.sin(n.a) * n.pr * s); ctx.lineTo(cx + Math.cos(n.a) * n.nr * s, cy + Math.sin(n.a) * n.nr * s);
+      ctx.stroke();
+    }
+    // the rim where each microbe's wedge starts
+    ctx.globalAlpha = 0.3 * fade; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(cx, cy, P.R0 * s, 0, 7); ctx.stroke();
+    ctx.restore();
+  }
+  // Clade names sit at their branch point, sized to the room their part of the circle has on screen;
+  // microbe names run outward from the rim once their wedge is wide enough to read.
+  const PCAP = [0, 46, 38, 28, 22, 18, 16];
+  function drawPhyloLabels(s, P, fade) {
+    const cx = sx(P.C), cy = sy(P.C), font = (wt, px) => `${wt} ${px}px ui-rounded, "Nunito", system-ui, sans-serif`;
+    ctx.save(); ctx.lineJoin = 'round'; ctx.textBaseline = 'middle';
+    ctx.font = font(900, 100);
+    const placed = []; // screen boxes of labels already drawn: a label that would overlap one is skipped
+    const free = (x0, y0, x1, y1) => { for (const b of placed) if (x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]) return false; placed.push([x0, y0, x1, y1]); return true; };
+    if (!P.order) P.order = P.nodes.filter(n => n.name && !(n.parent && n.parent.kids.length === 1 && !n.leaf)).sort((a, b) => a.d - b.d || b.v - a.v);
+    for (const n of P.order) {
+      if (n.tw == null) n.tw = Math.max(1, ctx.measureText(n.name).width / 100);
+      if (n.leaf) {
+        const span = (n.a1 - n.a0) * P.R1 * s, fs = Math.min(15, span * 0.7);
+        if (fs < 8) continue;
+        const r = P.R1 * s + 8, x = cx + Math.cos(n.a) * r, y = cy + Math.sin(n.a) * r;
+        if (x < -200 || x > Wc + 200 || y < -200 || y > Hc + 200) continue;
+        const left = Math.cos(n.a) < 0;
+        if (!free(x - 2, y - 2, x + 2, y + 2)) continue;
+        ctx.save(); ctx.translate(x, y); ctx.rotate(left ? n.a + Math.PI : n.a); ctx.textAlign = left ? 'right' : 'left';
+        ctx.globalAlpha = 0.9 * fade; ctx.font = font(800, fs); ctx.lineWidth = Math.max(2, fs * 0.2); ctx.strokeStyle = 'rgba(255,255,255,0.9)';
+        ctx.strokeText('🦠 ' + n.name, 0, 0); ctx.fillStyle = Draw.mix(n.tint, Draw.INK, 0.6); ctx.fillText('🦠 ' + n.name, 0, 0);
+        ctx.restore(); continue;
+      }
+      const arcpx = (n.a1 - n.a0) * Math.max(n.nr, P.R0 * 0.35) * s, fs = Math.min(PCAP[n.d] || 14, arcpx * 0.55 / n.tw);
+      if (fs < 10) continue;
+      const rr = (n.pr + n.nr) / 2, x = cx + Math.cos(n.a) * rr * s, y = cy + Math.sin(n.a) * rr * s; // the middle of its own branch
+      if (x < -300 || x > Wc + 300 || y < -100 || y > Hc + 100) continue;
+      const hw = n.tw * fs / 2 + 4, hh = fs * 0.62;
+      if (!free(x - hw, y - hh, x + hw, y + hh)) continue;
+      ctx.globalAlpha = (n.d <= 2 ? 0.92 : 0.8) * fade; ctx.textAlign = 'center'; ctx.font = font(900, fs);
+      ctx.lineWidth = Math.max(2.5, fs * 0.18); ctx.strokeStyle = 'rgba(255,255,255,0.9)';
+      ctx.strokeText(n.name, x, y); ctx.fillStyle = Draw.mix(n.tint, Draw.INK, 0.7); ctx.fillText(n.name, x, y);
     }
     ctx.restore();
   }

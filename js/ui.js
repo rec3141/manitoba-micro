@@ -22,6 +22,28 @@
       D.taxa[id] = base ? Object.assign({}, base, e, e.ownText ? {} : { facts: base.facts }) : e;
     }
     D.samples = MM_REAL.samples; // the hand-made demo slides in data.js are no longer shown
+    // mixture slides: every slide's drop (or every freshwater / saltwater slide's) mixed in equal parts,
+    // cut like the real slides to the commonest microbes that make up 95% of the cells (at most 900 kinds)
+    const mixOf = (list, extra) => {
+      const mix = {};
+      for (const sm of list) { const tot = Object.values(sm.mix).reduce((a, b) => a + b, 0); for (const [id, v] of Object.entries(sm.mix)) mix[id] = (mix[id] || 0) + v / tot / list.length; }
+      const ids = Object.keys(mix).sort((a, b) => mix[b] - mix[a]), keep = {}; let acc = 0;
+      for (const id of ids) { if (acc >= 0.95 || Object.keys(keep).length >= 900) break; keep[id] = mix[id]; acc += mix[id]; }
+      const sites = list.flatMap(sm => sm.sites || []), nS = list.reduce((a, sm) => a + (sm.nSamples || 0), 0);
+      return Object.assign({ mixture: true, nSamples: nS, sites, mix: keep, habitats: {}, projects: {} }, extra({ n: list.length, nS, kinds: Object.keys(keep).length }));
+    };
+    const fresh = D.samples.filter(sm => sm.dataset === 'freshwater'), salt = D.samples.filter(sm => sm.dataset !== 'freshwater');
+    D.samples = D.samples.concat([
+      mixOf(D.samples, ({ n, nS, kinds }) => ({ id: 'mix-all', dataset: 'mixture', habitat: 'mixed', name: 'All Waters', color: '#c18bff', seed: 901,
+        where: `Every slide mixed together in equal parts: ${n} slides from ${nS} samples, lakes and rivers to Hudson Bay and the Arctic`,
+        blurb: `A drop of everything: ${kinds} kinds of microbes from fresh and salt water, side by side.` })),
+      mixOf(fresh, ({ n, nS, kinds }) => ({ id: 'mix-fresh', dataset: 'mixture', habitat: 'freshwater', name: 'All Fresh Waters', color: '#5ec8e8', seed: 902,
+        where: `The ${n} freshwater slides mixed in equal parts (${nS} samples from lakes, rivers and Churchill)`,
+        blurb: `${kinds} kinds of lake and river microbes in one drop.` })),
+      mixOf(salt, ({ n, nS, kinds }) => ({ id: 'mix-salt', dataset: 'mixture', habitat: 'marine', name: 'All Salt Waters', color: '#3f7fd0', seed: 903,
+        where: `The ${n} seawater slides mixed in equal parts (${nS} samples from Hudson Bay, the Arctic Ocean and the Churchill tanks)`,
+        blurb: `${kinds} kinds of sea and sea-ice microbes in one drop.` })),
+    ]);
   }
 
   // ---------- slides ----------
@@ -316,7 +338,7 @@
   // a reply that still ends with an offer ("Would you like to know how my balloons work?", "ask me about X, or about Y"):
   // the offer leaves the text and becomes a pill in the student's voice
   const swapPerson = t => t.replace(/\b(I am|I'm|I|me|my|mine|myself|you|your)\b/g, w => ({ 'I am': 'you are', "I'm": "you're", I: 'you', me: 'you', my: 'your', mine: 'yours', myself: 'yourself', you: 'me', your: 'my' })[w]);
-  function offersToPills(text, qs) {
+  function offersToPills(text, qs, asked = []) {
     const pills = [], sents = text.match(/[^.!?]+[.!?]+["')]*\s*|[^.!?]+$/g) || [text];
     while (sents.length > 1) {
       const last = sents[sents.length - 1].trim();
@@ -343,8 +365,8 @@
     }
     // an offer pill that says much the same as one of the model's own is left out
     const words = t => new Set(t.toLowerCase().match(/[a-z]{4,}/g) || []);
-    const like = (a, b) => { const A = words(a), B = words(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(1, Math.min(A.size, B.size)) >= 0.5; };
-    return { text: sents.join('').trim(), qs: [...pills.filter(p => !qs.some(q => like(p, q))), ...qs].slice(0, 3) };
+    const like = (a, b) => { const A = words(a), B = words(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(1, Math.min(A.size, B.size)) >= 0.4; };
+    return { text: sents.join('').trim(), qs: [...pills.filter(p => !qs.some(q => like(p, q))), ...qs].filter(q => !asked.some(a => like(q, a))).slice(0, 3) };
   }
   function showFollowups(reply) {
     const box = $('chatStarters'); box.innerHTML = '';
@@ -425,6 +447,8 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       return /^[\w.-]+\.[a-z]{2,}$/i.test(label) ? '' : label; // ([site.org](url)) citations vanish, [words](url) keep the words
     });
     t = t.replace(/(^|[.!?]\s+)(?:I'll|I will|Let me|I'm going to|I need to)\s+(?:look|search|check|find|dig)[^.!?\n]*[.!?:]\s*/gi, '$1'); // "Let me search for that."
+    t = t.replace(/(^|[.!?]\s+)[^.!?\n]*\b(?:without (?:a |any )?search(?:ing)?|no need to (?:search|look (?:it|that) up))\b[^.!?\n]*[.!?]\s*/gi, '$1'); // "I can answer this without searching."
+    t = t.replace(/(^|[.!?]\s+)[^.!?\n]*\b(?:I need|I'll do|I'll run|I'd (?:rather|like to)|let me do)\b[^.!?\n]*\b(?:search|look (?:it|that|this) up)\b[^.!?\n]*[.!?]\s*/gi, '$1'); // "I need a quick search so I can explain…"
     t = t.replace(/\*\*|__|`/g, '').replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)]|$)/g, '$1$2').replace(/^#{1,6}\s*/gm, '').replace(/^\s*[-*•]\s+/gm, '').replace(/^\s*\d+\.\s+/gm, '')
       .replace(/([a-z][.!?])([A-Z][a-z])/g, '$1 $2').replace(/[ \t]+([.,!?])/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
     if (cut) { const i = Math.max(t.lastIndexOf('. '), t.lastIndexOf('! '), t.lastIndexOf('? '), t.lastIndexOf('.\n')); if (i > t.length * 0.4) t = t.slice(0, i + 1); }
@@ -484,7 +508,11 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       }
       const fu = splitFollowups(reply.content); reply.followups = fu.qs;
       reply.content = tidy(fu.text, srcs, finish === 'length');
-      { const o = offersToPills(reply.content, fu.qs.map(q => /\b(my|me|I)\b/.test(q) && !/\byou(r)?\b/i.test(q) ? swapPerson(q) : q)); reply.content = o.text; reply.followups = o.qs; }
+      { // catchphrases: a short exclamation (6 words or fewer) that an earlier reply in this chat already used
+        const said = new Set(); for (const m of msgs) if (m.role === 'assistant' && m !== reply) for (const x of (m.content.match(/[^.!?]+!/g) || [])) if (x.trim().split(/\s+/).length <= 6) said.add(x.trim().toLowerCase());
+        if (said.size) reply.content = reply.content.replace(/[^.!?]+!\s*/g, x => said.has(x.trim().toLowerCase()) ? '' : x).trim();
+      }
+      { const o = offersToPills(reply.content, fu.qs.map(q => /\b(my|me|I)\b/.test(q) && !/\byou(r)?\b/i.test(q) ? swapPerson(q) : q), msgs.filter(m => m.role === 'user').map(m => m.content)); reply.content = o.text; reply.followups = o.qs; }
       if (!reply.followups.length) { // the model forgot its follow-ups: offer the card's starter questions not asked yet
         const I = magInfo(T), asked = new Set(msgs.filter(m => m.role === 'user').map(m => m.content));
         reply.followups = (I && I.questions && I.questions[band] || []).filter(q => !asked.has(q)).slice(0, 3);
@@ -575,9 +603,11 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('helpBtn').onclick = () => { $('orWeb').checked = webOn(); $('orKey').value = store.get('orKey', ''); const mv = store.get('orModel', DEFAULT_MODEL), sel = $('orModel');
       if (![...sel.options].some(o => o.value === mv)) sel.add(new Option(mv + ' (custom)', mv), 0);
       sel.value = mv; $('intro').showModal(); };
-    const treeUI = () => { const on = World.LAYOUT === 'tree'; $('treeBtn').classList.toggle('on', on); $('treeBtn').setAttribute('aria-pressed', on); };
-    $('treeBtn').onclick = () => { const lay = World.LAYOUT === 'tree' ? 'mix' : 'tree'; store.set('layout', lay); setLayout(lay); treeUI();
-      toast(lay === 'tree' ? '🧩 Taxonomy map: microbes sorted by family tree' : '🔬 Back to the mixed-up drop'); };
+    // 🧩 cycles: the mixed-up drop → taxonomy map (boxes) → tree of life → back
+    const treeUI = () => { const on = World.LAYOUT !== 'mix'; $('treeBtn').classList.toggle('on', on); $('treeBtn').setAttribute('aria-pressed', on); };
+    $('treeBtn').onclick = () => { const lay = { mix: 'tree', tree: 'phylo', phylo: 'mix' }[World.LAYOUT] || 'mix'; store.set('layout', lay); setLayout(lay); treeUI();
+      if (lay === 'phylo') F.flyTo(World.SIZE / 2, World.SIZE / 2, Math.min(innerWidth, innerHeight) * 0.9 / 6200); // the whole tree
+      toast({ tree: '🧩 Taxonomy map: microbes sorted into boxes by family', phylo: '🌳 Tree of life: each branch holds a mix of every microbe beyond it', mix: '🔬 Back to the mixed-up drop' }[lay]); };
     const saveSettings = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
     ['orKey', 'orModel', 'orWeb'].forEach(id => $(id).addEventListener('change', saveSettings));
     // every dialog closes from its ✕ or a click on the dim backdrop around it
@@ -587,7 +617,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) closeCard(); });
     // deep link: #slide=group-c&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
-    World.LAYOUT = h.layout === 'tree' || h.layout === 'mix' ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map
+    World.LAYOUT = ['tree', 'mix', 'phylo'].includes(h.layout) ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map, #layout=phylo: tree of life
     treeUI();
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);

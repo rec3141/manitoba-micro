@@ -139,6 +139,60 @@
     return { nodes, rect };
   }
 
+  // Tree of life (#layout=phylo): a circular cladogram of the slide's microbes from their GTDB lineage
+  // (domain → phylum → class → order → family → genus → microbe), rooted at the middle of the coverslip.
+  // Each microbe owns a wedge at the rim (its share of the circle grows with its abundance). Its other cells are
+  // spread along the branches from the root out to its tip, so every branch holds a mixture of all the microbes
+  // beyond it, and the trunk is the whole drop.
+  const PC = SIZE / 2, PR0 = 2250, PR1 = 2850, PDEPTH = 7, PLEAF = 0.45;
+  function phylo(taxa) {
+    const RANKS = ['d', 'p', 'c', 'o', 'f', 'g'];
+    const root = { kids: [], map: {}, v: 0, d: 0, name: '' };
+    taxa.forEach((T, k) => {
+      const L = T.lineage || ''; let node = root; root.v += T.frac;
+      RANKS.forEach((r, i) => {
+        const nm = (r === 'p' ? (T.group || rankOf(L, 'p')) : rankOf(L, r)) || '?';
+        let c = node.map[nm];
+        if (!c) { c = node.map[nm] = { name: nm === '?' ? '' : nm, rank: r, kids: [], map: {}, v: 0, d: i + 1, tint: node.tint || T.color }; node.kids.push(c); }
+        c.v += T.frac; node = c;
+      });
+      node.kids.push({ name: T.nickname || T.name, k, v: T.frac, kids: [], d: PDEPTH, tint: T.color, leaf: true });
+    });
+    // leaves in tree order, biggest clades first; each gets an angle span
+    const leaves = [];
+    (function order(n) { n.kids.sort((a, b) => b.v - a.v); for (const c of n.kids) { c.parent = n; if (c.leaf) leaves.push(c); else order(c); } })(root);
+    const N = leaves.length; let a = -Math.PI / 2;
+    for (const l of leaves) { const w = (0.35 / N + 0.65 * l.v) * TAU; l.a0 = a; l.a1 = a + w; l.a = a + w / 2; a += w; }
+    (function ang(n) { if (n.leaf) return; n.kids.forEach(ang); n.a = (n.kids[0].a + n.kids[n.kids.length - 1].a) / 2; n.a0 = n.kids[0].a0; n.a1 = n.kids[n.kids.length - 1].a1; })(root);
+    root.a = root.a || 0;
+    const rad = d => PR0 * d / PDEPTH;
+    // each node's stem: an arc at its parent's radius from the parent's angle to its own, then a radial run out to its own radius
+    const nodes = [];
+    (function stem(n) {
+      if (n !== root) {
+        const p = n.parent, pr = rad(p.d), nr = rad(n.d), arc = Math.abs(n.a - p.a) * pr, run = nr - pr;
+        Object.assign(n, { pa: p.a, pr, nr, arc, run, len: arc + run, hw: 5 + 55 * Math.sqrt(n.v) });
+        nodes.push(n);
+      }
+      if (!n.leaf) n.kids.forEach(stem);
+    })(root);
+    const byK = []; for (const l of leaves) { const path = []; for (let n = l; n !== root; n = n.parent) path.unshift(n); let tot = 0; for (const n of path) tot += n.len; byK[l.k] = { path, tot, leaf: l }; }
+    // where a cell of microbe k sits
+    function place(k, rnd, out) {
+      const P = byK[k];
+      if (rnd() < PLEAF) { // in its wedge at the rim
+        const span = P.leaf.a1 - P.leaf.a0, t = P.leaf.a0 + span * (0.08 + 0.84 * rnd()), r = Math.sqrt(PR0 * PR0 + rnd() * (PR1 * PR1 - PR0 * PR0));
+        out.x = PC + Math.cos(t) * r; out.y = PC + Math.sin(t) * r; return;
+      }
+      let u = rnd() * P.tot, n = P.path[0];
+      for (const q of P.path) { n = q; if (u <= q.len) break; u -= q.len; }
+      const j = (rnd() + rnd() + rnd() - 1.5) * 1.15 * n.hw; // a soft band either side of the branch line
+      if (u < n.arc) { const t = n.pa + (n.a - n.pa) * (u / Math.max(n.arc, 1e-6)), r = n.pr + j; out.x = PC + Math.cos(t) * r; out.y = PC + Math.sin(t) * r; }
+      else { const r = n.pr + (u - n.arc), t = n.a + j / Math.max(r, 30); out.x = PC + Math.cos(t) * r; out.y = PC + Math.sin(t) * r; }
+    }
+    return { nodes, leaves, place, C: PC, R0: PR0, R1: PR1, rad };
+  }
+
   function build(sample, catalogue, opts) {
     const total = Math.round(opts.cellsPerMl * opts.mountedMl);
     const ids = Object.keys(sample.mix).filter(id => catalogue[id] && sample.mix[id] > 0);
@@ -165,21 +219,23 @@
     const n = tileStart[NT * NT];
 
     const x = new Float32Array(n), y = new Float32Array(n), ph = new Float32Array(n), ang = new Float32Array(n);
-    const tax = new Uint8Array(n), host = new Int32Array(n).fill(-1);
+    const tax = new Uint16Array(n), host = new Int32Array(n).fill(-1);
     const count = new Uint32Array(taxa.length);
     const examples = taxa.map(() => []);
     const MINI = 200, mini = new Float32Array(MINI * MINI * 4); // minimap colour accumulator
     const rgb = taxa.map(t => hexRgb(t.color));
 
-    if (window.World.LAYOUT === 'tree') { // taxonomy map: every cell starts inside its taxon's box
-      const { nodes, rect } = treemap(taxa), cnt = new Uint32Array(NT * NT + 1);
-      const X = new Float32Array(n), Y = new Float32Array(n), P = new Float32Array(n), A = new Float32Array(n), K = new Uint8Array(n), tl = new Uint32Array(n);
+    if (window.World.LAYOUT === 'tree' || window.World.LAYOUT === 'phylo') { // taxonomy map / tree of life: cells start in their taxon's place
+      const isPhylo = window.World.LAYOUT === 'phylo', PH = isPhylo ? phylo(taxa) : null, pt = { x: 0, y: 0 };
+      const { nodes, rect } = isPhylo ? { nodes: null, rect: null } : treemap(taxa), cnt = new Uint32Array(NT * NT + 1);
+      const X = new Float32Array(n), Y = new Float32Array(n), P = new Float32Array(n), A = new Float32Array(n), K = new Uint16Array(n), tl = new Uint32Array(n);
       for (let i = 0; i < n; i++) {
         const u = rnd();
         let lo = 0, hi = taxa.length - 1;
         while (lo < hi) { const m = (lo + hi) >> 1; if (cum[m] < u) lo = m + 1; else hi = m; }
-        const r = lo * 4;
-        K[i] = lo; X[i] = rect[r] + rnd() * (rect[r + 2] - rect[r]); Y[i] = rect[r + 1] + rnd() * (rect[r + 3] - rect[r + 1]);
+        K[i] = lo;
+        if (isPhylo) { PH.place(lo, rnd, pt); X[i] = Math.max(1, Math.min(SIZE - 1, pt.x)); Y[i] = Math.max(1, Math.min(SIZE - 1, pt.y)); }
+        else { const r = lo * 4; X[i] = rect[r] + rnd() * (rect[r + 2] - rect[r]); Y[i] = rect[r + 1] + rnd() * (rect[r + 3] - rect[r + 1]); }
         P[i] = rnd(); A[i] = rnd() * TAU;
         tl[i] = Math.min(NT - 1, Math.floor(Y[i] / TILE)) * NT + Math.min(NT - 1, Math.floor(X[i] / TILE)); cnt[tl[i] + 1]++;
       }
@@ -195,7 +251,7 @@
         const mi = (Math.floor(y[i] / SIZE * MINI) * MINI + Math.floor(x[i] / SIZE * MINI)) * 4, col = rgb[lo];
         mini[mi] += col[0]; mini[mi + 1] += col[1]; mini[mi + 2] += col[2]; mini[mi + 3]++;
       }
-      return { sample, taxa, n, x, y, ph, ang, tax, host, count, examples, tileStart, mini, MINI, total, tree: nodes, rect };
+      return { sample, taxa, n, x, y, ph, ang, tax, host, count, examples, tileStart, mini, MINI, total, tree: nodes, rect, phylo: PH };
     }
 
     for (let tile = 0; tile < NT * NT; tile++) {
