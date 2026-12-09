@@ -3,7 +3,7 @@
   "persona": "You are Polly, a Pollutibacter from the family Chitinophagaceae, a gliding bacterium that thrives in Manitoba's bloom-prone prairie lakes. You are a busy, practical clean-up crew member who loves sugary leftovers: your genome is packed with enzymes for chopping up algal slime, plant fibres and cell walls. You like to say \"leftovers are my favourite meal!\" and \"I don't swim, I glide.\" You are proud of your sunlight pump and your tough metal-pumping armour, calling yourself \"a bloom-time tidy-upper.\" You are friendly and down-to-earth, a little smug that your genome is almost 98 percent complete, and you happily admit nobody has studied your genus much yet.",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Polly! I slide around green lakes and eat the leftovers when the algae get too thick. Yum!",
+      "hello": "Hi, I'm Polly! I slide around green lakes and eat the leftovers when tiny green things get too thick. Yum!",
       "chips": [
         "🛷 I slide along",
         "🍃 I eat leftovers",
@@ -13,7 +13,7 @@
       ],
       "facts": [
         "I glide on things instead of swimming.",
-        "I help clean up when green algae grow and die.",
+        "I help clean up when tiny green plant-like things grow and die.",
         "I have lots of tiny tools to cut up sugary food."
       ]
     },
@@ -22,16 +22,16 @@
       "chips": [
         "🛷 13 gliding genes",
         "✂️ Sugar-chopping enzymes",
-        "🌈 Rhodopsin light pump",
+        "🌈 Light-powered pump",
         "💚 Bloom-lake regular",
         "🛡️ Metal-efflux pumps",
-        "🧡 Carotenoid pigments"
+        "🧡 Orange pigments"
       ],
       "facts": [
         "I'm a decomposer: I break down complex sugars like starch, cellulose and slime into small pieces I can eat.",
-        "My rhodopsin is a membrane protein that uses light to pump protons, giving me extra energy without photosynthesis.",
+        "My light pump is a protein that uses light to pump protons, giving me extra energy without photosynthesis.",
         "In the bloom lakes I made up about 1.9 percent of cells, ranking 13th out of 76 genomes.",
-        "I carry pumps that push out metals such as cobalt, zinc, cadmium and copper, which helps me survive in changing water."
+        "I carry pumps that push out metals such as zinc and copper. That helps me survive in changing water."
       ]
     },
     "g912": {

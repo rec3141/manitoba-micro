@@ -4,9 +4,9 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Wisp! I'm a quiet guest. I think I live inside other tiny living things.",
-      "chips": ["🏠 Lives inside others", "👻 Very rare", "📦 Few genes", "🤫 Quiet guest", "❓ Host is a mystery"],
+      "chips": ["🏠 Lives inside others", "👻 Very rare", "📦 Few parts", "🤫 Quiet guest", "❓ Host is a mystery"],
       "facts": [
-        "My family lives inside the cells of other tiny living things.",
+        "My family lives inside other tiny living things.",
         "I can't make my own food, so my host shares.",
         "I am one of the rarest microbes in Manitoba's lakes."
       ]
@@ -15,7 +15,7 @@
       "hello": "Hello! I'm Wisp, a Rickettsiales bacterium. My relatives live inside other cells, often single-celled protists. My genome is so small that I must borrow food and energy from my host.",
       "chips": ["🏠 Lives inside cells", "📦 Tiny genome", "🌀 Some flagellum genes", "🫁 Keeps a breathing chain", "👻 Rank 119 of 120"],
       "facts": [
-        "An endosymbiont lives inside another organism's cells. My relatives live inside protists, ticks and other hosts.",
+        "My relatives live inside the cells of other living things, such as ticks and one-celled hunters.",
         "I kept genes for breathing (Complex I and III), but lost genes for glycolysis and making many building blocks.",
         "Odd for an inside guest: I carry some flagellum genes, like my relative Midichloria does.",
         "I am one of the rarest microbes on the Manitoba Lakes slide, about 0.08% of cells."
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["Where do you live?", "Who gives you food?", "Why are you so rare?"],
-    "g58": ["What is an endosymbiont?", "Why would a guest keep flagellum genes?", "Are you harmful to your host?"],
+    "g58": ["What is it like living inside a cell?", "Why would a guest keep flagellum genes?", "Are you harmful to your host?"],
     "g912": [
       "Are you related to my mitochondria?",
       "Who is your host?",

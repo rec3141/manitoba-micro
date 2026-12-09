@@ -4,7 +4,7 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Puff! I float down the rivers in Winnipeg toward Lake Winnipeg and soak up the sun.",
-      "chips": ["🍃 Floats along", "🌞 Sun pump", "🏞️ River to lake", "🛡️ Virus memory", "🧡 Orange colour"],
+      "chips": ["🍃 Floats along", "🌞 Sun pump", "🏞️ River to lake", "🛡️ Germ memory", "🧡 Orange colour"],
       "facts": [
         "I float in the rivers that run through Winnipeg.",
         "I have a sun-catcher that helps me get energy.",
@@ -13,12 +13,12 @@
     },
     "g58": {
       "hello": "Hey, I'm Puff! I drift in Winnipeg's rivers and Lake Winnipeg. I use a light-powered pump, breathe oxygen and keep a CRISPR memory of viruses.",
-      "chips": ["🌈 Proteorhodopsin", "🛡️ CRISPR-Cas9", "🍃 No flagellum", "🫁 Breathes oxygen", "☠️ Arsenic handler"],
+      "chips": ["🌈 Light-powered pump", "🛡️ CRISPR-Cas9", "🍃 No flagellum", "🫁 Breathes oxygen", "☠️ Arsenic handler"],
       "facts": [
-        "My proteorhodopsin is a light-powered pump that helps me make energy when the sun shines.",
+        "I have a light-powered pump, a protein that helps me make energy when the sun shines.",
         "I carry Cas9, part of a CRISPR system that stores copies of virus DNA to recognize them later.",
         "I'm on two slides: about 0.35% of cells in Winnipeg Rivers and 0.18% in Lake Winnipeg.",
-        "I can pump out arsenite and tag it with a methyl group, ways to handle toxic arsenic."
+        "I can pump out toxic arsenic, or add a tiny tag that makes it less harmful."
       ]
     },
     "g912": {
@@ -31,7 +31,7 @@
       "🏷️ Code names only"
      ],
      "facts": [
-      "My genome has a proteorhodopsin plus carotenoid genes, so I may use light to pump protons for bonus energy.",
+      "My genome has a proteorhodopsin gene plus genes for orange pigments, so I may use light to pump protons for bonus energy.",
       "Arsenite methyltransferase lets me add methyl groups to arsenic, turning it into less harmful forms that can float away as a gas.",
       "I carry Cas9, the CRISPR enzyme scientists turned into a gene-editing tool; in me it cuts viral DNA.",
       "My order, the Kapaibacteriales, was first found in hot-spring mats, so lake members like me are barely studied."

@@ -18,16 +18,16 @@
       ]
     },
     "g58": {
-      "hello": "Hey! I'm Peppy, from the Deinococcus family, famous for surviving radiation. I use a xanthorhodopsin light pump and take up nitrate from bloom lakes.",
+      "hello": "Hey! I'm Peppy, from the Deinococcus family, famous for surviving radiation. I use a light pump that borrows light from a pigment, and I take up nitrate from bloom lakes.",
       "chips": [
         "💪 Deinococcus family",
-        "🌈 xanthorhodopsin",
-        "🪝 type IV pili",
+        "🌈 light pump + antenna",
+        "🪝 sticky hairs",
         "🌱 nitrate taker",
         "🛡️ metal pumps"
       ],
       "facts": [
-        "A xanthorhodopsin is a light-powered pump that can borrow light from a carotenoid pigment, like adding a booster antenna.",
+        "My light-powered pump can borrow light from an orange pigment, like adding a booster antenna.",
         "I take in nitrate and turn it into ammonium to build proteins, helping cycle nitrogen in the lake.",
         "I have pumps for copper, lead, cadmium, zinc and mercury, toxic metals I push out of my cell.",
         "Deinococcus relatives can repair DNA shattered by radiation."
@@ -43,7 +43,7 @@
       ],
       "facts": [
         "My cousin Deinococcus radiodurans repairs DNA shattered by radiation. Whether I share that toughness hasn't been tested.",
-        "My xanthorhodopsin is a light pump with a carotenoid antenna that catches extra colours and passes the energy on.",
+        "My xanthorhodopsin is a light pump with an orange pigment antenna that catches extra colours and passes the energy on.",
         "My genome suggests I take in nitrate and turn it into ammonium to build proteins. Nitrate from fertilizer runoff helps fuel lake blooms.",
         "I carry pumps for copper, lead, cadmium, zinc and mercury, metals that damage proteins if they build up inside a cell."
       ]
@@ -57,7 +57,7 @@
     ],
     "g58": [
       "How can microbes survive radiation?",
-      "What is a xanthorhodopsin?",
+      "How does your light pump work?",
       "What do you do with nitrate?"
     ],
     "g912": [

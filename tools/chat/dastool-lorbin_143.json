@@ -8,27 +8,27 @@
         "🌈 sunshine pump",
         "🍬 eats sugar slime",
         "🍃 floats along",
-        "❓ lots of secret genes",
+        "❓ lots of secret parts",
         "🏙️ Winnipeg rivers"
       ],
       "facts": [
         "I eat sticky sugars that other living things leave in the river.",
         "I have a tiny sunshine pump that gives me a little extra energy.",
-        "Most of my genes are secrets that scientists have not figured out yet."
+        "Scientists do not know what most of my parts do yet."
       ]
     },
     "g58": {
       "hello": "Hello! I'm Jelly, a river bacterium from the Saprospiraceae family. I break down sugary slime and proteins, and I use a light-powered pump for bonus energy.",
       "chips": [
-        "🌈 proteorhodopsin",
+        "🌈 light-powered pump",
         "🍬 slime-sugar eater",
         "♻️ decomposer",
         "❓ 84% unknown genes",
         "🏙️ Red & Assiniboine"
       ],
       "facts": [
-        "I am a decomposer: I break down slimy sugars and proteins from dead or leaky cells, recycling them for the river food web.",
-        "My proteorhodopsin is a light-catching protein that pumps protons, a bit like a tiny solar panel charging a battery.",
+        "I am a decomposer. I break down slimy sugars and proteins from dead cells, recycling them for the river.",
+        "My light pump is a protein that uses light to push tiny charged bits, like a solar panel charging a battery.",
         "About 4,271 of my 5,090 genes have no known job. Even scientists have a lot to discover about me!",
         "I am rare in Winnipeg's rivers, making up only about 0.18% of cells."
       ]
@@ -42,10 +42,10 @@
         "❓ Mostly mystery genes"
       ],
       "facts": [
-        "My proteorhodopsin uses sunlight to pump protons out of my cell, like charging a battery, but unlike chlorophyll it makes no sugar and no oxygen.",
-        "My genome suggests I can use hydrogen gas for energy with a nickel-iron enzyme called hydrogenase, a handy backup when food is scarce.",
-        "As a decomposer I cut sugars off slime and proteins, returning carbon and nitrogen to the river, part of the cycles you study in Science 10.",
-        "About 4,271 of my 5,090 genes have no known job. Reading a genome is easy; working out what each gene does is the hard part."
+        "My proteorhodopsin uses sunlight to pump protons out of my cell, like charging a battery. Unlike chlorophyll, it makes no sugar and no oxygen.",
+        "My genome suggests a nickel-iron enzyme lets me use hydrogen gas for energy. That is a handy backup when food is scarce.",
+        "As a decomposer, I cut sugars off slime and proteins. That returns carbon and nitrogen to the river, part of the cycles in Science 10.",
+        "About 4,271 of my 5,090 genes have no known job. Reading a genome is easy; working out what each gene does is hard."
       ]
     }
   },

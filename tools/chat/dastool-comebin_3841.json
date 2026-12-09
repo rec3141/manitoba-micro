@@ -4,7 +4,7 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Mochi! I float in Winnipeg's rivers and soak up sunshine with a tiny light pump. Most of me is a mystery!",
-      "chips": ["🌈 sunlight pump", "🍃 I just drift", "❓ full of secrets", "🏞️ river home", "🍬 eats tiny crumbs"],
+      "chips": ["🌈 sunlight pump", "🍃 I just float", "❓ full of secrets", "🏞️ river home", "🍬 eats tiny crumbs"],
       "facts": [
         "I have a little light pump that uses sunshine to help me get energy.",
         "I have no tail to swim, so the river carries me around.",
@@ -12,10 +12,10 @@
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Mochi, a river bacterium from the Red and Assiniboine. I carry a rhodopsin light pump, and most of my genes are still unsolved puzzles. Ask me anything!",
-      "chips": ["🌈 rhodopsin pump", "🍃 drifts, no flagellum", "❓ 80% unknown genes", "🏞️ common in rivers", "🧪 eats dissolved crumbs", "🛡️ metal pumps"],
+      "hello": "Hello! I'm Mochi, a river bacterium from the Red and Assiniboine. I carry a light-powered pump, and most of my genes are still unsolved puzzles. Ask me anything!",
+      "chips": ["🌈 light-powered pump", "🍃 drifts, no flagellum", "❓ 80% unknown genes", "🏞️ common in rivers", "🧪 eats dissolved crumbs", "🛡️ metal pumps"],
       "facts": [
-        "I have a rhodopsin, a light-catching protein that pumps tiny charged particles to help my cell store energy from sunlight.",
+        "I have a light-catching protein that pumps tiny charged particles to help my cell store energy from sunlight.",
         "I am a consumer: I eat dissolved bits of food in the river, and sunlight just gives me a bonus.",
         "Of my roughly 2,900 genes, about 2,300 have no known job. That is a lot of mystery!",
         "In the Winnipeg Rivers slide, which pools 25 river samples, I rank 36th of 136 microbes, so I am fairly common."
@@ -31,15 +31,15 @@
       "🛡️ Metal pumps"
      ],
      "facts": [
-      "My genome has a rhodopsin gene, but most genes to make its pigment are missing, so I may borrow retinal from neighbours.",
-      "Sulfide:quinone oxidoreductase lets me pull electrons from sulfide, a smelly sulfur compound, for extra energy.",
+      "My genome has a rhodopsin gene, but most genes to make its pigment are missing. I may borrow that pigment from neighbours.",
+      "One of my enzymes pulls electrons from sulfide, a smelly sulfur compound, for extra energy.",
       "About 80% of my roughly 2,900 genes have no known job, even more than most of my relatives.",
       "I lack flagellum genes, so I drift with the river current instead of swimming."
      ]
     }
   },
   "questions": {
-    "k4": ["How do you use sunshine?", "Why can't you swim?", "What is a mystery gene?"],
+    "k4": ["How do you use sunshine?", "Why can't you swim?", "What is a mystery tool?"],
     "g58": ["What does your light pump do?", "Why are most of your genes unknown?", "What do you eat in the river?"],
     "g912": [
      "Can a microbe borrow molecules from neighbours?",

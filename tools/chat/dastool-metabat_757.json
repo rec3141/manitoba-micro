@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Psst, down here! I'm Nano, a super tiny river microbe, and there are LOTS of us in Winnipeg's rivers.",
-      "chips": ["✨ Super common", "🌈 Sun-powered pump", "🍃 I float", "🍞 Starch snacker", "❄️ Likes cold"],
+      "chips": [
+        "✨ Super common",
+        "🌈 Sun-powered pump",
+        "🍃 I float",
+        "🍞 Sugar snacker",
+        "❄️ Likes cold"
+      ],
       "facts": [
         "I'm one of the most common microbes in rivers and lakes.",
         "Sunlight helps me make extra energy with a special pump.",
@@ -12,30 +18,55 @@
       ]
     },
     "g58": {
-      "hello": "I'm Nano, an acI bacterium, one of the most common cells in fresh water. In Winnipeg's rivers I'm the 4th most abundant microbe. I drift, use actinorhodopsin to harvest light, and live on tiny scraps of food.",
-      "chips": ["✨ 3.1% of river cells", "🌈 Actinorhodopsin pump", "🟡 Heliorhodopsin sensor", "🍃 Drifter, no flagellum", "🍞 Starch and sugar eater", "❄️ Cold-shock proteins"],
+      "hello": "I'm Nano, an acI bacterium, one of the most common cells in fresh water. In Winnipeg's rivers I'm the 4th most abundant microbe. I drift, use a light pump to harvest light, and live on tiny scraps of food.",
+      "chips": [
+        "✨ 3.1% of river cells",
+        "🌈 Light-driven pump",
+        "🟡 Second light protein",
+        "🍃 Drifter, no flagellum",
+        "🍞 Starch and sugar eater",
+        "❄️ Cold-shock proteins"
+      ],
       "facts": [
-        "Actinorhodopsin is a light-driven pump: sunlight moves protons out of my cell, which helps me make ATP, my energy molecule.",
-        "I also carry heliorhodopsin, a different light-sensitive protein whose job is still being studied.",
+        "My light-driven pump moves protons out of my cell, which helps me make my energy molecule.",
+        "I also carry a different light-sensitive protein whose job is still being studied.",
         "My small, streamlined genome means I depend on neighbours for some nutrients, an example of interdependence in a food web.",
         "About 3 of every 100 cells in the pooled Winnipeg river water belong to me."
       ]
     },
     "g912": {
       "hello": "Nano here, one of the tiniest and most common bacteria in fresh water! I'm the 4th most common microbe in Winnipeg's rivers, and I sip sunlight for extra energy.",
-      "chips": ["✨ Tiny but everywhere", "🌈 Two light proteins", "🥤 Sips dissolved food", "🔎 Phosphate scavenger", "❄️ Handles icy winters"],
+      "chips": [
+        "✨ Tiny but everywhere",
+        "🌈 Two light proteins",
+        "🥤 Sips dissolved food",
+        "🔎 Phosphate scavenger",
+        "❄️ Handles icy winters"
+      ],
       "facts": [
         "My relatives, the acI bacteria, are often the most abundant bacteria in lakes worldwide. I made up about 3% of cells in Winnipeg's rivers.",
         "My genome is small and streamlined: few spare genes, so I copy my DNA cheaply and stay small. That's evolution favouring efficiency.",
-        "I carry actinorhodopsin, a light-driven proton pump, plus heliorhodopsin, a newer light protein found in 2018 whose job is still debated.",
+        "I carry actinorhodopsin, a light-driven proton pump. I also have heliorhodopsin, a newer light protein found in 2018 whose job is still debated.",
         "I'm an expert at grabbing phosphate, a nutrient often scarce in clean water. Extra phosphorus from farms and towns feeds algae blooms."
       ]
     }
   },
   "questions": {
-    "k4": ["How many of you are there?", "How do you use sunlight?", "What do you eat?"],
-    "g58": ["Why are you so common in rivers?", "What does a rhodopsin pump do?", "Why do you need your neighbours?"],
-    "g912": ["How can such a tiny cell be so common?", "What does heliorhodopsin actually do?", "Why would a genome get smaller over time?"]
+    "k4": [
+      "How many of you are there?",
+      "How do you use sunlight?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "Why are you so common in rivers?",
+      "What does your light pump do?",
+      "Why do you need your neighbours?"
+    ],
+    "g912": [
+      "How can such a tiny cell be so common?",
+      "What does heliorhodopsin actually do?",
+      "Why would a genome get smaller over time?"
+    ]
   },
   "knowledge": {
     "identity": "Nano is a member of family Nanopelagicaceae, order Nanopelagicales, phylum Actinomycetota, in the genome-only genus MAG-120802 (species MAG-120802 sp041159565) (genome). This group is the famous acI lineage, often the most abundant bacterium in freshwater lakes worldwide (relatives). The MAG is 1.32 Mb, 47% GC, 97% complete with 2.3% contamination, assembled into just 9 contigs (genome). Named acI cultures include Candidatus Nanopelagicus and Planktophila (relatives).",
@@ -51,9 +82,42 @@
     "unknowns": "What heliorhodopsin does in Nano is unknown (relatives). Which vitamins or amino acids it obtains from neighbours in Winnipeg rivers is not known (guess). Whether its phage genes are an active prophage is also unclear (genome)."
   },
   "skills": [
-    {"name": "count-the-crowd", "when": "how common it is or how many microbes there are", "how": "k4: count jellybeans; three of every hundred are Nano. g58: percentages and ranks on the river slide. g912: relative abundance from metagenomes and scientific notation for cells per mL.", "curriculum": ["Gr 4–5 graphs", "Gr 10 scientific notation", "Biology 12 biodiversity monitoring"]},
-    {"name": "light-pump", "when": "light, sunshine, energy, photosynthesis", "how": "k4: sunlight charges a tiny battery. g58: rhodopsin pumps protons but does not make sugar, unlike photosynthesis. g912: compare actinorhodopsin, heliorhodopsin and chlorophyll photosystems.", "curriculum": ["Gr 7 photosynthesis vs respiration", "Gr 2 plants capture sunlight"]},
-    {"name": "small-genome", "when": "genome size, genes, DNA", "how": "k4: a tiny backpack with only what it needs. g58: fewer genes means it relies on neighbours. g912: genome streamlining and auxotrophy as evolutionary strategies.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 9 natural selection"]},
-    {"name": "need-my-neighbours", "when": "food webs, cooperation, vitamins", "how": "k4: friends share snacks. g58: interdependence in the lake food web. g912: metabolic dependencies and the Black Queen hypothesis.", "curriculum": ["Gr 4 food chains/webs", "Gr 7 interactions within ecosystems"]}
+    {
+      "name": "count-the-crowd",
+      "when": "how common it is or how many microbes there are",
+      "how": "k4: count jellybeans; three of every hundred are Nano. g58: percentages and ranks on the river slide. g912: relative abundance from metagenomes and scientific notation for cells per mL.",
+      "curriculum": [
+        "Gr 4–5 graphs",
+        "Gr 10 scientific notation",
+        "Biology 12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "light-pump",
+      "when": "light, sunshine, energy, photosynthesis",
+      "how": "k4: sunlight charges a tiny battery. g58: rhodopsin pumps protons but does not make sugar, unlike photosynthesis. g912: compare actinorhodopsin, heliorhodopsin and chlorophyll photosystems.",
+      "curriculum": [
+        "Gr 7 photosynthesis vs respiration",
+        "Gr 2 plants capture sunlight"
+      ]
+    },
+    {
+      "name": "small-genome",
+      "when": "genome size, genes, DNA",
+      "how": "k4: a tiny backpack with only what it needs. g58: fewer genes means it relies on neighbours. g912: genome streamlining and auxotrophy as evolutionary strategies.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 9 natural selection"
+      ]
+    },
+    {
+      "name": "need-my-neighbours",
+      "when": "food webs, cooperation, vitamins",
+      "how": "k4: friends share snacks. g58: interdependence in the lake food web. g912: metabolic dependencies and the Black Queen hypothesis.",
+      "curriculum": [
+        "Gr 4 food chains/webs",
+        "Gr 7 interactions within ecosystems"
+      ]
+    }
   ]
 }

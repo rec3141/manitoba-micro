@@ -8,30 +8,30 @@
         "⛸️ I glide",
         "🏙️ city rivers",
         "🌍 I clean the air",
-        "🍞 I eat starch",
+        "🍞 I eat bread sugar",
         "🫧 I eat gas"
       ],
       "facts": [
         "I slide along surfaces without a tail.",
         "I turn a planet-warming gas into harmless air.",
-        "I love to eat starchy sugars."
+        "I love to eat the sugar stuff in plants."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Nori, a gliding bacterium in the Red and Assiniboine rivers. I break down starch and other sugars, and I can turn nitrous oxide, a greenhouse gas, into nitrogen gas.",
+      "hello": "Hey, I'm Nori, a gliding bacterium in the Red and Assiniboine rivers. I break down starch and other sugars, and I can turn a planet-warming gas into nitrogen gas.",
       "chips": [
-        "⛸️ Gliding motility",
+        "⛸️ Glides, no tail",
         "🌍 N2O destroyer",
         "🫧 Hydrogen eater",
-        "🍞 Starch and glucans",
+        "🍞 Starch eater",
         "🏙️ Winnipeg rivers",
         "♻️ Decomposer"
       ],
       "facts": [
-        "Nitrous oxide is a greenhouse gas about 300 times stronger than CO2; my nosZ enzyme turns it into nitrogen gas, the main gas in air.",
-        "I have hydrogenases, enzymes that can use hydrogen gas as an energy source.",
+        "Laughing gas, N2O, traps heat about 300 times better than CO2. One of my enzymes turns it into nitrogen gas, the main gas in air.",
+        "I have enzymes that can use hydrogen gas as an energy source.",
         "I glide using special proteins on my surface instead of a flagellum.",
-        "My many sugar-cutting enzymes let me break down starch and beta-glucans from algae and plants."
+        "My many sugar-cutting enzymes let me break down starch and other sugar chains from algae and plants."
       ]
     },
     "g912": {
@@ -47,7 +47,7 @@
         "My nosZ enzyme turns nitrous oxide into nitrogen gas, and microbes doing this are the only known biological sink for this greenhouse gas.",
         "I lack the earlier steps of denitrification, so I probably clean up N2O made by other microbes instead of making my own.",
         "My genome carries hydrogenase genes, enzymes that can use hydrogen gas as a source of electrons for energy.",
-        "My many sugar-cutting enzymes target starch and other glucans, recycling carbon from algae and plants in the river."
+        "My many sugar-cutting enzymes target starch and other glucans. They recycle carbon from plants and tiny producers in the river."
       ]
     }
   },
@@ -58,7 +58,7 @@
       "What is your favourite food?"
     ],
     "g58": [
-      "What is nitrous oxide and why is it bad?",
+      "Why is N2O gas bad for the planet?",
       "How can you eat hydrogen gas?",
       "Why do you live in rivers?"
     ],

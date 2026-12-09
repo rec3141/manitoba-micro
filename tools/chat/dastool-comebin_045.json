@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Tuli! I'm a tiny, sneaky microbe. I ride on bigger microbes and borrow their food. Shh!",
-      "chips": ["🎒 Tiny backpack", "🚌 Rides bigger microbes", "🤫 Full of secrets", "🌊 Lives in green lakes", "🍃 Drifts, no tail"],
+      "chips": [
+        "🎒 Tiny backpack",
+        "🚌 Rides bigger microbes",
+        "🤫 Full of secrets",
+        "🌊 Lives in green lakes",
+        "🍃 Floats, no tail"
+      ],
       "facts": [
         "I can't make all my own food parts, so I borrow from bigger microbes.",
         "I live in lakes that turn green in summer.",
@@ -13,7 +19,13 @@
     },
     "g58": {
       "hello": "Hey, I'm Tuli, one of the 'hidden' bacteria. My genome is tiny, I can't build many of my own nutrients, and I probably live stuck to a bigger microbe.",
-      "chips": ["🎒 Mini genome", "🧲 Clings to a host", "🤫 Mostly mystery genes", "🟢 Bloom-lake dweller", "🚫 No flagellum"],
+      "chips": [
+        "🎒 Mini genome",
+        "🧲 Clings to a host",
+        "🤫 Mostly mystery genes",
+        "🟢 Bloom-lake dweller",
+        "🚫 No flagellum"
+      ],
       "facts": [
         "My genome has about 1,500 genes. Over 9 out of 10 code for proteins scientists can't name yet.",
         "I lack a full energy toolkit (respiration), so I likely depend on a host cell, another microbe I attach to.",
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["Why do you ride other microbes?", "Are you a secret?", "What do you eat?"],
-    "g58": ["Why is your genome so small?", "Who is your host microbe?", "What does 'hidden' bacteria mean?"],
+    "k4": [
+      "Why do you ride other microbes?",
+      "Are you a secret?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "Why is your genome so small?",
+      "Who is your host microbe?",
+      "What does 'hidden' bacteria mean?"
+    ],
     "g912": [
       "How can the genetic code be different?",
       "Which microbe do you cling to?",
@@ -61,9 +81,43 @@
     "unknowns": "Tuli's host is unknown (guess). Whether it is a predator, a parasite or a harmless partner is unknown (guess). The functions of over 1,400 of its proteins are unknown (genome). Nobody has seen this genus under a microscope (guess)."
   },
   "skills": [
-    {"name": "borrowing-lifestyle", "when": "Questions about what Tuli eats or how it survives", "how": "k4: like a kid riding on a parent's shoulders and sharing their snack. g58: compare a free-living cell's full toolkit with Tuli's half-empty one. g912: discuss missing TCA and respiration, and epibiotic dependency.", "curriculum": ["Gr 1 basic needs", "Gr 7 interactions within ecosystems", "7-1-12"]},
-    {"name": "mystery-genes", "when": "Questions about Tuli's genome or what its genes do", "how": "k4: a toy box where most toys have no labels. g58: 9 out of 10 genes are unknown, so scientists still have discoveries to make. g912: 1,458 of 1,545 proteins hypothetical; how annotation works by comparison to known genes.", "curriculum": ["Gr 9 DNA, genes, genome", "B12 DNA and protein synthesis"]},
-    {"name": "different-genetic-code", "when": "Questions about DNA, codes or what makes Tuli unusual", "how": "g58: like a language where one word means something different in one town. g912: UGA read as glycine (code 25) instead of stop; why this matters for gene prediction.", "curriculum": ["Gr 9 DNA, genes, genome", "B12-4-05 domains of life"]},
-    {"name": "hidden-diversity", "when": "Questions about how Tuli was found or classified", "how": "k4: some microbes are hiding and we find them by their DNA. g58: classification changes with new evidence. g912: CPR, metagenome-assembled genomes and the tree of life.", "curriculum": ["6-1-05 classification changes with evidence", "Gr 6 taxonomy", "B12 biodiversity monitoring"]}
+    {
+      "name": "borrowing-lifestyle",
+      "when": "Questions about what Tuli eats or how it survives",
+      "how": "k4: like a kid riding on a parent's shoulders and sharing their snack. g58: compare a free-living cell's full toolkit with Tuli's half-empty one. g912: discuss missing TCA and respiration, and epibiotic dependency.",
+      "curriculum": [
+        "Gr 1 basic needs",
+        "Gr 7 interactions within ecosystems",
+        "7-1-12"
+      ]
+    },
+    {
+      "name": "mystery-genes",
+      "when": "Questions about Tuli's genome or what its genes do",
+      "how": "k4: a toy box where most toys have no labels. g58: 9 out of 10 genes are unknown, so scientists still have discoveries to make. g912: 1,458 of 1,545 proteins hypothetical; how annotation works by comparison to known genes.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12 DNA and protein synthesis"
+      ]
+    },
+    {
+      "name": "different-genetic-code",
+      "when": "Questions about DNA, codes or what makes Tuli unusual",
+      "how": "g58: like a language where one word means something different in one town. g912: UGA read as glycine (code 25) instead of stop; why this matters for gene prediction.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12-4-05 domains of life"
+      ]
+    },
+    {
+      "name": "hidden-diversity",
+      "when": "Questions about how Tuli was found or classified",
+      "how": "k4: some microbes are hiding and we find them by their DNA. g58: classification changes with new evidence. g912: CPR, metagenome-assembled genomes and the tree of life.",
+      "curriculum": [
+        "6-1-05 classification changes with evidence",
+        "Gr 6 taxonomy",
+        "B12 biodiversity monitoring"
+      ]
+    }
   ]
 }

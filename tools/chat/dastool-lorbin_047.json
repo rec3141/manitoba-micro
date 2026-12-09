@@ -18,20 +18,20 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Boba from Winnipeg's rivers! I'm an aerobic anoxygenic phototroph: I capture light with bacteriochlorophyll but make no oxygen, and I still eat organic food. I swim, store PHB pearls, and snack on sulfur.",
+      "hello": "Hey, I'm Boba from Winnipeg's rivers! I catch light with a purple pigment but make no oxygen. I still eat food from the water. I swim, store food pearls, and snack on sulfur.",
       "chips": [
-        "🟣 Bacteriochlorophyll",
+        "🟣 Purple light-catcher",
         "☀️ No-oxygen photosynthesis",
         "🌀 Full flagellum",
         "🧋 PHB food pearls",
-        "🟡 Sox sulfur oxidiser",
-        "💧 Urease enzyme"
+        "🟡 Gets energy from sulfur",
+        "💧 Urea splitter"
       ],
       "facts": [
-        "Bacteriochlorophyll is a cousin of the chlorophyll in plants; it absorbs light in a different colour range, including invisible near-infrared.",
-        "Anoxygenic means my light reactions do not split water, so I never release oxygen like plants and algae do.",
+        "My purple pigment is a cousin of the chlorophyll in plants. It soaks up light colours we can't see.",
+        "My light-catching does not split water, so I never release oxygen like plants and algae do.",
         "I store extra carbon as PHB granules, a natural plastic inside my cell.",
-        "My Sox enzymes can take energy from thiosulfate, a sulfur compound in the water."
+        "My Sox enzymes can take energy from sulfur compounds in the water."
       ]
     },
     "g912": {
@@ -44,7 +44,7 @@
         "🟡 Eats sulfur"
       ],
       "facts": [
-        "My genome suggests anoxygenic photosynthesis: I capture light with bacteriochlorophyll but don't split water, so no oxygen is released.",
+        "My genome suggests I capture light with bacteriochlorophyll but don't split water, so no oxygen is released.",
         "I seem to lack RuBisCO, the carbon-fixing enzyme, so I use light only for extra energy while still eating organic food.",
         "Anoxygenic photosynthesis evolved before the oxygen-making kind used by cyanobacteria and plants.",
         "I carry one enzyme linked to breaking down a bloom toxin, microcystin, but without its partner gene that's unproven."
@@ -60,7 +60,7 @@
     "g58": [
       "How is your photosynthesis different from a plant's?",
       "Why store food as plastic?",
-      "What is bacteriochlorophyll?"
+      "What makes you purple?"
     ],
     "g912": [
       "How can you use light without making oxygen?",

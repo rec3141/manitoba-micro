@@ -4,19 +4,19 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Nib! My family likes to live inside bigger blob-like microbes in the river, like a tiny guest in a house.",
-      "chips": ["🏠 lives in blobs", "🍃 drifts along", "🦘 jumping genes", "🛡️ tough shield", "🏞️ Winnipeg rivers"],
+      "chips": ["🏠 lives in blobs", "🍃 floats along", "🦘 jumping parts", "🛡️ tough shield", "🏞️ Winnipeg rivers"],
       "facts": [
-        "My relatives live inside bigger one-celled blobs called amoebas.",
-        "I have no tail, so I drift with the water.",
-        "I have jumping genes that can hop around in my DNA."
+        "My relatives live inside bigger blob-like microbes.",
+        "I have no tail, so I float with the water.",
+        "I have jumping parts that can hop to new spots inside me."
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Nib, a Legionellaceae bacterium from Winnipeg's rivers. My relatives live inside amoebae, single-celled protists. My genome is 97.5% complete, so you can trust my gene list!",
-      "chips": ["🏠 amoeba lodger kin", "🧬 97.5% complete genome", "🦘 many transposases", "🫁 breathes oxygen", "🛡️ toxin-antitoxin pairs", "🍃 no flagellum"],
+      "hello": "Hello, I'm Nib, a Legionellaceae bacterium from Winnipeg's rivers. My relatives live inside amoebae, blob-like living things made of one cell. My genome is 97.5% complete, so you can trust my gene list!",
+      "chips": ["🏠 amoeba lodger kin", "🧬 97.5% complete genome", "🦘 many jumping genes", "🫁 breathes oxygen", "🛡️ toxin-antitoxin pairs", "🍃 no flagellum"],
       "facts": [
         "Many Legionellaceae live inside amoebae, protists that try to eat bacteria. Instead of being digested, they grow inside.",
-        "My genome has many transposases, enzymes for jumping genes that cut and paste themselves into new spots.",
+        "My genome has many jumping genes, which cut and paste themselves into new spots.",
         "I respire oxygen with a full electron transport chain, like a tiny power station.",
         "I have no flagellum genes, so I cannot swim on my own."
       ]
@@ -33,7 +33,7 @@
     }
   },
   "questions": {
-    "k4": ["Where do you live?", "Are you a germ?", "What are jumping genes?"],
+    "k4": ["Where do you live?", "Are you a germ?", "What are jumping parts?"],
     "g58": ["How can you live inside an amoeba?", "Are you related to Legionella?", "Why can't you swim?"],
     "g912": ["Do you live inside amoebae like Legionella?", "How do jumping genes change a genome?", "Why do lake bacteria carry antibiotic resistance?"]
   },

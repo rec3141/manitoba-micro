@@ -5,16 +5,16 @@
     "k4": {
       "hello": "Hi, I'm Tiko! I float in Winnipeg's rivers. Most of my body's instructions are still a mystery, even to scientists!",
       "chips": [
-        "🍃 I just drift",
-        "🧪 Chemistry set",
-        "❓ Mystery genes",
+        "🍃 I just float",
+        "🧪 Makes new stuff",
+        "❓ Mystery parts",
         "🍂 I eat leftovers",
         "🌊 Red River home"
       ],
       "facts": [
         "I have no tail, so the river carries me around.",
-        "I may make special chemicals that nobody has studied yet.",
-        "Scientists do not know what most of my genes do."
+        "I may make special stuff that nobody has studied yet.",
+        "Scientists do not know what most of my parts do."
       ]
     },
     "g58": {
@@ -46,14 +46,14 @@
         "About 84% of my proteins have no known function, one of the highest in the game. Microbes like me are a frontier for discovering new biology.",
         "My genome holds a large assembly-line gene set like those that build antibiotics in other bacteria. What mine makes is completely unknown.",
         "My whole order, NS11-12, was first known only from DNA in water samples, long before anyone had a genome like mine.",
-        "I carry an arsenic methylase, an enzyme that turns arsenic into methylated forms, which may help me tolerate it in river water."
+        "I carry an enzyme that adds small carbon groups to arsenic, which may help me tolerate it in river water."
       ]
     }
   },
   "questions": {
     "k4": [
-      "What is your chemistry set for?",
-      "Why are your genes a mystery?",
+      "What special stuff do you make?",
+      "Why are your parts a mystery?",
       "How do you get around?"
     ],
     "g58": [

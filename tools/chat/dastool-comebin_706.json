@@ -9,7 +9,7 @@
         "👃 I smell food",
         "🌿 Green cousins",
         "🦇 Spooky family name",
-        "🛡️ I fight viruses"
+        "🛡️ I fight germs"
       ],
       "facts": [
         "My cousins make food from sunlight, but I have to find my food.",
@@ -21,33 +21,33 @@
       "hello": "I'm Zuzu, a rare swimmer in Manitoba lakes. I belong to a branch of the cyanobacteria family tree that lost photosynthesis. No sunshine needed, I find my food instead!",
       "chips": [
         "🌀 Flagellum swimmer",
-        "👃 Chemotaxis",
+        "👃 Swims toward food",
         "🌿 Non-green cyanobacterium",
         "🦇 Vampirovibrionia",
         "🛡️ CRISPR defence"
       ],
       "facts": [
         "I am related to cyanobacteria, which make oxygen by photosynthesis, but I have no photosynthesis genes, so I must eat other material.",
-        "I swim with a flagellum, a spinning whip-like tail, and use chemotaxis, which means sensing chemicals, to steer toward food.",
+        "I swim with a flagellum, a spinning whip-like tail. I sense food in the water and steer toward it.",
         "My class is named after Vampirovibrio, a relative that attaches to green algae and feeds on them.",
         "I have CRISPR, a kind of genetic memory that helps me recognise and cut up viruses."
       ]
     },
     "g912": {
-     "hello": "I'm Zuzu, a cyanobacterium that can't photosynthesize! My branch split off before blue-green algae learned to make oxygen, so I eat food instead.",
-     "chips": [
-      "🌿 No-light cyano",
-      "🌀 Swims with a tail",
-      "👃 Smells its way",
-      "🛡️ CRISPR virus memory",
-      "❓ Mostly mystery genes"
-     ],
-     "facts": [
-      "My class, Vampirovibrionia, is a sister group to photosynthetic Cyanobacteria; it has no photosystems, a clue that oxygen-making photosynthesis evolved after the split.",
-      "I live as a heterotroph, breaking down organic molecules for energy using glycolysis, like your own cells do.",
-      "My genome has flagellum and chemotaxis genes, so I can swim and steer toward food.",
-      "About 87% of my roughly 2,000 genes have no known job, showing how little we know about this group."
-     ]
+      "hello": "I'm Zuzu, a cyanobacterium that can't photosynthesize! My branch split off before blue-green algae learned to make oxygen, so I eat food instead.",
+      "chips": [
+        "🌿 No-light cyano",
+        "🌀 Swims with a tail",
+        "👃 Smells its way",
+        "🛡️ CRISPR virus memory",
+        "❓ Mostly mystery genes"
+      ],
+      "facts": [
+        "My class, Vampirovibrionia, is a sister group to photosynthetic Cyanobacteria; it has no photosystems, a clue that oxygen-making photosynthesis evolved after the split.",
+        "I live as a heterotroph, breaking down organic molecules for energy using glycolysis, like your own cells do.",
+        "My genome has flagellum and chemotaxis genes, so I can swim and steer toward food.",
+        "About 87% of my roughly 2,000 genes have no known job, showing how little we know about this group."
+      ]
     }
   },
   "questions": {
@@ -62,9 +62,9 @@
       "What is CRISPR?"
     ],
     "g912": [
-     "When did life first start making oxygen?",
-     "How can you be a cyanobacterium without photosynthesis?",
-     "Why is your group called vampire-like?"
+      "When did life first start making oxygen?",
+      "How can you be a cyanobacterium without photosynthesis?",
+      "Why is your group called vampire-like?"
     ]
   },
   "knowledge": {

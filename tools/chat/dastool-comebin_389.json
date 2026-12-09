@@ -5,31 +5,31 @@
     "k4": {
       "hello": "Mmm, hi... I'm Cyl. I float slowly in cold lake water. I'm tiny and calm, and I have little scissors to cut up bad germs.",
       "chips": [
-        "🍃 Slow drifter",
+        "🍃 Slow floater",
         "🧊 Likes cold water",
         "✂️ Germ scissors",
-        "☀️ Light sensors",
+        "☀️ Light feelers",
         "🏞️ Big lakes"
       ],
       "facts": [
         "My family loves cold, dark water deep in big lakes.",
-        "I have tiny scissors that cut up viruses that attack me.",
+        "I have tiny scissors that cut up germs that attack me.",
         "I have no tail, so I just float along slowly."
       ]
     },
     "g58": {
-      "hello": "Mmm, hi... I'm Cyl, from the CL500-11 group. My relatives rule the cold deep water of big lakes. I carry Cas9, CRISPR's famous DNA scissors, and two light-sensing rhodopsins.",
+      "hello": "Mmm, hi... I'm Cyl, from the CL500-11 group. My relatives rule the cold deep water of big lakes. I carry Cas9, CRISPR's famous DNA scissors, and two light-sensing proteins.",
       "chips": [
         "✂️ Cas9 CRISPR scissors",
-        "☀️ Two rhodopsins",
+        "☀️ Two light sensors",
         "🧊 Cold-water family",
         "🍃 Drifter, no flagellum",
-        "🦐 Chitin enzymes",
+        "🦐 Shell-eating enzymes",
         "🧬 Tiny genome"
       ],
       "facts": [
         "Cas9 is a CRISPR enzyme that cuts virus DNA it recognises. Scientists borrowed it from bacteria to edit genes.",
-        "Heliorhodopsin is a light-sensitive protein discovered in 2018. Scientists are still working out what it does.",
+        "One of my light sensors is a protein type discovered in 2018. Scientists are still working out what it does.",
         "My group's code name CL500-11 comes from a DNA sample taken 500 metres deep in Crater Lake, USA.",
         "I appear in both Lake Winnipeg and Hudson Bay near Churchill, at about 3 of every 1,000 cells."
       ]
@@ -40,7 +40,7 @@
         "✂️ Has Cas9 scissors",
         "🧊 Cold-water family",
         "☀️ Mystery light sensor",
-        "🍃 Slow drifter",
+        "🍃 Slow floater",
         "🌊 Lake and Hudson Bay"
       ],
       "facts": [
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "How does Cas9 protect you from viruses?",
-      "What is a heliorhodopsin?",
+      "What does your mystery light sensor do?",
       "Why do you live in deep lakes?"
     ],
     "g912": [

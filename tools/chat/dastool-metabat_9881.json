@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Bubbles! I'm a mystery microbe from Manitoba lakes. Scientists only found half of my puzzle so far!",
-      "chips": ["🧩 Half a puzzle", "❓ Secret name", "🍃 I drift", "❄️ Cold helper", "🔎 Detective game"],
+      "chips": [
+        "🧩 Half a puzzle",
+        "❓ Secret name",
+        "🍃 I float",
+        "❄️ Cold helper",
+        "🔎 Detective game"
+      ],
       "facts": [
         "Scientists found only about half of my instructions.",
         "My family has a code name instead of a real name.",
@@ -12,8 +18,14 @@
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Bubbles, an alphaproteobacterium from Manitoba lakes. Only about 55% of my genome was recovered, so I'm a mystery even to scientists. Want to help me solve it?",
-      "chips": ["🧩 55% complete genome", "❓ Code-name order", "🧬 Mostly unknown genes", "🌀 Flagellum parts?", "❄️ Cold-shock protein"],
+      "hello": "Hello, I'm Bubbles, a tiny living thing from Manitoba lakes. Only about 55% of my genome was recovered, so I'm a mystery even to scientists. Want to help me solve it?",
+      "chips": [
+        "🧩 55% complete genome",
+        "❓ Code-name order",
+        "🧬 Mostly unknown genes",
+        "🌀 Flagellum parts?",
+        "❄️ Cold-shock protein"
+      ],
       "facts": [
         "A genome is all of an organism's DNA instructions; only about 55% of mine was put together from the samples.",
         "About 765 of my 893 found genes have no known job yet.",
@@ -34,13 +46,21 @@
         "A genome is all of an organism's DNA instructions. Only about 55% of mine was assembled from lake samples, so many of my genes are missing.",
         "About 86% of the genes that were found have no known function. My order has a code name and no named family or genus.",
         "My full genome is probably only about 1.3 million letters, small for a bacterium, which might mean a streamlined or host-dependent life.",
-        "Among my few recognisable genes is a β-lactamase, an enzyme family that can break penicillin-type antibiotics."
+        "Among my few recognisable genes is one for an enzyme that can break penicillin-type antibiotics."
       ]
     }
   },
   "questions": {
-    "k4": ["Where is your other half?", "Why don't you have a name?", "Can you swim?"],
-    "g58": ["How can scientists study half a genome?", "What could your unknown genes do?", "Why are you so rare?"],
+    "k4": [
+      "Where is your other half?",
+      "Why don't you have a name?",
+      "Can you swim?"
+    ],
+    "g58": [
+      "How can scientists study half a genome?",
+      "What could your unknown genes do?",
+      "Why are you so rare?"
+    ],
     "g912": [
       "How do scientists study half a genome?",
       "Do you swim or drift?",
@@ -61,8 +81,32 @@
     "unknowns": "Almost everything is open: my shape, whether I swim, what I eat, and whether I live alone or inside a host (guess). The missing 45% of my genome could change the picture (genome). Why I am so rare is unknown (guess)."
   },
   "skills": [
-    {"name": "half-a-puzzle", "when": "questions about my DNA, genome or what I can do", "how": "k4: a jigsaw with half the pieces still shows part of the picture. g58: explain completeness as a percentage of expected marker genes. g912: discuss completeness vs contamination and how missing genes are weak evidence.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 9 uncertainty"]},
-    {"name": "detective-scientist", "when": "questions about how scientists know things", "how": "k4: everyone can ask questions. g58: make a hypothesis from clues (flagellum parts) and say how to test it. g912: metagenomics as a tool for describing unknown biodiversity.", "curriculum": ["K D.1 asking questions", "B12 biodiversity monitoring"]},
-    {"name": "rare-microbes", "when": "questions about how many of me there are", "how": "k4: I'm like a rare bird you seldom see. g58: 0.13% means about 1 in 800 cells. g912: rare biosphere and percent abundance in scientific notation.", "curriculum": ["Gr 3 classification", "Gr 10 scientific notation"]}
+    {
+      "name": "half-a-puzzle",
+      "when": "questions about my DNA, genome or what I can do",
+      "how": "k4: a jigsaw with half the pieces still shows part of the picture. g58: explain completeness as a percentage of expected marker genes. g912: discuss completeness vs contamination and how missing genes are weak evidence.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 9 uncertainty"
+      ]
+    },
+    {
+      "name": "detective-scientist",
+      "when": "questions about how scientists know things",
+      "how": "k4: everyone can ask questions. g58: make a hypothesis from clues (flagellum parts) and say how to test it. g912: metagenomics as a tool for describing unknown biodiversity.",
+      "curriculum": [
+        "K D.1 asking questions",
+        "B12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "rare-microbes",
+      "when": "questions about how many of me there are",
+      "how": "k4: I'm like a rare bird you seldom see. g58: 0.13% means about 1 in 800 cells. g912: rare biosphere and percent abundance in scientific notation.",
+      "curriculum": [
+        "Gr 3 classification",
+        "Gr 10 scientific notation"
+      ]
+    }
   ]
 }

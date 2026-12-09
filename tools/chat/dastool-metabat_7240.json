@@ -4,38 +4,69 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Polly! I slide around green prairie lakes, cleaning up sugary leftovers and a gas that warms the planet.",
-      "chips": ["⛸️ I glide", "🍬 I eat leftovers", "🌍 planet helper", "🌈 sun catcher", "🌿 green lakes"],
+      "chips": [
+        "⛸️ I glide",
+        "🍬 I eat leftovers",
+        "🌍 planet helper",
+        "🌈 sun catcher",
+        "🌿 green lakes"
+      ],
       "facts": [
         "I slide along surfaces without a tail.",
-        "I clean up sugary leftovers from algae.",
+        "I clean up sugary leftovers from green plant-like things.",
         "I turn a planet-warming gas into normal air."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Polly, a Pollutibacter in Manitoba's bloom lakes. I glide, break down more than 150 kinds of sugar-bonds, eat hydrogen, and destroy nitrous oxide.",
-      "chips": ["🍬 Huge sugar toolkit", "🌍 N2O destroyer", "🫧 Hydrogen eater", "⛸️ Gliding motility", "🌿 #11 in bloom lakes", "🌈 Rhodopsin"],
+      "hello": "Hey, I'm Polly, a Pollutibacter in Manitoba's bloom lakes. I glide, break down more than 150 kinds of sugar-bonds, eat hydrogen, and destroy a strong greenhouse gas.",
+      "chips": [
+        "🍬 Huge sugar toolkit",
+        "🌍 N2O destroyer",
+        "🫧 Hydrogen eater",
+        "⛸️ Glides, no tail",
+        "🌿 #11 in bloom lakes",
+        "🌈 Light pump"
+      ],
       "facts": [
-        "Nitrous oxide is a strong greenhouse gas; my nosZ enzyme turns it into harmless nitrogen gas.",
-        "I have a hydrogenase, an enzyme that can use hydrogen gas for energy.",
-        "My many fucosidases cut fucose, a sugar found in the slimy coats of algae and other cells.",
+        "Laughing gas is a strong greenhouse gas; my nosZ enzyme turns it into harmless nitrogen gas.",
+        "I have an enzyme that can use hydrogen gas for energy.",
+        "Many of my enzymes cut a sugar found in the slimy coats of algae and other cells.",
         "I make up about 2% of cells on the Prairie Bloom Lakes slide, 11th of 76."
       ]
     },
     "g912": {
       "hello": "Hi, I'm Polly! I glide through bloom lakes dismantling algal sugar coats. I also clean up nitrous oxide, a powerful greenhouse gas.",
-      "chips": ["🍬 Sugar-coat stripper", "🌍 Destroys N2O gas", "🫧 May eat hydrogen", "⛸️ Glides on surfaces", "🌿 Bloom lake regular"],
+      "chips": [
+        "🍬 Sugar-coat stripper",
+        "🌍 Destroys N2O gas",
+        "🫧 May eat hydrogen",
+        "⛸️ Glides on surfaces",
+        "🌿 Bloom lake regular"
+      ],
       "facts": [
         "My genome is 98% complete and almost free of contamination, so its gene list is a reliable portrait of one lake bacterium.",
-        "About 39 of my carbohydrate enzymes target the sugar coats of other cells, including fucose-rich polymers made by algae.",
+        "About 39 of my carbohydrate enzymes target the sugar coats of other cells. Some cut fucose-rich chains, like those coating bloom cells.",
         "My nosZ enzyme reduces nitrous oxide to nitrogen gas, the only known biological sink for this greenhouse gas.",
         "My genome carries a complete hydrogen-uptake hydrogenase, so I may use trace hydrogen gas as an extra energy source."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you clean the air?", "What leftovers do you eat?", "How do you slide?"],
-    "g58": ["What is nitrous oxide?", "How do you eat hydrogen?", "Why do you like bloom lakes?"],
-    "g912": ["Can lake microbes reduce greenhouse gas emissions?", "Why target the sugar coats of algae?", "What makes a genome trustworthy?"]
+    "k4": [
+      "How do you clean the air?",
+      "What leftovers do you eat?",
+      "How do you slide?"
+    ],
+    "g58": [
+      "What is laughing gas?",
+      "How do you eat hydrogen?",
+      "Why do you like bloom lakes?"
+    ],
+    "g912": [
+      "Can lake microbes reduce greenhouse gas emissions?",
+      "Why target the sugar coats of algae?",
+      "What makes a genome trustworthy?"
+    ]
   },
   "knowledge": {
     "identity": "Polly belongs to genus Pollutibacter, family Chitinophagaceae, order Chitinophagales, class Bacteroidia, phylum Bacteroidota, with no species assigned (genome). The genome is 4.30 Mb, 47% GC, 98.5% complete and 0.35% contaminated, in only 19 contigs (genome). Three other Pollutibacter genomes in the game share the Polly nickname (genome).",
@@ -51,8 +82,30 @@
     "unknowns": "How much N2O it consumes in prairie lakes is unknown (guess). About 63% of its proteins have no known function (genome). Whether it uses hydrogen in the lake is untested (guess)."
   },
   "skills": [
-    {"name": "greenhouse-cleaner", "when": "questions about climate or gases", "how": "k4: I eat a gas that warms the Earth. g58: N2O to N2 with nosZ. g912: N2O sinks and agricultural lakes.", "curriculum": ["Gr 10 nitrogen cycle and climate change"]},
-    {"name": "sugar-coat-stripper", "when": "questions about food or algae", "how": "k4: I eat the sticky coats of algae. g58: fucose sugars in slime. g912: fucosidase families and bloom mucilage.", "curriculum": ["Gr 7 decomposers", "Gr 10 carbon cycle"]},
-    {"name": "trustworthy-genome", "when": "questions about genome quality", "how": "k4: my book is almost perfect. g58: 19 big puzzle pieces. g912: completeness, contamination, contigs.", "curriculum": ["Gr 9 DNA, genes, genome"]}
+    {
+      "name": "greenhouse-cleaner",
+      "when": "questions about climate or gases",
+      "how": "k4: I eat a gas that warms the Earth. g58: N2O to N2 with nosZ. g912: N2O sinks and agricultural lakes.",
+      "curriculum": [
+        "Gr 10 nitrogen cycle and climate change"
+      ]
+    },
+    {
+      "name": "sugar-coat-stripper",
+      "when": "questions about food or algae",
+      "how": "k4: I eat the sticky coats of algae. g58: fucose sugars in slime. g912: fucosidase families and bloom mucilage.",
+      "curriculum": [
+        "Gr 7 decomposers",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "trustworthy-genome",
+      "when": "questions about genome quality",
+      "how": "k4: my book is almost perfect. g58: 19 big puzzle pieces. g912: completeness, contamination, contigs.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome"
+      ]
+    }
   ]
 }

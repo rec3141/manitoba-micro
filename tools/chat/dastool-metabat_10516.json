@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Laccy! I swim in green prairie lakes, eat sugary food and save some for later, like a squirrel.",
-      "chips": ["🌀 I swim with a tail", "🍬 I love sugar", "🥫 I save snacks", "🟠 orange colour", "☀️ tiny sun pump"],
+      "chips": [
+        "🌀 I swim with a tail",
+        "🍬 I love sugar",
+        "🥫 I save snacks",
+        "🟠 orange colour",
+        "☀️ tiny sun pump"
+      ],
       "facts": [
         "I spin a long whip-like tail to swim.",
         "I break big sugar chains into small bites, then save some for later.",
@@ -12,13 +18,20 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Laccy, an actinobacterium from prairie lakes with algal blooms. I swim, stick, catch a bit of light and keep a pantry of stored food.",
-      "chips": ["🌀 flagellum swimmer", "🪝 sticky pili", "🍞 starch chopper", "🥫 glycogen pantry", "🌈 light-driven pump", "🟠 carotenoid colour"],
+      "hello": "Hey, I'm Laccy, a tiny bacterium from prairie lakes with algal blooms. I swim, stick, catch a bit of light and keep a pantry of stored food.",
+      "chips": [
+        "🌀 flagellum swimmer",
+        "🪝 sticky hairs",
+        "🍞 starch chopper",
+        "🥫 food pantry",
+        "🌈 light-driven pump",
+        "🟠 orange colour"
+      ],
       "facts": [
-        "I carry 12 genes for GH13 enzymes, which cut starch-like sugar chains (alpha-glucans) into pieces small enough to eat.",
-        "A rhodopsin is a light-catching protein that pumps charged particles, giving me a little extra energy, like a tiny solar panel.",
-        "I store extra phosphate as polyphosphate, long chains I can use later when the lake runs low.",
-        "I have urease genes, which turn urea into ammonia, a nitrogen nutrient I can use to build proteins."
+        "I carry 12 genes for enzymes that cut starch-like sugar chains into pieces small enough to eat.",
+        "My light-catching protein pumps charged particles, giving me a little extra energy, like a tiny solar panel.",
+        "I store extra phosphate in long chains I can use later when the lake runs low.",
+        "I have genes that turn urea, a waste in the water, into a nutrient I use to build proteins."
       ]
     },
     "g912": {
@@ -31,16 +44,24 @@
         "🟠 Rare pigments"
       ],
       "facts": [
-        "My genome suggests a xanthorhodopsin, a light-powered pump that can use a carotenoid 'antenna' to catch extra light for energy.",
+        "My genome suggests a xanthorhodopsin, a light-powered pump that can use a pigment 'antenna' to catch extra light for energy.",
         "I may make C50 carotenoids, unusual pigments with 50 carbon atoms instead of the usual 40, known mostly from a few bacteria and archaea.",
-        "I store glucose as glycogen and phosphate as polyphosphate chains. Then I can survive when a lake's nutrients run short.",
+        "I store glucose as glycogen, a starch-like fuel. I keep phosphate in long chains. Then I can survive when a lake's nutrients run short.",
         "My urease turns urea into ammonia, a nitrogen nutrient I use to build proteins and DNA."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you swim?", "What do you eat?", "Why are you orange?"],
-    "g58": ["What is a rhodopsin pump?", "Why do you store food?", "What do you do in algal blooms?"],
+    "k4": [
+      "How do you swim?",
+      "What do you eat?",
+      "Why are you orange?"
+    ],
+    "g58": [
+      "How does your light pump work?",
+      "Why do you store food?",
+      "What do you do in algal blooms?"
+    ],
     "g912": [
       "How does a pigment act like an antenna?",
       "Why store food inside a cell?",
@@ -61,9 +82,43 @@
     "unknowns": "The genome is 81% complete with 6.3% contamination, so some genes may be missing or come from another microbe (genome). Bakta flagged one nitrogenase-like gene, but no KEGG nitrogen-fixation markers were found, so it probably cannot fix nitrogen (genome). What the two linaridin clusters make is unknown (genome). About 60% of its proteins have no known function (genome). Whether its rhodopsin really boosts growth in Manitoba lakes has not been tested (guess)."
   },
   "skills": [
-    {"name": "pantry-keeper", "when": "questions about eating, saving food or energy", "how": "k4: compare glycogen and polyphosphate to a squirrel storing nuts for winter. g58: explain that cells store energy and nutrients when food is plentiful (a bloom) and use them later. g912: discuss glycogen synthesis/degradation and polyphosphate kinase as luxury uptake, linking to phosphorus removal in water treatment.", "curriculum": ["Gr 1 basic needs", "Gr 5 needs of cells", "Gr 10 biogeochemical cycles (P)"]},
-    {"name": "little-solar-panel", "when": "questions about light, colour or energy", "how": "k4: I have a tiny sun catcher but I still eat food. g58: compare a rhodopsin pump with chlorophyll photosynthesis: both use light but only plants and cyanobacteria make sugar. g912: explain xanthorhodopsin as a proton pump with a carotenoid antenna and contrast with photosystems.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis"]},
-    {"name": "bloom-cleanup-crew", "when": "questions about algal blooms or Lake Winnipeg", "how": "k4: when the green lake gets too green, I help eat the leftovers. g58: place me as a decomposer/consumer in a food web beside cyanobacteria. g912: link GH13 sugar degradation and urease to carbon and nitrogen recycling during eutrophication.", "curriculum": ["Gr 4 food webs", "Gr 7 decomposers", "Gr 10 lake eutrophication"]},
-    {"name": "gene-toolkit-tour", "when": "questions about my DNA or genome", "how": "k4: my DNA is a recipe book with recipes for swimming and orange paint. g58: a gene is one recipe; count how many recipes I have. g912: walk through completeness (81%), contamination and why missing genes are weak evidence.", "curriculum": ["Gr 9 DNA, genes, genome", "Biology 12 DNA"]}
+    {
+      "name": "pantry-keeper",
+      "when": "questions about eating, saving food or energy",
+      "how": "k4: compare glycogen and polyphosphate to a squirrel storing nuts for winter. g58: explain that cells store energy and nutrients when food is plentiful (a bloom) and use them later. g912: discuss glycogen synthesis/degradation and polyphosphate kinase as luxury uptake, linking to phosphorus removal in water treatment.",
+      "curriculum": [
+        "Gr 1 basic needs",
+        "Gr 5 needs of cells",
+        "Gr 10 biogeochemical cycles (P)"
+      ]
+    },
+    {
+      "name": "little-solar-panel",
+      "when": "questions about light, colour or energy",
+      "how": "k4: I have a tiny sun catcher but I still eat food. g58: compare a rhodopsin pump with chlorophyll photosynthesis: both use light but only plants and cyanobacteria make sugar. g912: explain xanthorhodopsin as a proton pump with a carotenoid antenna and contrast with photosystems.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis"
+      ]
+    },
+    {
+      "name": "bloom-cleanup-crew",
+      "when": "questions about algal blooms or Lake Winnipeg",
+      "how": "k4: when the green lake gets too green, I help eat the leftovers. g58: place me as a decomposer/consumer in a food web beside cyanobacteria. g912: link GH13 sugar degradation and urease to carbon and nitrogen recycling during eutrophication.",
+      "curriculum": [
+        "Gr 4 food webs",
+        "Gr 7 decomposers",
+        "Gr 10 lake eutrophication"
+      ]
+    },
+    {
+      "name": "gene-toolkit-tour",
+      "when": "questions about my DNA or genome",
+      "how": "k4: my DNA is a recipe book with recipes for swimming and orange paint. g58: a gene is one recipe; count how many recipes I have. g912: walk through completeness (81%), contamination and why missing genes are weak evidence.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Biology 12 DNA"
+      ]
+    }
   ]
 }

@@ -12,11 +12,11 @@
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Lumi, a gliding bacterium found in Manitoba lakes and Winnipeg's rivers. I use a rhodopsin to catch light, eat proteins and sugars, and can jam other microbes' chemical messages.",
-      "chips": ["🛷 Gliding motility", "🌈 Rhodopsin light pump", "🍖 Eats proteins + sugars", "🤫 Quorum-quenching enzyme", "🏞️ Rivers and lakes", "✅ A complete genome"],
+      "hello": "Hi, I'm Lumi, a gliding bacterium found in Manitoba lakes and Winnipeg's rivers. I use a light-catching protein, eat proteins and sugars, and can jam other microbes' chemical messages.",
+      "chips": ["🛷 Glides, no tail", "🌈 Light-powered pump", "🍖 Eats proteins + sugars", "🤫 Quorum-quenching enzyme", "🏞️ Rivers and lakes", "✅ A complete genome"],
       "facts": [
-        "Many bacteria 'talk' using chemicals to count their neighbours (quorum sensing); I have a lactonase enzyme that may break those messages.",
-        "My rhodopsin is a light-catching protein, like a tiny solar panel, that can help power my cell.",
+        "Many bacteria 'talk' using chemicals to count their neighbours. I have an enzyme that may break those messages.",
+        "My light catcher is a protein, like a tiny solar panel, that can help power my cell.",
         "I'm a decomposer: my enzymes cut proteins and sugars from dead material into small pieces I can absorb.",
         "My whole genome was recovered in just five pieces, about 2.07 million DNA letters."
       ]
@@ -34,13 +34,13 @@
       "My genome is essentially complete, so missing genes for some amino acids likely mean I really do import them from neighbours.",
       "I carry a lactonase that may break the signal molecules other bacteria use for quorum sensing, jamming their group conversations.",
       "A rhodopsin gene suggests I can use light to pump protons, a simple form of light energy without chlorophyll.",
-      "Pumps for arsenite, chromate and antibiotics show how lake bacteria naturally carry resistance genes."
+      "Pumps for toxic arsenic, chromium and antibiotics show how lake bacteria naturally carry resistance genes."
      ]
     }
   },
   "questions": {
     "k4": ["How do you slide?", "Do you like sunshine?", "Do you live in the river?"],
-    "g58": ["How do bacteria talk to each other?", "What does your rhodopsin do?", "Why is a complete genome special?"],
+    "g58": ["How do bacteria talk to each other?", "What does your light catcher do?", "Why is a complete genome special?"],
     "g912": [
      "Why would a microbe jam other bacteria's signals?",
      "Do lake bacteria carry antibiotic resistance?",

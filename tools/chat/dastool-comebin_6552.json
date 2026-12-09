@@ -6,10 +6,10 @@
       "hello": "Hi, I'm Zuzu! I'm a round little ball that floats in Manitoba lakes and nibbles old plant bits. Snip, snip!",
       "chips": [
         "🟠 Round and floaty",
-        "🪝 Sticky grabby hairs",
+        "🪝 Sticky hairs",
         "🍂 Eats old plant bits",
         "✂️ Snips sugar chains",
-        "🛡️ Remembers viruses"
+        "🛡️ Remembers attackers"
       ],
       "facts": [
         "I have no tail, so I just float along in the lake water.",
@@ -21,7 +21,7 @@
       "hello": "Hey, I'm Zuzu, a Verrucomicrobium from Manitoba lakes. I can't swim, but I carry a big set of enzymes, chemical scissors, for chopping up plant and algae sugars.",
       "chips": [
         "🟠 Round, no flagellum",
-        "🪝 Pili to grab surfaces",
+        "🪝 Hairs grab surfaces",
         "✂️ Sugar-chopping enzymes",
         "♻️ Decomposer helper",
         "🛡️ CRISPR memory system",
@@ -29,8 +29,8 @@
       ],
       "facts": [
         "I am a decomposer: I break down big sugar molecules from dead plants and algae so nutrients go back into the lake.",
-        "Enzymes are proteins that speed up chemical reactions. My genome has dozens that cut sugar chains like pectin and xylan.",
-        "Pili are thin hair-like threads on my surface. I may use them to stick to bits of plant material.",
+        "Enzymes are proteins that speed up chemical reactions. My genome has dozens that cut sugar chains like pectin.",
+        "Thin hair-like threads cover my surface. I may use them to stick to bits of plant material.",
         "My genus is so new to science that it only has a code name, JAGRPD01."
       ]
     },
@@ -44,8 +44,8 @@
         "🧪 Mystery molecule"
       ],
       "facts": [
-        "I'm a decomposer: I break down big sugar molecules like pectin and xylan from dead plants and algae, so nutrients return to the lake.",
-        "Enzymes are proteins that speed up chemical reactions; my genome has dozens that cut sugar chains, including alginate lyases, rare in fresh water.",
+        "I'm a decomposer: I break down big sugar molecules like pectin and xylan. They come from dead plants and algae, so nutrients return to the lake.",
+        "Enzymes are proteins that speed up chemical reactions. My genome has dozens that cut sugar chains, including alginate-cutting ones, rare in fresh water.",
         "A large gene set for a polyketide matches no known molecule, so I might make something nobody has seen.",
         "Pili are thin hair-like threads on my surface; I may use them to stick to bits of plant material."
       ]

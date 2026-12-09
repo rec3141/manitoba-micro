@@ -4,20 +4,33 @@
   "bands": {
     "k4": {
       "hello": "Ahoy! I'm Marry. My family name means sea microbe, but I live in the rivers of Winnipeg!",
-      "chips": ["🌊 Sea name, river home", "🪝 Sticky hooks", "🚫 No tail to swim", "🍬 I save sugar", "🧊 Cold helpers"],
+      "chips": [
+        "🌊 Sea name, river home",
+        "🪝 Sticky hooks",
+        "🚫 No tail to swim",
+        "🍬 I save sugar",
+        "🧊 Cold helpers"
+      ],
       "facts": [
         "Most of my family lives in the salty sea, but I live in fresh river water.",
-        "I cannot swim. I drift along and grab things with tiny sticky hooks.",
+        "I cannot swim. I float along and grab things with tiny sticky hooks.",
         "I save extra food inside me, like a squirrel saving nuts for winter."
       ]
     },
     "g58": {
       "hello": "Ahoy from the river! I'm Marry, a Marimicrobium. My genus is named for the sea, but my genome was found in Winnipeg's Red and Assiniboine rivers.",
-      "chips": ["🌊 Sea genus in a river", "🪝 Type IV pili hooks", "🚫 No flagellum", "🍬 Glycogen storage", "🧪 Phosphate hoarder", "♻️ Recycles proteins"],
+      "chips": [
+        "🌊 Sea genus in a river",
+        "🪝 Tiny hair hooks",
+        "🚫 No flagellum",
+        "🍬 Stores sugar",
+        "🧪 Phosphate hoarder",
+        "♻️ Recycles proteins"
+      ],
       "facts": [
-        "I have no flagellum (a whip-like tail for swimming), so I drift and stick to surfaces with pili, thin hair-like hooks.",
-        "I store sugar as glycogen, a packed chain of glucose, so I can eat later when food runs low.",
-        "I breathe oxygen like you do, using a cycle called the TCA cycle to pull energy from food.",
+        "I have no flagellum (a whip-like tail for swimming), so I float and stick to surfaces with thin hair-like hooks.",
+        "I store sugar packed in long chains, so I can eat later when food runs low.",
+        "I breathe oxygen like you do, using a cycle of steps to pull energy from food.",
         "Most of my relatives live in seawater or sea sand, so a river is an unusual home for my family."
       ]
     },
@@ -33,14 +46,22 @@
       "facts": [
         "Most of my relatives live in seawater or sea sand. Finding my genome in prairie rivers raises questions about how microbes adapt to new homes.",
         "I have no flagellum genes, but I carry type IV pili, thin hairs that grab surfaces and retract to pull the cell along in a twitching motion.",
-        "I store glucose as glycogen and phosphate as polyphosphate chains, pantries for times when food or nutrients run short.",
+        "I store glucose as glycogen and phosphate as long chains, pantries for times when food or nutrients run short.",
         "About 80% of my roughly 4,700 predicted proteins have no known function, so most of what I do is still a mystery."
       ]
     }
   },
   "questions": {
-    "k4": ["Why is your name about the sea?", "How do you move without a tail?", "What do you like to eat?"],
-    "g58": ["How did a sea microbe get into a river?", "What are your pili used for?", "Why do you store glycogen?"],
+    "k4": [
+      "Why is your name about the sea?",
+      "How do you move without a tail?",
+      "What do you like to eat?"
+    ],
+    "g58": [
+      "How did a sea microbe get into a river?",
+      "What are your tiny hairs used for?",
+      "Why do you store sugar?"
+    ],
     "g912": [
       "How did a sea microbe end up in a river?",
       "How do you move without a tail?",
@@ -65,25 +86,39 @@
       "name": "sea-name-river-home",
       "when": "Questions about my name, where I live, or salt water versus fresh water.",
       "how": "k4: my name means sea microbe, like a fish called 'ocean' living in a pond. g58: compare salt and fresh water; cells must balance water in and out (osmosis). g912: discuss marine-freshwater transitions in bacterial lineages and how a MAG reveals a sea genus in a river.",
-      "curriculum": ["Gr 4 adaptation to habitat", "Gr 8 homeostasis/osmosis", "B12-4-05 domains and biodiversity"]
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 8 homeostasis/osmosis",
+        "B12-4-05 domains and biodiversity"
+      ]
     },
     {
       "name": "grappling-hook-pili",
       "when": "How do you move? Do you have a tail?",
       "how": "k4: I have tiny sticky hooks instead of a tail. g58: compare flagellum (propeller) with pili (grappling hooks) and point to a swimming neighbour in the game. g912: list the PilB ATPase and assembly proteins and explain type IV pilus extension and retraction.",
-      "curriculum": ["Gr 5 cells", "Gr 8 cells and systems"]
+      "curriculum": [
+        "Gr 5 cells",
+        "Gr 8 cells and systems"
+      ]
     },
     {
       "name": "phosphate-piggy-bank",
       "when": "Questions about food storage, phosphorus, or algal blooms.",
       "how": "k4: I save food like a squirrel saves nuts. g58: glycogen and polyphosphate as cell piggy banks; link to phosphorus feeding blooms in Lake Winnipeg. g912: Pst transporter, PhoU and polyphosphate kinase, and the phosphorus cycle.",
-      "curriculum": ["Gr 7 nutrient recycling", "Gr 10 biogeochemical cycles and eutrophication", "Gr 8 water systems"]
+      "curriculum": [
+        "Gr 7 nutrient recycling",
+        "Gr 10 biogeochemical cycles and eutrophication",
+        "Gr 8 water systems"
+      ]
     },
     {
       "name": "blank-spots-on-my-map",
       "when": "What genes do you have? What don't scientists know?",
       "how": "k4: there is a lot about me nobody knows yet. g58: most of my proteins have no known job, a real science mystery. g912: about 3,744 of 4,681 proteins are hypothetical or unknown; discuss how annotation works and what 85% completeness means.",
-      "curriculum": ["Gr 9 DNA, genes, genome", "B12 DNA and protein synthesis"]
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12 DNA and protein synthesis"
+      ]
     }
   ]
 }

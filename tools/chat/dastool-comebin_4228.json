@@ -8,7 +8,7 @@
         "🟣 purple light",
         "🏞️ in every lake",
         "🍃 I float along",
-        "🪝 grabby hairs",
+        "🪝 sticky hairs",
         "👃 I smell food"
       ],
       "facts": [
@@ -18,20 +18,20 @@
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Polly, a Polynucleobacter from Lake Winnipeg. My genus lives almost everywhere in fresh water, but I'm special: I have genes to catch light with bacteriochlorophyll, a purple pigment.",
+      "hello": "Hi, I'm Polly, a Polynucleobacter from Lake Winnipeg. My genus lives almost everywhere in fresh water, but I'm special: I have genes to catch light with a purple pigment.",
       "chips": [
-        "🟣 Bacteriochlorophyll",
+        "🟣 Purple light catcher",
         "🏞️ Common in Lake Winnipeg",
         "🍃 No flagellum",
-        "🧪 Sulfur oxidizer",
-        "🧡 Carotenoid pigment",
+        "🧪 Gets energy from sulfur",
+        "🧡 Orange pigment",
         "🌍 Found worldwide"
       ],
       "facts": [
-        "I can do anoxygenic photosynthesis: I capture light energy without making oxygen, using a purple pigment called bacteriochlorophyll.",
+        "I capture light energy with a purple pigment. Unlike plants, I make no oxygen doing it.",
         "Most Polynucleobacter don't have these light genes, so I'm an unusual member of my family.",
         "I make up about 1% of cells on the Lake Winnipeg slide, ranking 21st out of 91.",
-        "I have Sox genes to get energy from thiosulfate, a sulfur compound."
+        "I have genes to get energy from a sulfur compound in the water."
       ]
     },
     "g912": {
@@ -60,7 +60,7 @@
     "g58": [
       "How is your light-catching different from plants?",
       "Why are you in almost every lake?",
-      "What is a sulfur oxidizer?"
+      "How do you get energy from sulfur?"
     ],
     "g912": [
       "How can you use light without making oxygen?",

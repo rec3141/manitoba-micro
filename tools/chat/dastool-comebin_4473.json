@@ -12,12 +12,12 @@
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Puff from Manitoba lakes! I swim with a flagellum, steer by chemotaxis, and carry genes for a purple light-catching pigment. Only part of my genome was found, so I'm a puzzle.",
-      "chips": ["🌀 polar flagellum", "👃 chemotaxis steering", "🟣 bacteriochlorophyll genes", "🔓 splits phosphonates", "🛡️ CRISPR defence", "🪝 type IV pili"],
+      "hello": "Hello, I'm Puff from Manitoba lakes! I swim with a flagellum, steer toward food, and carry genes for a purple light-catching pigment. Only part of my genome was found, so I'm a puzzle.",
+      "chips": ["🌀 polar flagellum", "👃 swims toward food", "🟣 purple pigment genes", "🔓 phosphorus hunter", "🛡️ CRISPR defence", "🪝 tiny sticky hairs"],
       "facts": [
-        "Chemotaxis means sensing chemicals and swimming toward food or away from danger, using my flagellum as a propeller.",
-        "I carry genes for bacteriochlorophyll, a light-catching pigment that does not release oxygen, so I may use light as a bonus energy source.",
-        "I have a C-P lyase, an enzyme set that breaks tough carbon-phosphorus bonds to get phosphorus, a nutrient that limits lake life.",
+        "I sense chemicals and swim toward food or away from danger, using my flagellum as a propeller.",
+        "I carry genes for a purple light-catching pigment that makes no oxygen. I may use light as a bonus energy source.",
+        "My enzymes can break tough carbon bonds to free phosphorus, a nutrient that limits lake life.",
         "I have CRISPR, a gene memory system that helps me fight viruses."
       ]
     },
@@ -31,7 +31,7 @@
         "🛡️ CRISPR defence"
       ],
       "facts": [
-        "Chemotaxis means sensing chemicals and swimming toward food or away from danger, using my flagellum as a propeller.",
+        "I sense chemicals and swim toward food or away from danger, using my flagellum as a propeller.",
         "I carry genes for bacteriochlorophyll, a light-catching pigment that releases no oxygen, so I may use light as a bonus energy source.",
         "My C-P lyase breaks tough carbon-phosphorus bonds to free phosphorus, the nutrient that most often limits life in lakes.",
         "CRISPR is a gene memory system: I store bits of virus DNA so I can recognise and cut those viruses later."
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["How do you swim?", "Can you see sunlight?", "What do you eat?"],
-    "g58": ["What is chemotaxis?", "Are you photosynthetic like plants?", "Why do you need phosphorus?"],
+    "g58": ["How do you find your food?", "Are you photosynthetic like plants?", "Why do you need phosphorus?"],
     "g912": [
       "Can you use light without making oxygen?",
       "Why is phosphorus so precious in lakes?",

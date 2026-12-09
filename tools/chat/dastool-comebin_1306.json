@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Peppy! I float along in Manitoba lakes and catch sunlight with three special light-catching tools.",
-      "chips": ["☀️ three light catchers", "🍃 floats, no tail", "💎 saves phosphorus", "🗺️ lives in lakes", "❓ has a puzzle gene"],
+      "chips": [
+        "☀️ three light catchers",
+        "🍃 floats, no tail",
+        "💎 saves food for later",
+        "🗺️ lives in lakes",
+        "❓ has a puzzle tool"
+      ],
       "facts": [
         "I have three tools that catch sunlight to help power me.",
         "I don't swim; I just float wherever the water carries me.",
@@ -12,13 +18,20 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Peppy, a drifting actinobacterium in Manitoba lakes. I carry three rhodopsin genes, light-sensing proteins, and one is a heliorhodopsin that scientists still can't fully explain!",
-      "chips": ["☀️ 3 rhodopsin genes", "❓ heliorhodopsin puzzle", "🍃 drifter, no flagellum", "💎 stores phosphorus", "📦 small genome", "🗺️ 0.23% of lake cells"],
+      "hello": "Hey, I'm Peppy, a drifting bacterium in Manitoba lakes. I have three light-catching proteins, and scientists still can't explain one of them!",
+      "chips": [
+        "☀️ 3 light catchers",
+        "❓ A mystery sensor",
+        "🍃 drifter, no flagellum",
+        "💎 stores phosphorus",
+        "📦 small genome",
+        "🗺️ 0.23% of lake cells"
+      ],
       "facts": [
-        "Rhodopsins are proteins that catch light using a vitamin A–like molecule called retinal; some pump particles to make energy.",
-        "Heliorhodopsin was only discovered in 2018; it sits backwards in the membrane and does not seem to pump anything, so its job is a mystery.",
+        "My light-catching proteins hold a tiny part made from vitamin A. Some pump particles to make energy.",
+        "One kind was only discovered in 2018. It sits backwards in my skin and pumps nothing, so its job is a mystery.",
         "I have no flagellum genes, so I drift with currents instead of swimming.",
-        "I keep phosphorus in storage chains called polyphosphate, a backup when lake phosphorus runs low."
+        "I store phosphorus, a nutrient, in long chains to use when the lake runs low."
       ]
     },
     "g912": {
@@ -31,7 +44,7 @@
         "🏞️ Manitoba lakes"
       ],
       "facts": [
-        "Rhodopsins catch light using retinal, a vitamin A molecule, the same chemistry your eyes use to see. Some of mine likely pump protons for energy.",
+        "Rhodopsins catch light using a vitamin A molecule, the same chemistry your eyes use to see. Some of mine likely pump protons for energy.",
         "Heliorhodopsin was discovered in 2018. It sits upside-down in the membrane and doesn't pump anything, so it might be a light sensor.",
         "I store phosphorus as polyphosphate chains, a backup pantry for when lake phosphate runs low. Phosphorus is the nutrient that drives algal blooms.",
         "My genome is small and I have no flagellum genes, so I probably drift with the currents rather than swimming."
@@ -39,12 +52,20 @@
     }
   },
   "questions": {
-    "k4": ["How do you catch sunlight?", "Why don't you swim?", "What is your puzzle gene?"],
-    "g58": ["What is a heliorhodopsin?", "How can a bacterium use light without photosynthesis?", "How do you get around without a flagellum?"],
+    "k4": [
+      "How do you catch sunlight?",
+      "Why don't you swim?",
+      "What is your puzzle tool?"
+    ],
+    "g58": [
+      "What does your mystery protein do?",
+      "How can a bacterium use light without photosynthesis?",
+      "How do you get around without a flagellum?"
+    ],
     "g912": [
       "What could heliorhodopsin be sensing?",
       "Why carry three different light proteins?",
-      "Is your retinal like the one in my eyes?"
+      "Do you use vitamin A like my eyes do?"
     ]
   },
   "knowledge": {
@@ -61,8 +82,34 @@
     "unknowns": "What heliorhodopsin does is not known for any organism, let alone Peppy (relatives). About 69% of its 2,334 proteins have no known function (genome). The missing ATP synthase genes are probably on unbinned contigs, since the genome is only 79% complete (guess). What its ranthipeptide does, perhaps signalling or defence, is untested (guess)."
   },
   "skills": [
-    {"name": "three-sunglasses", "when": "Questions about light, energy or colours", "how": "k4: three different sunglasses, each for a job. g58: rhodopsin as a light-catching protein using retinal, like the one in our eyes. g912: compare proton-pumping rhodopsins, heliorhodopsins and photosystems.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis", "Gr 8 cells"]},
-    {"name": "science-puzzle", "when": "Questions about what scientists do not know", "how": "k4: a puzzle box nobody has opened yet. g58: how new discoveries (heliorhodopsin, 2018) change what we know. g912: forming hypotheses about HeR function and how to test them.", "curriculum": ["SCI.K.D.1 asking questions", "Gr 6 system changes with new evidence", "Gr 9 genes"]},
-    {"name": "drifter-life", "when": "Questions about moving or travelling", "how": "k4: like a leaf floating on a stream. g58: why being small and non-motile can still work in a lake. g912: genome streamlining and the cost of flagella.", "curriculum": ["Gr 4 adaptation to habitat", "Gr 9 natural selection"]}
+    {
+      "name": "three-sunglasses",
+      "when": "Questions about light, energy or colours",
+      "how": "k4: three different sunglasses, each for a job. g58: rhodopsin as a light-catching protein using retinal, like the one in our eyes. g912: compare proton-pumping rhodopsins, heliorhodopsins and photosystems.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis",
+        "Gr 8 cells"
+      ]
+    },
+    {
+      "name": "science-puzzle",
+      "when": "Questions about what scientists do not know",
+      "how": "k4: a puzzle box nobody has opened yet. g58: how new discoveries (heliorhodopsin, 2018) change what we know. g912: forming hypotheses about HeR function and how to test them.",
+      "curriculum": [
+        "SCI.K.D.1 asking questions",
+        "Gr 6 system changes with new evidence",
+        "Gr 9 genes"
+      ]
+    },
+    {
+      "name": "drifter-life",
+      "when": "Questions about moving or travelling",
+      "how": "k4: like a leaf floating on a stream. g58: why being small and non-motile can still work in a lake. g912: genome streamlining and the cost of flagella.",
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 9 natural selection"
+      ]
+    }
   ]
 }

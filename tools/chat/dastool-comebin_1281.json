@@ -18,17 +18,17 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Tuli, a gliding bacterium in Lake Winnipeg. I carry two rhodopsin genes for light-powered energy and many pigment genes, but I still eat leftovers from algae as a decomposer.",
+      "hello": "Hey, I'm Tuli, a gliding bacterium in Lake Winnipeg. I have two light-catching proteins for extra energy and many color genes, but I still eat leftovers from algae.",
       "chips": [
-        "☀️ Two rhodopsin genes",
-        "🧴 Carotenoid pigments",
+        "☀️ Two light catchers",
+        "🧴 Orange pigments",
         "🛷 Gliding, no flagellum",
         "♻️ Algae leftovers eater",
         "🏞️ Lake Winnipeg"
       ],
       "facts": [
-        "A rhodopsin is a light-sensitive protein, related to the one in your eye, that I use to pump particles and make extra energy.",
-        "Carotenoids are orange and yellow pigments, like those in carrots. My terpene genes may make them to shield me from strong light.",
+        "My two light-catching proteins are related to the one in your eye. I use them to pump tiny particles and make extra energy.",
+        "My genes may make orange and yellow pigments, like those in carrots, to shield me from strong light.",
         "I am a decomposer: I break down sugars and proteins left behind when algae and plankton die.",
         "I made up about 4 of every 1,000 cells in the pooled Lake Winnipeg water, ranking 44th of 91 microbes."
       ]
@@ -57,7 +57,7 @@
       "What do you eat?"
     ],
     "g58": [
-      "How is your rhodopsin like the one in my eye?",
+      "How is your light catcher like my eye?",
       "Why make sunscreen pigments?",
       "How do decomposers help a lake?"
     ],

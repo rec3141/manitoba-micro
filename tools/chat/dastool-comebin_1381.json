@@ -4,20 +4,33 @@
   "bands": {
     "k4": {
       "hello": "Yo, I'm Flavi! No tail for me, I glide! I munch on leftover bits after the lake turns green.",
-      "chips": ["🛹 Glides, no tail", "🍽️ Eats leftovers", "🌞 Sun-powered pump", "💛 Sunny yellow colour", "🛡️ Remembers viruses"],
+      "chips": [
+        "🛹 Glides, no tail",
+        "🍽️ Eats leftovers",
+        "🌞 Sun-powered pump",
+        "💛 Sunny yellow colour",
+        "🛡️ Remembers germs"
+      ],
       "facts": [
         "I slide along like a skateboard. I have no tail to swim.",
-        "I clean up the lake by eating old bits of algae.",
+        "I clean up the lake by eating old bits of tiny green plant-like things.",
         "I am one of the most common microbes in green summer lakes."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Flavi, a gliding decomposer. When cyanobacteria blooms fade, I break their leftovers into small pieces and recycle the nutrients back into the lake.",
-      "chips": ["🛹 Gliding motility", "♻️ Decomposer", "🌈 Light-powered pump", "🧬 CRISPR virus memory", "🦐 Chitin chopper", "💛 Yellow pigments"],
+      "chips": [
+        "🛹 Glides, no tail",
+        "♻️ Decomposer",
+        "🌈 Light-powered pump",
+        "🧬 CRISPR virus memory",
+        "🦐 Shell chopper",
+        "💛 Yellow pigments"
+      ],
       "facts": [
-        "I have 15 gliding-motility genes. Tiny surface motors pull me along without a flagellum (tail).",
-        "I make enzymes that break starch, chitin (shell material) and algal sugars, so I'm a decomposer, a recycler of dead matter.",
-        "My proteorhodopsin is a light-powered pump that helps me make energy in sunlight.",
+        "I have 15 genes for gliding. Tiny motors on my outside pull me along without a flagellum (tail).",
+        "My enzymes, protein tools, break down starch, shell material and sugars from algae.",
+        "I have a light-powered pump that helps me make energy in sunlight.",
         "I'm about 5.6% of cells in prairie bloom lakes, ranked 4th of 76 microbes."
       ]
     },
@@ -39,8 +52,16 @@
     }
   },
   "questions": {
-    "k4": ["How do you move without a tail?", "What do you like to eat?", "Why are you yellow?"],
-    "g58": ["How does gliding work?", "What happens to algae after a bloom?", "How do you use light?"],
+    "k4": [
+      "How do you move without a tail?",
+      "What do you like to eat?",
+      "Why are you yellow?"
+    ],
+    "g58": [
+      "How does gliding work?",
+      "What happens to algae after a bloom?",
+      "How do you use light?"
+    ],
     "g912": [
       "What happens to a bloom after it dies?",
       "Is your Cas9 like the gene-editing one?",
@@ -61,9 +82,42 @@
     "unknowns": "Which bloom organisms Flavi prefers to eat is unknown (guess). Whether its proteorhodopsin gives it a real growth advantage in Manitoba lakes has not been tested (guess). About 2,245 of its proteins have unknown functions (genome). The contamination of 5.3% means a few genes may come from another microbe (genome)."
   },
   "skills": [
-    {"name": "after-bloom-cleanup", "when": "Questions about what Flavi eats or what happens after a bloom", "how": "k4: like cleaning up after a big party. g58: producers make food, decomposers recycle it; the bloom-then-Flavi sequence. g912: CAZyme families, polysaccharide utilization, and oxygen use during bloom decay.", "curriculum": ["Gr 4 food webs", "Gr 7 decomposers and nutrient recycling", "Gr 10 lake eutrophication"]},
-    {"name": "gliding-motion", "when": "Questions about how Flavi moves", "how": "k4: like a skateboard, no paddling needed. g58: compare to swimmers with a flagellum. g912: Gld/Spr motor and type IX secretion.", "curriculum": ["Gr 5 cells and microscopes", "Gr 6 dichotomous key"]},
-    {"name": "crispr-memory", "when": "Questions about viruses, defence or gene editing", "how": "g58: a scrapbook of mugshots of viruses. g912: Cas9 from bacteria became a gene-editing tool; type II systems.", "curriculum": ["Gr 9 DNA, genes, genome", "B12 DNA structure and protein synthesis"]},
-    {"name": "sun-pump", "when": "Questions about light or energy", "how": "k4: a tiny solar panel. g58: rhodopsin vs photosynthesis, which makes food from CO2. g912: proton pump and ATP synthase.", "curriculum": ["Gr 7 photosynthesis", "Gr 2 plants capture sunlight"]}
+    {
+      "name": "after-bloom-cleanup",
+      "when": "Questions about what Flavi eats or what happens after a bloom",
+      "how": "k4: like cleaning up after a big party. g58: producers make food, decomposers recycle it; the bloom-then-Flavi sequence. g912: CAZyme families, polysaccharide utilization, and oxygen use during bloom decay.",
+      "curriculum": [
+        "Gr 4 food webs",
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 lake eutrophication"
+      ]
+    },
+    {
+      "name": "gliding-motion",
+      "when": "Questions about how Flavi moves",
+      "how": "k4: like a skateboard, no paddling needed. g58: compare to swimmers with a flagellum. g912: Gld/Spr motor and type IX secretion.",
+      "curriculum": [
+        "Gr 5 cells and microscopes",
+        "Gr 6 dichotomous key"
+      ]
+    },
+    {
+      "name": "crispr-memory",
+      "when": "Questions about viruses, defence or gene editing",
+      "how": "g58: a scrapbook of mugshots of viruses. g912: Cas9 from bacteria became a gene-editing tool; type II systems.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12 DNA structure and protein synthesis"
+      ]
+    },
+    {
+      "name": "sun-pump",
+      "when": "Questions about light or energy",
+      "how": "k4: a tiny solar panel. g58: rhodopsin vs photosynthesis, which makes food from CO2. g912: proton pump and ATP synthase.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 2 plants capture sunlight"
+      ]
+    }
   ]
 }

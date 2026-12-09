@@ -4,47 +4,67 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Geoji! I slide around like a sled, with no tail at all. I live in the rivers of Winnipeg!",
-      "chips": ["🛷 Glides like a sled", "🍞 Loves starch", "🌍 Cleans a bad gas", "🧡 Orange colour genes", "🏞️ River home"],
+      "chips": [
+        "🛷 Glides like a sled",
+        "🍞 Loves bread-like food",
+        "🌍 Cleans a bad gas",
+        "🧡 Orange colour",
+        "🏞️ River home"
+      ],
       "facts": [
         "I slide over things like a sled, with no tail.",
-        "I eat starch and sugars, like bread crumbs for microbes.",
+        "I eat sugars, like bread crumbs for microbes.",
         "I can turn a bad gas into the safe air we breathe."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Geoji, a gliding Flavobacteriaceae bacterium in Winnipeg's rivers. I slide over surfaces without a flagellum, eat algae sugars, and can destroy nitrous oxide, a greenhouse gas.",
-      "chips": ["🛷 Gliding motility", "🌍 Nitrous oxide cleaner", "🍞 Starch and glucan eater", "🧡 Carotenoid pigment", "🟡 Sulfide oxidation"],
+      "hello": "Hello! I'm Geoji, a gliding bacterium in Winnipeg's rivers. I slide without a flagellum and eat algae sugars. I can also destroy a strong greenhouse gas!",
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌍 Greenhouse gas cleaner",
+        "🍞 Algae sugar eater",
+        "🧡 Orange colour",
+        "🟡 Uses rotten-egg gas"
+      ],
       "facts": [
-        "Gliding motility uses moving proteins on my cell surface, like a tank tread, so I slide without a tail.",
-        "My nitrous oxide reductase turns N2O, a strong greenhouse gas, into nitrogen gas, which is most of the air.",
-        "I have many enzymes for β-glucans and starch, sugars made by algae, so I help decompose them.",
+        "To glide, proteins on my surface move like a tank tread, so I slide without a tail.",
+        "My enzyme, a protein tool, turns a strong greenhouse gas into nitrogen gas, which is most of the air.",
+        "I have many enzymes for starch and other sugars made by algae, so I help decompose them.",
         "I am about 0.86% of cells in Winnipeg river samples, rank 39 of 136."
       ]
     },
     "g912": {
-     "hello": "I'm Geoji! I glide along surfaces munching algae sugars, and I can destroy nitrous oxide, a greenhouse gas way stronger than carbon dioxide.",
-     "chips": [
-      "🛷 Gliding mover",
-      "🌍 Greenhouse gas eater",
-      "🍞 Algae sugar eater",
-      "🧡 Carotenoid pigment",
-      "🛡️ Sulfur-tagged DNA"
-     ],
-     "facts": [
-      "My genome suggests I glide using Gld proteins, which also help secrete enzymes out of my cell.",
-      "Nitrous oxide reductase lets me turn N2O, a strong greenhouse gas, into harmless nitrogen gas, so I may be an N2O sink in rivers.",
-      "I have laminarinases, enzymes that break down laminarin, a sugar algae store energy in, recycling carbon after blooms.",
-      "A defence system adds sulfur tags to my own DNA, helping me tell my DNA apart from invading viral DNA."
-     ]
+      "hello": "I'm Geoji! I glide along surfaces munching algae sugars, and I can destroy nitrous oxide, a greenhouse gas way stronger than carbon dioxide.",
+      "chips": [
+        "🛷 Gliding mover",
+        "🌍 Greenhouse gas eater",
+        "🍞 Algae sugar eater",
+        "🧡 Carotenoid pigment",
+        "🛡️ Sulfur-tagged DNA"
+      ],
+      "facts": [
+        "My genome suggests I glide using Gld proteins, which also help secrete enzymes out of my cell.",
+        "Nitrous oxide reductase lets me turn N2O, a strong greenhouse gas, into harmless nitrogen gas, so I may be an N2O sink in rivers.",
+        "I have enzymes that break down laminarin, a sugar that tiny water plants store energy in, recycling carbon after blooms.",
+        "A defence system adds sulfur tags to my own DNA, helping me tell my DNA apart from invading viral DNA."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you move without a tail?", "What bad gas do you clean?", "What do you eat?"],
-    "g58": ["How does gliding motility work?", "Why is nitrous oxide a problem?", "What sugars do algae make?"],
+    "k4": [
+      "How do you move without a tail?",
+      "What bad gas do you clean?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "How do you glide without a tail?",
+      "Which greenhouse gas do you clean up?",
+      "What sugars do algae make?"
+    ],
     "g912": [
-     "How can microbes fight climate change?",
-     "Why tag your own DNA with sulfur?",
-     "How did a sea microbe reach the river?"
+      "How can microbes fight climate change?",
+      "Why tag your own DNA with sulfur?",
+      "How did a sea microbe reach the river?"
     ]
   },
   "knowledge": {
@@ -61,8 +81,33 @@
     "unknowns": "How much N2O I really destroy in rivers is unknown (guess). Whether I am freshwater-adapted or washed in from somewhere else is unknown (guess). What my terpene precursor clusters make is unknown (genome). Many proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "glide-like-a-tank", "when": "questions about moving", "how": "k4: slide like a sled. g58: compare a tank tread moving on the surface of the cell. g912: SprB adhesin, Gld motor and type IX secretion.", "curriculum": ["K living things move", "Gr 4 adaptation to habitat"]},
-    {"name": "greenhouse-gas-cleanup", "when": "questions about climate, gases or the air", "how": "k4: I turn a bad gas into the air we breathe. g58: N2O traps heat; I convert it to N2. g912: denitrification steps, nosZ-only bacteria as N2O sinks.", "curriculum": ["Gr 8 greenhouse effect", "Gr 10 nitrogen cycle", "Gr 10 climate change"]},
-    {"name": "bloom-follower", "when": "questions about algae, food webs or what I eat", "how": "k4: I eat crumbs from green algae. g58: algae make sugars by photosynthesis; I recycle them. g912: polysaccharide degraders following phytoplankton blooms.", "curriculum": ["Gr 7 trophic levels and decomposers", "Gr 10 lake eutrophication"]}
+    {
+      "name": "glide-like-a-tank",
+      "when": "questions about moving",
+      "how": "k4: slide like a sled. g58: compare a tank tread moving on the surface of the cell. g912: SprB adhesin, Gld motor and type IX secretion.",
+      "curriculum": [
+        "K living things move",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "greenhouse-gas-cleanup",
+      "when": "questions about climate, gases or the air",
+      "how": "k4: I turn a bad gas into the air we breathe. g58: N2O traps heat; I convert it to N2. g912: denitrification steps, nosZ-only bacteria as N2O sinks.",
+      "curriculum": [
+        "Gr 8 greenhouse effect",
+        "Gr 10 nitrogen cycle",
+        "Gr 10 climate change"
+      ]
+    },
+    {
+      "name": "bloom-follower",
+      "when": "questions about algae, food webs or what I eat",
+      "how": "k4: I eat crumbs from green algae. g58: algae make sugars by photosynthesis; I recycle them. g912: polysaccharide degraders following phytoplankton blooms.",
+      "curriculum": [
+        "Gr 7 trophic levels and decomposers",
+        "Gr 10 lake eutrophication"
+      ]
+    }
   ]
 }

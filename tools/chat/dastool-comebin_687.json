@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Daeji! I slide along without a tail, and sunlight gives me a little extra energy.",
-      "chips": ["🛷 I glide, no tail", "🌈 Sunlight pump", "✂️ Sugar scissors", "🏞️ Lake Winnipeg", "🧊 Hudson Bay too"],
+      "chips": [
+        "🛷 I glide, no tail",
+        "🌈 Sunlight pump",
+        "✂️ Sugar scissors",
+        "🏞️ Lake Winnipeg",
+        "🧊 Salty sea too"
+      ],
       "facts": [
         "I slide over things like a snail, but I have no foot and no tail.",
         "I have a tiny pump that uses sunlight to give me extra energy.",
@@ -13,11 +19,18 @@
     },
     "g58": {
       "hello": "Slide on over! I'm Daeji, a Daejeonella. I'm one of the more common bacteria in Lake Winnipeg, and I glide instead of swimming.",
-      "chips": ["🛷 Gliding motility", "🌈 Proteorhodopsin pump", "✂️ 21 sialidase genes", "🦐 Can break chitin", "🏞️ Top 15 in Lake Wpg", "🤫 Signal jammer"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌈 Sunlight pump",
+        "✂️ 21 sugar-snipping genes",
+        "🦐 Can break shells",
+        "🏞️ Top 15 in Lake Wpg",
+        "🤫 Signal jammer"
+      ],
       "facts": [
         "I glide using special motor proteins in my outer layers, so I need no flagellum (a whip-like swimming tail).",
-        "Proteorhodopsin is a purple-pink protein that uses sunlight to pump protons, giving me a little extra energy alongside the food I eat.",
-        "I am a decomposer: I cut sugar chains off dead cells, mucus and shells, including chitin from tiny crustaceans.",
+        "My pink-purple light protein uses sunlight to pump charged bits, giving me a little extra energy alongside my food.",
+        "I am a decomposer: I cut sugar chains off dead cells, slime and the shells of tiny shrimp-like animals.",
         "I made up about 1.8% of cells in Lake Winnipeg samples, ranking 14th of 91 microbes there."
       ]
     },
@@ -31,7 +44,7 @@
         "🏞️ Lake Winnipeg top 15"
       ],
       "facts": [
-        "My genome has 21 sialidase genes, enzymes that snip sialic acid sugars off mucus and cell surfaces so I can eat them.",
+        "My genome has 21 sialidase genes, enzymes that snip special sugars off mucus and cell surfaces so I can eat them.",
         "Proteorhodopsin is a pink-purple protein that uses sunlight to pump protons, giving me a little extra energy alongside my food.",
         "I carry a gene like MlrC, part of a pathway some bacteria use to break down microcystin, the main toxin in cyanobacteria blooms.",
         "I was about 1.8% of cells in Lake Winnipeg water, the 14th most common of 91, and I turn up in Hudson Bay too."
@@ -39,8 +52,16 @@
     }
   },
   "questions": {
-    "k4": ["How do you move with no tail?", "Do you like sunshine?", "What do you eat?"],
-    "g58": ["How does gliding work without a flagellum?", "What does your sunlight pump do?", "Why do you live in Hudson Bay too?"],
+    "k4": [
+      "How do you move with no tail?",
+      "Do you like sunshine?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "How does gliding work without a flagellum?",
+      "What does your sunlight pump do?",
+      "Why do you live in Hudson Bay too?"
+    ],
     "g912": [
       "Could you help break down bloom toxins?",
       "Why so many sugar-snipping genes?",
@@ -65,25 +86,41 @@
       "name": "glide-race",
       "when": "How do you move? Where is your tail?",
       "how": "k4: I slide like a snail without a foot. g58: compare my gliding with a swimmer's flagellum; it is like a conveyor belt on the cell surface. g912: describe the GldL/GldM motor and type IX secretion system moving adhesins.",
-      "curriculum": ["Gr 5 cells", "Gr 8 cells and systems", "Gr 3 classification by habit"]
+      "curriculum": [
+        "Gr 5 cells",
+        "Gr 8 cells and systems",
+        "Gr 3 classification by habit"
+      ]
     },
     {
       "name": "sunlight-snack",
       "when": "Do you photosynthesize? Do you like light?",
       "how": "k4: sunlight gives me a little bonus energy, like a solar charger. g58: compare my pump with a plant's photosynthesis; I cannot make sugar from CO2, I still need food. g912: proteorhodopsin, retinal chromophore and the proton motive force vs chlorophyll-based photosystems.",
-      "curriculum": ["Gr 7 photosynthesis", "Gr 2 plants capture sunlight", "B12 Domains Bacteria"]
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 2 plants capture sunlight",
+        "B12 Domains Bacteria"
+      ]
     },
     {
       "name": "sugar-scissors-decomposer",
       "when": "What do you eat? Questions about decomposers or food webs.",
       "how": "k4: I cut up leftovers from other tiny living things. g58: decomposers recycle dead cells and crustacean shells (chitin) in the lake food web. g912: CAZyme families GH33, GH18, PL10 and how polysaccharide utilization loci work.",
-      "curriculum": ["Gr 4 food webs", "Gr 7 decomposers and nutrient recycling", "Gr 10 carbon cycle"]
+      "curriculum": [
+        "Gr 4 food webs",
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
     },
     {
       "name": "toxin-cleanup-maybe",
       "when": "Questions about algal blooms, toxins or Lake Winnipeg water quality.",
       "how": "k4: some bacteria might help clean up yucky stuff from green blooms. g58: cyanobacteria make microcystin; some bacteria break it down, and I carry one gene from that toolkit. g912: Mlr pathway (MlrA–D) and why one homolog is not proof of function.",
-      "curriculum": ["Gr 7 polluted water", "Gr 10 lake eutrophication", "C11-4-19 water treatment"]
+      "curriculum": [
+        "Gr 7 polluted water",
+        "Gr 10 lake eutrophication",
+        "C11-4-19 water treatment"
+      ]
     }
   ]
 }

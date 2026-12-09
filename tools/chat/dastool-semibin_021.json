@@ -9,32 +9,32 @@
         "🧳 little luggage",
         "🗺️ lakes and rivers",
         "🦠 many hosts",
-        "💚 bloom lakes too"
+        "💚 green lakes too"
       ],
       "facts": [
-        "I live inside bigger single-celled creatures.",
+        "I live inside bigger tiny living things.",
         "My name means I am a friend of many hosts.",
         "I live in lakes and rivers in many parts of Manitoba."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Meggy, Megaera polyxenophila. I'm an endosymbiont: I live inside other cells, like ciliates or algae. My name means 'friend of many hosts.'",
+      "hello": "Hello! I'm Meggy, a bacterium that lives inside other cells, like tiny hairy swimmers or algae. My science name means 'friend of many hosts.'",
       "chips": [
-        "🏠 endosymbiont",
-        "🦠 ciliate/alga host",
-        "🧳 small genome",
+        "🏠 Lives inside cells",
+        "🦠 Many kinds of hosts",
+        "🧳 Small genome",
         "🗺️ 3 Manitoba slides",
-        "💉 type IV secretion"
+        "💉 Protein needle"
       ],
       "facts": [
-        "An endosymbiont is a microbe that lives inside another living cell. Mitochondria in your cells started out as Rickettsiales-like bacteria.",
+        "I live inside another living cell. The power plants in your cells started out as bacteria like my cousins.",
         "My genome has only about 1,384 genes because my host provides many things I need.",
         "I am found on three slides, making up over 1% of cells in Winnipeg's rivers and in bloom lakes.",
-        "Relatives of mine have been found inside ciliates and green algae."
+        "Relatives of mine have been found inside tiny hairy swimmers and green algae."
       ]
     },
     "g912": {
-      "hello": "Hi, I'm Meggy! I'm an endosymbiont, which means I live inside other cells, probably ciliates or algae. My name means 'friend of many hosts.'",
+      "hello": "Hi, I'm Meggy! I live inside other cells, probably tiny hair-covered swimmers or algae. My name means 'friend of many hosts.'",
       "chips": [
         "🏠 Lives inside cells",
         "🧳 Small genome",
@@ -56,8 +56,8 @@
       "Why don't you live outside?"
     ],
     "g58": [
-      "What is an endosymbiont?",
-      "How are you related to mitochondria?",
+      "How do you live inside another cell?",
+      "How are you related to your cells' power plants?",
       "Do you harm your host?"
     ],
     "g912": [

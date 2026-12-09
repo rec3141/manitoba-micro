@@ -4,16 +4,16 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Ziggy! I'm super tiny and I ride along with a bigger microbe friend to get my food.",
-      "chips": ["🎒 Hitchhiker", "🤏 Tiny gene book", "❓ Full of mysteries", "🍃 Floats along", "🤝 Needs a buddy"],
+      "chips": ["🎒 Hitchhiker", "🤏 Tiny rule book", "❓ Full of mysteries", "🍃 Floats along", "🤝 Needs a buddy"],
       "facts": [
         "I can't make most of my own food, so I get help from a bigger microbe.",
-        "My gene book is one of the smallest in the lake.",
+        "My book of body rules is one of the smallest in the lake.",
         "Scientists don't know yet who my buddy is."
       ]
     },
     "g58": {
       "hello": "Hey! I'm Ziggy, a Patescibacterium. My genome is very small, so I probably attach to a host microbe and borrow nutrients. Nobody knows who my host is yet.",
-      "chips": ["🎒 Lives on a host", "🤏 Tiny genome", "❓ 87% mystery genes", "🍳 Can't cook my food", "🧪 One terpene cluster"],
+      "chips": ["🎒 Lives on a host", "🤏 Tiny genome", "❓ 87% mystery genes", "🍳 Can't cook my food", "🧪 One odd chemical recipe"],
       "facts": [
         "My genome has only about 791 genes. Many free-living bacteria have 3,000 or more.",
         "I am missing pathways to make amino acids and energy, so I likely take them from a host cell.",

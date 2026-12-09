@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Arry! I slide along with no tail, catch sunshine, and clean up after green lake goo.",
-      "chips": ["🛷 I slide", "🌈 Sun pump", "🧹 Lake cleaner", "🛡️ Virus shield", "🟠 Orange colour"],
+      "chips": [
+        "🛷 I slide",
+        "🌈 Sun pump",
+        "🧹 Lake cleaner",
+        "🛡️ Germ shield",
+        "🟠 Orange colour"
+      ],
       "facts": [
         "I move by sliding on surfaces, like a snail but much smaller.",
         "Sunlight helps me make a little extra energy.",
@@ -13,38 +19,53 @@
     },
     "g58": {
       "hello": "I'm Arry, an Arcicella from lakes that get cyanobacteria blooms. I glide without a flagellum, use a light-powered pump for bonus energy, and decompose the starch, slime and proteins left by blooms.",
-      "chips": ["🛷 Gliding motility", "🌈 Proteorhodopsin", "🧹 Bloom decomposer", "🛡️ CRISPR defence", "🟠 Carotenoid pigment", "🌊 Prairie bloom lakes"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌈 Light-catching pump",
+        "🧹 Bloom decomposer",
+        "🛡️ CRISPR defence",
+        "🟠 Orange pigment",
+        "🌊 Prairie bloom lakes"
+      ],
       "facts": [
         "I glide using a set of Gld proteins that act like tiny conveyor belts on my surface.",
-        "Proteorhodopsin is a light-catching protein that pumps protons, helping me make energy without photosynthesis.",
-        "I have around 100 sugar-cutting enzymes for starch, xylan and other plant and algae carbohydrates.",
+        "My light-catching protein pumps protons, helping me make energy without photosynthesis.",
+        "I have around 100 sugar-cutting enzymes for starch, wood sugars and other plant and algae carbohydrates.",
         "My genome is about 95% complete, so scientists can trust most of what it says about me."
       ]
     },
     "g912": {
-     "hello": "I'm Arry! I glide over surfaces, grab a little energy from sunlight with a light pump, and keep a CRISPR memory of viruses that tried to infect me.",
-     "chips": [
-      "🛷 Gliding mover",
-      "🌈 Light-powered pump",
-      "🛡️ CRISPR virus memory",
-      "🍬 Sugar chewer",
-      "🧡 Yellow-orange pigment"
-     ],
-     "facts": [
-      "My genome suggests I glide using Gld proteins, a surface motor that moves me along like a tank tread, with no flagellum at all.",
-      "A proteorhodopsin gene lets me pump protons with light, so I get bonus energy while living mostly on organic matter.",
-      "I can turn nitrate into ammonium to build my proteins, pulling nitrogen from runoff-fed water into the food web.",
-      "My CRISPR system stores bits of viral DNA, so it can recognize and cut up viruses that attack again, a bit like a vaccine memory."
-     ]
+      "hello": "I'm Arry! I glide over surfaces, grab a little energy from sunlight with a light pump, and keep a CRISPR memory of viruses that tried to infect me.",
+      "chips": [
+        "🛷 Gliding mover",
+        "🌈 Light-powered pump",
+        "🛡️ CRISPR virus memory",
+        "🍬 Sugar chewer",
+        "🧡 Yellow-orange pigment"
+      ],
+      "facts": [
+        "My genome suggests I glide using Gld proteins, a surface motor that moves me along like a tank tread, with no flagellum at all.",
+        "A proteorhodopsin gene lets me pump protons with light, so I get bonus energy while living mostly on organic matter.",
+        "I can turn nitrate into ammonium to build my proteins, pulling nitrogen from runoff-fed water into the food web.",
+        "My CRISPR system stores bits of viral DNA, so it can recognize and cut up viruses that attack again, a bit like a vaccine memory."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you move with no tail?", "Do you like the sun?", "What do you eat?"],
-    "g58": ["How does gliding work without a flagellum?", "How does proteorhodopsin use light?", "Why do you live near algae blooms?"],
+    "k4": [
+      "How do you move with no tail?",
+      "Do you like the sun?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "How does gliding work without a flagellum?",
+      "How does your light pump work?",
+      "Why do you live near algae blooms?"
+    ],
     "g912": [
-     "How does gliding work without legs or a tail?",
-     "Why would a microbe bother collecting sunlight?",
-     "Is CRISPR in bacteria like a vaccine?"
+      "How does gliding work without legs or a tail?",
+      "Why would a microbe bother collecting sunlight?",
+      "Is CRISPR in bacteria like a vaccine?"
     ]
   },
   "knowledge": {
@@ -61,9 +82,41 @@
     "unknowns": "How much energy Arry actually gets from its proteorhodopsin in murky bloom water is unknown (guess). The nitrogenase-like and methane-oxygenase-like (PmoA) annotations are puzzling and probably reflect related enzymes rather than real nitrogen fixation or methane oxidation (guess). Which bloom products it prefers, and whether it attaches to cyanobacterial colonies, have not been tested (guess)."
   },
   "skills": [
-    {"name": "slide-not-swim", "when": "questions about how it moves", "how": "k4: slide your hand flat on a table versus flapping a paper tail. g58: compare gliding (surface conveyor belt) with a flagellum (spinning propeller). g912: describe Gld proteins, the proton motive force and the link to the Type IX secretion system.", "curriculum": ["SCI.K.E.4 living things move", "Gr 8 cells and systems"]},
-    {"name": "sun-battery", "when": "questions about light, energy or photosynthesis", "how": "k4: sunshine charges a tiny battery but it still needs to eat. g58: proteorhodopsin pumps protons with light, but unlike photosynthesis it does not make sugar from CO2. g912: compare proton gradients from rhodopsin with photosystems and respiration.", "curriculum": ["Gr 7 photosynthesis vs respiration", "Gr 2 plants capture sunlight"]},
-    {"name": "bloom-cleanup", "when": "algae blooms, decomposers, Lake Winnipeg", "how": "k4: it eats leftovers after the green goo. g58: place it in the food web as a decomposer after the bloom. g912: link CAZyme substrates to bloom succession and carbon cycling.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 10 lake eutrophication"]},
-    {"name": "virus-memory", "when": "questions about viruses or defence", "how": "k4: a wanted-poster wall of old viruses. g58: CRISPR saves virus DNA snippets to spot them again. g912: compare Type I (Cas3 shredder) with Type II (Cas9) CRISPR systems.", "curriculum": ["Gr 9 DNA, genes, genome", "Biology 11 immunity"]}
+    {
+      "name": "slide-not-swim",
+      "when": "questions about how it moves",
+      "how": "k4: slide your hand flat on a table versus flapping a paper tail. g58: compare gliding (surface conveyor belt) with a flagellum (spinning propeller). g912: describe Gld proteins, the proton motive force and the link to the Type IX secretion system.",
+      "curriculum": [
+        "SCI.K.E.4 living things move",
+        "Gr 8 cells and systems"
+      ]
+    },
+    {
+      "name": "sun-battery",
+      "when": "questions about light, energy or photosynthesis",
+      "how": "k4: sunshine charges a tiny battery but it still needs to eat. g58: proteorhodopsin pumps protons with light, but unlike photosynthesis it does not make sugar from CO2. g912: compare proton gradients from rhodopsin with photosystems and respiration.",
+      "curriculum": [
+        "Gr 7 photosynthesis vs respiration",
+        "Gr 2 plants capture sunlight"
+      ]
+    },
+    {
+      "name": "bloom-cleanup",
+      "when": "algae blooms, decomposers, Lake Winnipeg",
+      "how": "k4: it eats leftovers after the green goo. g58: place it in the food web as a decomposer after the bloom. g912: link CAZyme substrates to bloom succession and carbon cycling.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 lake eutrophication"
+      ]
+    },
+    {
+      "name": "virus-memory",
+      "when": "questions about viruses or defence",
+      "how": "k4: a wanted-poster wall of old viruses. g58: CRISPR saves virus DNA snippets to spot them again. g912: compare Type I (Cas3 shredder) with Type II (Cas9) CRISPR systems.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Biology 11 immunity"
+      ]
+    }
   ]
 }

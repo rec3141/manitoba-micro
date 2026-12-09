@@ -7,17 +7,17 @@
       "chips": ["🛷 slides like a sled", "✂️ snips up food", "🧡 maybe orange colour", "🏞️ Winnipeg rivers", "❓ family has no name"],
       "facts": [
         "I move by sliding along surfaces. I do not have a swimming tail.",
-        "I cut up tiny bits of food with little chemical scissors.",
+        "I cut up tiny bits of food with little scissors.",
         "My whole family is so new that it only has a code name."
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Peppy, a gliding Bacteroidota from the Red and Assiniboine rivers. My whole order is known only as CAYPEC01. I glide with special motor proteins and eat proteins with peptidase enzymes.",
-      "chips": ["🛷 gliding motility", "✂️ many peptidases", "🧡 carotenoid pigment", "🫁 breathes oxygen", "❓ code-named order", "🛡️ quorum-quencher"],
+      "hello": "Hello, I'm Peppy, a gliding Bacteroidota from the Red and Assiniboine rivers. My whole order is known only as CAYPEC01. I glide with special motor proteins and eat proteins using enzymes that cut them.",
+      "chips": ["🛷 glides, no tail", "✂️ protein-cutting enzymes", "🧡 orange pigment", "🫁 breathes oxygen", "❓ code-named order", "🛡️ quorum-quencher"],
       "facts": [
-        "Gliding motility means moving along surfaces using moving proteins in the cell envelope, with no flagellum.",
-        "Peptidases are enzymes that cut proteins into small pieces that I can absorb as food.",
-        "I have a gene cluster like those that make carotenoids, orange or yellow pigments that protect against sunlight.",
+        "Gliding means moving along surfaces using moving proteins in my outer layers, with no flagellum.",
+        "Many of my enzymes cut proteins into small pieces that I can absorb as food.",
+        "I have a set of genes like those that make orange or yellow pigments that protect against sunlight.",
         "In the Winnipeg Rivers slide, which pools 25 samples, I am about 0.46% of cells."
       ]
     },
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["How do you slide?", "What do you eat?", "Why don't you have a name?"],
-    "g58": ["How does gliding work without a tail?", "What are peptidases for?", "Why are you orange?"],
+    "g58": ["How does gliding work without a tail?", "How do you eat proteins?", "Why are you orange?"],
     "g912": [
      "Why would a microbe build a slimy coat?",
      "How do new microbe groups get named?",

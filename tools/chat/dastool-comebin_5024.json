@@ -14,22 +14,22 @@
       "facts": [
         "I have no tail, so I float wherever the water goes.",
         "I have two special parts that catch sunlight.",
-        "My family is one of the most common bacteria in lakes."
+        "My family is one of the most common microbes in lakes."
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Nano, part of the acI group, one of the most common bacteria in lakes. I drift in Lake Winnipeg and carry two light-catching rhodopsin proteins. Ask me how I live on so little!",
+      "hello": "Hi, I'm Nano, part of the acI group, one of the most common bacteria in lakes. I drift in Lake Winnipeg and carry two light-catching proteins. Ask me how I live on so little!",
       "chips": [
         "🍃 Drifter, no flagellum",
-        "🌈 Actinorhodopsin pump",
-        "☀️ Heliorhodopsin too",
+        "🌈 Light-driven pump",
+        "☀️ Mystery light sensor",
         "🥤 Sips small molecules",
         "🤝 Borrows vitamin B12",
         "❄️ Cold-shock proteins"
       ],
       "facts": [
-        "Actinorhodopsin is a membrane protein that uses light to pump protons, helping me make energy without photosynthesis.",
-        "I also have heliorhodopsin, a different light-sensing protein whose job scientists are still working out.",
+        "My light pump is a protein that uses light to pump protons, helping me make energy without photosynthesis.",
+        "I also have a different light-sensing protein whose job scientists are still working out.",
         "My relatives specialise in absorbing tiny molecules like amino acids and sugars that other organisms leak into the water.",
         "Some of my enzymes need vitamin B12, which I probably get from neighbouring microbes."
       ]
@@ -44,7 +44,7 @@
         "🌊 Lake Winnipeg"
       ],
       "facts": [
-        "My genome carries actinorhodopsin, a light-driven pump that makes extra energy, plus heliorhodopsin, a newer rhodopsin type whose job scientists are still debating.",
+        "My genome carries actinorhodopsin, a light-driven pump that makes extra energy. I also have a newer type of light protein whose job scientists are still debating.",
         "My relatives are famous for streamlined genomes: losing unneeded genes may help them thrive in lakes where food is scarce.",
         "I have enzymes that need vitamin B12 but no way to make it, so I likely depend on neighbours, a hidden link in the food web.",
         "I make up about 0.3 percent of cells in Lake Winnipeg's water, yet my family is one of the most common bacteria in lakes worldwide."

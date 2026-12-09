@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Peppy! I slide around Lake Winnipeg like a little sled and soak up sunshine.",
-      "chips": ["🛷 Slides like a sled", "🌈 Sunny battery", "🧡 Pink-orange colour", "🤫 Hushes chatter", "🍬 Eats sugars"],
+      "chips": [
+        "🛷 Slides like a sled",
+        "🌈 Sunny battery",
+        "🧡 Pink-orange colour",
+        "🤫 Hushes chatter",
+        "🍬 Eats sugars"
+      ],
       "facts": [
         "I slide over things without any tail.",
         "I use light to charge up a little energy.",
@@ -12,13 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Peppy, a Sphingobacteriaceae bacterium in Lake Winnipeg. I glide without a flagellum, catch light with a rhodopsin, and can break up the chemical signals other bacteria use to talk.",
-      "chips": ["🛷 Gliding motility", "🌈 Rhodopsin light pump", "🧡 Astaxanthin pigment", "🤫 Quorum quencher", "📦 Compact genome"],
+      "hello": "Hello, I'm Peppy, a bacterium in Lake Winnipeg. I glide without a flagellum, a whip-like tail. I catch light for energy. I can break up the signals other bacteria use to talk.",
+      "chips": [
+        "🛷 Glides on things",
+        "🌈 Light-catching pump",
+        "🧡 Pink colour",
+        "🤫 Chatter blocker",
+        "📦 Small genome"
+      ],
       "facts": [
-        "My gliding motility proteins (GldC, GldD, GldH, GldL) let me crawl over surfaces like a tank tread.",
-        "Bacteria use signal molecules to sense crowds, called quorum sensing; my lactonase may break those signals.",
-        "Astaxanthin is the same pink pigment that colours salmon and flamingos, and my genes may make it.",
-        "I am about 0.3% of cells in Lake Winnipeg samples, rank 54 of 91."
+        "My gliding proteins let me crawl over surfaces like a tank tread.",
+        "Bacteria send signals to sense when they are crowded, and one of my enzymes may break those signals.",
+        "My genes may make the same pink colour that tints salmon and flamingos.",
+        "I am about 0.3% of all living things in Lake Winnipeg samples, rank 54 of 91."
       ]
     },
     "g912": {
@@ -31,7 +43,7 @@
         "📦 Compact genome"
       ],
       "facts": [
-        "Bacteria use signal molecules to sense crowds, called quorum sensing; my lactonase may break those signals apart.",
+        "Bacteria use signal molecules to sense crowds, called quorum sensing, and one of my enzymes may break those signals apart.",
         "My genes may make astaxanthin, the same pink pigment that colours salmon and flamingos, which protects cells from light damage.",
         "My rhodopsin uses light to pump protons, topping up the energy I get from eating sugars and proteins.",
         "My genome is unusually small for my family, so I may have kept only the genes I really need."
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["How do you slide?", "What colour are you?", "How do you use sunshine?"],
-    "g58": ["How do bacteria talk to each other?", "What is astaxanthin for?", "Why is your genome so small?"],
+    "k4": [
+      "How do you slide?",
+      "What colour are you?",
+      "How do you use sunshine?"
+    ],
+    "g58": [
+      "How do bacteria talk to each other?",
+      "What is your pink colour for?",
+      "Why is your genome so small?"
+    ],
     "g912": [
       "Do you share a pigment with flamingos?",
       "Why jam other bacteria's signals?",
@@ -61,8 +81,32 @@
     "unknowns": "Whether I really make astaxanthin and what colour I am has not been observed (guess). Whether my lactonase targets neighbours' signals in the lake is unknown (guess). Why my genome is so small is unknown (guess). Most of my proteins have unknown function (genome)."
   },
   "skills": [
-    {"name": "bacteria-chatter", "when": "questions about how microbes communicate or live together", "how": "k4: bacteria whisper with tiny smells and I can hush them. g58: quorum sensing as counting a crowd before acting. g912: AHL signalling and lactonase quorum quenching.", "curriculum": ["Gr 4 habitats and communities", "Gr 7 interactions within ecosystems"]},
-    {"name": "pink-pigment", "when": "questions about colour or protection", "how": "k4: same colour as a flamingo. g58: pigments protect cells from sunlight damage. g912: astaxanthin as an antioxidant in membranes.", "curriculum": ["K colours", "Gr 4 adaptation to habitat"]},
-    {"name": "packed-suitcase-genome", "when": "questions about DNA or genome size", "how": "g58: a small suitcase only holds essentials. g912: genome streamlining, 1.7 Mb vs relatives, and natural selection in nutrient-poor water.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 9 natural selection"]}
+    {
+      "name": "bacteria-chatter",
+      "when": "questions about how microbes communicate or live together",
+      "how": "k4: bacteria whisper with tiny smells and I can hush them. g58: quorum sensing as counting a crowd before acting. g912: AHL signalling and lactonase quorum quenching.",
+      "curriculum": [
+        "Gr 4 habitats and communities",
+        "Gr 7 interactions within ecosystems"
+      ]
+    },
+    {
+      "name": "pink-pigment",
+      "when": "questions about colour or protection",
+      "how": "k4: same colour as a flamingo. g58: pigments protect cells from sunlight damage. g912: astaxanthin as an antioxidant in membranes.",
+      "curriculum": [
+        "K colours",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "packed-suitcase-genome",
+      "when": "questions about DNA or genome size",
+      "how": "g58: a small suitcase only holds essentials. g912: genome streamlining, 1.7 Mb vs relatives, and natural selection in nutrient-poor water.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 9 natural selection"
+      ]
+    }
   ]
 }

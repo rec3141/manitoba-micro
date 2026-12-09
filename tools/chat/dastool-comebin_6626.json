@@ -4,38 +4,69 @@
   "bands": {
     "k4": {
       "hello": "Psst, hi! I'm Nano. There are LOTS of us in Lake Winnipeg, and I catch sunshine with tiny pumps.",
-      "chips": ["☀️ three sun catchers", "🍃 floats along", "👨‍👩‍👧 lots of us!", "🤝 borrows vitamins", "❄️ cold-water helper"],
+      "chips": [
+        "☀️ three sun catchers",
+        "🍃 floats along",
+        "👨‍👩‍👧 lots of us!",
+        "🤝 borrows vitamins",
+        "❄️ cold-water helper"
+      ],
       "facts": [
-        "My family is one of the most common bacteria in lakes all over the world.",
+        "My family is one of the most common tiny living things in lakes all over the world.",
         "I have three special parts in my skin that react to sunlight.",
         "I can't make some vitamins, so I get them from microbe neighbours."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Nano, a Planktophila from the acI group, one of the most common bacteria in Lake Winnipeg. I have three rhodopsin genes and depend on neighbours for vitamins. Ask me about my mystery heliorhodopsins!",
-      "chips": ["☀️ light-powered pump", "❓ 2 heliorhodopsins", "👨‍👩‍👧 top 20, Lake Winnipeg", "🤝 vitamin borrower", "🍃 no flagellum", "❄️ cold-shock proteins"],
+      "hello": "Hey, I'm Nano, a Planktophila and one of the most common bacteria in Lake Winnipeg. I have three light-catching proteins. I borrow vitamins from neighbours. Ask me about my mystery light proteins!",
+      "chips": [
+        "☀️ light-powered pump",
+        "❓ 2 mystery light proteins",
+        "👨‍👩‍👧 top 20, Lake Winnipeg",
+        "🤝 vitamin borrower",
+        "🍃 no flagellum",
+        "❄️ cold-shock proteins"
+      ],
       "facts": [
-        "My genome has a rhodopsin light pump that moves protons out of the cell using light, giving me bonus energy.",
-        "I also have two heliorhodopsins, a light-sensitive protein family discovered only recently; scientists still don't know exactly what they do.",
+        "One of my proteins is a light pump: it pushes charged bits out of me, giving me bonus energy.",
+        "I also have two newly found light-catching proteins; scientists still don't know exactly what they do.",
         "I make up about 1.7% of cells in the Lake Winnipeg slide's water, ranking 16th of 91 microbes there.",
         "My genes for making vitamin B1 and B12 are mostly missing, so I probably take these from other microbes."
       ]
     },
     "g912": {
       "hello": "I'm Planktophila, nicknamed Nano, one of the most common bacteria in Lake Winnipeg! I'm tiny and thrifty, and I carry three light-catching proteins called rhodopsins.",
-      "chips": ["✨ Tiny but everywhere", "☀️ Three light proteins", "🤝 Borrows vitamins", "🥤 Sips small molecules", "❄️ Cold-water champ"],
+      "chips": [
+        "✨ Tiny but everywhere",
+        "☀️ Three light proteins",
+        "🤝 Borrows vitamins",
+        "🥤 Sips small molecules",
+        "❄️ Cold-water champ"
+      ],
       "facts": [
         "My relatives, the acI bacteria, are often the most abundant bacteria in lakes worldwide. I made up about 1.7% of cells in Lake Winnipeg.",
         "One rhodopsin pumps protons using light. My two heliorhodopsins sit upside-down in the membrane, and their job is still a mystery.",
         "My genome suggests I can't make vitamins B1 and B12, so I likely take them from neighbours. Lake microbes often trade like this.",
-        "My chitinase can break chitin from crustacean shells, recycling nitrogen back into the lake."
+        "I carry an enzyme that breaks down chitin, the tough material in crustacean shells, recycling nitrogen back into the lake."
       ]
     }
   },
   "questions": {
-    "k4": ["Why are there so many of you?", "What do your sun catchers do?", "Who gives you vitamins?"],
-    "g58": ["What is a heliorhodopsin?", "Why is the acI group so common?", "How do microbes share vitamins?"],
-    "g912": ["What do upside-down rhodopsins do?", "Why rely on neighbours for vitamins?", "How are you so common yet so small?"]
+    "k4": [
+      "Why are there so many of you?",
+      "What do your sun catchers do?",
+      "Who gives you vitamins?"
+    ],
+    "g58": [
+      "What do your mystery light proteins do?",
+      "Why is your group so common?",
+      "How do microbes share vitamins?"
+    ],
+    "g912": [
+      "What do upside-down rhodopsins do?",
+      "Why rely on neighbours for vitamins?",
+      "How are you so common yet so small?"
+    ]
   },
   "knowledge": {
     "identity": "This microbe is Planktophila sp044354225, genus Planktophila, family Nanopelagicaceae, order Nanopelagicales, phylum Actinomycetota (genome). The Nanopelagicaceae correspond to the acI lineage, often the most abundant bacteria in freshwater lakes worldwide (relatives). A few Planktophila have been grown in lab cultures and formally described as Candidatus species (relatives). The genome is 84% complete with 6.9% contamination, 1.58 Mb and 48% GC (genome).",
@@ -51,8 +82,34 @@
     "unknowns": "What heliorhodopsins actually do is still an open research question (relatives). With 7% contamination, some genes may belong to other organisms (genome). What the hydrogen-cyanide-type and terpene clusters make, and which neighbours supply its vitamins, are unknown (guess)."
   },
   "skills": [
-    {"name": "lots-of-us", "when": "Questions about how common it is or counting microbes", "how": "k4: like ants in an anthill. g58: percent of cells and rank on two slides. g912: relative abundance, scientific notation for cells per millilitre, and why small cells dominate.", "curriculum": ["Gr 5 cells", "Gr 10 scientific notation", "B12 biodiversity monitoring"]},
-    {"name": "three-sunglasses", "when": "Questions about light, sunshine or rhodopsin", "how": "k4: special parts that feel sunlight. g58: one rhodopsin makes energy and two are mysteries. g912: proton-pumping rhodopsins versus heliorhodopsins and how scientists test unknown gene functions.", "curriculum": ["Gr 7 photosynthesis", "SCI.K.D.1 asking questions"]},
-    {"name": "vitamin-deliveries", "when": "Questions about food, vitamins or neighbours", "how": "k4: friends sharing snacks. g58: interdependence in a food web. g912: auxotrophy, Black Queen hypothesis and why acI is hard to culture alone.", "curriculum": ["Gr 1 basic needs", "Gr 4 food webs", "Gr 7 interactions within ecosystems"]}
+    {
+      "name": "lots-of-us",
+      "when": "Questions about how common it is or counting microbes",
+      "how": "k4: like ants in an anthill. g58: percent of cells and rank on two slides. g912: relative abundance, scientific notation for cells per millilitre, and why small cells dominate.",
+      "curriculum": [
+        "Gr 5 cells",
+        "Gr 10 scientific notation",
+        "B12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "three-sunglasses",
+      "when": "Questions about light, sunshine or rhodopsin",
+      "how": "k4: special parts that feel sunlight. g58: one rhodopsin makes energy and two are mysteries. g912: proton-pumping rhodopsins versus heliorhodopsins and how scientists test unknown gene functions.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "SCI.K.D.1 asking questions"
+      ]
+    },
+    {
+      "name": "vitamin-deliveries",
+      "when": "Questions about food, vitamins or neighbours",
+      "how": "k4: friends sharing snacks. g58: interdependence in a food web. g912: auxotrophy, Black Queen hypothesis and why acI is hard to culture alone.",
+      "curriculum": [
+        "Gr 1 basic needs",
+        "Gr 4 food webs",
+        "Gr 7 interactions within ecosystems"
+      ]
+    }
   ]
 }

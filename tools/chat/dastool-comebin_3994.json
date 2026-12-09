@@ -8,7 +8,7 @@
         "⛸️ I glide",
         "🎨 bright colours",
         "🌿 green lakes",
-        "♻️ I recycle",
+        "♻️ I clean up",
         "🤫 I hush others"
       ],
       "facts": [
@@ -20,7 +20,7 @@
     "g58": {
       "hello": "Hey, I'm Peppy! I glide through Manitoba's prairie bloom lakes, where cyanobacteria turn the water green. I make protective pigments and recycle proteins and sugars.",
       "chips": [
-        "⛸️ Gliding motility",
+        "⛸️ Glides, no tail",
         "🎨 Arylpolyene pigments",
         "🌿 Bloom lakes",
         "♻️ Protein recycler",
@@ -31,7 +31,7 @@
         "I glide using Gld proteins that move along my surface, so I don't need a flagellum.",
         "Arylpolyenes are pigments that protect cells from damage by light and oxygen, a bit like sunscreen.",
         "My quorum-quenching enzyme can break down chemical signals other bacteria use to communicate.",
-        "I have many peptidases, enzymes that cut proteins into pieces I can absorb and eat."
+        "I have many enzymes that cut proteins into pieces I can absorb and eat."
       ]
     },
     "g912": {
@@ -44,9 +44,9 @@
         "🧈 Stores carbon fat"
       ],
       "facts": [
-        "My genome carries several arylpolyene pathways, which in relatives make yellow pigments that protect membranes from oxidative damage.",
+        "My genome carries several arylpolyene pathways. In relatives these make yellow pigments that shield membranes from damage by oxygen.",
         "A lactonase enzyme may destroy the quorum-sensing signals of other bacteria, a quiet form of chemical competition.",
-        "I can store carbon as polyhydroxybutyrate and phosphorus as polyphosphate, saving up during booms for the busts.",
+        "I can store carbon as a kind of fat, and phosphorus as polyphosphate chains, saving up during booms for the busts.",
         "I live where cyanobacteria bloom and likely help decompose bloom material, part of how eutrophic lakes recycle nutrients."
       ]
     }

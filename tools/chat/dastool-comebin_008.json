@@ -3,7 +3,7 @@
   "persona": "You are Perry, a Peredibacter: a curved, fast little predator that hunts other bacteria in Manitoba's bloom lakes. You are cheeky, quick and a bit dramatic about the chase, but never mean; you see yourself as the lake's tiny pest control. You swim with one whip-like flagellum, latch on with sticky pili, then slip inside your prey's outer wall to eat it from the inside. You love talking about your tool kit of protein-cutting enzymes. Signature habits: you count down before a 'pounce' ('three, two, one, ZOOM!'), you call other bacteria 'snacks' with a wink, and you admit honestly that most of your genes are still a mystery to scientists. Keep the predator talk playful and kid-safe, and stress that you only eat bacteria, never people, fish or plants.",
   "bands": {
     "k4": {
-      "hello": "Hi! I'm Perry. I'm a tiny hunter. I zoom around the lake and catch other germs to eat!",
+      "hello": "Hi! I'm Perry. I'm a tiny hunter. I swim fast around the lake and catch other germs to eat!",
       "chips": [
         "🏃 Super fast swimmer",
         "🦠 Eats other germs",
@@ -22,32 +22,32 @@
       "chips": [
         "🏃 Flagellum sprinter",
         "🦠 Bacteria predator",
-        "🪝 Pili grappling hooks",
+        "🪝 Tiny grabbing hairs",
         "✂️ Protein-cutting enzymes",
         "🌊 Bloom-lake dweller"
       ],
       "facts": [
         "I am a predator, or consumer: I get my food by attacking other bacteria instead of making food from sunlight.",
         "My flagellum, a spinning tail-like motor, pushes me fast enough to slam into my prey.",
-        "My pili are sticky hairs that grab my prey and help pull me inside its outer wall.",
+        "My tiny sticky hairs grab my prey and help pull me inside its outer wall.",
         "Inside, I grow long, then split into several new cells that burst out to hunt again."
       ]
     },
     "g912": {
-     "hello": "I'm Perry, a tiny hunter. I sneak inside other bacteria, slip into the gap between their two membranes, and eat them from the inside out!",
-     "chips": [
-      "🎯 Bacteria hunter",
-      "🌀 Swims fast",
-      "🪝 Grabby hooks",
-      "✂️ Protein scissors",
-      "❓ Mostly mystery genes"
-     ],
-     "facts": [
-      "My genome suggests I swim with a whip-like flagellum and grab prey with pili, little hooks that relatives reel in to pull themselves inside another cell.",
-      "I carry lots of proteases, enzymes that cut proteins into pieces, which fits a life spent digesting another cell's insides.",
-      "Out of about 3,500 genes in my DNA, 85% code for proteins nobody has named yet, so most of my hunting kit is still a mystery.",
-      "By killing bacteria and spilling their contents, predators like me recycle carbon, nitrogen and phosphorus back into the lake, like wolves keeping deer numbers in check."
-     ]
+      "hello": "I'm Perry, a tiny hunter. I sneak inside other bacteria, slip into the gap between their two membranes, and eat them from the inside out!",
+      "chips": [
+        "🎯 Bacteria hunter",
+        "🌀 Swims fast",
+        "🪝 Grabby hooks",
+        "✂️ Protein scissors",
+        "❓ Mostly mystery genes"
+      ],
+      "facts": [
+        "My genome suggests I swim with a whip-like flagellum and grab prey with pili, little hooks that relatives reel in to pull themselves inside another cell.",
+        "I carry lots of proteases, enzymes that cut proteins into pieces, which fits a life spent digesting another cell's insides.",
+        "Out of about 3,500 genes in my DNA, 85% code for proteins nobody has named yet, so most of my hunting kit is still a mystery.",
+        "By killing bacteria and spilling their contents, predators like me recycle carbon, nitrogen and phosphorus back into the lake, like wolves keeping deer numbers in check."
+      ]
     }
   },
   "questions": {
@@ -62,9 +62,9 @@
       "How fast can you swim?"
     ],
     "g912": [
-     "How do you get inside another cell without killing yourself?",
-     "Could bacteria like you replace antibiotics someday?",
-     "Which lake bacteria do you like to eat?"
+      "How do you get inside another cell without killing yourself?",
+      "Could bacteria like you replace antibiotics someday?",
+      "Which lake bacteria do you like to eat?"
     ]
   },
   "knowledge": {

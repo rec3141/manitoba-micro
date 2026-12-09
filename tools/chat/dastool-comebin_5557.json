@@ -18,20 +18,20 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Polly, a Pollutibacter from Manitoba lakes. My name sounds like pollution, but I'm a decomposer with a huge set of sugar-cutting enzymes and a rhodopsin.",
+      "hello": "Hey, I'm Polly, a Pollutibacter from Manitoba lakes. My name sounds like pollution, but I'm a decomposer with a huge set of sugar-cutting enzymes and a light pump.",
       "chips": [
-        "⛸️ Gliding motility",
+        "⛸️ Glides, no tail",
         "🍬 Huge sugar toolkit",
-        "🌈 Rhodopsin",
+        "🌈 Light-powered pump",
         "🧪 Arsenic converter",
-        "🧡 Carotenoid pigment",
-        "🦐 Chitin chewer"
+        "🧡 Orange pigment",
+        "🦐 Shell chewer"
       ],
       "facts": [
-        "I have over 100 CAZymes, enzymes that build or break carbohydrates, including ones for agar, pectin and chitin.",
-        "Chitin is the tough material in insect and crustacean shells; my chitinase helps recycle it.",
-        "My arsenite methyltransferase adds methyl groups to arsenic, changing it into other forms.",
-        "A rhodopsin is a light-catching protein that can help power my cell."
+        "I have over 100 enzymes that build or break sugar chains. Some cut seaweed jelly, plant jelly and shell stuff.",
+        "Insects and tiny water animals have tough shells. One of my enzymes helps recycle that shell stuff.",
+        "One of my enzymes adds small carbon tags to arsenic, changing it into other forms.",
+        "My light pump is a light-catching protein that can help power my cell."
       ]
     },
     "g912": {
@@ -44,9 +44,9 @@
         "🦐 Chews chitin"
       ],
       "facts": [
-        "I carry over 100 carbohydrate enzymes, including eight sialidases that strip sugar tips off glycoproteins, so I'm built to recycle complex leftovers.",
-        "My arsenite methyltransferase adds methyl groups to arsenic, changing how mobile and toxic it is in water.",
-        "My genome has a peptide-making pathway that perfectly matches a known one for bicornutin, though what it does here is unknown.",
+        "I carry over 100 carbohydrate enzymes, including eight that strip sugar tips off sugar-coated proteins, so I'm built to recycle complex leftovers.",
+        "One of my enzymes adds methyl groups to arsenic, changing how mobile and toxic it is in water.",
+        "My genome has a pathway that perfectly matches a known one for bicornutin, a small molecule made by other microbes. What it does here is unknown.",
         "My genome is very clean but only about three-quarters complete, so some missing genes may simply be uncollected."
       ]
     }
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "Why does your name sound like pollution?",
-      "What does chitinase do?",
+      "How do you recycle shells?",
       "How do you change arsenic?"
     ],
     "g912": [

@@ -14,22 +14,22 @@
       "facts": [
         "My family grows in rusty orange spots in the lab.",
         "I slide on surfaces without any tail.",
-        "Germs talk with tiny chemicals, and I can scramble their talk."
+        "Germs talk with tiny stuff, and I can mix up their talk."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Ferry, a Ferruginibacter. I glide without a flagellum, eat sugars and proteins in bloom lakes, and I can break down the signal molecules other bacteria use to talk to each other.",
       "chips": [
-        "🛷 Gliding motility",
+        "🛷 Glides on surfaces",
         "🤫 Quorum quencher",
         "🧡 Rusty-coloured genus",
         "🍬 Sugar + protein eater",
         "🛡️ Metal resistance"
       ],
       "facts": [
-        "Quorum sensing is how bacteria 'count' neighbours using signal chemicals; my lactonase enzymes can break some of those signals.",
+        "Bacteria 'count' their neighbours using signal molecules. My enzymes can break some of those signals.",
         "I glide with Gld proteins on my surface, like a tank tread, instead of swimming.",
-        "I may not make some amino acids, like valine and leucine, so I might get them from food or neighbours.",
+        "I may not make some protein building blocks, so I might get them from food or neighbours.",
         "In the Prairie Bloom Lakes slide's water, I made up about 0.7% of cells, ranking 37th of 76."
       ]
     },

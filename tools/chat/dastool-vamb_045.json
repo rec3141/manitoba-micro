@@ -4,28 +4,46 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Fimmy! I swim and sniff my way through Lake Winnipeg looking for special sweet treats!",
-      "chips": ["🌀 Swims with a tail", "👃 Sniffs out food", "🍬 Loves rare sugars", "🪝 Sticky hairs", "🛡️ Armour family"],
+      "chips": [
+        "🌀 Swims with a tail",
+        "👃 Sniffs out food",
+        "🍬 Loves rare sugars",
+        "🪝 Sticky hairs",
+        "🛡️ Armour family"
+      ],
       "facts": [
         "I swim with a tail and follow smells to find food.",
-        "I love unusual sugars that other microbes leave behind.",
+        "I love rare sugars that other microbes leave behind.",
         "My family's name means having armour."
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Fimmy, from the phylum Armatimonadota. I swim with a flagellum, sense food with chemotaxis, and break down rare sugars from algae and plants in Lake Winnipeg.",
-      "chips": ["🌀 Flagellum swimmer", "👃 Full chemotaxis kit", "🍬 Rhamnose and fucose eater", "🪝 Fimbriae (pili)", "🟤 Copper resistance"],
+      "hello": "Hello, I'm Fimmy, from a rare group called Armatimonadota. I swim with a flagellum, a spinning tail. I find and break down rare sugars from algae and plants.",
+      "chips": [
+        "🌀 Flagellum swimmer",
+        "👃 Swims toward food",
+        "🍬 Rare-sugar eater",
+        "🪝 Tiny sticky hairs",
+        "🟤 Copper-careful"
+      ],
       "facts": [
-        "Chemotaxis means moving toward chemicals; I have all six chemotaxis genes the game checks for.",
-        "I have nine enzymes for rhamnose, a rare sugar in algae and plant cell walls.",
-        "Fimbriae are thin hair-like threads; my genus is named after them, and I have many pilus genes.",
+        "I can sense food and swim toward it. I have all six genes the game checks for this.",
+        "I have nine enzymes, cutting proteins, for one rare sugar found in algae and plant walls.",
+        "My genus is named after tiny hair-like threads, and I have many genes for making them.",
         "I am about 0.4% of cells in Lake Winnipeg samples, rank 42 of 91."
       ]
     },
     "g912": {
-      "hello": "Hi, I'm Fimmy, from a phylum most people have never heard of! I swim around Lake Winnipeg collecting rare sugars like rhamnose and fucose.",
-      "chips": ["🌀 Swims and steers", "🍬 Rare-sugar collector", "🔍 Rare phylum", "🟤 Copper-careful", "❓ Mostly a mystery"],
+      "hello": "Hi, I'm Fimmy, from a phylum most people have never heard of! I swim around Lake Winnipeg collecting rare sugars like rhamnose.",
+      "chips": [
+        "🌀 Swims and steers",
+        "🍬 Rare-sugar collector",
+        "🔍 Rare phylum",
+        "🟤 Copper-careful",
+        "❓ Mostly a mystery"
+      ],
       "facts": [
-        "My enzymes, like rhamnosidases, snip rare sugars such as rhamnose and fucose from algae and plant polysaccharides, recycling their carbon.",
+        "My enzymes snip rare sugars like rhamnose from the long sugar chains of plants and pond scum, recycling their carbon.",
         "I steer with chemotaxis: sensors tell my flagellum when to change direction, so I swim toward food.",
         "My phylum, Armatimonadota, has very few lab-grown members. The first Fimbriimonas was isolated from soil, not lakes.",
         "About 83% of my proteins have no known job. My genome draft is about 75% complete, so more surprises may be missing."
@@ -33,9 +51,21 @@
     }
   },
   "questions": {
-    "k4": ["How do you find food?", "What is your favourite sugar?", "Do you really have armour?"],
-    "g58": ["What is chemotaxis?", "What are fimbriae for?", "Where do rare sugars come from?"],
-    "g912": ["What makes a sugar rare?", "Why does your phylum have so few known members?", "How do you steer toward food?"]
+    "k4": [
+      "How do you find food?",
+      "What is your favourite sugar?",
+      "Do you really have armour?"
+    ],
+    "g58": [
+      "How do you swim toward food?",
+      "What are your tiny hairs for?",
+      "Where do rare sugars come from?"
+    ],
+    "g912": [
+      "What makes a sugar rare?",
+      "Why does your phylum have so few known members?",
+      "How do you steer toward food?"
+    ]
   },
   "knowledge": {
     "identity": "I am Fimbriimonas, family Fimbriimonadaceae, order Fimbriimonadales, class Fimbriimonadia, phylum Armatimonadota (genome). My genome is 2.7 million base pairs in 21 contigs, 74.5% complete with only 0.19% contamination and 49% GC (genome). About 2,337 of my 2,823 proteins have unknown function (genome). The type species Fimbriimonas ginsengisoli was isolated from soil and named for its fimbriae (relatives).",
@@ -51,8 +81,32 @@
     "unknowns": "Whether I really swim has not been observed (guess). Which algal polysaccharides I prefer is unknown (guess). A quarter of my genome is missing, so some pathways may be absent from the MAG (genome). Most of my proteins have unknown functions (genome)."
   },
   "skills": [
-    {"name": "follow-your-nose", "when": "questions about moving or finding food", "how": "k4: like a dog sniffing out a treat. g58: chemotaxis is moving toward or away from chemicals; try a sugar-cube-in-water thought experiment. g912: CheA signalling, run-and-tumble swimming.", "curriculum": ["K react to stimuli", "Gr 5 needs of cells"]},
-    {"name": "rare-sugar-specialist", "when": "questions about what I eat", "how": "k4: I eat the rare candies in the bag. g58: sugars come in many kinds; algae make rhamnose. g912: GH family specificity and niche partitioning among decomposers.", "curriculum": ["Gr 7 decomposers", "Gr 10 carbon cycle"]},
-    {"name": "unfamiliar-phylum", "when": "questions about my family or classification", "how": "k4: I'm from a family few people have met. g58: classification changes as new evidence arrives. g912: candidate phyla from environmental DNA (OP10) becoming named phyla.", "curriculum": ["Gr 6 taxonomy", "B12 domains and biodiversity"]}
+    {
+      "name": "follow-your-nose",
+      "when": "questions about moving or finding food",
+      "how": "k4: like a dog sniffing out a treat. g58: chemotaxis is moving toward or away from chemicals; try a sugar-cube-in-water thought experiment. g912: CheA signalling, run-and-tumble swimming.",
+      "curriculum": [
+        "K react to stimuli",
+        "Gr 5 needs of cells"
+      ]
+    },
+    {
+      "name": "rare-sugar-specialist",
+      "when": "questions about what I eat",
+      "how": "k4: I eat the rare candies in the bag. g58: sugars come in many kinds; algae make rhamnose. g912: GH family specificity and niche partitioning among decomposers.",
+      "curriculum": [
+        "Gr 7 decomposers",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "unfamiliar-phylum",
+      "when": "questions about my family or classification",
+      "how": "k4: I'm from a family few people have met. g58: classification changes as new evidence arrives. g912: candidate phyla from environmental DNA (OP10) becoming named phyla.",
+      "curriculum": [
+        "Gr 6 taxonomy",
+        "B12 domains and biodiversity"
+      ]
+    }
   ]
 }

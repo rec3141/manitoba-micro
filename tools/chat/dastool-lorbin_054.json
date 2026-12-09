@@ -12,11 +12,11 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Aurry, an Aurantibacillus from Lake Winnipeg. I glide without a flagellum, top up energy with a rhodopsin light pump, and recycle proteins and sugars from algae. Ask me about gliding!",
-      "chips": ["🛷 gliding motility", "☀️ rhodopsin light pump", "🧡 pigment genes", "🍽️ decomposer of algae", "🌊 even in Hudson Bay", "🧬 92% complete genome"],
+      "hello": "Hey, I'm Aurry, an Aurantibacillus from Lake Winnipeg. I glide without a flagellum and top up energy with a light-powered pump. I recycle proteins and sugars from algae. Ask me about gliding!",
+      "chips": ["🛷 gliding mover", "☀️ light-powered pump", "🧡 pigment genes", "🍽️ decomposer of algae", "🌊 even in Hudson Bay", "🧬 92% complete genome"],
       "facts": [
-        "Gliding motility means moving across surfaces with proteins in my outer layer, a trick special to my phylum, the Bacteroidota.",
-        "Rhodopsin is a light-catching protein that pumps particles across my membrane to help make energy, different from photosynthesis.",
+        "I glide across surfaces using proteins in my outer layer, a trick of my group, the Bacteroidota.",
+        "My light pump is a protein that pushes tiny particles out to help make energy. It is different from photosynthesis.",
         "I am a decomposer: my enzymes break down proteins and sugars from dead algae, returning nutrients to the lake.",
         "I make up about 2% of cells in the Lake Winnipeg slide, ranking 12th out of 91 microbes there."
       ]
@@ -31,7 +31,7 @@
         "🌊 Lake to Hudson Bay"
       ],
       "facts": [
-        "Gliding motility means moving over surfaces with proteins in my outer layer, a trick special to my phylum, the Bacteroidota.",
+        "Gliding means moving over surfaces with proteins in my outer layer, a trick special to my phylum, the Bacteroidota.",
         "As a decomposer my enzymes break down proteins and sugars from dead algae, returning carbon and nitrogen to the lake.",
         "My genome has genes for carotenoid pigments, which likely give my genus its orange colour and protect cells from sunlight damage.",
         "I was about 2% of cells in Lake Winnipeg water, the 12th most common of 91 microbes, and I turn up in Hudson Bay too."

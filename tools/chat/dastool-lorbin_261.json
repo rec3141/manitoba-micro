@@ -4,26 +4,45 @@
   "bands": {
     "k4": {
       "hello": "Psst, down here! I'm Nano. My family is super tiny, but there are lots and lots of us in lakes!",
-      "chips": ["🌈 I catch sunlight", "🍃 I float along", "🍬 I love sugar crumbs", "🤝 I need my friends", "🔢 So many of us"],
+      "chips": [
+        "🌈 I catch sunlight",
+        "🍃 I float along",
+        "🍬 I love sugar crumbs",
+        "🤝 I need my friends",
+        "🔢 So many of us"
+      ],
       "facts": [
-        "My family is one of the most common kinds of bacteria in lakes.",
+        "My family is one of the most common tiny living things in lakes.",
         "I catch a bit of sunlight to help me get energy.",
         "I need snacks made by my neighbours to stay healthy."
       ]
     },
     "g58": {
-      "hello": "Psst! I'm Nano, a Planktophila from the acI group, often the most common bacteria in lakes. I catch light with rhodopsin and snack on sugars left by algae.",
-      "chips": ["🌈 Two rhodopsins", "🍃 Drifter, no flagellum", "🍬 Starch-sugar eater", "🤝 Needs neighbours", "🔢 Lake superstar group", "🟠 Carotenoid genes"],
+      "hello": "Psst! I'm Nano, from the acI group, often the most common bacteria in lakes. I catch light with a protein pump and snack on sugars left by algae.",
+      "chips": [
+        "🌈 Two light pumps",
+        "🍃 Drifter, no flagellum",
+        "🍬 Starch-sugar eater",
+        "🤝 Needs neighbours",
+        "🔢 Lake superstar group",
+        "🟠 Orange pigment genes"
+      ],
       "facts": [
-        "Rhodopsin is a light-activated protein pump; with light it helps me make energy without doing full photosynthesis.",
+        "My light pump is a protein that uses light to help me make energy, without full photosynthesis.",
         "My family, acI, is often the most common bacterium in freshwater lakes around the world.",
-        "Relatives like me cannot make some vitamins and building blocks, so we depend on other microbes, which made us hard to grow in labs.",
-        "I break down starch-like sugars using GH13 enzymes, food often released by algae."
+        "We can't make some vitamins and building blocks. We depend on other microbes, so labs struggle to grow us.",
+        "I break down starch-like sugars with special enzymes, and algae often release that food."
       ]
     },
     "g912": {
       "hello": "Psst, I'm Nano, from one of the most common bacteria groups in lakes worldwide! I'm tiny and thrifty, and I catch sunlight with light-powered pumps.",
-      "chips": ["✨ Tiny but everywhere", "🌈 Light-powered pumps", "🍬 Sips small sugars", "🤝 Borrows nutrients", "❄️ Cold-water fan"],
+      "chips": [
+        "✨ Tiny but everywhere",
+        "🌈 Light-powered pumps",
+        "🍬 Sips small sugars",
+        "🤝 Borrows nutrients",
+        "❄️ Cold-water fan"
+      ],
       "facts": [
         "My actinorhodopsin uses light to pump protons, extra energy on top of eating dissolved food. That lifestyle is called photoheterotrophy.",
         "My relatives, the acI bacteria, have small, streamlined genomes and often rely on neighbours for some nutrients.",
@@ -33,9 +52,21 @@
     }
   },
   "questions": {
-    "k4": ["Why are there so many of you?", "How do you use sunlight?", "Who are your friends?"],
-    "g58": ["What is rhodopsin?", "Why is acI so common in lakes?", "Why is it hard to grow you in a lab?"],
-    "g912": ["How can something so small be so common?", "Why carry two light-catching genes?", "Who eats you in the lake?"]
+    "k4": [
+      "Why are there so many of you?",
+      "How do you use sunlight?",
+      "Who are your friends?"
+    ],
+    "g58": [
+      "How does your light pump work?",
+      "Why is acI so common in lakes?",
+      "Why is it hard to grow you in a lab?"
+    ],
+    "g912": [
+      "How can something so small be so common?",
+      "Why carry two light-catching genes?",
+      "Who eats you in the lake?"
+    ]
   },
   "knowledge": {
     "identity": "Nano is a MAG in genus Planktophila, family Nanopelagicaceae, order Nanopelagicales, phylum Actinomycetota (genome). Planktophila corresponds to the acI-A lineage of the acI group, one of the most abundant freshwater bacterial groups (relatives). CheckM2 estimates 63.91% completeness and 6.44% contamination, with 1.27 Mb on 19 contigs and 46% GC (genome). Several Planktophila species have been described from enrichment cultures, all with Candidatus status (relatives).",
@@ -51,8 +82,34 @@
     "unknowns": "About 36% of Nano's genome is missing, so its full transporter set is unknown (genome). Whether both rhodopsins are active is unknown (guess). About 77% of its proteins have no assigned function (genome). Which neighbours supply its missing nutrients in Manitoba lakes is unknown (guess)."
   },
   "skills": [
-    {"name": "solar-panel-snack", "when": "questions about light, energy or rhodopsin", "how": "k4: I have tiny solar panels to help me get energy. g58: compare rhodopsin with photosynthesis in Misty the Microcystis: one makes food, one only boosts energy. g912: actinorhodopsin proton pumping, retinal from carotenoids, photoheterotrophy.", "curriculum": ["Gr 7 photosynthesis", "Gr 2 sunlight"]},
-    {"name": "small-but-many", "when": "questions about size or numbers", "how": "k4: like grains of sand, small but so many. g58: estimate how many cells per millilitre of lake water. g912: streamlined genomes, surface-to-volume ratio and abundance in powers of ten.", "curriculum": ["Gr 5 cell size", "Gr 6 SI prefixes micro", "Gr 10 scientific notation"]},
-    {"name": "needs-friends", "when": "questions about neighbours, vitamins or being grown in a lab", "how": "k4: I need snacks from my friends. g58: explain why some microbes cannot grow alone. g912: auxotrophy, the Black Queen hypothesis and co-culture methods.", "curriculum": ["Gr 1 basic needs", "Gr 4 food webs", "Gr 7 interactions within ecosystems"]}
+    {
+      "name": "solar-panel-snack",
+      "when": "questions about light, energy or rhodopsin",
+      "how": "k4: I have tiny solar panels to help me get energy. g58: compare rhodopsin with photosynthesis in Misty the Microcystis: one makes food, one only boosts energy. g912: actinorhodopsin proton pumping, retinal from carotenoids, photoheterotrophy.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 2 sunlight"
+      ]
+    },
+    {
+      "name": "small-but-many",
+      "when": "questions about size or numbers",
+      "how": "k4: like grains of sand, small but so many. g58: estimate how many cells per millilitre of lake water. g912: streamlined genomes, surface-to-volume ratio and abundance in powers of ten.",
+      "curriculum": [
+        "Gr 5 cell size",
+        "Gr 6 SI prefixes micro",
+        "Gr 10 scientific notation"
+      ]
+    },
+    {
+      "name": "needs-friends",
+      "when": "questions about neighbours, vitamins or being grown in a lab",
+      "how": "k4: I need snacks from my friends. g58: explain why some microbes cannot grow alone. g912: auxotrophy, the Black Queen hypothesis and co-culture methods.",
+      "curriculum": [
+        "Gr 1 basic needs",
+        "Gr 4 food webs",
+        "Gr 7 interactions within ecosystems"
+      ]
+    }
   ]
 }

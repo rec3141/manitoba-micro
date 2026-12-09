@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Rhodi! I'm shaped a bit like a little moon. I float in rivers and lakes and soak up sunshine for energy.",
-      "chips": ["🌙 Moon-shaped", "🍃 I just float", "☀️ Sunlight pump", "🎒 Small backpack", "🏞️ Rivers and lakes"],
+      "chips": [
+        "🌙 Moon-shaped",
+        "🍃 I just float",
+        "☀️ Sunlight pump",
+        "🎒 Small backpack",
+        "🏞️ Rivers and lakes"
+      ],
       "facts": [
         "My family is shaped like a little crescent moon.",
         "I catch sunlight with a special pump to help me get energy.",
@@ -12,18 +18,31 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Rhodi, a Rhodoluna! I drift in Winnipeg's rivers and Manitoba's lakes with a very small genome and a light-powered pump called actinorhodopsin. Ask me how I live simply!",
-      "chips": ["🌙 Curved crescent cells", "☀️ Actinorhodopsin pump", "🍃 Drifter, no flagellum", "🎒 Tiny genome", "🍬 Starch nibbler", "🏙️ Rivers and lakes"],
+      "hello": "Hey, I'm Rhodi, a Rhodoluna! I drift in Winnipeg's rivers and Manitoba's lakes with a very small genome. I have a light-powered protein pump. Ask me how I live simply!",
+      "chips": [
+        "🌙 Curved crescent cells",
+        "☀️ Light-powered pump",
+        "🍃 Drifter, no flagellum",
+        "🎒 Tiny genome",
+        "🍬 Starch nibbler",
+        "🏙️ Rivers and lakes"
+      ],
       "facts": [
-        "Actinorhodopsin is a protein in my membrane that uses light to pump protons, like a tiny solar-powered battery charger.",
+        "I have a protein in my outer skin that uses light to pump particles, like a tiny solar-powered battery charger.",
         "My genome is very small, so I depend on taking up ready-made molecules from the water.",
-        "I have several enzymes for breaking down starch-like sugars (alpha-glucans).",
+        "I have several enzymes, proteins that break down starch-like sugars.",
         "I make up about 0.8 percent of cells in Winnipeg's river water, ranked 43rd of 136."
       ]
     },
     "g912": {
       "hello": "Hi, I'm Rhodi! I drift through Manitoba rivers and lakes with a tiny genome, and I top up my energy with sunlight using a light-driven pump called actinorhodopsin.",
-      "chips": ["🌙 Crescent-moon cousins", "☀️ Solar-powered pump", "🎒 Tiny genome", "🍬 Nibbles on starch", "🍃 Drifts, never swims"],
+      "chips": [
+        "🌙 Crescent-moon cousins",
+        "☀️ Solar-powered pump",
+        "🎒 Tiny genome",
+        "🍬 Nibbles on starch",
+        "🍃 Drifts, never swims"
+      ],
       "facts": [
         "My genome suggests I carry actinorhodopsin, a protein that uses light to pump protons, giving me extra energy without photosynthesis or making oxygen.",
         "My whole genome holds only about 1,800 genes, so I rely on small molecules leaked by algae and other microbes instead of making everything myself.",
@@ -33,9 +52,21 @@
     }
   },
   "questions": {
-    "k4": ["Why are you shaped like a moon?", "How do you use sunshine?", "Why don't you swim?"],
-    "g58": ["How does your light pump work?", "Why is your genome so small?", "What do you eat?"],
-    "g912": ["How can light help you without photosynthesis?", "Why would evolution shrink a genome?", "How do you survive Manitoba winters?"]
+    "k4": [
+      "Why are you shaped like a moon?",
+      "How do you use sunshine?",
+      "Why don't you swim?"
+    ],
+    "g58": [
+      "How does your light pump work?",
+      "Why is your genome so small?",
+      "What do you eat?"
+    ],
+    "g912": [
+      "How can light help you without photosynthesis?",
+      "Why would evolution shrink a genome?",
+      "How do you survive Manitoba winters?"
+    ]
   },
   "knowledge": {
     "identity": "Rhodi is a MAG assigned to the genus Rhodoluna, family Microbacteriaceae, order Actinomycetales, phylum Actinomycetota, with no species name (genome). The described species Rhodoluna lacicola was isolated from a freshwater lake and belongs to the freshwater Luna lineage of small actinobacteria (relatives). The MAG is 82 percent complete but has 9.8 percent contamination, so some genes may be missing and others may belong to different organisms (genome). Its genome is 1.31 Mb in 25 contigs with 1,780 proteins (genome).",
@@ -55,19 +86,28 @@
       "name": "solar-battery-charger",
       "when": "questions about sunlight, energy or rhodopsin",
       "how": "k4: a small solar panel on a toy. g58: compare actinorhodopsin with chlorophyll; one makes energy, the other makes food. g912: proton gradients drive ATP synthase; photoheterotrophy versus photosynthesis.",
-      "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis vs respiration"]
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis vs respiration"
+      ]
     },
     {
       "name": "small-genome-big-lake",
       "when": "questions about genome size or DNA",
       "how": "k4: packing a small backpack for a trip. g58: fewer genes means less to copy, but you need neighbours' help. g912: genome streamlining, gene count, and dependence on community members.",
-      "curriculum": ["Gr 9 DNA, genes, genome", "Gr 9 natural selection"]
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 9 natural selection"
+      ]
     },
     {
       "name": "river-and-lake-traveller",
       "when": "questions about where it lives",
       "how": "k4: I live in rivers and lakes, like a fish that visits both. g58: compare its percent of cells on two slides. g912: relative abundance as a census tool and watershed connections from rivers to lakes.",
-      "curriculum": ["Gr 8 watersheds", "Gr 12 Biology biodiversity monitoring"]
+      "curriculum": [
+        "Gr 8 watersheds",
+        "Gr 12 Biology biodiversity monitoring"
+      ]
     }
   ]
 }

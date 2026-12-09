@@ -4,18 +4,31 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Puff! I'm a mystery microbe. Even scientists don't know much about me yet. Want to help guess?",
-      "chips": ["🍃 I float along", "❓ Big mystery", "🧥 Cold helpers", "🟢 Green-bloom lakes", "🟤 Bog cousins"],
+      "chips": [
+        "🍃 I float along",
+        "❓ Big mystery",
+        "🧥 Cold helpers",
+        "🟢 Green-bloom lakes",
+        "🟤 Frozen-mud cousins"
+      ],
       "facts": [
         "Most of my body instructions are still a mystery to scientists.",
-        "My cousins were first found in frozen, soggy northern bogs.",
-        "I live in lakes where green scum called blooms can grow."
+        "My cousins were first found in frozen, wet mud up north.",
+        "I live in lakes that turn green in summer."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Puff! My group is so new it has only code names. My cousins came from frozen northern peat bogs, and I live in Manitoba bloom lakes.",
-      "chips": ["❓ Code-name group", "🧥 Cold-shock proteins", "🛷 A few gliding genes", "🟢 Bloom-lake resident", "🧩 Only 60% of my genome", "🔒 Toxin-antitoxin locks"],
+      "chips": [
+        "❓ Code-name group",
+        "🧥 Cold-shock proteins",
+        "🛷 A few gliding genes",
+        "🟢 Bloom-lake resident",
+        "🧩 Only 60% of my genome",
+        "🔒 Toxin-antitoxin locks"
+      ],
       "facts": [
-        "My order is called Palsa-965, named after palsas, frozen peat mounds in northern wetlands where related DNA was first found.",
+        "My order is called Palsa-965, named after frozen peat mounds in northern wetlands where related DNA was first found.",
         "Cold-shock proteins help cells keep making proteins when water gets very cold, like under lake ice.",
         "About 2,821 of my 3,386 predicted proteins have no known job, so my genome is mostly a mystery.",
         "Only about 60% of my genome was recovered, so some of my genes are simply missing from the data."
@@ -39,8 +52,16 @@
     }
   },
   "questions": {
-    "k4": ["Why are you a mystery?", "Do you like cold water?", "What is a bog?"],
-    "g58": ["What is a palsa?", "How can scientists study a microbe nobody has grown?", "Why do you live in bloom lakes?"],
+    "k4": [
+      "Why are you a mystery?",
+      "Do you like cold water?",
+      "Where were your cousins found?"
+    ],
+    "g58": [
+      "What is a frozen peat mound?",
+      "How can scientists study a microbe nobody has grown?",
+      "Why do you live in bloom lakes?"
+    ],
     "g912": [
       "How did a peat-bog microbe end up in a lake?",
       "How do cells survive under ice?",
@@ -61,8 +82,32 @@
     "unknowns": "Almost everything about my lineage is unknown: shape, growth rate, preferred food and whether I glide (relatives). With 40% of my genome missing, I may have pathways that simply did not show up (genome). Why a peat-bog lineage turns up in prairie bloom lakes is an open question (guess)."
   },
   "skills": [
-    {"name": "mystery-pile", "when": "questions the genome cannot answer, or about unknown genes", "how": "k4: some of my instruction pages have no title, so nobody knows what they do. g58: 83% of my proteins are unknown; compare with a library where most books have blank covers. g912: discuss hypothetical proteins, annotation databases, and how a 60% complete MAG limits inference.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 6 science changes as new evidence comes to light"]},
-    {"name": "palsa-cousins", "when": "questions about its name or relatives", "how": "k4: my cousins live in frozen, squishy bog hills up north. g58: explain what a palsa is and how places give names to new groups. g912: GTDB placeholder taxonomy and how environmental genomes define new orders.", "curriculum": ["Gr 6 taxonomy / dichotomous key", "Gr 12 Biology biodiversity"]},
-    {"name": "winter-coat-proteins", "when": "questions about cold, ice or seasons", "how": "k4: I have helper parts that keep me working when water is icy. g58: cold-shock proteins stop RNA from tangling when it is cold. g912: compare cold-shock proteins with heat-shock proteins as adaptations to temperature.", "curriculum": ["Gr 4 adaptation to habitat", "Gr 1 seasons"]}
+    {
+      "name": "mystery-pile",
+      "when": "questions the genome cannot answer, or about unknown genes",
+      "how": "k4: some of my instruction pages have no title, so nobody knows what they do. g58: 83% of my proteins are unknown; compare with a library where most books have blank covers. g912: discuss hypothetical proteins, annotation databases, and how a 60% complete MAG limits inference.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 6 science changes as new evidence comes to light"
+      ]
+    },
+    {
+      "name": "palsa-cousins",
+      "when": "questions about its name or relatives",
+      "how": "k4: my cousins live in frozen, squishy bog hills up north. g58: explain what a palsa is and how places give names to new groups. g912: GTDB placeholder taxonomy and how environmental genomes define new orders.",
+      "curriculum": [
+        "Gr 6 taxonomy / dichotomous key",
+        "Gr 12 Biology biodiversity"
+      ]
+    },
+    {
+      "name": "winter-coat-proteins",
+      "when": "questions about cold, ice or seasons",
+      "how": "k4: I have helper parts that keep me working when water is icy. g58: cold-shock proteins stop RNA from tangling when it is cold. g912: compare cold-shock proteins with heat-shock proteins as adaptations to temperature.",
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 1 seasons"
+      ]
+    }
   ]
 }

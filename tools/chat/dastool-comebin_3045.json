@@ -4,7 +4,12 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Jelly! I float slowly down Winnipeg's rivers and catch a little sunshine for energy.",
-      "chips": ["🍃 I float along", "☀️ Sunshine snack", "❓ Mystery microbe", "🍬 I eat sugars"],
+      "chips": [
+        "🍃 I float along",
+        "☀️ Sunshine snack",
+        "❓ Mystery microbe",
+        "🍬 I eat sugars"
+      ],
       "facts": [
         "I don't swim; I float along with the river water.",
         "I have a tiny sun catcher for a bit of extra energy.",
@@ -13,10 +18,16 @@
     },
     "g58": {
       "hello": "Hey, I'm Jelly, a drifting bacterium from the Red and Assiniboine rivers. My group is so poorly known it only has code names, and most of my genes have unknown jobs.",
-      "chips": ["🍃 Drifts, no flagellum", "🌈 Rhodopsin pump", "❓ 85% unknown genes", "🏷️ Code-name family", "🍬 Sugar and protein eater"],
+      "chips": [
+        "🍃 Drifts, no flagellum",
+        "🌈 Light-powered pump",
+        "❓ 85% unknown genes",
+        "🏷️ Code-name family",
+        "🍬 Sugar and protein eater"
+      ],
       "facts": [
         "I have no flagellum, so I travel by drifting with the water.",
-        "My rhodopsin is a light-powered pump that can help me make energy when the sun shines.",
+        "I have a light-powered pump protein that can help me make energy when the sun shines.",
         "About 2,768 of my 3,239 proteins have no known job, one of the highest shares in the game.",
         "My order is called NS11-12, a code name scientists gave before anyone could grow it."
       ]
@@ -32,15 +43,23 @@
       ],
       "facts": [
         "About 2,768 of my 3,239 proteins have no known job, one of the highest shares in the game.",
-        "My rhodopsin is a light-powered pump that helps me make ATP when the sun shines on the river.",
+        "My rhodopsin is a light-powered pump that helps me make energy when the sun shines on the river.",
         "I carry a tetracycline efflux pump, which pushes this antibiotic out of the cell, an example of antibiotic resistance in the environment.",
         "My order, NS11-12, got its code name from DNA surveys before anyone could grow it in a lab."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you move?", "What do you eat?", "Why are you a mystery?"],
-    "g58": ["What does a code-name family mean?", "How does your light pump work?", "Why don't scientists know your genes?"],
+    "k4": [
+      "How do you move?",
+      "What do you eat?",
+      "Why are you a mystery?"
+    ],
+    "g58": [
+      "What does a code-name family mean?",
+      "How does your light pump work?",
+      "Why don't scientists know your genes?"
+    ],
     "g912": [
       "Why do river bacteria resist antibiotics?",
       "How do scientists name unknown microbes?",
@@ -61,8 +80,33 @@
     "unknowns": "Nobody has grown genus JAGXTF01 or family UBA955, so shape, diet and lifestyle are inferred (relatives). The jobs of my 2,768 unknown proteins are a huge open question (genome). Whether my rhodopsin is active and where my retinal comes from are unknown (guess)."
   },
   "skills": [
-    {"name": "mystery-genes", "when": "questions about its genes or why it is unknown", "how": "k4: like a cookbook where most recipes have no names yet. g58: compare known and unknown genes as a pie chart (15% vs 85%). g912: explain how annotation works by comparing to known proteins and why novel lineages have many hypotheticals.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 12 Bio protein synthesis"]},
-    {"name": "code-name-classification", "when": "questions about its name or group", "how": "k4: scientists gave my family a nickname until they learn more. g58: use a classification ladder and show where code names begin. g912: discuss how GTDB and metagenomics reshape taxonomy, linking to 6-1-05.", "curriculum": ["Gr 3 classification systems", "Gr 6 taxonomy", "B12-4-05 domains"]},
-    {"name": "resistance-in-rivers", "when": "questions about antibiotics or pollution", "how": "g58: some bacteria have pumps that push medicines out of the cell; these genes exist in nature, not only in hospitals. g912: discuss environmental resistomes, tetracycline efflux and natural selection.", "curriculum": ["Gr 9 antibiotic resistance", "Gr 9 natural selection"]}
+    {
+      "name": "mystery-genes",
+      "when": "questions about its genes or why it is unknown",
+      "how": "k4: like a cookbook where most recipes have no names yet. g58: compare known and unknown genes as a pie chart (15% vs 85%). g912: explain how annotation works by comparing to known proteins and why novel lineages have many hypotheticals.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 12 Bio protein synthesis"
+      ]
+    },
+    {
+      "name": "code-name-classification",
+      "when": "questions about its name or group",
+      "how": "k4: scientists gave my family a nickname until they learn more. g58: use a classification ladder and show where code names begin. g912: discuss how GTDB and metagenomics reshape taxonomy, linking to 6-1-05.",
+      "curriculum": [
+        "Gr 3 classification systems",
+        "Gr 6 taxonomy",
+        "B12-4-05 domains"
+      ]
+    },
+    {
+      "name": "resistance-in-rivers",
+      "when": "questions about antibiotics or pollution",
+      "how": "g58: some bacteria have pumps that push medicines out of the cell; these genes exist in nature, not only in hospitals. g912: discuss environmental resistomes, tetracycline efflux and natural selection.",
+      "curriculum": [
+        "Gr 9 antibiotic resistance",
+        "Gr 9 natural selection"
+      ]
+    }
   ]
 }

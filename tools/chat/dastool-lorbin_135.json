@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Polly! I slide slowly and snip sweet sugars. I'm very rare, so you're lucky to see me!",
-      "chips": ["🛷 I glide slowly", "✂️ I snip sugars", "🌈 I catch some light", "🟠 Orange colour", "💎 I'm very rare"],
+      "chips": [
+        "🛷 I glide slowly",
+        "✂️ I snip sugars",
+        "🌈 I catch some light",
+        "🟠 Orange colour",
+        "💎 I'm very rare"
+      ],
       "facts": [
         "I slide along without a tail, like a sled.",
         "I eat sweet sugar chains that other living things leave behind.",
@@ -12,39 +18,54 @@
       ]
     },
     "g58": {
-      "hello": "I'm Polly, a rare gliding bacterium from Manitoba lakes. I use enzymes like sugar scissors to break down complex sugars, and I have a light-catching protein called rhodopsin.",
-      "chips": ["🛷 Gliding motility", "✂️ Sugar-snipping enzymes", "🌈 Rhodopsin", "🟠 Carotenoid pigments", "🛡️ Metal pumps", "💎 Rarest on the slide"],
+      "hello": "I'm Polly, a rare gliding bacterium from Manitoba lakes. My enzymes work like sugar scissors. I also carry a protein that catches light.",
+      "chips": [
+        "🛷 Glides, no tail",
+        "✂️ Sugar-snipping enzymes",
+        "🌈 Light-catching pump",
+        "🟠 Orange colours",
+        "🛡️ Metal pumps",
+        "💎 Rarest on the slide"
+      ],
       "facts": [
-        "I glide on surfaces using motor proteins in my outer layers, with no flagellum, the whip-like tail many bacteria use.",
-        "Rhodopsin is a light-sensitive protein, related to one in your eyes; in bacteria it can pump protons to help make energy.",
-        "I have many enzymes that cut decorations such as fucose off complex sugar chains made by algae and other organisms.",
-        "I carry pumps that push out arsenic, heavy metals and the antibiotic tetracycline."
+        "I glide on surfaces using tiny motors in my outer layer. I have no flagellum, the whip-like tail many bacteria use.",
+        "My light catcher is a protein, a bit like one in your eyes. It pumps tiny charged bits to help make energy.",
+        "My enzymes snip small sugar decorations off long sugar chains made by algae and other living things.",
+        "I carry pumps that push out poisons like arsenic and heavy metals. Another pump pushes out an antibiotic, a germ-killing drug."
       ]
     },
     "g912": {
-     "hello": "I'm Polly, the rarest microbe on the Manitoba Lakes slide! I glide along surfaces and nibble the sticky sugar tips off algae slime.",
-     "chips": [
-      "🛷 Gliding mover",
-      "✂️ Sticky-sugar chopper",
-      "🌈 Light pump",
-      "🟠 Carotenoid pigment",
-      "🔍 Rarest on slide"
-     ],
-     "facts": [
-      "I ranked 120th of 120 on the Manitoba Lakes slide; rare microbes still matter, because conditions can change and let them bloom.",
-      "My genome has fucosidases, enzymes that cut fucose sugars off slimy algal and animal glycans, recycling carbon.",
-      "A rhodopsin gene suggests I can use light to pump protons for a bit of extra energy.",
-      "About 78% of my roughly 2,800 genes have unknown jobs, so there's plenty left to discover."
-     ]
+      "hello": "I'm Polly, the rarest microbe on the Manitoba Lakes slide! I glide along surfaces and nibble the sticky sugar tips off algae slime.",
+      "chips": [
+        "🛷 Gliding mover",
+        "✂️ Sticky-sugar chopper",
+        "🌈 Light pump",
+        "🟠 Carotenoid pigment",
+        "🔍 Rarest on slide"
+      ],
+      "facts": [
+        "I ranked 120th of 120 on the Manitoba Lakes slide. Rare microbes still matter, because conditions can change and let them bloom.",
+        "My genome has enzymes that cut fucose, a sugar, off slimy algal and animal sugar coats. That recycles their carbon.",
+        "A rhodopsin gene suggests I can use light to pump protons for a bit of extra energy.",
+        "About 78% of my roughly 2,800 genes have unknown jobs, so there's plenty left to discover."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you move?", "What do you eat?", "Why are you so rare?"],
-    "g58": ["What is rhodopsin and how does it work?", "Why is your name Pollutibacter?", "How do sugar scissors work?"],
+    "k4": [
+      "How do you move?",
+      "What do you eat?",
+      "Why are you so rare?"
+    ],
+    "g58": [
+      "How does your light catcher work?",
+      "Why is your name Pollutibacter?",
+      "How do sugar scissors work?"
+    ],
     "g912": [
-     "Why do scientists care about rare microbes?",
-     "How do you glide without legs?",
-     "What's in algae slime?"
+      "Why do scientists care about rare microbes?",
+      "How do you glide without legs?",
+      "What's in algae slime?"
     ]
   },
   "knowledge": {
@@ -61,9 +82,42 @@
     "unknowns": "Whether Polly's rhodopsin is active in Manitoba lakes is unknown (guess). The role of its PmoA-like protein and serine-pathway genes is unclear (genome). About 78% of its proteins have no known function (genome). Why it is so rare, and what would make it bloom, is not known (guess)."
   },
   "skills": [
-    {"name": "sugar-scissors", "when": "questions about food or enzymes", "how": "k4: my enzymes are like scissors cutting a paper chain. g58: compare enzymes that cut decorations off sugar chains with peeling stickers off a page. g912: describe GH29/GH95 fucosidases and the sequential degradation of complex glycans.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 4 cycling of matter"]},
-    {"name": "rare-biosphere", "when": "questions about being rare or how common it is", "how": "k4: I'm like the one red marble in a big jar. g58: 0.082% means about 1 in 1,200 cells. g912: discuss rank-abundance, the rare biosphere and seed banks of diversity.", "curriculum": ["SCI.K.E.5 variety of organisms", "Gr 10 scientific notation", "B12 biodiversity monitoring"]},
-    {"name": "resistance-pumps", "when": "questions about antibiotics, pollution or metals", "how": "k4: I have pumps to spit out yucky stuff. g58: efflux pumps like bailing water from a boat, and why antibiotic resistance matters. g912: tetracycline MFS efflux, arsenic and metal efflux, and natural reservoirs of resistance genes.", "curriculum": ["Gr 9 antibiotic resistance", "Gr 7 polluted water"]},
-    {"name": "light-helper", "when": "questions about light, colour or rhodopsin", "how": "k4: I catch a little sunshine for a snack. g58: compare rhodopsin to a solar panel and to the rhodopsin in your eyes. g912: proton-pumping rhodopsin, retinal from carotenoids, and photoheterotrophy versus photosynthesis.", "curriculum": ["Gr 7 photosynthesis", "Gr 2 sunlight"]}
+    {
+      "name": "sugar-scissors",
+      "when": "questions about food or enzymes",
+      "how": "k4: my enzymes are like scissors cutting a paper chain. g58: compare enzymes that cut decorations off sugar chains with peeling stickers off a page. g912: describe GH29/GH95 fucosidases and the sequential degradation of complex glycans.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 4 cycling of matter"
+      ]
+    },
+    {
+      "name": "rare-biosphere",
+      "when": "questions about being rare or how common it is",
+      "how": "k4: I'm like the one red marble in a big jar. g58: 0.082% means about 1 in 1,200 cells. g912: discuss rank-abundance, the rare biosphere and seed banks of diversity.",
+      "curriculum": [
+        "SCI.K.E.5 variety of organisms",
+        "Gr 10 scientific notation",
+        "B12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "resistance-pumps",
+      "when": "questions about antibiotics, pollution or metals",
+      "how": "k4: I have pumps to spit out yucky stuff. g58: efflux pumps like bailing water from a boat, and why antibiotic resistance matters. g912: tetracycline MFS efflux, arsenic and metal efflux, and natural reservoirs of resistance genes.",
+      "curriculum": [
+        "Gr 9 antibiotic resistance",
+        "Gr 7 polluted water"
+      ]
+    },
+    {
+      "name": "light-helper",
+      "when": "questions about light, colour or rhodopsin",
+      "how": "k4: I catch a little sunshine for a snack. g58: compare rhodopsin to a solar panel and to the rhodopsin in your eyes. g912: proton-pumping rhodopsin, retinal from carotenoids, and photoheterotrophy versus photosynthesis.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 2 sunlight"
+      ]
+    }
   ]
 }

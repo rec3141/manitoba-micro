@@ -12,11 +12,11 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Parry, a gliding bacterium in Manitoba's bloom lakes. I'm a sugar-chain specialist: pectin, alginate, starch and chitin are all on my menu. Ask me how decomposers eat goo!",
-      "chips": ["🛷 gliding motility", "🍮 pectin and alginate eater", "☀️ rhodopsin light pump", "🦐 chitinase", "✂️ CRISPR virus memory", "💎 polyphosphate store"],
+      "hello": "Hey, I'm Parry, a gliding bacterium in Manitoba's bloom lakes. I'm a sugar-chain specialist: plant jelly, seaweed slime, starch and shell stuff are all on my menu. Ask me how decomposers eat goo!",
+      "chips": ["🛷 glides, no tail", "🍮 plant jelly eater", "☀️ light-powered pump", "🦐 shell-cutting enzyme", "✂️ CRISPR virus memory", "💎 stores phosphorus"],
       "facts": [
-        "Pectin and alginate are long sugar chains in plant cell walls and algae slime. I have enzymes called lyases that cut them into pieces I can absorb.",
-        "Rhodopsin is a light-powered pump that helps me make energy without photosynthesis.",
+        "Pectin is a long sugar chain in plant cell walls, and algae slime has others. My enzymes cut them into pieces I can absorb.",
+        "My light-powered pump, a protein, helps me make energy without photosynthesis.",
         "I carry a CRISPR-associated gene, part of a system that remembers viruses so the cell can fight them next time.",
         "In the Prairie Bloom Lakes slide I am about 0.7% of cells, ranking 36 of 76 microbes."
       ]
@@ -31,9 +31,9 @@
       "🧪 Drug pumps"
      ],
      "facts": [
-      "My genome has lyases that cut pectin and alginate, the gel-forming sugars in plant walls and seaweed, so I help recycle carbon.",
+      "My genome has enzymes that cut pectin and alginate, the gel-forming sugars in plant walls and seaweed, so I help recycle carbon.",
       "A rhodopsin gene suggests I can pump ions with light energy, a simple way to boost my energy without full photosynthesis.",
-      "I can store phosphorus as polyphosphate chains, which matters because extra phosphorus is what fuels algae blooms in Manitoba lakes.",
+      "I can store phosphorus as polyphosphate chains. That matters because extra phosphorus is what fuels green blooms in Manitoba lakes.",
       "Pumps in my membrane push out tetracycline and heavy metals, showing how bacteria naturally carry antibiotic resistance genes."
      ]
     }

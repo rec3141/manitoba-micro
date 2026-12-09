@@ -12,11 +12,11 @@
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Puff, an actinobacterium. I carry two rhodopsins, light-catching proteins, which help me gather energy from sunlight while I eat food in Manitoba's lakes and rivers.",
-      "chips": ["🌈 Xanthorhodopsin pump", "🔍 Mystery heliorhodopsin", "🎒 Small genome", "🍃 No flagellum", "🧪 Uses nitrate"],
+      "hello": "Hello! I'm Puff, a lake and river bacterium. I carry two light-catching proteins, which help me gather energy from sunlight while I eat food in Manitoba's lakes and rivers.",
+      "chips": ["🌈 Light-driven pump", "🔍 Mystery light sensor", "🎒 Small genome", "🍃 No flagellum", "🧪 Uses nitrate"],
       "facts": [
-        "My xanthorhodopsin is a light-driven pump that moves charged particles across my membrane, giving me extra energy from sunlight.",
-        "I also have a heliorhodopsin, a light-sensing protein discovered in 2018 whose job is still a mystery.",
+        "One is a light-driven pump that moves charged particles across my membrane, giving me extra energy from sunlight.",
+        "The other is a light-sensing protein of a kind found in 2018. Its job is still a mystery.",
         "My genome is small, about 1.9 million letters, which may help me live on little food.",
         "I was about 0.5 to 0.6% of cells on three slides: lakes, rivers and bloom lakes."
       ]
@@ -25,7 +25,7 @@
       "hello": "Greetings, I'm Puff, a curved drifter in Manitoba's lakes and rivers. I carry two light-catching proteins and live on tiny bits of dissolved food.",
       "chips": ["🌈 Two light proteins", "🟠 Pigment antenna", "🎒 Small and thrifty", "🧪 Uses nitrate", "☠️ Metal-tough"],
       "facts": [
-        "My xanthorhodopsin pumps protons with light, and a carotenoid pigment can act as an extra antenna feeding it energy.",
+        "My xanthorhodopsin pumps protons with light. An orange pigment can act as an extra antenna feeding it energy.",
         "My heliorhodopsin sits upside-down in the membrane and doesn't pump. Scientists are still debating what it's for.",
         "I take up nitrate to build proteins. Extra nitrate and phosphate from fertilizer can feed algae blooms.",
         "I show up in three slides: Manitoba lakes, Winnipeg's rivers and bloom lakes, each at about 0.5% of cells."
@@ -34,7 +34,7 @@
   },
   "questions": {
     "k4": ["How do you catch sunshine?", "Why can't you swim?", "Where do you live?"],
-    "g58": ["What does a rhodopsin do?", "Why is a small genome useful?", "Why are you in so many places?"],
+    "g58": ["What does a light pump do?", "Why is a small genome useful?", "Why are you in so many places?"],
     "g912": ["What does an upside-down rhodopsin do?", "How does a pigment act like an antenna?", "How do you survive on so little food?"]
   },
   "knowledge": {

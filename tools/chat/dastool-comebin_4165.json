@@ -6,7 +6,7 @@
       "hello": "Hi, I'm Peppy! I'm shaped like a little smile, I float in lakes all over Manitoba, and I love sunshine!",
       "chips": [
         "🙂 Smile-shaped",
-        "🍃 I just drift",
+        "🍃 I just float",
         "☀️ Two light catchers",
         "🗺️ Many lakes",
         "🧪 Secret recipes"
@@ -18,19 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Peppy, a curved drifter from the Actinomycetota, the phylum famous for antibiotic makers. I carry two rhodopsins for using light, and I'm found in lakes across Manitoba and Winnipeg's rivers.",
+      "hello": "Hey, I'm Peppy, a curved drifter from the Actinomycetota, a big group famous for antibiotic makers. I carry two light-catching proteins, and I'm found in lakes across Manitoba and Winnipeg's rivers.",
       "chips": [
         "🙂 Curved cell",
-        "☀️ Two rhodopsins",
+        "☀️ Two light catchers",
         "🍃 Drifter, no flagellum",
         "🧂 Salt-stress shields",
         "🧪 Small molecule genes",
         "🗺️ Lakes across Manitoba"
       ],
       "facts": [
-        "My phylum, Actinomycetota, includes Streptomyces, soil bacteria that make many of our antibiotics.",
-        "I have two rhodopsins. One is a heliorhodopsin, a light-sensing protein discovered in 2018 whose job is still unclear.",
-        "I carry a complete transporter for osmoprotectants, molecules that help cells keep the right amount of water inside.",
+        "My big group, Actinomycetota, includes Streptomyces, soil bacteria that make many of our antibiotics.",
+        "I have two light-catching proteins. One is a light sensor of a kind found in 2018, and its job is still unclear.",
+        "I carry a full set of pumps for molecules that help cells keep the right amount of water inside.",
         "I am most common in the pooled water from lakes across Manitoba, about 6 of every 1,000 cells."
       ]
     },
@@ -45,7 +45,7 @@
       ],
       "facts": [
         "My phylum includes Streptomyces, the source of many antibiotics. My genome holds a few small-molecule recipe genes whose products nobody has tested.",
-        "One of my two rhodopsins is a heliorhodopsin, which may sense light rather than pump ions. I can probably make the retinal both need.",
+        "One of my two light proteins is a heliorhodopsin, which may sense light rather than pump ions. I can probably make the retinal both need.",
         "I import protective molecules that help balance water across my membrane, a cell-level version of homeostasis and osmosis.",
         "I'm about 0.6% of cells in Manitoba's smaller lakes but rarer in Lake Winnipeg and the rivers."
       ]
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "Are you related to antibiotic makers?",
-      "What is a heliorhodopsin for?",
+      "What is your light sensor for?",
       "How do you control water in your cell?"
     ],
     "g912": [

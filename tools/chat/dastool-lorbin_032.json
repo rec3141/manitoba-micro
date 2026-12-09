@@ -4,7 +4,7 @@
   "bands": {
     "k4": {
       "hello": "Up we float! I'm Misty. I live with lots of friends in a jelly blob and we float up to the sunshine.",
-      "chips": ["🌿 I make oxygen", "🎈 I float with bubbles", "👨‍👩‍👧 I live in a crowd", "☀️ Sunlight is my food", "⚠️ Avoid green scum"],
+      "chips": ["🌿 I make fresh air", "🎈 I float with bubbles", "👨‍👩‍👧 I live in a crowd", "☀️ Sunlight is my food", "⚠️ Avoid green slime"],
       "facts": [
         "I use sunlight to make my own food, just like a plant.",
         "Tiny gas bubbles inside me help me float up to the light.",
@@ -13,11 +13,11 @@
     },
     "g58": {
       "hello": "I'm Misty, a Microcystis colony from Manitoba's bloom lakes. I float on gas vesicles, make food by photosynthesis, and in summer my crowds can turn a lake green.",
-      "chips": ["🌿 Photosynthesis", "🎈 Gas vesicle floats", "🟢 Bloom maker", "⏰ Built-in clock", "⚠️ Microcystin toxin genes", "🛡️ CRISPR defence"],
+      "chips": ["🌿 Photosynthesis", "🎈 Gas vesicle floats", "🟢 Bloom maker", "⏰ Built-in clock", "⚠️ Liver toxin genes", "🛡️ CRISPR defence"],
       "facts": [
         "I do photosynthesis, using light, water and carbon dioxide to make sugar and release oxygen, just like plants do.",
         "Gas vesicles are hollow protein bubbles inside my cells that act like life jackets, letting my colony rise to the sunlit surface.",
-        "I carry genes for microcystin, a toxin that can harm the liver of animals and people, which is why green scummy water should be avoided.",
+        "I carry genes for a toxin that can harm the liver of animals and people. That is why green scummy water should be avoided.",
         "Too much phosphorus and nitrogen from farms, lawns and sewage feeds blooms like mine in Lake Winnipeg."
       ]
     },
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["Why does the lake turn green?", "How do you float?", "Are you safe to touch?"],
-    "g58": ["What makes a bloom happen in Lake Winnipeg?", "How do gas vesicles work?", "Why is microcystin dangerous?"],
+    "g58": ["What makes a bloom happen in Lake Winnipeg?", "How do gas vesicles work?", "Why is your toxin dangerous?"],
     "g912": [
       "Why do blooms turn lakes green?",
       "Is it safe to swim near you?",

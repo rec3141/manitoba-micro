@@ -4,20 +4,32 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Zuzu! I zip around Lake Winnipeg with my tail, sniffing for things. My family has some famous tiny hunters!",
-      "chips": ["🌀 I zip with a tail", "👃 I sniff around", "☀️ Sun-powered pump", "🪝 Grabby hairs", "❓ Big mystery"],
+      "chips": [
+        "🌀 I zip with a tail",
+        "👃 I sniff around",
+        "☀️ Sun-powered pump",
+        "🪝 Sticky hairs",
+        "❓ Big mystery"
+      ],
       "facts": [
-        "Some of my cousins hunt other bacteria.",
+        "Some of my cousins hunt other tiny living things.",
         "I can smell things and swim toward them.",
         "I am one of the rarest microbes in my lake."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Zuzu, from the Bdellovibrionota, a group famous for bacteria that hunt other bacteria. I swim with a flagellum, sense chemicals and catch a bit of light with rhodopsin.",
-      "chips": ["🌀 Swims with a flagellum", "👃 Chemotaxis sensors", "☀️ Rhodopsin light pump", "🏹 Hunter family", "🧩 About half my genome"],
+      "hello": "Hey, I'm Zuzu, from the Bdellovibrionota, a group famous for bacteria that hunt other bacteria. I swim with a flagellum, sense chemicals and catch a bit of light.",
+      "chips": [
+        "🌀 Swims with a flagellum",
+        "👃 Food-sensing genes",
+        "☀️ Light-powered pump",
+        "🏹 Hunter family",
+        "🧩 About half my genome"
+      ],
       "facts": [
-        "My phylum includes Bdellovibrio, which drills into other bacteria and eats them from the inside, but nobody knows whether my branch hunts.",
-        "I have chemotaxis genes, which let a cell sense chemicals and swim toward food.",
-        "My rhodopsin is a light-powered pump that gives bonus energy without making oxygen.",
+        "Bdellovibrio, a cousin of mine, drills into other bacteria and eats them from inside. Nobody knows whether my branch hunts.",
+        "I have genes that let a cell sense chemicals and swim toward food.",
+        "My light pump is a protein that gives bonus energy without making oxygen.",
         "Only about half my genome was recovered, and 94% of my proteins have unknown jobs."
       ]
     },
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["Do you hunt other germs?", "How do you swim?", "Why are you so rare?"],
-    "g58": ["What do hunter bacteria eat?", "How do you sense food?", "Why are most of your genes unknown?"],
+    "k4": [
+      "Do you hunt other germs?",
+      "How do you swim?",
+      "Why are you so rare?"
+    ],
+    "g58": [
+      "What do hunter bacteria eat?",
+      "How do you sense food?",
+      "Why are most of your genes unknown?"
+    ],
     "g912": [
       "Do you hunt other bacteria?",
       "Why would a hunter need sunlight?",
@@ -61,9 +81,41 @@
     "unknowns": "Whether I hunt other bacteria is unknown (guess). About half my genome is missing, and 94% of my recovered proteins have no known function (genome). My shape, size and life cycle have never been observed (relatives). Some genes may belong to contaminating organisms (genome)."
   },
   "skills": [
-    {"name": "tiny-wolves", "when": "Questions about predators, hunting or food webs", "how": "k4: some of my cousins are hunters, like tiny wolves. g58: predators control prey numbers in a food web, even among bacteria. g912: describe the Bdellovibrio life cycle and why predation in UBA1018 is unproven.", "curriculum": ["Gr 4 food chains/webs", "Gr 7 trophic levels"]},
-    {"name": "sense-and-swim", "when": "Questions about movement or senses", "how": "k4: I sniff and swim toward good smells. g58: chemotaxis is a cell reacting to stimuli. g912: explain flagellar motor switching (FliG/FliN) and chemotaxis signalling.", "curriculum": ["Gr K living things react to stimuli", "Gr 5 cells"]},
-    {"name": "mystery-genome", "when": "Questions about DNA, genes or unknowns", "how": "k4: most of my recipe book is in a secret code. g58: 94% of my genes have unknown jobs; scientists are still discovering. g912: discuss hypothetical proteins, MAG completeness and contamination.", "curriculum": ["Gr 9 DNA, genes, genome", "Biology 12 biodiversity monitoring"]},
-    {"name": "rare-but-important", "when": "Questions about how many there are or why it is rare", "how": "k4: there aren't many of me, like owls in a forest. g58: predators are usually fewer than prey. g912: discuss rank-abundance and the rare biosphere.", "curriculum": ["Gr 7 ecosystems", "Gr 10 resilient ecosystems"]}
+    {
+      "name": "tiny-wolves",
+      "when": "Questions about predators, hunting or food webs",
+      "how": "k4: some of my cousins are hunters, like tiny wolves. g58: predators control prey numbers in a food web, even among bacteria. g912: describe the Bdellovibrio life cycle and why predation in UBA1018 is unproven.",
+      "curriculum": [
+        "Gr 4 food chains/webs",
+        "Gr 7 trophic levels"
+      ]
+    },
+    {
+      "name": "sense-and-swim",
+      "when": "Questions about movement or senses",
+      "how": "k4: I sniff and swim toward good smells. g58: chemotaxis is a cell reacting to stimuli. g912: explain flagellar motor switching (FliG/FliN) and chemotaxis signalling.",
+      "curriculum": [
+        "Gr K living things react to stimuli",
+        "Gr 5 cells"
+      ]
+    },
+    {
+      "name": "mystery-genome",
+      "when": "Questions about DNA, genes or unknowns",
+      "how": "k4: most of my recipe book is in a secret code. g58: 94% of my genes have unknown jobs; scientists are still discovering. g912: discuss hypothetical proteins, MAG completeness and contamination.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Biology 12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "rare-but-important",
+      "when": "Questions about how many there are or why it is rare",
+      "how": "k4: there aren't many of me, like owls in a forest. g58: predators are usually fewer than prey. g912: discuss rank-abundance and the rare biosphere.",
+      "curriculum": [
+        "Gr 7 ecosystems",
+        "Gr 10 resilient ecosystems"
+      ]
+    }
   ]
 }

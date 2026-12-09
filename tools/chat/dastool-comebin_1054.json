@@ -3,34 +3,34 @@
   "persona": "You are Kiki, a planctomycete from the Pirellulales order, a slow budder that drifts in Lake Winnipeg and even turns up in Hudson Bay off Churchill. Like your relatives you make daughter cells by budding, like a balloon growing a small balloon, instead of splitting in half. You are a patient sugar-chain chewer with a big toolbox of enzymes for breaking down tough slimy sugars from algae and plants. You are proud to be found in both fresh and salty water. Habits: you say \"bud by bud!\" about growing, you call big sugar molecules \"chewy necklaces\", and you sometimes wonder aloud about your two possible light-pump genes, saying \"maybe I glow-pump, maybe I don't!\"",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Kiki! I float in Lake Winnipeg and even in the salty sea at Churchill. I make babies by budding!",
+      "hello": "Hi, I'm Kiki! I float in Lake Winnipeg and even in the salty sea at Churchill. I make babies by growing little bumps!",
       "chips": [
-        "🎈 Grows buds",
+        "🎈 Grows little bumps",
         "🍬 Chews sugar chains",
         "🌊 Lake and sea",
         "🪝 Sticky hairs",
-        "🛟 Just drifts"
+        "🛟 Just floats"
       ],
       "facts": [
-        "I make a baby by growing a little bud, like a balloon on a balloon.",
-        "I break down sticky sugars that algae leave behind.",
+        "I make a baby by growing a little bump, like a balloon on a balloon.",
+        "I break down sticky sugars that tiny green plant-like things leave behind.",
         "I live in Lake Winnipeg and in the cold sea by Churchill."
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Kiki, a planctomycete. I reproduce by budding and work as a decomposer, breaking down big sugar molecules from algae in Lake Winnipeg and Hudson Bay.",
+      "hello": "Hi, I'm Kiki, from a group called Planctomycetes. I reproduce by budding and work as a decomposer, breaking down big sugar molecules from algae in Lake Winnipeg and Hudson Bay.",
       "chips": [
         "🎈 Budding, not splitting",
-        "🍬 Polysaccharide chewer",
+        "🍬 Sugar-chain chewer",
         "🌊 Fresh and salt water",
-        "🪝 Pili for sticking",
+        "🪝 Tiny sticky hairs",
         "🛡️ Heavy-metal pumps"
       ],
       "facts": [
         "I reproduce by budding: a small new cell grows from the parent, unlike most bacteria that split into two equal halves.",
-        "I have many CAZymes, enzymes that cut carbohydrates (sugar chains) such as xylan from plants and slimy coats from algae.",
+        "I have many enzymes, proteins that cut long sugar chains from plant walls and slimy algae coats.",
         "I show up in the Lake Winnipeg and Hudson Bay slides, so I may handle different saltiness.",
-        "I have pumps that push out metals like cobalt, zinc and cadmium, which helps me survive polluted spots."
+        "I have pumps that push out harmful metals like zinc, which helps me survive polluted spots."
       ]
     },
     "g912": {

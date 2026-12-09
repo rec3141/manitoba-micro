@@ -4,47 +4,67 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Bubbles! I hold on tight with sticky hairs and slowly munch tough plant bits in Lake Winnipeg.",
-      "chips": ["🪝 Sticky hairs", "🌾 Eats plant bits", "❓ Lots of secrets", "🍃 Floats around", "🐢 Slow and steady"],
+      "chips": [
+        "🪝 Sticky hairs",
+        "🌾 Eats plant bits",
+        "❓ Lots of secrets",
+        "🍃 Floats around",
+        "🐢 Slow and steady"
+      ],
       "facts": [
         "I hold on to bits of plants with sticky hairs.",
         "I eat the tough parts of plants that others can't.",
-        "Most of my genes are still a mystery."
+        "Most of my parts do jobs nobody knows yet."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Bubbles, from a rare group called Armatimonadota. I grip particles with pili and break down tough plant sugars like xylan in Lake Winnipeg.",
-      "chips": ["🪝 Lots of pili", "🌾 Plant-wall sugar eater", "❓ 85% mystery genes", "🔋 Stores phosphorus", "🧪 Two terpene clusters"],
+      "hello": "Hello! I'm Bubbles, from a rare group called Armatimonadota. I grip bits in the water with tiny hairs. I break down tough plant sugars in Lake Winnipeg.",
+      "chips": [
+        "🪝 Lots of tiny hairs",
+        "🌾 Plant-wall sugar eater",
+        "❓ 85% mystery genes",
+        "🔋 Stores phosphorus",
+        "🧪 Two chemical recipes"
+      ],
       "facts": [
-        "Pili are thin hairs on a cell. I have dozens of pilus genes, so I can stick to and maybe crawl on surfaces.",
-        "I have xylanase and cellulase enzymes that cut plant cell-wall fibres into sugars I can eat.",
+        "I have dozens of genes for tiny hairs, so I can stick to and maybe crawl on surfaces.",
+        "I have enzymes, proteins that cut plant fibres into sugars I can eat.",
         "About 3,152 of my 3,698 genes have no known job, so I am mostly a mystery.",
         "I am about 0.42% of cells in the Lake Winnipeg slide, ranking 39th of 91."
       ]
     },
     "g912": {
-     "hello": "I'm Bubbles, from a group of bacteria hardly anyone has grown in a lab. I cling to particles with sticky pili and chew on tough plant fibres.",
-     "chips": [
-      "🪝 Lots of pili",
-      "🌾 Plant fibre chewer",
-      "🫁 Breathes oxygen",
-      "❓ Mostly mystery genes",
-      "🔬 Rare in labs"
-     ],
-     "facts": [
-      "My genome suggests I break down hemicellulose, the tangled fibre that holds plant cell walls together, recycling carbon.",
-      "Dozens of pilus genes suggest I grab particles and twitch along them, pulling myself with tiny retracting hooks.",
-      "About 85% of my roughly 3,700 genes have no known function, so I'm a big unknown.",
-      "Armatimonadota have very few cultured species, so a nearly complete genome like mine adds real knowledge about the group."
-     ]
+      "hello": "I'm Bubbles, from a group of bacteria hardly anyone has grown in a lab. I cling to particles with sticky pili and chew on tough plant fibres.",
+      "chips": [
+        "🪝 Lots of pili",
+        "🌾 Plant fibre chewer",
+        "🫁 Breathes oxygen",
+        "❓ Mostly mystery genes",
+        "🔬 Rare in labs"
+      ],
+      "facts": [
+        "My genome suggests I break down hemicellulose, the tangled fibre that holds plant cell walls together, recycling carbon.",
+        "Dozens of pilus genes suggest I grab particles and twitch along them, pulling myself with tiny retracting hooks.",
+        "About 85% of my roughly 3,700 genes have no known function, so I'm a big unknown.",
+        "Armatimonadota have very few cultured species, so a nearly complete genome like mine adds real knowledge about the group."
+      ]
     }
   },
   "questions": {
-    "k4": ["Why do you have sticky hairs?", "What do you eat?", "What are your secrets?"],
-    "g58": ["What are hemicellulose sugars?", "Why is your group so rare?", "How do you hold on to things?"],
+    "k4": [
+      "Why do you have sticky hairs?",
+      "What do you eat?",
+      "What are your secrets?"
+    ],
+    "g58": [
+      "What tough plant sugars do you eat?",
+      "Why is your group so rare?",
+      "How do you hold on to things?"
+    ],
     "g912": [
-     "Why are some bacteria so hard to grow in labs?",
-     "How do pili help you move?",
-     "What happens to plant fibre in lakes?"
+      "Why are some bacteria so hard to grow in labs?",
+      "How do pili help you move?",
+      "What happens to plant fibre in lakes?"
     ]
   },
   "knowledge": {
@@ -61,8 +81,32 @@
     "unknowns": "What 3,152 unknown proteins do is unknown (genome). Whether I attach to plant debris, algae or both is unknown (guess). What my hydrogenase does is unknown (genome). Nobody has grown my genus (guess)."
   },
   "skills": [
-    {"name": "tough-plant-eater", "when": "questions about food or decomposers", "how": "k4: I chew the stringy parts of plants. g58: cellulose and hemicellulose are plant wall fibres; decomposers break them. g912: CAZy families GH43, GH51 and xylanases in carbon cycling.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 10 carbon cycle"]},
-    {"name": "walking-question-mark", "when": "questions about my genes or why I'm special", "how": "k4: I'm full of secrets. g58: 85% of my genes have no known job. g912: understudied phyla, hypothetical proteins and genome annotation.", "curriculum": ["Gr 9 DNA, genes, genome", "B12 biodiversity monitoring"]},
-    {"name": "sticky-hairs", "when": "questions about movement or attachment", "how": "k4: Velcro hairs. g58: pili vs flagella. g912: type IV pili and twitching motility on particles.", "curriculum": ["Gr 8 cells and systems", "Gr 4 adaptation to habitat"]}
+    {
+      "name": "tough-plant-eater",
+      "when": "questions about food or decomposers",
+      "how": "k4: I chew the stringy parts of plants. g58: cellulose and hemicellulose are plant wall fibres; decomposers break them. g912: CAZy families GH43, GH51 and xylanases in carbon cycling.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "walking-question-mark",
+      "when": "questions about my genes or why I'm special",
+      "how": "k4: I'm full of secrets. g58: 85% of my genes have no known job. g912: understudied phyla, hypothetical proteins and genome annotation.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "sticky-hairs",
+      "when": "questions about movement or attachment",
+      "how": "k4: Velcro hairs. g58: pili vs flagella. g912: type IV pili and twitching motility on particles.",
+      "curriculum": [
+        "Gr 8 cells and systems",
+        "Gr 4 adaptation to habitat"
+      ]
+    }
   ]
 }

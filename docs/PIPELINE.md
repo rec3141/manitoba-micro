@@ -128,6 +128,23 @@ rhodopsins, nitrogenase, amo/pmo, Dsr, gas vesicles, flagella, pili, …), map s
 Output: `js/data-real.js` (`window.MM_REAL = {taxa, samples}`) plus local `tools/data/<dataset>/slides.tsv` and
 `slide_members.tsv`. Check new lineages: if a common genus looks wrong (shape, motility), add a `GENUS`/`FAMILY_MORPH` rule.
 
+### What is left off the slides
+
+`build_slides.py` drops three kinds of bin before it draws a slide (sample clustering is unchanged; each slide's
+profile is renormalised without them):
+
+- **Viral bins:** half or more of the bin's DNA on contigs geNomad calls viral (`mge/genomad/virus_summary.tsv`).
+  Run `tools/viral_frac.py <mag_dir> <bin dirs...>` on Grex and save the output as `tools/data/<dataset>/mag_viral.tsv`.
+  CheckM2 can score phage and giant-virus bins as 50–70% complete, so they pass dereplication (79 marine Binette bins).
+- **Eukaryote bins:** half or more of the bin's DNA on contigs Tiara calls eukaryotic (`eukaryotic/tiara/tiara_output.tsv`).
+  Run `tools/euk_frac.py` the same way and save `tools/data/<dataset>/mag_euk.tsv`. Tiara also calls giant-virus contigs
+  eukaryotic, so the viral screen runs first.
+- **Hand-picked contaminants:** `tools/exclude_mags.json`, one line per MAG with the reason (e.g. *Cutibacterium acnes*).
+
+**Future:** include high-quality eukaryote bins (algae, protists) as their own creatures, rather than excluding them.
+That needs a eukaryote-aware quality score (BUSCO, compleasm or EukCC; none is in the danaSeq container yet), eukaryote
+cartoons, and a brief for their chat text. The marine data has a few candidates (e.g. a 33 Mb bin, `dastool-comebin_4527`).
+
 ## 7. Dossiers and chat text (Opus agents)
 
 ```bash

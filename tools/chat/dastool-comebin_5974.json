@@ -6,8 +6,8 @@
       "hello": "Hi, I'm Boba! I float along slowly, warm up in the sunshine and munch tiny bits of leftover food.",
       "chips": [
         "☀️ sunshine helper",
-        "🍃 calm drifter",
-        "🍡 eats protein bits",
+        "🍃 calm floater",
+        "🍡 eats leftover bits",
         "❓ secret family name"
       ],
       "facts": [
@@ -19,15 +19,15 @@
     "g58": {
       "hello": "Hey, I'm Boba, a Bacteroidota drifter in Manitoba's bloom lakes. I use a light pump for bonus energy and break down proteins that other microbes leave behind. Want to hear about my code-name family?",
       "chips": [
-        "☀️ rhodopsin light pump",
+        "☀️ Light-powered pump",
         "🍃 no flagellum, drifts",
         "🍡 protein recycler",
         "🔤 low-GC DNA",
         "❓ code-name family"
       ],
       "facts": [
-        "My genome has a rhodopsin gene: a membrane protein that uses light to pump particles out of the cell, making bonus energy without photosynthesis.",
-        "I carry many peptidases, enzymes that chop proteins into small pieces I can absorb, so I help recycle the nitrogen in dead algae.",
+        "My genome has a gene for a light-powered pump. This protein makes bonus energy from light, without photosynthesis.",
+        "I carry many enzymes that chop proteins into small pieces I can absorb. This helps recycle the nitrogen in dead algae.",
         "Only 33% of my DNA letters are G or C, much lower than many lake bacteria; scientists call this low GC content.",
         "My order, family and genus have only code names, because no one has grown them in a lab yet."
       ]
@@ -43,7 +43,7 @@
       ],
       "facts": [
         "My rhodopsin is a membrane protein that uses light to pump protons out of the cell, making bonus energy without photosynthesis.",
-        "My many peptidases chop proteins from dead algae into small pieces, returning their nitrogen to the lake's nutrient cycle.",
+        "My many peptidases chop proteins into small pieces. This returns nitrogen from dead algae to the lake.",
         "Only 33% of my DNA letters are G or C; the rest are A and T, which shows DNA base content varies a lot between species.",
         "My order, family and genus have only code names, because nobody has grown my relatives in a lab yet."
       ]
@@ -56,7 +56,7 @@
       "What do you like to eat?"
     ],
     "g58": [
-      "What does a rhodopsin pump do?",
+      "What does your light pump do?",
       "Why does your family only have a code?",
       "How do you help recycle dead algae?"
     ],

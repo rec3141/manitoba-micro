@@ -4,20 +4,32 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Fizz! I float along Winnipeg's rivers. Scientists hardly know anything about my family yet!",
-      "chips": ["🍃 I just float", "❓ mystery microbe", "🍬 I eat sugars", "🧡 maybe orange", "🌊 Red River home"],
+      "chips": [
+        "🍃 I just float",
+        "❓ mystery microbe",
+        "🍬 I eat sugars",
+        "🧡 maybe orange",
+        "🌊 Red River home"
+      ],
       "facts": [
         "I have no tail, so the river carries me around.",
-        "Most of my genes are a mystery, even to scientists.",
+        "Most of my parts do jobs nobody knows, even scientists.",
         "I save extra food inside me for later, like a lunchbox."
       ]
     },
     "g58": {
       "hello": "Hi! I'm Fizz, from a bacterial group so little-studied it only has code names. I drift in Winnipeg's rivers, breathe oxygen and eat sugars. Most of my genes are still unsolved puzzles.",
-      "chips": ["🍃 drifter, no flagellum", "❓ code-name family", "🫁 breathes oxygen", "🍬 stores glycogen", "🧡 carotenoid genes"],
+      "chips": [
+        "🍃 drifter, no flagellum",
+        "❓ code-name family",
+        "🫁 breathes oxygen",
+        "🍬 stores sugar",
+        "🧡 orange colour genes"
+      ],
       "facts": [
         "My family is called UBA961, a code name, because scientists know it only from DNA found in the environment, not from growing it in a lab.",
-        "I respire: like you, I use oxygen to release energy from food, using enzymes such as cytochrome c oxidase.",
-        "I can store sugar as glycogen, a starch-like energy reserve that I can break down when food is scarce.",
+        "Like you, I use oxygen to release energy from food.",
+        "I can store sugar as a starch-like reserve that I break down when food is scarce.",
         "I am rare: about 0.16% of cells in the Winnipeg Rivers samples, ranked 114th of 136."
       ]
     },
@@ -33,14 +45,22 @@
       "facts": [
         "About 85% of my proteins have no known function. My family is known only from environmental DNA, never grown in a lab.",
         "Like you, I respire: my genome holds a full electron transport chain that passes electrons to oxygen to make ATP.",
-        "My genome suggests I can make carotenoids, possibly astaxanthin, the same red-orange pigment that colours salmon and flamingos.",
-        "I carry arsenate reductase and an arsenic pump, tools relatives use to survive arsenic, a toxic element found naturally in some rocks and groundwater."
+        "My genome suggests I can make carotenoids, orange pigments. One may be the red-orange pigment that colours salmon and flamingos.",
+        "I carry a protein and a pump that relatives use to survive arsenic, a toxic element found naturally in some rocks and groundwater."
       ]
     }
   },
   "questions": {
-    "k4": ["Why don't scientists know about you?", "How do you get around?", "What do you eat?"],
-    "g58": ["What does a code-name family mean?", "How can you live without moving?", "Why is most of your genome unknown?"],
+    "k4": [
+      "Why don't scientists know about you?",
+      "How do you get around?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "What does a code-name family mean?",
+      "How can you live without moving?",
+      "Why is most of your genome unknown?"
+    ],
     "g912": [
       "How do scientists study microbes nobody can grow?",
       "Why would a bacterium make red pigment?",
@@ -61,8 +81,34 @@
     "unknowns": "Almost everything about Fizz is unknown: its shape, colour, partners and growth rate have never been observed (guess). Because contamination is 7.6%, some genes in this MAG may belong to another microbe (genome). About 85% of its proteins have no known function, more than most river bacteria in the game (genome). Whether it really makes astaxanthin is unconfirmed (genome)."
   },
   "skills": [
-    {"name": "mystery-microbe", "when": "who are you, what is your name, why don't we know you", "how": "k4: a new animal nobody has named yet. g58: explain that most microbes have never been grown in a lab and are known only from DNA, so they get code names like UBA961. g912: discuss metagenomics, the 'uncultured majority' and how GTDB names new groups.", "curriculum": ["SCI.K.E.5 variety of organisms", "Gr 6 taxonomy", "6-1-05 classification changes with new evidence", "Biology 12 biodiversity monitoring"]},
-    {"name": "go-with-the-flow", "when": "how do you move", "how": "k4: a leaf floating down a river. g58: compare Fizz (no flagellum) with a swimmer that has a spinning tail. g912: discuss the trade-off between motility genes and genome size.", "curriculum": ["SCI.K.E.4 living things", "Gr 4 adaptation to habitat"]},
-    {"name": "clean-sample-check", "when": "how do scientists know, accuracy, mistakes", "how": "k4: sorting mixed-up puzzle pieces. g58: a genome assembled from mixed DNA can have a few wrong pieces; 7.6% contamination means be careful. g912: completeness vs contamination, MIMAG quality standards.", "curriculum": ["Gr 9 DNA, genes, genome", "SCI.K.D.1 asking questions"]}
+    {
+      "name": "mystery-microbe",
+      "when": "who are you, what is your name, why don't we know you",
+      "how": "k4: a new animal nobody has named yet. g58: explain that most microbes have never been grown in a lab and are known only from DNA, so they get code names like UBA961. g912: discuss metagenomics, the 'uncultured majority' and how GTDB names new groups.",
+      "curriculum": [
+        "SCI.K.E.5 variety of organisms",
+        "Gr 6 taxonomy",
+        "6-1-05 classification changes with new evidence",
+        "Biology 12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "go-with-the-flow",
+      "when": "how do you move",
+      "how": "k4: a leaf floating down a river. g58: compare Fizz (no flagellum) with a swimmer that has a spinning tail. g912: discuss the trade-off between motility genes and genome size.",
+      "curriculum": [
+        "SCI.K.E.4 living things",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "clean-sample-check",
+      "when": "how do scientists know, accuracy, mistakes",
+      "how": "k4: sorting mixed-up puzzle pieces. g58: a genome assembled from mixed DNA can have a few wrong pieces; 7.6% contamination means be careful. g912: completeness vs contamination, MIMAG quality standards.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "SCI.K.D.1 asking questions"
+      ]
+    }
   ]
 }

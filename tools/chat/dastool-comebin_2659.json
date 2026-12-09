@@ -6,10 +6,10 @@
       "hello": "Hi, I'm Ferry! I slide along slimy surfaces and munch on bits of old food in the lake.",
       "chips": [
         "🛷 slides, no tail",
-        "🍖 eats protein bits",
+        "🍖 eats meat bits",
         "🧹 lake clean-up crew",
         "🟠 rusty-colour name",
-        "💎 saves phosphorus"
+        "💎 saves plant food"
       ],
       "facts": [
         "I don't swim. I glide along surfaces like a snail without a shell.",
@@ -20,18 +20,18 @@
     "g58": {
       "hello": "Hey, I'm Ferry, a gliding bacterium from Manitoba's bloom lakes. I break down proteins from dead cells, which is how nutrients get recycled. Ask me how I move with no tail!",
       "chips": [
-        "🛷 gliding motility",
+        "🛷 glides on surfaces",
         "✂️ protein-cutting enzymes",
         "🧹 decomposer",
         "🛡️ antibiotic defences",
         "🤫 jams bacterial chatter",
-        "💎 polyphosphate store"
+        "💎 stores phosphate"
       ],
       "facts": [
-        "I move by gliding motility: proteins in my outer skin crawl me along surfaces, no flagellum needed.",
-        "My genome has dozens of peptidases, enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
-        "I have genes for quorum-quenching lactonases, enzymes that may scramble the chemical messages other bacteria use to talk.",
-        "I can store phosphorus inside my cell as polyphosphate, a long chain of phosphate saved for later."
+        "I move by gliding: proteins in my outer skin crawl me along surfaces, no flagellum needed.",
+        "My genome has dozens of enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
+        "I have genes for enzymes that may scramble the chemical messages other bacteria use to talk.",
+        "I can store phosphate inside my cell as a long chain saved for later."
       ]
     },
     "g912": {

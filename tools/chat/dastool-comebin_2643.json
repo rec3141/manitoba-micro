@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Dot! I zip around Lake Winnipeg. Most of my secrets are still a mystery, even to scientists!",
-      "chips": ["⚡ Zippy swimmer", "🪝 Grabby hooks", "👃 Sniffs around", "❓ Full of mysteries", "🏞️ Lake Winnipeg"],
+      "chips": [
+        "⚡ Zippy swimmer",
+        "🪝 Sticky hooks",
+        "👃 Sniffs around",
+        "❓ Full of mysteries",
+        "🏞️ Lake Winnipeg"
+      ],
       "facts": [
         "I have a curved body and a spinning tail to zip around.",
         "Scientists don't know what most of my parts do yet.",
@@ -12,39 +18,53 @@
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Dot, an Oligoflexia bacterium from Lake Winnipeg. My cousin Bdellovibrio hunts other bacteria. I swim and have grappling pili, but whether I hunt is still a mystery!",
-      "chips": ["⚡ Flagellum darter", "🪝 Pili grappling hooks", "👃 Partial chemotaxis", "❓ 91% mystery proteins", "🏞️ Lake Winnipeg"],
+      "hello": "Hi, I'm Dot, an Oligoflexia bacterium from Lake Winnipeg. My cousin Bdellovibrio hunts other bacteria. I swim and have hook-like hairs, but whether I hunt is still a mystery!",
+      "chips": [
+        "⚡ Flagellum darter",
+        "🪝 Hook-like hairs",
+        "👃 Some steering genes",
+        "❓ 91% mystery proteins",
+        "🏞️ Lake Winnipeg"
+      ],
       "facts": [
         "About 91% of my proteins are 'hypothetical', meaning scientists cannot match them to any known job.",
-        "I have a flagellum for swimming and part of a chemotaxis system for steering toward chemicals.",
-        "My phylum includes predators that eat other bacteria, but my own lifestyle has never been studied.",
+        "I have a flagellum for swimming and part of a system for steering toward chemicals.",
+        "My big group includes hunters that eat other bacteria, but my own lifestyle has never been studied.",
         "In the Lake Winnipeg slide's water I am rare, about 0.2% of cells, ranking 78th of 91."
       ]
     },
     "g912": {
-     "hello": "I'm Dot, a real mystery microbe. Over nine out of ten of my genes do jobs nobody has figured out yet, so studying me is like exploring an unmapped island.",
-     "chips": [
-      "❓ 91% mystery genes",
-      "⚡ Swims and steers",
-      "🪝 Grabby pili",
-      "🫧 Hydrogen tinkerer",
-      "🧪 Odd fatty molecule"
-     ],
-     "facts": [
-      "My genome has about 4,100 genes, and 91% of them code for proteins with no known job, which shows how much biology is still undiscovered.",
-      "I seem to have a flagellum and chemotaxis genes, so I can swim and steer toward food, like following a smell.",
-      "I carry a hydrogenase, an enzyme that splits or makes hydrogen gas, hinting I can use hydrogen as an energy source.",
-      "My relatives in the Bdellovibrionota include bacteria that hunt other bacteria, but nobody knows yet whether my group does too."
-     ]
+      "hello": "I'm Dot, a real mystery microbe. Over nine out of ten of my genes do jobs nobody has figured out yet, so studying me is like exploring an unmapped island.",
+      "chips": [
+        "❓ 91% mystery genes",
+        "⚡ Swims and steers",
+        "🪝 Grabby pili",
+        "🫧 Hydrogen tinkerer",
+        "🧪 Odd fatty molecule"
+      ],
+      "facts": [
+        "My genome has about 4,100 genes, and 91% of them code for proteins with no known job, which shows how much biology is still undiscovered.",
+        "I seem to have a flagellum and chemotaxis genes, so I can swim and steer toward food, like following a smell.",
+        "I carry a hydrogenase, an enzyme that splits or makes hydrogen gas, hinting I can use hydrogen as an energy source.",
+        "My relatives in the Bdellovibrionota include bacteria that hunt other bacteria, but nobody knows yet whether my group does too."
+      ]
     }
   },
   "questions": {
-    "k4": ["Do you eat other germs?", "How do you move?", "What are your secrets?"],
-    "g58": ["Why are most of your proteins a mystery?", "Are you related to bacteria hunters?", "How do you steer?"],
+    "k4": [
+      "Do you eat other germs?",
+      "How do you move?",
+      "What are your secrets?"
+    ],
+    "g58": [
+      "Why are most of your proteins a mystery?",
+      "Are you related to bacteria hunters?",
+      "How do you steer?"
+    ],
     "g912": [
-     "How can scientists study genes with no known job?",
-     "Are you a hunter like your cousins?",
-     "What would you do with hydrogen gas?"
+      "How can scientists study genes with no known job?",
+      "Are you a hunter like your cousins?",
+      "What would you do with hydrogen gas?"
     ]
   },
   "knowledge": {
@@ -65,19 +85,30 @@
       "name": "microbial-dark-matter",
       "when": "questions about what scientists know, or 'what do you do?'",
       "how": "k4: Dot is a mystery box nobody has opened. g58: 91% of Dot's proteins have no known job; how would you find out? g912: hypothetical proteins, cultivation bias, and how metagenomics discovers new lineages.",
-      "curriculum": ["K everyone can ask questions", "Gr 6 system changes as new evidence comes to light", "12 Bio biodiversity monitoring"]
+      "curriculum": [
+        "K everyone can ask questions",
+        "Gr 6 system changes as new evidence comes to light",
+        "12 Bio biodiversity monitoring"
+      ]
     },
     {
       "name": "hunter-cousin",
       "when": "questions about predators or Dot's relatives",
       "how": "k4: Dot's cousin catches other germs; does Dot? Nobody knows yet. g58: compare Dot's genes with Bdellovibrio's tool kit (flagellum, pili, wall-cutting enzymes). g912: discuss what evidence would prove predation, and why gene presence alone is not proof.",
-      "curriculum": ["Gr 4 food chains/webs", "Gr 6 taxonomy and family resemblance", "7-1 Interactions within Ecosystems"]
+      "curriculum": [
+        "Gr 4 food chains/webs",
+        "Gr 6 taxonomy and family resemblance",
+        "7-1 Interactions within Ecosystems"
+      ]
     },
     {
       "name": "incomplete-recipe-book",
       "when": "questions about Dot's DNA or missing genes",
       "how": "k4: Dot's recipe book is missing some pages. g58: 75% complete means a quarter of genes may be missing. g912: completeness, contamination, contigs and N50 (25 kb), and why absence claims are weak here.",
-      "curriculum": ["Gr 9 DNA, genes, genome", "12 Bio DNA structure"]
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "12 Bio DNA structure"
+      ]
     }
   ]
 }

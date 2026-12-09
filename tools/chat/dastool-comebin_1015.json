@@ -18,19 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Bean, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer with dozens of sugar-cutting enzymes, and I can turn nitrous oxide, a greenhouse gas, into plain nitrogen gas.",
+      "hello": "Hey, I'm Bean, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer with dozens of sugar-cutting enzymes. I can also turn laughing gas, which traps heat, into plain nitrogen gas.",
       "chips": [
         "🛷 Glider, no flagellum",
-        "🦐 Chitin chewer",
+        "🦐 Shell chewer",
         "🍂 Pectin breaker",
         "🌍 Greenhouse gas fixer",
         "⚡ Can use hydrogen gas",
         "🌊 Rare river dweller"
       ],
       "facts": [
-        "Chitin is the tough material in the shells of tiny crustaceans and insects. I carry chitinase enzymes that cut it into sugars I can eat.",
-        "Nitrous oxide (N2O) traps heat about 300 times better than carbon dioxide. My nosZ enzyme turns it into nitrogen gas, which is harmless.",
-        "I have no flagellum (a whip-like tail). My gliding genes let me slide along surfaces like leaves and sediment.",
+        "The shells of tiny shrimp-like animals and insects are made of tough stuff. My enzymes cut it into sugars I can eat.",
+        "Laughing gas (N2O) traps heat about 300 times better than carbon dioxide. One of my enzymes turns it into harmless nitrogen gas.",
+        "I have no flagellum (a whip-like tail). My gliding genes let me slide along surfaces like leaves and mud.",
         "I am rare: in Winnipeg river samples I was only about 2 of every 1,000 cells."
       ]
     },
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "How can a bacterium help fight climate change?",
-      "What is chitin and who makes it?",
+      "What are bug shells made of?",
       "Why are you so rare in the river?"
     ],
     "g912": [

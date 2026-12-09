@@ -18,23 +18,23 @@
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Ponny, a curved Pontimonas actinobacterium. I'm rare in Winnipeg's rivers, and I use a rhodopsin to get bonus energy from sunlight.",
+      "hello": "Hello! I'm Ponny, a curved Pontimonas bacterium. I'm rare in Winnipeg's rivers, and I use a light pump to get bonus energy from sunlight.",
       "chips": [
         "🫘 curved rod",
-        "🌈 rhodopsin",
+        "🌈 light pump",
         "🌊 sea-named genus",
         "🔍 rank 125 of 136",
         "🧲 iron collector"
       ],
       "facts": [
-        "Rhodopsins are light-catching proteins that pump charged particles, helping me make energy without photosynthesis.",
+        "My light-catching protein pumps charged particles, helping me make energy without photosynthesis.",
         "The name Pontimonas comes from the Greek word for sea, and known relatives come from salty water.",
         "I make up only 0.13% of cells in Winnipeg river samples, so I am rare there.",
         "My genome is small, about 1.2 million DNA letters in this bin."
       ]
     },
     "g912": {
-      "hello": "Hi, I'm Ponny! I'm a curved little actinobacterium with a sea-themed name, drifting in Winnipeg's rivers and catching sunlight with a rhodopsin pump.",
+      "hello": "Hi, I'm Ponny! I'm a curved little actinobacterium with a sea-themed name, drifting in Winnipeg's rivers and catching sunlight with a light-driven pump.",
       "chips": [
         "🫘 Curved like a comma",
         "🌈 Sunlight pump",
@@ -43,7 +43,7 @@
       ],
       "facts": [
         "Pontimonas comes from the Greek for sea, and known relatives live in salty water, so I may be part of a freshwater branch of the genus.",
-        "My rhodopsin uses light to pump protons, helping me make ATP without photosynthesis, a common trick among small water Actinobacteria.",
+        "My rhodopsin uses light to pump protons. That helps me make ATP, the cell's energy currency, without photosynthesis, a common trick among small water Actinobacteria.",
         "I have very few sugar-breaking enzymes, so I probably live on small dissolved molecules rather than big polymers.",
         "I make up only about 0.13% of cells in Winnipeg's river samples, 125th of 136 microbes there."
       ]
@@ -57,7 +57,7 @@
     ],
     "g58": [
       "Why is a sea microbe in a river?",
-      "What is a rhodopsin?",
+      "How does your light pump work?",
       "Why are you so rare?"
     ],
     "g912": [

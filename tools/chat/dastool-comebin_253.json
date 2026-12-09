@@ -8,17 +8,17 @@
         "🎒 I pack light",
         "🌈 sun catcher",
         "🍃 I float along",
-        "📒 virus memory",
-        "🍬 I eat algae sugar"
+        "📒 germ memory",
+        "🍬 I eat plant sugar"
       ],
       "facts": [
         "I have a short instruction book, so I travel light.",
         "I catch sunshine to help me get energy.",
-        "I remember viruses so I can fight them next time."
+        "I remember germs that attack me, so I can fight them next time."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Rhodi, a Rhodoluna from Manitoba lakes. My genome is small and streamlined, I catch light with a rhodopsin, and I carry a CRISPR system to fight viruses.",
+      "hello": "Hey, I'm Rhodi, a Rhodoluna from Manitoba lakes. My genome is small and streamlined, I catch light with a special protein, and I carry a CRISPR system to fight viruses.",
       "chips": [
         "🎒 Streamlined genome",
         "🌈 Actinorhodopsin",
@@ -29,9 +29,9 @@
       ],
       "facts": [
         "My genome is only about 1.3 million DNA letters, small for a free-living bacterium; this is called genome streamlining.",
-        "A rhodopsin is a light-catching protein that pumps particles to help make energy, like a tiny solar charger.",
+        "I have a light-catching protein that pumps particles to help make energy, like a tiny solar charger.",
         "CRISPR is a bacterial immune system: I save bits of virus DNA so I can recognize and cut that virus next time.",
-        "I have enzymes for laminarin and starch, which are sugars stored by algae."
+        "I have enzymes for starch and another sugar, both stored by algae."
       ]
     },
     "g912": {
@@ -47,14 +47,14 @@
         "My genome is only about 1.3 million letters; streamlined bacteria lose unneeded genes, which may save energy in nutrient-poor water.",
         "CRISPR stores snippets of virus DNA so my cell can recognize and cut that virus next time, the same system adapted for gene editing.",
         "Freshwater Rhodoluna relatives are known to carry actinorhodopsins, light-driven proton pumps that add energy without fixing carbon.",
-        "My enzymes can cut laminarin and starch, the energy stores of algae, linking me to the lake's carbon cycle."
+        "My enzymes can cut laminarin and starch, the energy stores of drifting plant-like microbes, linking me to the lake's carbon cycle."
       ]
     }
   },
   "questions": {
     "k4": [
       "Why is your book so short?",
-      "How do you fight viruses?",
+      "How do you fight germs?",
       "Do you like sunshine?"
     ],
     "g58": [

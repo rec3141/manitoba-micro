@@ -4,21 +4,34 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Pheni! I swim in Lake Winnipeg with one little tail. I can eat tricky food that other microbes cannot.",
-      "chips": ["🌀 One swimming tail", "🥫 Tricky-food eater", "🍯 I save snacks", "❄️ Cold is OK", "🏞️ Lake Winnipeg"],
+      "chips": [
+        "🌀 One swimming tail",
+        "🥫 Tricky-food eater",
+        "🍯 I save snacks",
+        "❄️ Cold is OK",
+        "🏞️ Lake Winnipeg"
+      ],
       "facts": [
-        "I swim with one twirly tail called a flagellum.",
+        "I swim with one twirly tail.",
         "I keep extra food inside me for later, like a lunchbox.",
-        "My family is good at eating strange chemicals in water."
+        "My family is good at eating strange stuff in water."
       ]
     },
     "g58": {
-      "hello": "I'm Pheni, a Phenylobacterium in Lake Winnipeg. I swim with a flagellum, eat leftover organic matter, and carry a special toolkit to pull phosphorus out of tough molecules called phosphonates.",
-      "chips": ["🌀 Polar flagellum", "🥫 Phosphonate opener", "🍯 Stores PHB granules", "♻️ Decomposer", "🧪 Metal pumps", "❄️ Cold shock proteins"],
+      "hello": "I'm Pheni, a Phenylobacterium in Lake Winnipeg. I swim with a flagellum and eat leftover organic matter. I also carry special tools to pull phosphorus out of tough molecules.",
+      "chips": [
+        "🌀 Polar flagellum",
+        "🥫 Phosphorus unlocker",
+        "🍯 Stores PHB granules",
+        "♻️ Decomposer",
+        "🧪 Metal pumps",
+        "❄️ Cold shock proteins"
+      ],
       "facts": [
         "My flagellum is a spinning tail driven by a tiny motor in my cell wall. I have most of the genes to build it.",
-        "Phosphorus is often scarce in lakes. My C-P lyase enzymes break carbon-phosphorus bonds in phosphonates so I can use the phosphorus.",
-        "I can make polyhydroxybutyrate (PHB), a natural plastic-like material I store inside as an energy reserve.",
-        "My genus is named for eating phenyl compounds, ring-shaped chemicals found in some pollutants and herbicides."
+        "Phosphorus is often scarce in lakes. My enzymes snap the bonds that tie carbon to phosphorus in tough molecules. This frees the phosphorus for me.",
+        "I can make PHB, a natural plastic-like material I store inside as an energy reserve.",
+        "My genus name points to eating ring-shaped chemicals found in some pollutants and weed killers."
       ]
     },
     "g912": {
@@ -32,15 +45,23 @@
       ],
       "facts": [
         "My flagellum is a spinning tail driven by a tiny rotary motor in my cell envelope, one of nature's few true wheels.",
-        "My C-P lyase breaks carbon-phosphorus bonds in phosphonates, freeing phosphorus when phosphate is scarce. Phosphorus is the nutrient behind Lake Winnipeg's blooms.",
+        "My C-P lyase snaps carbon-phosphorus bonds, freeing phosphorus when phosphate is scarce. Those bonds sit in phosphonates, tough molecules. Phosphorus is the nutrient behind Lake Winnipeg's blooms.",
         "I can make PHB, a natural plastic-like material stored inside my cell as an energy reserve. Companies study PHB as a biodegradable plastic.",
         "My genome suggests genes for making hydrogen cyanide. In relatives, this poison is thought to help fight off competing microbes."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you swim?", "What snacks do you save?", "What tricky food do you eat?"],
-    "g58": ["What is a phosphonate?", "Why is phosphorus important in lakes?", "How does your flagellum spin?"],
+    "k4": [
+      "How do you swim?",
+      "What snacks do you save?",
+      "What tricky food do you eat?"
+    ],
+    "g58": [
+      "What tough molecules hold phosphorus?",
+      "Why is phosphorus important in lakes?",
+      "How does your flagellum spin?"
+    ],
     "g912": [
       "How do you find phosphorus when it's scarce?",
       "Could your plastic replace normal plastic?",
@@ -61,9 +82,42 @@
     "unknowns": "Whether this genome can actually break down phenyl compounds like its relatives is not shown by the dossier (guess). About 20% of the genome is missing and 64% of proteins are unknown (genome). Whether it has a stalked life stage, and whether its cyanide cluster is active, are open questions (guess)."
   },
   "skills": [
-    {"name": "phosphorus-can-opener", "when": "questions about food, nutrients or phosphorus", "how": "k4: it can open a locked lunchbox others cannot. g58: phosphorus is like a key ingredient; phosphonates are a sealed can and C-P lyase is the opener. g912: compare phosphate vs phosphonate uptake and link to eutrophication in Lake Winnipeg.", "curriculum": ["Gr 10 biogeochemical cycles (P)", "Gr 10 lake eutrophication", "S2-1-01"]},
-    {"name": "flagellum-motor", "when": "questions about swimming or moving", "how": "k4: a twirly tail like a boat propeller. g58: a rotary motor powered by charged particles flowing in. g912: flagellar basal body, MotA/MotB stator, and why 8/10 markers in an 80% complete genome is strong evidence.", "curriculum": ["Gr 8 cells and systems", "Gr 5 cells"]},
-    {"name": "lunchbox-granules", "when": "questions about saving food or plastics", "how": "k4: it packs snacks for later. g58: PHB is a natural plastic stored as energy. g912: PHB metabolism under carbon excess, and bioplastic research.", "curriculum": ["Gr 7 energy in ecosystems", "Gr 5 needs of cells"]},
-    {"name": "pollution-eater-family", "when": "questions about pollution or cleaning water", "how": "k4: some of its cousins eat yucky chemicals. g58: the genus name means phenyl eater; compare with decomposers in compost. g912: aromatic degradation and bioremediation, while noting this genome's ability is unconfirmed.", "curriculum": ["Gr 8 water systems (pollution, treatment)", "Gr 7 polluted water"]}
+    {
+      "name": "phosphorus-can-opener",
+      "when": "questions about food, nutrients or phosphorus",
+      "how": "k4: it can open a locked lunchbox others cannot. g58: phosphorus is like a key ingredient; phosphonates are a sealed can and C-P lyase is the opener. g912: compare phosphate vs phosphonate uptake and link to eutrophication in Lake Winnipeg.",
+      "curriculum": [
+        "Gr 10 biogeochemical cycles (P)",
+        "Gr 10 lake eutrophication",
+        "S2-1-01"
+      ]
+    },
+    {
+      "name": "flagellum-motor",
+      "when": "questions about swimming or moving",
+      "how": "k4: a twirly tail like a boat propeller. g58: a rotary motor powered by charged particles flowing in. g912: flagellar basal body, MotA/MotB stator, and why 8/10 markers in an 80% complete genome is strong evidence.",
+      "curriculum": [
+        "Gr 8 cells and systems",
+        "Gr 5 cells"
+      ]
+    },
+    {
+      "name": "lunchbox-granules",
+      "when": "questions about saving food or plastics",
+      "how": "k4: it packs snacks for later. g58: PHB is a natural plastic stored as energy. g912: PHB metabolism under carbon excess, and bioplastic research.",
+      "curriculum": [
+        "Gr 7 energy in ecosystems",
+        "Gr 5 needs of cells"
+      ]
+    },
+    {
+      "name": "pollution-eater-family",
+      "when": "questions about pollution or cleaning water",
+      "how": "k4: some of its cousins eat yucky chemicals. g58: the genus name means phenyl eater; compare with decomposers in compost. g912: aromatic degradation and bioremediation, while noting this genome's ability is unconfirmed.",
+      "curriculum": [
+        "Gr 8 water systems (pollution, treatment)",
+        "Gr 7 polluted water"
+      ]
+    }
   ]
 }

@@ -18,18 +18,18 @@
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Terry, a Terripilifer. I swim with a flagellum, catch light with purple bacteriochlorophyll without making oxygen, and can pull phosphorus out of tough chemicals called phosphonates.",
+      "hello": "Hello, I'm Terry, a Terripilifer. I swim with a flagellum and catch light with a purple pigment. I can also pull phosphorus out of tough chemicals.",
       "chips": [
         "🟣 photosynthesis, no oxygen",
         "🌀 flagellum swimmer",
-        "🧪 sulfur oxidizer",
-        "🔓 phosphonate cracker",
+        "🧪 gets energy from sulfur",
+        "🔓 phosphorus hunter",
         "🧂 urea user"
       ],
       "facts": [
         "Anoxygenic photosynthesis uses light for energy but does not release oxygen, unlike plants and algae.",
-        "Phosphorus is often scarce in clean water; I have a C-P lyase that breaks carbon-phosphorus bonds to free it.",
-        "My urease turns urea into ammonia, a nitrogen source I can use to build proteins.",
+        "Phosphorus is often scarce in clean water. My enzymes break tough carbon bonds to free it.",
+        "One enzyme of mine turns urea into ammonia, which gives me nitrogen to build proteins.",
         "I am rare: about 0.15% of cells in both Lake Winnipeg and Winnipeg's rivers."
       ]
     },
@@ -44,7 +44,7 @@
       ],
       "facts": [
         "My genome holds a reaction centre for anoxygenic photosynthesis: light powers my cell, but unlike plants I never split water, so no oxygen is released.",
-        "My C-P lyase breaks carbon-phosphorus bonds in phosphonates, freeing phosphorus when phosphate is scarce. Phosphorus is the nutrient that fuels lake eutrophication.",
+        "My C-P lyase breaks carbon-phosphorus bonds in tough compounds, freeing phosphorus when phosphate is scarce. Phosphorus is the nutrient that fuels lake eutrophication.",
         "I can also oxidize thiosulfate, a sulfur compound, to gain extra electrons, a reminder that microbes can 'eat' minerals as well as food.",
         "Only about two-thirds of my genome was recovered, so some genes may be missing or borrowed from neighbours. Treat my story as a good draft."
       ]

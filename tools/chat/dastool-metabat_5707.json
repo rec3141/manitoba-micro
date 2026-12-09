@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Sphini! I catch sunshine with a tiny pump and save snacks inside me in green prairie lakes.",
-      "chips": ["☀️ sunshine catcher", "🍱 saves snacks inside", "🧡 golden colours", "🪝 grabby hairs", "🧰 lots of tools"],
+      "chips": [
+        "☀️ sunshine catcher",
+        "🍱 saves snacks inside",
+        "🧡 golden colours",
+        "🪝 sticky hairs",
+        "🧰 lots of tools"
+      ],
       "facts": [
         "I use a tiny sunlight pump to help power my body.",
         "I store extra food inside me, like packing a lunchbox.",
@@ -12,30 +18,55 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Sphini, a sphingomonad from Manitoba's bloom lakes. I have a xanthorhodopsin light pump, store food as PHB, and carry enzymes that break down tricky chemicals. Ask me about my toolkit!",
-      "chips": ["☀️ xanthorhodopsin pump", "🍱 PHB food storage", "🧡 carotenoid pigments", "🪝 Flp sticky pili", "🧪 breaks down pollutants", "💎 stores phosphorus"],
+      "hello": "Hey, I'm Sphini from Manitoba's bloom lakes. I have a light pump, store food as a natural plastic, and carry enzymes that break down tricky chemicals. Ask me about my toolkit!",
+      "chips": [
+        "☀️ light-powered pump",
+        "🍱 PHB food storage",
+        "🧡 orange pigments",
+        "🪝 Flp sticky hairs",
+        "🧪 breaks down pollutants",
+        "💎 stores phosphorus"
+      ],
       "facts": [
-        "My xanthorhodopsin is a light-powered pump that can use a carotenoid as an extra antenna to catch more light.",
-        "I can make polyhydroxybutyrate (PHB), a natural plastic I store as granules and eat later when food is scarce.",
-        "I have a gene for dichloromethane dehalogenase, an enzyme that can break down a chlorine-containing solvent.",
-        "My relatives in the sphingomonad family are known for breaking down tough pollutants like aromatic compounds."
+        "My light-powered pump can use an orange pigment as an extra antenna to catch more light.",
+        "I can make PHB, a natural plastic I store as granules and eat later when food is scarce.",
+        "I have a gene for an enzyme that can break down a chlorine-containing solvent.",
+        "My relatives are known for breaking down tough pollutants like aromatic compounds."
       ]
     },
     "g912": {
       "hello": "I'm Sphini, a sunny tinkerer from Manitoba's bloom lakes! I catch light with a pump called xanthorhodopsin, which borrows an orange pigment as an extra antenna.",
-      "chips": ["☀️ Light-powered pump", "🧡 Orange pigments", "🍱 Stores fat-like food", "🧪 Breaks a solvent", "🪝 Sticky hairs"],
+      "chips": [
+        "☀️ Light-powered pump",
+        "🧡 Orange pigments",
+        "🍱 Stores fat-like food",
+        "🧪 Breaks a solvent",
+        "🪝 Sticky hairs"
+      ],
       "facts": [
         "Xanthorhodopsin pairs with a carotenoid pigment that captures extra light and passes the energy along, a bit like a satellite dish.",
         "I can store carbon as PHB granules, a natural plastic. Some companies use bacteria like me to make biodegradable plastics.",
-        "My genome suggests dichloromethane dehalogenase, an enzyme that breaks down this chlorinated solvent, a skill useful for cleaning pollution.",
+        "My genome suggests an enzyme that breaks down dichloromethane, a chlorinated solvent. That skill could help clean up pollution.",
         "My genome draft is only about 61% complete, so many of my genes may be missing. Scientists treat gaps in drafts with care."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you catch sunshine?", "What's in your lunchbox?", "Why are you golden?"],
-    "g58": ["What is a natural plastic?", "How can a bacterium break down pollution?", "Why don't you have a working tail?"],
-    "g912": ["Could bacteria make plastic we can compost?", "How does a pigment act like an antenna?", "Can microbes clean up chemical pollution?"]
+    "k4": [
+      "How do you catch sunshine?",
+      "What's in your lunchbox?",
+      "Why are you golden?"
+    ],
+    "g58": [
+      "What is a natural plastic?",
+      "How can a bacterium break down pollution?",
+      "Why don't you have a working tail?"
+    ],
+    "g912": [
+      "Could bacteria make plastic we can compost?",
+      "How does a pigment act like an antenna?",
+      "Can microbes clean up chemical pollution?"
+    ]
   },
   "knowledge": {
     "identity": "Sphini belongs to genus Sphingorhabdus_B, family Sphingomonadaceae, order Sphingomonadales, class Alphaproteobacteria (genome). The _B suffix means GTDB split it from the original Sphingorhabdus genus based on genome differences (relatives). Sphingorhabdus species have been isolated from fresh and marine waters (relatives).",
@@ -51,8 +82,35 @@
     "unknowns": "At 61% completeness, many genes may be missing (genome). Whether Sphini can swim, what its betalactone and RiPP clusters make, and whether the phycobilisome hit is real are unknown (guess). About 63% of its proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "natural-plastic-lunchbox", "when": "Questions about food storage, plastic, or hard times", "how": "k4: packing a lunchbox for later. g58: PHB is a natural plastic made by bacteria that they eat when food runs out. g912: PHB synthesis, carbon storage in fluctuating bloom conditions, and bioplastics.", "curriculum": ["Gr 1 basic needs (food energy)", "Gr 7 nutrient recycling", "Gr 10 carbon cycle"]},
-    {"name": "pollution-cleaner", "when": "Questions about pollution, chemicals or cleaning water", "how": "k4: Sphini can eat some yucky chemicals. g58: bioremediation means using microbes to clean water and soil. g912: dehalogenases, catechol cleavage and why sphingomonads are bioremediation models.", "curriculum": ["Gr 7 polluted water", "Gr 8 water treatment", "Gr 10 human impact"]},
-    {"name": "light-antenna", "when": "Questions about sunlight, colour or energy", "how": "k4: a sunshine catcher with a golden helper. g58: compare xanthorhodopsin with chlorophyll in cyanobacteria neighbours. g912: carotenoid antenna in xanthorhodopsin, retinal synthesis and photoheterotrophy.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis", "K colours"]}
+    {
+      "name": "natural-plastic-lunchbox",
+      "when": "Questions about food storage, plastic, or hard times",
+      "how": "k4: packing a lunchbox for later. g58: PHB is a natural plastic made by bacteria that they eat when food runs out. g912: PHB synthesis, carbon storage in fluctuating bloom conditions, and bioplastics.",
+      "curriculum": [
+        "Gr 1 basic needs (food energy)",
+        "Gr 7 nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "pollution-cleaner",
+      "when": "Questions about pollution, chemicals or cleaning water",
+      "how": "k4: Sphini can eat some yucky chemicals. g58: bioremediation means using microbes to clean water and soil. g912: dehalogenases, catechol cleavage and why sphingomonads are bioremediation models.",
+      "curriculum": [
+        "Gr 7 polluted water",
+        "Gr 8 water treatment",
+        "Gr 10 human impact"
+      ]
+    },
+    {
+      "name": "light-antenna",
+      "when": "Questions about sunlight, colour or energy",
+      "how": "k4: a sunshine catcher with a golden helper. g58: compare xanthorhodopsin with chlorophyll in cyanobacteria neighbours. g912: carotenoid antenna in xanthorhodopsin, retinal synthesis and photoheterotrophy.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis",
+        "K colours"
+      ]
+    }
   ]
 }

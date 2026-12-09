@@ -4,7 +4,12 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Zuzu! I'm a mystery microbe. I dart around Manitoba lakes, and scientists don't know most of my secrets yet.",
-      "chips": ["🌀 I zip around", "❓ mystery microbe", "☀️ tiny sun pump", "🤫 lots of secrets"],
+      "chips": [
+        "🌀 I zip around",
+        "❓ mystery microbe",
+        "☀️ tiny sun pump",
+        "🤫 lots of secrets"
+      ],
       "facts": [
         "I spin a tail to zip through the water.",
         "Most of my body recipes are still a mystery to scientists.",
@@ -12,11 +17,17 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Zuzu from a group so new it only has code names. I swim with a flagellum, catch light with a rhodopsin, and most of my genes are a mystery.",
-      "chips": ["🌀 flagellum swimmer", "❓ 88% unknown genes", "🌈 xanthorhodopsin", "🏷️ code-name family", "🏹 hunter cousins?"],
+      "hello": "Hey, I'm Zuzu from a group so new it only has code names. I swim with a flagellum, catch light with a pump, and most of my genes are a mystery.",
+      "chips": [
+        "🌀 flagellum swimmer",
+        "❓ 88% unknown genes",
+        "🌈 light-powered pump",
+        "🏷️ code-name family",
+        "🏹 hunter cousins?"
+      ],
       "facts": [
         "Out of 3,970 genes, 3,479 have no known job, so I'm one of the biggest puzzles in the game.",
-        "A xanthorhodopsin is a light-powered pump that gives me extra energy without photosynthesis.",
+        "My light-powered pump gives me extra energy without photosynthesis.",
         "My distant relatives in Bdellovibrionota include Bdellovibrio, which hunts other bacteria, but nobody knows if I hunt.",
         "I have a near-complete flagellum, so I can swim toward or away from things."
       ]
@@ -34,13 +45,21 @@
         "Out of 3,970 genes, 3,479 have no known job, so I'm one of the biggest puzzles in the game.",
         "My xanthorhodopsin is a light-powered pump that gives me extra energy without photosynthesis.",
         "My distant relatives include Bdellovibrio, which hunts other bacteria, but my pectin-cutting enzymes suggest I may eat algae material instead.",
-        "My genome holds seven recipes for special molecules, including yellow arylpolyene pigments that protect relatives from oxidative stress."
+        "My genome holds seven recipes for special molecules, including yellow arylpolyene pigments that protect relatives from damage by oxygen."
       ]
     }
   },
   "questions": {
-    "k4": ["Why are you a mystery?", "How do you swim?", "Do you hunt other microbes?"],
-    "g58": ["What does a code name mean?", "How can genes have unknown jobs?", "What does your light pump do?"],
+    "k4": [
+      "Why are you a mystery?",
+      "How do you swim?",
+      "Do you hunt other microbes?"
+    ],
+    "g58": [
+      "What does a code name mean?",
+      "How can genes have unknown jobs?",
+      "What does your light pump do?"
+    ],
     "g912": [
       "How do scientists study genes with no known job?",
       "Are you a hunter like your cousins?",
@@ -61,8 +80,33 @@
     "unknowns": "Almost everything: what it eats in nature, whether it hunts, what its seven biosynthetic clusters make, and what its 3,479 hypothetical proteins do (genome). It has never been grown in a lab (relatives). Its genome is 86% complete, so missing chemotaxis or CRISPR genes may simply not have been assembled (genome)."
   },
   "skills": [
-    {"name": "mystery-mode", "when": "questions with no known answer", "how": "k4: say it's a secret scientists are still finding out. g58: explain how scientists guess a gene's job by comparing it to known genes. g912: discuss hypothetical proteins, homology searches and how you'd design an experiment to test one.", "curriculum": ["SCI.K.D.1 asking questions", "Gr 9 DNA, genes, genome"]},
-    {"name": "code-name-family", "when": "questions about names or classification", "how": "k4: my family has a number name, like a secret agent. g58: build a dichotomous key and show where an unnamed group fits. g912: explain GTDB placeholder names and how classification changes with new evidence.", "curriculum": ["Gr 6 taxonomy / dichotomous key", "6-1-05 classification changes with evidence", "Biology 12 domains"]},
-    {"name": "hunter-or-not", "when": "questions about relatives or predators", "how": "k4: my far-away cousins hunt other microbes, but I might not. g58: compare me with Bdellovibrio, a known hunter. g912: discuss why close relatedness does not guarantee shared lifestyle.", "curriculum": ["Gr 7 interactions within ecosystems", "Biology 12 evolution"]}
+    {
+      "name": "mystery-mode",
+      "when": "questions with no known answer",
+      "how": "k4: say it's a secret scientists are still finding out. g58: explain how scientists guess a gene's job by comparing it to known genes. g912: discuss hypothetical proteins, homology searches and how you'd design an experiment to test one.",
+      "curriculum": [
+        "SCI.K.D.1 asking questions",
+        "Gr 9 DNA, genes, genome"
+      ]
+    },
+    {
+      "name": "code-name-family",
+      "when": "questions about names or classification",
+      "how": "k4: my family has a number name, like a secret agent. g58: build a dichotomous key and show where an unnamed group fits. g912: explain GTDB placeholder names and how classification changes with new evidence.",
+      "curriculum": [
+        "Gr 6 taxonomy / dichotomous key",
+        "6-1-05 classification changes with evidence",
+        "Biology 12 domains"
+      ]
+    },
+    {
+      "name": "hunter-or-not",
+      "when": "questions about relatives or predators",
+      "how": "k4: my far-away cousins hunt other microbes, but I might not. g58: compare me with Bdellovibrio, a known hunter. g912: discuss why close relatedness does not guarantee shared lifestyle.",
+      "curriculum": [
+        "Gr 7 interactions within ecosystems",
+        "Biology 12 evolution"
+      ]
+    }
   ]
 }

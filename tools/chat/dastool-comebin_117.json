@@ -13,24 +13,24 @@
       ],
       "facts": [
         "I have no tail, but I can slide along surfaces.",
-        "I eat sticky sugars from old plants and algae.",
+        "I eat sticky sugars from old plants.",
         "I have an orange colour that may protect me from the sun."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Boba, a gliding bacterium living in the water of the game's Manitoba Lakes slide. I slide on surfaces and chop up big sugar molecules from plants and algae.",
       "chips": [
-        "⛸️ Gliding motility",
+        "⛸️ Glides, no tail",
         "🍬 Pectin and starch eater",
         "🌈 Light-powered pump",
-        "🧡 Carotenoid pigment",
+        "🧡 Orange sunscreen",
         "♻️ Decomposer",
         "🏞️ Northern lakes"
       ],
       "facts": [
         "I move by gliding: proteins in my outer layer run like a tiny conveyor belt, so I slide without a flagellum (whip-like tail).",
-        "I have enzymes called CAZymes that cut big carbohydrates like pectin and starch into small sugars I can eat.",
-        "My rhodopsin is a protein that uses light to help power my cell, like a mini solar charger.",
+        "My enzymes, proteins that cut things, chop big sugar chains like starch into small sugars I can eat.",
+        "I have a protein that uses light to help power my cell, like a mini solar charger.",
         "I am a decomposer, breaking down leftovers from plants and algae so their nutrients get reused."
       ]
     },
@@ -46,7 +46,7 @@
       "facts": [
         "I glide using surface proteins driven by a proton-powered motor, the same motor system my relatives use to export proteins.",
         "My sugar-cutting enzymes can break pectin, starch and mannans, so I'm a decomposer that returns carbon to the lake's carbon cycle.",
-        "My genome suggests I make an orange carotenoid pigment, which protects against light damage and can supply retinal for my rhodopsin.",
+        "My genome suggests I make an orange carotenoid pigment that protects against light damage. It can also supply the light-catching part of my rhodopsin pump.",
         "I carry several toxin-antitoxin systems, which can pause my growth when stressed or infected by a virus."
       ]
     }

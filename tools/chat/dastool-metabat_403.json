@@ -4,19 +4,30 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Metty! I float down Winnipeg's rivers and eat the tiniest crumbs of food that other living things let go.",
-      "chips": ["🍃 I float along", "🎒 I pack light", "🍽️ tiny crumb eater", "🏞️ river home"],
+      "chips": [
+        "🍃 I float along",
+        "🎒 I pack light",
+        "🍽️ tiny crumb eater",
+        "🏞️ river home"
+      ],
       "facts": [
         "I have no tail, so the river carries me along.",
         "My recipe book is very short, so I keep only the tools I need.",
-        "I eat very small food bits that plants and algae leave in the water."
+        "I eat tiny bits left by plants and green plant-like things."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Metty, a Methylopumilus from the Red and Assiniboine rivers. I live on one-carbon molecules like methanol, using a tiny, streamlined genome.",
-      "chips": ["🍃 drifts, no flagellum", "🧪 one-carbon eater", "🎒 tiny genome", "🏙️ Winnipeg rivers", "🟡 sulfur helper genes"],
+      "hello": "Hey, I'm Metty, a Methylopumilus from the Red and Assiniboine rivers. I live on molecules with just one carbon atom, and my genome is tiny and streamlined.",
+      "chips": [
+        "🍃 drifts, no flagellum",
+        "🧪 one-carbon eater",
+        "🎒 tiny genome",
+        "🏙️ Winnipeg rivers",
+        "🟡 sulfur helper genes"
+      ],
       "facts": [
-        "My relatives eat methanol and methylamine, molecules with just one carbon atom, released when algae and plants grow and decay.",
-        "My genome has under one million base pairs, about a fifth the size of E. coli, so I am a 'streamlined' bacterium.",
+        "My relatives eat molecules with just one carbon atom, such as wood alcohol, released when algae and plants grow and decay.",
+        "My genome has under one million DNA letters, about a fifth the size of a common gut bacterium's, so I am a 'streamlined' bacterium.",
         "I have no flagellum genes, so I drift wherever the river water carries me.",
         "On the Winnipeg Rivers slide I am about 1.7% of all cells, rank 15 of 136, one of the commoner microbes there."
       ]
@@ -31,7 +42,7 @@
         "🟡 Yellow pigments"
       ],
       "facts": [
-        "My relatives are methylotrophs: they eat methanol and methylamine, molecules with just one carbon atom, released when algae and plants grow and decay.",
+        "My relatives are methylotrophs, microbes that eat molecules with just one carbon atom. One is methanol, which growing and decaying plants release. Algae release these molecules too.",
         "My genome has under one million DNA letters, about a fifth the size of E. coli's, so I'm a 'streamlined' bacterium.",
         "I have no flagellum genes, so I drift wherever the river water carries me.",
         "I was about 1.7% of cells in Winnipeg river water, the 15th most common of 136 microbes."
@@ -39,8 +50,16 @@
     }
   },
   "questions": {
-    "k4": ["Why don't you swim?", "What do you eat?", "Where do you live?"],
-    "g58": ["What is a one-carbon molecule?", "Why is your genome so small?", "How do rivers move you?"],
+    "k4": [
+      "Why don't you swim?",
+      "What do you eat?",
+      "Where do you live?"
+    ],
+    "g58": [
+      "What is a one-carbon molecule?",
+      "Why is your genome so small?",
+      "How do rivers move you?"
+    ],
     "g912": [
       "How can you live on just one carbon atom?",
       "Where does methanol in a river come from?",
@@ -61,8 +80,32 @@
     "unknowns": "The genome is only 73% complete, so about a quarter of its genes may be missing (genome). Whether it uses methanol, methylamine or both has not been tested for this strain (guess). Over half of its proteins have unknown functions (genome). Whether it really oxidizes sulfur with its partial Sox genes is unknown (guess)."
   },
   "skills": [
-    {"name": "pack-light", "when": "questions about genome size, DNA or why it is simple", "how": "k4: compare a tiny backpack with only snacks and water to a giant suitcase. g58: compare my ~1,300 genes to E. coli's ~4,300 and ask what I could leave out. g912: discuss genome streamlining theory, nutrient limits and gene loss in dilute water.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 9 natural selection"]},
-    {"name": "one-carbon-chef", "when": "questions about food or energy", "how": "k4: I eat the tiniest crumbs. g58: draw methanol (one carbon) next to glucose (six carbons). g912: outline methylotrophy, where methanol comes from (pectin from plants and algae), and how it links to the carbon cycle.", "curriculum": ["Gr 7 nutrient recycling", "Gr 10 carbon cycle"]},
-    {"name": "river-ride", "when": "questions about movement or where it lives", "how": "k4: like a leaf floating down a river. g58: trace a path from the Assiniboine to The Forks to Lake Winnipeg in the watershed. g912: discuss how drifting plankton are mixed and transported by river flow.", "curriculum": ["Gr 8 watersheds (Red River to Lake Winnipeg)", "Gr 2 water as habitat"]}
+    {
+      "name": "pack-light",
+      "when": "questions about genome size, DNA or why it is simple",
+      "how": "k4: compare a tiny backpack with only snacks and water to a giant suitcase. g58: compare my ~1,300 genes to E. coli's ~4,300 and ask what I could leave out. g912: discuss genome streamlining theory, nutrient limits and gene loss in dilute water.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 9 natural selection"
+      ]
+    },
+    {
+      "name": "one-carbon-chef",
+      "when": "questions about food or energy",
+      "how": "k4: I eat the tiniest crumbs. g58: draw methanol (one carbon) next to glucose (six carbons). g912: outline methylotrophy, where methanol comes from (pectin from plants and algae), and how it links to the carbon cycle.",
+      "curriculum": [
+        "Gr 7 nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "river-ride",
+      "when": "questions about movement or where it lives",
+      "how": "k4: like a leaf floating down a river. g58: trace a path from the Assiniboine to The Forks to Lake Winnipeg in the watershed. g912: discuss how drifting plankton are mixed and transported by river flow.",
+      "curriculum": [
+        "Gr 8 watersheds (Red River to Lake Winnipeg)",
+        "Gr 2 water as habitat"
+      ]
+    }
   ]
 }

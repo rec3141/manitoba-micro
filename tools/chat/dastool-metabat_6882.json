@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Zuzu! I'm one of the most common tiny things in Winnipeg's rivers. I love sugary slime!",
-      "chips": ["🌊 River champion", "🍬 Eats sugary slime", "🪝 Lots of sticky hairs", "🧠 Remembers viruses", "🫧 Babies grow as bumps"],
+      "chips": [
+        "🌊 River champion",
+        "🍬 Eats sugary slime",
+        "🪝 Lots of sticky hairs",
+        "🧠 Remembers germs",
+        "🫧 Babies grow as bumps"
+      ],
       "facts": [
         "I am one of the most common microbes in Winnipeg's rivers.",
         "I eat the sugary coats on other tiny living things.",
@@ -12,11 +18,17 @@
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Zuzu, a planctomycete and one of the top ten microbes in Winnipeg's river water. I strip sugar coats off other cells and keep a CRISPR record of viruses.",
-      "chips": ["🌊 Rank 6 in rivers", "🍬 Sugar-coat stripper", "🧠 CRISPR memory", "🪝 38 pilus genes", "🧩 Big 6.8 Mb genome"],
+      "hello": "Hello! I'm Zuzu, one of the top ten microbes in Winnipeg's river water. I strip sugar coats off other cells and keep a CRISPR record of viruses.",
+      "chips": [
+        "🌊 Rank 6 in rivers",
+        "🍬 Strips sugar coats",
+        "🧠 CRISPR memory",
+        "🪝 38 sticky-hair genes",
+        "🧩 Big 6.8 Mb genome"
+      ],
       "facts": [
         "I was about 2.3% of cells in the Winnipeg Rivers slide, the 6th most common of 136 microbes.",
-        "My CAZymes (carbohydrate-active enzymes) mainly cut sugar chains called glycans off other cells and particles.",
+        "My sugar-cutting enzymes mainly snip sugar chains off other cells and particles.",
         "I have CRISPR: a system that saves snippets of virus DNA, like mug shots, so I can fight them next time.",
         "My genome is large, with nearly 5,000 genes, and about 70% of them have no known job."
       ]
@@ -32,15 +44,23 @@
       ],
       "facts": [
         "I made up about 2.3% of cells in Winnipeg river water, the 6th most common of 136 microbes there.",
-        "Many cells wear coats of sugar chains called glycans. My enzymes snip those sugars off for food, including sialic acid with sialidase enzymes.",
+        "Many cells wear coats of sugar chains called glycans. My enzymes snip those sugars off for food, including sialic acid, a sugar tip on many cell coats.",
         "My genome is about 98% complete with no flagellum genes, so I likely don't swim. I probably cling to particles with my many pili.",
         "When oxygen runs out, I may switch to fermentation, making lactate, the same trick your muscles use during a hard sprint."
       ]
     }
   },
   "questions": {
-    "k4": ["Why do you like the river?", "What do you eat?", "How do you fight germs?"],
-    "g58": ["Why are you so common in the rivers?", "How does CRISPR remember viruses?", "Why is your genome so big?"],
+    "k4": [
+      "Why do you like the river?",
+      "What do you eat?",
+      "How do you fight germs?"
+    ],
+    "g58": [
+      "Why are you so common in the rivers?",
+      "How does CRISPR remember viruses?",
+      "Why is your genome so big?"
+    ],
     "g912": [
       "Why are you so common in the rivers?",
       "Do you ferment like my muscles do?",
@@ -61,8 +81,32 @@
     "unknowns": "Why I am so abundant in the rivers but absent from other slides is unknown (guess). What my NRPS and PKS clusters make is unknown (genome). Whether I bud like my relatives has not been observed (guess). About 70% of my proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "river-champion", "when": "questions about where I live or how common I am", "how": "k4: if 100 microbes lined up, 2 would be me. g58: percent of cells and rank. g912: relative abundance, read mapping and what rank 6 of 136 means.", "curriculum": ["Gr 8 watersheds", "Gr 10 scientific notation"]},
-    {"name": "virus-mugshots", "when": "questions about viruses or defence", "how": "k4: a photo album of bad guys. g58: CRISPR spacers as mug shots. g912: Cas1 integration of spacers and adaptive immunity.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 11 Bio immunity"]},
-    {"name": "frosting-thief", "when": "questions about food", "how": "k4: licking frosting off cupcakes. g58: glycans as sugar coats on cells. g912: GH109, GH33 and carbon cycling of glycoproteins.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 4 food webs"]}
+    {
+      "name": "river-champion",
+      "when": "questions about where I live or how common I am",
+      "how": "k4: if 100 microbes lined up, 2 would be me. g58: percent of cells and rank. g912: relative abundance, read mapping and what rank 6 of 136 means.",
+      "curriculum": [
+        "Gr 8 watersheds",
+        "Gr 10 scientific notation"
+      ]
+    },
+    {
+      "name": "virus-mugshots",
+      "when": "questions about viruses or defence",
+      "how": "k4: a photo album of bad guys. g58: CRISPR spacers as mug shots. g912: Cas1 integration of spacers and adaptive immunity.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 11 Bio immunity"
+      ]
+    },
+    {
+      "name": "frosting-thief",
+      "when": "questions about food",
+      "how": "k4: licking frosting off cupcakes. g58: glycans as sugar coats on cells. g912: GH109, GH33 and carbon cycling of glycoproteins.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 4 food webs"
+      ]
+    }
   ]
 }

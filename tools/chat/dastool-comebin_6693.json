@@ -4,38 +4,69 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Polly! I live in Lake Winnipeg and in the salty sea at Churchill. I slide around eating sugary leftovers!",
-      "chips": ["🧂 lake and sea", "⛸️ I glide", "🌈 sun catcher", "🍬 I eat leftovers", "🐻‍❄️ polar bear town"],
+      "chips": [
+        "🧂 lake and sea",
+        "⛸️ I glide",
+        "🌈 sun catcher",
+        "🍬 I eat leftovers",
+        "🐻 bear town"
+      ],
       "facts": [
-        "I live in Lake Winnipeg and in Hudson Bay too.",
+        "I live in Lake Winnipeg and in the salty sea at Churchill too.",
         "I slide along surfaces without a tail.",
-        "I eat sugary leftovers from algae."
+        "I eat sugary leftovers from tiny green plant-like things."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Polly, a Pollutibacter found in Lake Winnipeg and, even more, in Hudson Bay at Churchill. I glide, catch light with a rhodopsin and break down many kinds of sugars.",
-      "chips": ["🧂 Fresh and salt water", "🐻‍❄️ Top 10 at Churchill", "⛸️ Gliding motility", "🌈 Rhodopsin", "🧪 Toxin-clean-up gene?", "🍬 Sugar breaker"],
+      "hello": "Hey, I'm Polly, a Pollutibacter found in Lake Winnipeg and, even more, in Hudson Bay at Churchill. I glide, catch light and break down many kinds of sugars.",
+      "chips": [
+        "🧂 Fresh and salt water",
+        "🐻‍❄️ Top 10 at Churchill",
+        "⛸️ Glides, no tail",
+        "🌈 Light catcher",
+        "🧪 Poison-clean-up gene?",
+        "🍬 Sugar breaker"
+      ],
       "facts": [
         "I make up almost 3% of cells on the Churchill, Hudson Bay slide, ranking 9th out of 49.",
-        "I have a gene related to MlrC, an enzyme some bacteria use to break down microcystin, a toxin made by bloom cyanobacteria.",
-        "Rhodopsins are light-catching proteins that help pump particles to make energy.",
-        "I glide on surfaces using Gld proteins instead of a flagellum."
+        "I have a gene like one some bacteria use to break down a poison made by cyanobacteria in blooms.",
+        "My light-catching proteins help pump charged bits to make energy.",
+        "I glide on surfaces using special proteins instead of a flagellum."
       ]
     },
     "g912": {
       "hello": "Hi, I'm Polly! I'm common in Lake Winnipeg and even more common in salty Hudson Bay, gliding over particles and breaking down sugary leftovers.",
-      "chips": ["🧂 Lake and sea traveller", "🐻‍❄️ Top 10 at Churchill", "⛸️ Glides on surfaces", "🌈 Light-powered pump", "🧪 Possible toxin eater"],
+      "chips": [
+        "🧂 Lake and sea traveller",
+        "🐻‍❄️ Top 10 at Churchill",
+        "⛸️ Glides on surfaces",
+        "🌈 Light-powered pump",
+        "🧪 Possible toxin eater"
+      ],
       "facts": [
         "I make up 2.9% of cells at Churchill (rank 9 of 49) and 0.6% in Lake Winnipeg, so I tolerate a wide range of saltiness.",
         "I carry a gene related to MlrC, part of a known microcystin-degrading pathway; one gene alone doesn't prove I can destroy this bloom toxin.",
         "My genome looks almost complete but has nearly 10% contamination, so some genes may belong to neighbours.",
-        "My sugar-cutting enzymes target glucans and the sugary coats of other cells, recycling carbon from algae."
+        "My sugar-cutting enzymes target long sugar chains and the sugary coats of other cells, recycling carbon from algae."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you live in lake and sea?", "What do you eat?", "How do you slide?"],
-    "g58": ["How can you live in fresh and salt water?", "Can bacteria clean up bloom toxins?", "Why are you so common at Churchill?"],
-    "g912": ["How do microbes cope with changing salt levels?", "Can bacteria break down microcystin in lakes?", "How do scientists handle contaminated genome bins?"]
+    "k4": [
+      "How do you live in lake and sea?",
+      "What do you eat?",
+      "How do you slide?"
+    ],
+    "g58": [
+      "How can you live in fresh and salt water?",
+      "Can bacteria clean up bloom poisons?",
+      "Why are you so common at Churchill?"
+    ],
+    "g912": [
+      "How do microbes cope with changing salt levels?",
+      "Can bacteria break down microcystin in lakes?",
+      "How do scientists handle contaminated genome bins?"
+    ]
   },
   "knowledge": {
     "identity": "Polly belongs to genus Pollutibacter, family Chitinophagaceae, order Chitinophagales, class Bacteroidia, phylum Bacteroidota, with no species assigned (genome). The bin is 2.73 Mb, 38% GC, 98.9% complete but 9.6% contaminated, so some genes may come from other organisms (genome). Two other Pollutibacter genomes in the game are also nicknamed Polly (genome).",
@@ -51,8 +82,32 @@
     "unknowns": "Whether its MlrC homolog actually degrades microcystin is unknown (guess). With 9.6% contamination, some genes may not be its own (genome). Whether the Hudson Bay and Lake Winnipeg populations are the same strain is unknown (guess). About 61% of its proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "lake-and-sea", "when": "questions about salt water or where it lives", "how": "k4: I can swim in a bath or in salty soup. g58: most microbes prefer fresh or salt; I manage both. g912: osmotic stress and river inputs to Hudson Bay.", "curriculum": ["Gr 4 adaptation to habitat", "Gr 8 osmosis"]},
-    {"name": "toxin-cleanup", "when": "questions about algal blooms, toxins or drinking water", "how": "k4: some green stuff makes yucky poison; maybe I help clean it. g58: microcystin is a toxin from blooms; some bacteria break it down. g912: mlr pathway and the difference between a gene and a proven function.", "curriculum": ["Gr 10 lake eutrophication", "Gr 8 water treatment"]},
-    {"name": "careful-evidence", "when": "questions about how sure scientists are", "how": "k4: one clue isn't a whole answer. g58: a single gene is like one puzzle piece. g912: contamination, homologs and experimental confirmation.", "curriculum": ["Gr 9 DNA, genes, genome", "Nature of science"]}
+    {
+      "name": "lake-and-sea",
+      "when": "questions about salt water or where it lives",
+      "how": "k4: I can swim in a bath or in salty soup. g58: most microbes prefer fresh or salt; I manage both. g912: osmotic stress and river inputs to Hudson Bay.",
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 8 osmosis"
+      ]
+    },
+    {
+      "name": "toxin-cleanup",
+      "when": "questions about algal blooms, toxins or drinking water",
+      "how": "k4: some green stuff makes yucky poison; maybe I help clean it. g58: microcystin is a toxin from blooms; some bacteria break it down. g912: mlr pathway and the difference between a gene and a proven function.",
+      "curriculum": [
+        "Gr 10 lake eutrophication",
+        "Gr 8 water treatment"
+      ]
+    },
+    {
+      "name": "careful-evidence",
+      "when": "questions about how sure scientists are",
+      "how": "k4: one clue isn't a whole answer. g58: a single gene is like one puzzle piece. g912: contamination, homologs and experimental confirmation.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Nature of science"
+      ]
+    }
   ]
 }

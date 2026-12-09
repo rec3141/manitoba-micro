@@ -407,7 +407,7 @@ SPARE_NICKS = ['Juniper', 'Biscuit', 'Waffle', 'Sprout', 'Comet', 'Noodle', 'Pic
 
 # Nicknames that must never appear: slurs, crude or unkind words, names of peoples or identities, brands,
 # celebrities and scare memes. Generated names are checked against this list and a few crude substrings.
-BAD_NICKS = {'Hate', 'Assy', 'Paki', 'Gono', 'Cloaci', 'Pima', 'Roma', 'Hapa', 'Gomi', 'Daeji', 'Snickers', 'Momo',
+BAD_NICKS = {'Hate', 'Kuru', 'Puke', 'Sappy', 'Assy', 'Paki', 'Gono', 'Cloaci', 'Pima', 'Roma', 'Hapa', 'Gomi', 'Daeji', 'Snickers', 'Momo',
              'Bono', 'Papi', 'Nitty', 'Hahhy', 'Kike', 'Coon', 'Gook', 'Jap', 'Spic', 'Wop', 'Homo', 'Dumbo', 'Fatty',
              'Pooh', 'Poopy', 'Sexy', 'Titty', 'Slutty', 'Nazi', 'Kafir', 'Gypsy', 'Eskimo', 'Injun', 'Squaw', 'Mami',
              'Baka', 'Suka', 'Puta', 'Pute', 'Kuso', 'Mierda', 'Haram', 'Isis', 'Kkk'}
@@ -448,9 +448,10 @@ def dedupe_nicknames(taxa, slides):
     taken |= {v['new'] for v in prev.values()}
     for m in sorted(taxa, key=lambda x: (first.get(x, 0), -total[x])):
         e = taxa[m]; nick = e.get('nickname') or cat_nick.get(e.get('like'), '')
-        if nick and (nick in seen or bad_nick(nick)):  # duplicate, or on the blocklist
-            p = prev.get(m)
-            if p and p['old'] == nick and not bad_nick(p['new']) and p['new'] not in seen:
+        p = prev.get(m)
+        keep = p and p['old'] == nick and not bad_nick(p['new']) and p['new'] not in seen and p['new'] != nick
+        if nick and (keep or nick in seen or bad_nick(nick)):  # kept from before (chat text uses it), duplicate, or blocked
+            if keep:
                 new = p['new']
             else:
                 new = next(n for n in spare if n not in taken)
@@ -482,11 +483,50 @@ def use_chat_text(taxa):
     print(f'own text for {n} of {len(taxa)} microbes', file=sys.stderr)
 
 
+EXCLUDE = {m for m in json.load(open(os.path.join(ROOT, 'tools', 'exclude_mags.json'))) if not m.startswith('_')}
+VIRAL_MAX = 0.5  # a bin with half or more of its DNA on contigs geNomad calls viral is a virus, not a cell
+
+
+EUK_MAX = 0.5  # a bin with half or more of its DNA on contigs Tiara calls eukaryotic is an alga or protist, not a prokaryote
+
+
+def euk_bins(name):
+    """MAG ids whose Tiara eukaryote fraction is >= EUK_MAX (tools/euk_frac.py output)."""
+    p = os.path.join(ddir(name), 'mag_euk.tsv')
+    if not os.path.exists(p):
+        print(f'  ! no {p}: eukaryote bins not screened'); return set()
+    pre = DATASETS[name].get('id_prefix', '')
+    out = set()
+    for r in csv.DictReader(open(p), delimiter='\t'):
+        if float(r['euk_frac']) >= EUK_MAX:
+            b = r['bin']; out |= {pre + b, pre + 'dastool-' + b}
+    return out
+
+
+def viral_bins(name):
+    """MAG ids (with the dataset prefix) whose geNomad viral fraction is >= VIRAL_MAX (tools/viral_frac.py output)."""
+    p = os.path.join(ddir(name), 'mag_viral.tsv')
+    if not os.path.exists(p):
+        print(f'  ! no {p}: viral bins not screened'); return set()
+    pre = DATASETS[name].get('id_prefix', '')
+    out = set()
+    for r in csv.DictReader(open(p), delimiter='\t'):
+        if float(r['viral_frac']) >= VIRAL_MAX:
+            b = r['bin']; out |= {pre + b, pre + 'dastool-' + b}
+    return out
+
+
 def build_dataset(name, slides, used, dry):
     C = DATASETS[name]; D = ddir(name); k = C['k']
     nf = os.path.join(ROOT, 'tools', f'slide_names_{name}.json')
     names = json.load(open(nf)) if os.path.exists(nf) else {}
     samples, mags, X, info, meta = load(name)
+    vir = viral_bins(name) & set(mags)
+    if vir: print(f'  {name}: {len(vir)} viral bins left off the slides')
+    EXCLUDE.update(vir)
+    euk = (euk_bins(name) & set(mags)) - vir
+    if euk: print(f'  {name}: {len(euk)} eukaryote bins left off the slides')
+    EXCLUDE.update(euk)
     sites = site_table(D)
     keep = keep_samples(name, samples, X, meta)
     S = [samples[i] for i in keep]
@@ -497,6 +537,8 @@ def build_dataset(name, slides, used, dry):
     for n, c in enumerate(clusters):
         idx = np.where(lab == c)[0]
         prof = R[idx].mean(0)
+        prof[[j for j, m in enumerate(mags) if m in EXCLUDE]] = 0  # contaminants and viruses are not drawn
+        prof = prof / prof.sum()
         order = np.argsort(-prof)
         n95 = int(np.searchsorted(np.cumsum(prof[order]), TOP) + 1)
         top = order[:n95]

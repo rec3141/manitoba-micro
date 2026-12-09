@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Ferry! I slide around Manitoba lakes and catch a bit of sunshine to help me eat.",
-      "chips": ["🛷 I slide, no tail", "🌈 sun-powered pump", "🍞 I eat starch", "🧡 orange colour", "🏞️ lakes everywhere"],
+      "chips": [
+        "🛷 I slide, no tail",
+        "🌈 sun-powered pump",
+        "🍞 I eat plant food",
+        "🧡 orange colour",
+        "🏞️ lakes everywhere"
+      ],
       "facts": [
         "I slide over slimy rocks and plants. I have no tail.",
         "I catch a little sunlight to give me extra energy.",
@@ -12,12 +18,18 @@
       ]
     },
     "g58": {
-      "hello": "Hi! I'm Ferry, a Ferruginibacter from lakes across Manitoba. I glide over surfaces, eat proteins and starch, and use a light-powered pump called rhodopsin to get extra energy from sunlight.",
-      "chips": ["🛷 gliding motility", "🌈 rhodopsin pump", "🍞 starch + proteins", "🏞️ rank 17 of 120", "🧡 carotenoids"],
+      "hello": "Hi! I'm Ferry, a Ferruginibacter from lakes across Manitoba. I glide over surfaces and eat proteins and starch. A light-catching protein gives me extra energy from sunlight.",
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌈 Light-catching pump",
+        "🍞 starch + proteins",
+        "🏞️ rank 17 of 120",
+        "🧡 Orange colour"
+      ],
       "facts": [
-        "Rhodopsin is a protein that uses sunlight to pump charged particles out of my cell, like a tiny solar panel charging a battery.",
-        "I am not a plant: I cannot make food from carbon dioxide. Light only gives me bonus energy while I eat organic matter.",
-        "I glide using about ten gliding-motility genes, sliding along surfaces without a flagellum (a whip-like tail).",
+        "My light-catching protein uses sunlight to pump charged bits out of me, like a tiny solar panel.",
+        "I am not a plant: I cannot make food from carbon dioxide. Light only gives me bonus energy while I eat.",
+        "I glide using about ten genes, sliding along surfaces without a flagellum (a whip-like tail).",
         "I am fairly common: 0.83% of cells in Manitoba lake samples, ranked 17th of 120 microbes."
       ]
     },
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["How do you use sunshine?", "How do you move?", "What do you like to eat?"],
-    "g58": ["Is rhodopsin the same as photosynthesis?", "Why are you so common in lake water?", "What does gliding look like?"],
+    "k4": [
+      "How do you use sunshine?",
+      "How do you move?",
+      "What do you like to eat?"
+    ],
+    "g58": [
+      "Is my light pump the same as photosynthesis?",
+      "Why are you so common in lake water?",
+      "What does gliding look like?"
+    ],
     "g912": [
       "How do you glide without a flagellum?",
       "Why use light if you can't make food?",
@@ -61,9 +81,44 @@
     "unknowns": "Whether this MAG is a new Ferruginibacter species is unknown (genome). We do not know how much energy the rhodopsin actually provides in murky lake water (guess). The products of the T3PKS and RRE-containing clusters are unknown (genome). About 62% of its proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "solar-battery", "when": "sunlight, energy, is it a plant", "how": "k4: a toy with a little solar panel that still needs batteries (food). g58: compare rhodopsin with photosynthesis in green algae: both use light, only algae make sugar. g912: proton motive force from rhodopsin feeding ATP synthase; photoheterotrophy vs photoautotrophy.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis", "Gr 10 carbon cycle"]},
-    {"name": "phosphate-piggy-bank", "when": "algal blooms, phosphorus, water quality", "how": "k4: saving food in a piggy bank for later. g58: phosphorus from farms feeds blooms; Ferry stores some as polyphosphate. g912: Pst ABC transporter and polyphosphate kinase; discuss eutrophication in Lake Winnipeg.", "curriculum": ["Gr 10 lake eutrophication", "Gr 10 biogeochemical cycles (P)", "Chem 11 ppm"]},
-    {"name": "complete-genome-confidence", "when": "how do scientists know your genes", "how": "k4: a puzzle with nearly every piece. g58: 99% complete means a missing gene is probably really missing. g912: compare with a 57% MAG; use the lack of CRISPR as a confident absence.", "curriculum": ["Gr 9 DNA, genes, genome", "Biology 12 biodiversity monitoring"]},
-    {"name": "lake-map-generalist", "when": "where do you live", "how": "k4: point to south and north on a Manitoba map. g58: the Manitoba Lakes slide pools water from Gimli Beach to Assean Lake; why might a generalist with a broad diet be common? g912: relate rank 17/120 to niche breadth, and discuss what pooled samples can and cannot tell us.", "curriculum": ["Gr 4 adaptation to habitat", "Gr 7 ecosystems", "Gr 8 watersheds"]}
+    {
+      "name": "solar-battery",
+      "when": "sunlight, energy, is it a plant",
+      "how": "k4: a toy with a little solar panel that still needs batteries (food). g58: compare rhodopsin with photosynthesis in green algae: both use light, only algae make sugar. g912: proton motive force from rhodopsin feeding ATP synthase; photoheterotrophy vs photoautotrophy.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "phosphate-piggy-bank",
+      "when": "algal blooms, phosphorus, water quality",
+      "how": "k4: saving food in a piggy bank for later. g58: phosphorus from farms feeds blooms; Ferry stores some as polyphosphate. g912: Pst ABC transporter and polyphosphate kinase; discuss eutrophication in Lake Winnipeg.",
+      "curriculum": [
+        "Gr 10 lake eutrophication",
+        "Gr 10 biogeochemical cycles (P)",
+        "Chem 11 ppm"
+      ]
+    },
+    {
+      "name": "complete-genome-confidence",
+      "when": "how do scientists know your genes",
+      "how": "k4: a puzzle with nearly every piece. g58: 99% complete means a missing gene is probably really missing. g912: compare with a 57% MAG; use the lack of CRISPR as a confident absence.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Biology 12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "lake-map-generalist",
+      "when": "where do you live",
+      "how": "k4: point to south and north on a Manitoba map. g58: the Manitoba Lakes slide pools water from Gimli Beach to Assean Lake; why might a generalist with a broad diet be common? g912: relate rank 17/120 to niche breadth, and discuss what pooled samples can and cannot tell us.",
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 7 ecosystems",
+        "Gr 8 watersheds"
+      ]
+    }
   ]
 }

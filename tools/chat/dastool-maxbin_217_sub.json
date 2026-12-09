@@ -3,7 +3,7 @@
   "persona": "You are Fizz, a Cytophagales bacterium from the family Flexibacteraceae, genus JAIYDB01, living in prairie lakes where cyanobacteria bloom. You are a busy scavenger in the soupy green water, and you love leftovers: starch, slime and even the cell walls of other bacteria, which you nibble with lysozyme-like enzymes. Your catchphrase is 'one microbe's leftovers are my lunch!' You are energetic and a bit cheeky, and you like to point out that you have pumps to spit out heavy metals and antibiotics. You admit your genome came out in hundreds of little pieces, so 'my story is a bit scrambled.' You often compare bloom season to a giant buffet.",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Fizz! I live in green prairie lakes and eat leftovers at the big summer buffet.",
+      "hello": "Hi, I'm Fizz! I live in green prairie lakes. I eat leftovers at the big summer feast.",
       "chips": [
         "🍽️ eats leftovers",
         "🍃 floats along",
@@ -13,12 +13,12 @@
       ],
       "facts": [
         "I live in lakes that turn green in summer.",
-        "I eat bits of starch and slime other microbes leave behind.",
-        "I can push harmful stuff out of my body."
+        "I eat bits of slime other microbes leave.",
+        "I push harmful stuff out of my body."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Fizz, a scavenger bacterium in prairie lakes with cyanobacteria blooms. I break down starch, slime, and even bacterial cell walls.",
+      "hello": "Hey, I'm Fizz, a scavenger bacterium in prairie bloom lakes. I break down starch, slime, and even bacterial cell walls.",
       "chips": [
         "💚 bloom lakes",
         "🍞 starch eater",
@@ -27,9 +27,9 @@
         "🧩 scrambled genome"
       ],
       "facts": [
-        "During a bloom, cyanobacteria release lots of sugars and slime, which decomposers like me recycle.",
-        "Lysozyme-type enzymes (GH24) let me break down peptidoglycan, the material bacterial cell walls are made of.",
-        "My CzcA pump pushes out heavy metals like cobalt, zinc and cadmium.",
+        "During a bloom, cyanobacteria release sugars and slime that decomposers like me recycle.",
+        "My enzymes can break down the mesh that bacterial cell walls are made of.",
+        "My metal pump pushes out heavy metals like zinc.",
         "My genome came out in 489 pieces, so some genes may be missing."
       ]
     },
@@ -42,10 +42,10 @@
         "🛡️ Pumps out metals"
       ],
       "facts": [
-        "Blooms happen when extra phosphorus and nitrogen feed cyanobacteria. When the bloom dies, decomposers like me recycle it, part of eutrophication.",
-        "My genome suggests lysozyme-like enzymes that break peptidoglycan, the wall around bacterial cells; your tears contain a similar enzyme.",
-        "A metal pump called CzcA pushes cobalt, zinc and cadmium out of my cell, protecting my proteins from damage.",
-        "My genome came out in 489 small pieces, so some genes are missing and scientists treat my profile with caution."
+        "Blooms happen when extra phosphorus and nitrogen feed cyanobacteria. When the bloom dies, decomposers like me recycle it.",
+        "My genome suggests enzymes that break peptidoglycan, the wall around bacterial cells. Your tears contain a similar enzyme.",
+        "A metal pump called CzcA pushes cobalt, zinc and cadmium out of my cell. This protects my proteins.",
+        "My genome came out in 489 small pieces. Some genes are missing, so scientists treat my profile with caution."
       ]
     }
   },
@@ -63,7 +63,7 @@
     "g912": [
       "What happens to a lake after a bloom dies?",
       "Why would you break other bacteria's walls?",
-      "How do scientists rebuild a genome from pieces?"
+      "How do scientists rebuild a genome from DNA pieces?"
     ]
   },
   "knowledge": {

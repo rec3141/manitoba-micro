@@ -6,7 +6,7 @@
       "hello": "Hi, I'm Peppy! I float around Lake Winnipeg and grab a little energy from sunshine.",
       "chips": [
         "☀️ sunshine catcher",
-        "🍃 drifts along",
+        "🍃 floats along",
         "🟠 orange sunscreen",
         "🌊 Lake Winnipeg",
         "❓ big mystery"
@@ -20,27 +20,33 @@
     "g58": {
       "hello": "Hey, I'm Peppy, a drifting bacterium from Lake Winnipeg. I have a light-powered pump and orange pigments. Most of my genes are a mystery, so you can help me wonder!",
       "chips": [
-        "☀️ rhodopsin light pump",
-        "🟠 carotenoid pigments",
+        "☀️ light-powered pump",
+        "🟠 orange pigments",
         "🍃 drifter, no flagellum",
         "🌊 Lake Winnipeg slide",
         "🍞 eats sugars and starch",
         "❓ 83% unknown proteins"
       ],
       "facts": [
-        "A rhodopsin is a protein that uses light to pump particles out of my cell, which helps me make energy. It is related to the light-sensing protein in your eyes.",
-        "Carotenoids are orange and yellow pigments, like those in carrots. They protect cells from too much sunlight.",
+        "I have a protein that uses light to pump particles out of my cell, which helps me make energy. It is related to the light-sensing protein in your eyes.",
+        "I make orange and yellow pigments, like those in carrots. They protect cells from too much sunlight.",
         "I am a heterotroph, meaning I eat food made by others, like sugars from algae, instead of making my own.",
         "About 3,190 of my 3,836 proteins have no known job, which shows how much is still unknown about lake microbes."
       ]
     },
     "g912": {
       "hello": "I'm Peppy, an orange-tinted drifter in Lake Winnipeg. I carry a light-powered pump for bonus energy and snack on sugars that algae store.",
-      "chips": ["🟠 Orange pigments", "☀️ Light-powered pump", "🍃 Lazy drifter", "🍬 Eats algae sugars", "🛡️ Oxygen shields"],
+      "chips": [
+        "🟠 Orange pigments",
+        "☀️ Light-powered pump",
+        "🍃 Lazy drifter",
+        "🍬 Eats algae sugars",
+        "🛡️ Oxygen shields"
+      ],
       "facts": [
         "My rhodopsin uses light to pump protons, which may help me survive when food is scarce.",
         "My genome suggests carotenoid pigments. My family is named after Crocinitomix, meaning saffron-orange.",
-        "I break down starch and laminarin, storage sugars made by algae, returning carbon to the water as CO2.",
+        "I break down starch and laminarin, storage sugars made by drifting plant-like microbes, returning carbon to the water as CO2.",
         "About 83% of my proteins have no known job. My group has only a code name, UBA952, because nobody has grown it."
       ]
     }
@@ -53,10 +59,14 @@
     ],
     "g58": [
       "Is your light pump like a plant's leaf?",
-      "What does carotenoid mean?",
+      "Why are you orange?",
       "Why are most of your genes a mystery?"
     ],
-    "g912": ["How does a rhodopsin help a hungry cell?", "What gives bacteria orange colours?", "How do drifters find food without swimming?"]
+    "g912": [
+      "How does a rhodopsin help a hungry cell?",
+      "What gives bacteria orange colours?",
+      "How do drifters find food without swimming?"
+    ]
   },
   "knowledge": {
     "identity": "Peppy is in the genus UBA952, family Crocinitomicaceae, order Flavobacteriales_D, class Bacteroidia, phylum Bacteroidota (genome). UBA952 is a placeholder name from a large genome-recovery project, so no strain has been grown or named (relatives). The family is named for Crocinitomix, whose name refers to its saffron-orange colour (relatives).",

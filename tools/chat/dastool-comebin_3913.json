@@ -7,34 +7,34 @@
       "chips": [
         "🛷 glides, no tail",
         "🌈 sunshine pump",
-        "🍬 eats algae sugar",
-        "🧡 orange colour genes",
+        "🍬 eats plant sugar",
+        "🧡 orange colour",
         "🌾 prairie bloom lakes"
       ],
       "facts": [
         "I slide along slimy surfaces without any tail.",
-        "I eat leftover bits of algae and plants.",
+        "I eat leftover bits of tiny green plant-like things.",
         "I can catch sunlight with a special pink-orange pump."
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Pseudi, a Pseudopedobacter. I glide over surfaces, break down algae sugars, and use proteorhodopsin, a light-driven pump, to collect extra energy in prairie bloom lakes.",
+      "hello": "Hello, I'm Pseudi, a Pseudopedobacter. I glide over surfaces, break down algae sugars, and use a light-driven pump to collect extra energy in prairie bloom lakes.",
       "chips": [
-        "🛷 gliding motility",
-        "🌈 proteorhodopsin",
+        "🛷 glides, no tail",
+        "🌈 light-driven pump",
         "🍬 starch and pectin eater",
-        "🧡 carotenoid pigments",
+        "🧡 orange pigments",
         "♻️ decomposer"
       ],
       "facts": [
         "Gliding means moving across surfaces using proteins in the cell envelope, not a whip-like flagellum.",
-        "Proteorhodopsin is a protein that uses light to pump protons out of the cell, like a tiny solar panel charging a battery.",
-        "I am a decomposer: my enzymes break starch, pectin and other algal sugars into food.",
+        "My light pump is a protein that uses light to pump protons out of the cell, like a tiny solar panel charging a battery.",
+        "I am a decomposer: my enzymes break starch and other sugars from algae into food.",
         "I was nearly 1% of cells in Manitoba lakes with cyanobacteria blooms."
       ]
     },
     "g912": {
-      "hello": "I'm Pseudi! I glide along surfaces with no tail, and I carry a light-powered pump, a rhodopsin, that gives me bonus energy while I snack on algae sugars.",
+      "hello": "I'm Pseudi! I glide along surfaces with no tail, and I carry a light-powered pump that gives me bonus energy while I snack on algae sugars.",
       "chips": ["🛷 Slides with no tail", "🌈 Light-powered pump", "🍬 Eats algae starch", "🧡 Orange sunscreen", "🌊 Bloom-lake glider"],
       "facts": [
         "My rhodopsin uses light to pump protons, giving extra energy. But my carbon still comes from food, so I'm a photoheterotroph, not a plant-like producer.",

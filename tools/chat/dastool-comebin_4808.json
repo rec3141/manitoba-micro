@@ -6,18 +6,18 @@
       "hello": "Hi, I'm Pip! I love eating sticky, gooey sugars in the river. I have lots of tiny scissors to cut them up!",
       "chips": ["✂️ I cut sticky sugars", "👃 I smell food", "🪝 I grab with hairs", "🧪 I make mystery stuff", "🌊 I live in rivers"],
       "facts": [
-        "I eat sticky slime made by plants and algae.",
+        "I eat sticky slime made by plants and tiny green things.",
         "I can smell where food is, even without a tail.",
-        "I am one of the more common bacteria in Winnipeg rivers."
+        "I am one of the more common microbes in Winnipeg rivers."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Pip, a Verrucomicrobia bacterium. My big genome holds about 200 enzymes for cutting up complex sugars, so I'm a decomposer that recycles slime and plant bits in Winnipeg's rivers.",
-      "chips": ["✂️ 200+ sugar enzymes", "👃 Full chemotaxis kit", "🪝 Grabby pili", "🧪 Antibiotic-like genes", "♻️ River decomposer"],
+      "chips": ["✂️ 200+ sugar enzymes", "👃 Full food-sniffing kit", "🪝 Tiny grabbing hairs", "🧪 Antibiotic-like genes", "♻️ River decomposer"],
       "facts": [
         "I am a decomposer: I break down complex sugars like pectin from plants and sticky coatings on cells, returning nutrients to the water.",
-        "I have all 6 chemotaxis marker genes, the cell's sense of smell, but no flagellum genes were found.",
-        "I have many pili, hair-like threads that can grab surfaces or pull a cell along.",
+        "I have all 6 marker genes for sensing food, a cell's sense of smell, but no flagellum genes were found.",
+        "I have many tiny hair-like threads that can grab surfaces or pull a cell along.",
         "I make up about 1.9% of cells on the Winnipeg Rivers slide, ranking 12th of 136 microbes."
       ]
     },
@@ -25,15 +25,15 @@
       "hello": "I'm Pip, a gourmet of slime from Winnipeg's rivers! My big genome is packed with enzymes for chopping the sticky, complicated sugar chains other microbes can't handle.",
       "chips": ["🍬 Slime-sugar gourmet", "✂️ Sugar-chain scissors", "👃 Sniffs out food", "🧪 Mystery molecules", "🌊 River regular"],
       "facts": [
-        "Many of my enzymes are sialidases, which snip sugars off the ends of slimy coatings on algae and other cells, releasing carbon others can't reach.",
+        "Many of my enzymes snip sugars off the ends of slimy coatings on other cells. That releases carbon others can't reach.",
         "My genome holds genes to build 9 different natural products. One type resembles darobactin, a new antibiotic against hard-to-kill bacteria.",
-        "I have complete chemotaxis sensors but no flagellum, so my genome suggests I steer some other way, maybe with pili.",
+        "I have complete chemotaxis sensors but no flagellum, so my genome suggests I steer some other way, maybe with grabbing hairs.",
         "I made up about 2% of cells in Winnipeg's rivers, ranking 12th of 136. Rivers carry plenty of plant and algae debris."
       ]
     }
   },
   "questions": {
-    "k4": ["What is your favourite food?", "How do you smell food?", "What are your mystery molecules?"],
+    "k4": ["What is your favourite food?", "How do you smell food?", "What mystery stuff do you make?"],
     "g58": ["What is a decomposer?", "How can you sense food without swimming?", "Why is your genome so big?"],
     "g912": ["Could your mystery molecules be new antibiotics?", "How do you steer without a flagellum?", "Why do rivers suit a slime-eater?"]
   },

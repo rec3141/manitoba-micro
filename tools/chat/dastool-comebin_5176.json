@@ -13,11 +13,11 @@
     },
     "g58": {
       "hello": "Hey, I'm Perry, a Pernthalerella. I'm a river bacterium with genes to eat organic food, take in carbon dioxide, and break apart urea to get nitrogen.",
-      "chips": ["🪝 Grabby pili", "🌬️ RuBisCO for CO₂", "⚗️ Urease for urea", "🧪 Phosphorus scavenger", "📖 73% of my genome"],
+      "chips": ["🪝 Tiny grabbing hairs", "🌬️ RuBisCO for CO₂", "⚗️ Splits urea", "🧪 Phosphorus scavenger", "📖 73% of my genome"],
       "facts": [
         "I have RuBisCO, the same carbon-grabbing enzyme plants use, though I probably get most of my energy from eating organic food.",
-        "My urease breaks urea, a waste made by animals, into ammonia, which cells use as a nitrogen nutrient.",
-        "I have special transporters for phosphonates, unusual phosphorus molecules, so I can find phosphorus when it is scarce.",
+        "One of my enzymes breaks urea, a waste made by animals, into ammonia, which cells use as a nitrogen nutrient.",
+        "When phosphorus is scarce, I have special pumps that grab it from unusual molecules.",
         "Only about 73% of my genome was recovered, so some of my genes are still unknown."
       ]
     },

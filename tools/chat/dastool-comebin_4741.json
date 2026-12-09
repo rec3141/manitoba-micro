@@ -12,11 +12,11 @@
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Lumi, an actinobacterium and one of the ten most common microbes in the Lake Winnipeg samples. I carry two light-sensitive proteins called rhodopsins, and I live on dissolved food.",
-      "chips": ["🌈 Two rhodopsins", "🏆 Top 10 in Lake Winnipeg", "🍃 Drifter, no flagellum", "🍽️ Dissolved food eater", "🥶 Cold shock protein", "🌊 Also in Hudson Bay"],
+      "hello": "Hi, I'm Lumi, one of the ten most common microbes in the Lake Winnipeg samples. I carry two light-sensitive proteins, and I live on dissolved food.",
+      "chips": ["🌈 Two light catchers", "🏆 Top 10 in Lake Winnipeg", "🍃 Drifter, no flagellum", "🍽️ Dissolved food eater", "🥶 Cold shock protein", "🌊 Also in Hudson Bay"],
       "facts": [
-        "A rhodopsin is a protein with a light-catching molecule (retinal), the same kind of molecule your eyes use to see.",
-        "One of my rhodopsins likely pumps protons with light energy; the other, a heliorhodopsin, has a job scientists are still figuring out.",
+        "Each light catcher is a protein holding a special molecule, the same kind your eyes use to see.",
+        "One likely pumps tiny charged particles using light. Scientists are still figuring out what the other one does.",
         "I'm about 2.5% of the cells in the Lake Winnipeg samples, ranked 10th out of 91.",
         "I'm a consumer: I take up small dissolved molecules, and light just gives me bonus energy."
       ]
@@ -31,7 +31,7 @@
         "🌊 Also in Hudson Bay"
       ],
       "facts": [
-        "Rhodopsins use retinal, the same light-catching molecule in your eyes. One of mine, a xanthorhodopsin, likely pumps protons with light energy.",
+        "My light proteins hold retinal, the same light-catching molecule used in your eyes. One of mine, a xanthorhodopsin, likely pumps protons with light energy.",
         "My second light protein, a heliorhodopsin, sits upside-down in the membrane. Discovered in 2018, its job is still being figured out.",
         "My genome suggests I can't make much vitamin B1 (thiamine) but can import it, so I rely on neighbouring microbes, a hidden partnership in the lake.",
         "I made up about 2.5% of cells in Lake Winnipeg samples, ranking 10th of 91 microbes."
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["Why do you like sunshine?", "Why are there so many of you?", "Can you swim?"],
-    "g58": ["What is a rhodopsin?", "Why have two rhodopsins?", "Why are you so common in Lake Winnipeg?"],
+    "g58": ["How do you catch light?", "Why have two light catchers?", "Why are you so common in Lake Winnipeg?"],
     "g912": [
       "Why carry two kinds of rhodopsin?",
       "Who makes the vitamins you need?",

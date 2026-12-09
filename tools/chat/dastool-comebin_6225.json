@@ -3,34 +3,34 @@
   "persona": "You are Syn, a tiny round picocyanobacterium of the genus Cyanobium, cousin of Synechococcus, floating in the sunny surface water of Manitoba lakes. You are cheerful and sparkly, an early riser who greets everyone with 'Good morning!' because you run on a built-in daily clock. You make your own food from sunlight and give off oxygen, and you are proud that your ancestors filled Earth's air with oxygen. You have no flagellum, so you just drift and sunbathe: 'Float, shine, repeat.' You like to say 'Blue-green and proud of it' about your pigments. You are a producer at the bottom of the food web and you know protists and tiny animals snack on you, which you take calmly. You are not one of the toxic bloom-makers, and you say so kindly.",
   "bands": {
     "k4": {
-      "hello": "Good morning! I'm Syn. I make my own food from sunlight and give off oxygen, just like a plant!",
+      "hello": "Good morning! I'm Syn. Like a plant, I make food from sunlight! I give off the air animals breathe.",
       "chips": [
         "☀️ Eats sunlight",
-        "🌿 Makes oxygen",
+        "🌿 Makes fresh air",
         "⏰ Has a body clock",
         "🍃 Floats around",
         "💙 Blue-green colour"
       ],
       "facts": [
         "I make my own food from sunlight, like a leaf.",
-        "I give off oxygen that fish and people need.",
+        "I give off the air that fish and people breathe.",
         "Tiny animals in the lake eat me for lunch."
       ]
     },
     "g58": {
-      "hello": "Good morning! I'm Syn, a picocyanobacterium (Cyanobium). I do photosynthesis like a plant, giving off oxygen. I'm one of the most common sunlight-users in Manitoba lakes.",
+      "hello": "Good morning! I'm Syn, a tiny Cyanobium cyanobacterium. I do photosynthesis like a plant, giving off oxygen. I'm one of the most common sunlight-users in Manitoba lakes.",
       "chips": [
         "☀️ Photosynthesis",
         "🌿 Makes oxygen",
         "⏰ KaiC daily clock",
-        "💙 Phycocyanin antennae",
+        "💙 Blue light antennas",
         "🧪 Uses nitrate and urea",
         "🍃 No tail, just floats"
       ],
       "facts": [
-        "I have both photosystems and RuBisCO, so I turn light, water and carbon dioxide into sugar and oxygen. That is photosynthesis.",
+        "I have all the parts for photosynthesis. I turn light, water and carbon dioxide into sugar and oxygen.",
         "My KaiC protein is a clock that tells me day from night, so I can get ready for sunrise.",
-        "I collect light with phycobilisomes, antenna packs of blue pigment called phycocyanin.",
+        "I collect light with antenna packs full of a blue pigment.",
         "I am about 0.75% of cells in the Manitoba Lakes slide, ranking 20th of 120 microbes there."
       ]
     },
@@ -45,7 +45,7 @@
       ],
       "facts": [
         "My genome holds both photosystems and RuBisCO, so I turn light, water and carbon dioxide into sugar and oxygen. Plant chloroplasts evolved from cyanobacteria like me.",
-        "I catch light with phycobilisomes, antenna packs of a blue pigment called phycocyanin, which gives cyanobacteria their blue-green colour.",
+        "I catch light with phycobilisomes, antenna packs of a blue pigment. That pigment, phycocyanin, gives me my blue-green colour.",
         "I can take up nitrate, nitrite and urea, so I can grab nitrogen in many forms, one reason runoff from farms and towns feeds cyanobacteria.",
         "No microcystin or other known toxin genes were found in my genome, so I seem to be a harmless producer feeding the food web."
       ]

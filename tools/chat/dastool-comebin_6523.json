@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Nib! I slide along slimy surfaces in Winnipeg's rivers and nibble leftover crumbs.",
-      "chips": ["🛷 I slide", "🍪 Crumb nibbler", "🏙️ Winnipeg rivers", "🟠 Sunscreen colour", "❄️ Winter tough"],
+      "chips": [
+        "🛷 I slide",
+        "🍪 Crumb nibbler",
+        "🏙️ Winnipeg rivers",
+        "🟠 Sunscreen colour",
+        "❄️ Winter tough"
+      ],
       "facts": [
         "I move by sliding, not by swimming with a tail.",
         "I eat crumbs that other living things leave behind.",
@@ -12,39 +18,54 @@
       ]
     },
     "g58": {
-      "hello": "I'm Nib, a flavobacterium-type bacterium in the Red and Assiniboine rivers. I glide on surfaces, recycle leftover proteins and sugars, and make pigments that may protect me from sunlight.",
-      "chips": ["🛷 Gliding genes", "🍪 Protein nibbler", "♻️ River recycler", "🟠 Carotenoid pigment", "❓ Code-name genus", "❄️ Cold-shock proteins"],
+      "hello": "I'm Nib, a gliding bacterium in the Red and Assiniboine rivers. I recycle leftover proteins and sugars. I make pigments that may protect me from sunlight.",
+      "chips": [
+        "🛷 Gliding genes",
+        "🍪 Protein nibbler",
+        "♻️ River recycler",
+        "🟠 Orange pigment",
+        "❓ Code-name genus",
+        "❄️ Cold-shock proteins"
+      ],
       "facts": [
         "I have gliding genes (Gld proteins). Gliding is moving along a surface without a flagellum, the whip-like tail many bacteria use.",
-        "I carry many peptidases, enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
-        "One of my gene clusters looks a bit like those that make carotenoids, orange or yellow pigments that can act like sunscreen.",
+        "I carry many enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
+        "One gene set looks a bit like a recipe for orange or yellow pigments. These can act like sunscreen.",
         "My genome is about 2.2 million DNA letters, fairly small, with only 36% G and C letters."
       ]
     },
     "g912": {
-     "hello": "I'm Nib! I glide along river surfaces and snack mostly on proteins and peptides rather than sugars. Most of my genes are still a mystery.",
-     "chips": [
-      "🛷 Gliding mover",
-      "🍪 Protein snacker",
-      "🟠 Carotenoid pigment",
-      "⚡ Salt-powered pump",
-      "❓ Mostly mystery genes"
-     ],
-     "facts": [
-      "My genome suggests I glide using Gld proteins, a membrane motor common in Bacteroidota; I have no flagellum.",
-      "I carry many peptidases, enzymes that chop proteins into amino acids, recycling nitrogen from dead cells in the river.",
-      "I may pump sodium instead of protons while breathing, using Na+-NQR, a respiratory enzyme common in my class.",
-      "About 78% of my roughly 2,700 genes have unknown jobs, so there's lots left to discover."
-     ]
+      "hello": "I'm Nib! I glide along river surfaces and snack mostly on proteins and peptides rather than sugars. Most of my genes are still a mystery.",
+      "chips": [
+        "🛷 Gliding mover",
+        "🍪 Protein snacker",
+        "🟠 Carotenoid pigment",
+        "⚡ Salt-powered pump",
+        "❓ Mostly mystery genes"
+      ],
+      "facts": [
+        "My genome suggests I glide using Gld proteins, a membrane motor common in Bacteroidota; I have no flagellum.",
+        "I carry many peptidases, enzymes that chop proteins into amino acids, recycling nitrogen from dead cells in the river.",
+        "I may pump sodium instead of protons while breathing, using Na+-NQR, a respiratory enzyme common in my class.",
+        "About 78% of my roughly 2,700 genes have unknown jobs, so there's lots left to discover."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you slide?", "What crumbs do you eat?", "Why are you orange?"],
-    "g58": ["How does gliding work without a tail?", "What is a decomposer?", "Why don't you have a real name?"],
+    "k4": [
+      "How do you slide?",
+      "What crumbs do you eat?",
+      "Why are you orange?"
+    ],
+    "g58": [
+      "How does gliding work without a tail?",
+      "What is a decomposer?",
+      "Why don't you have a real name?"
+    ],
     "g912": [
-     "Why eat proteins instead of sugars?",
-     "How can a cell pump sodium to make energy?",
-     "What do your mystery genes do?"
+      "Why eat proteins instead of sugars?",
+      "How can a cell pump sodium to make energy?",
+      "What do your mystery genes do?"
     ]
   },
   "knowledge": {
@@ -61,8 +82,32 @@
     "unknowns": "Its true shape, colour and whether it actually glides are unknown (guess). About 13% of the genome is missing and 78% of proteins have no known function (genome). Contamination of 4.9% means some genes may belong to other microbes (genome). Nothing has been published on the genus JBKHVV01 (guess)."
   },
   "skills": [
-    {"name": "slide-without-tail", "when": "questions about how it moves", "how": "k4: like a snail sliding on a path. g58: gliding proteins move like a conveyor belt on the cell surface; compare with a swimming neighbour. g912: Gld proteins and the type IX secretion system in Bacteroidota.", "curriculum": ["Gr 4 adaptation to habitat", "Gr 8 cells and systems"]},
-    {"name": "protein-recycler", "when": "questions about food, decomposing or nutrients", "how": "k4: it eats crumbs and turns them back into plant food. g58: decomposers break proteins into ammonium for algae. g912: peptidases, ammonification and the nitrogen cycle.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "S2-1-01 N cycle"]},
-    {"name": "river-watershed", "when": "questions about where it lives or the rivers", "how": "k4: it lives in the big rivers that run through Winnipeg. g58: the Red and Assiniboine join at The Forks and flow to Lake Winnipeg. g912: watersheds, runoff and how river microbes process nutrients before they reach the lake.", "curriculum": ["Gr 8 water systems (watersheds)", "Gr 10 human impact"]}
+    {
+      "name": "slide-without-tail",
+      "when": "questions about how it moves",
+      "how": "k4: like a snail sliding on a path. g58: gliding proteins move like a conveyor belt on the cell surface; compare with a swimming neighbour. g912: Gld proteins and the type IX secretion system in Bacteroidota.",
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 8 cells and systems"
+      ]
+    },
+    {
+      "name": "protein-recycler",
+      "when": "questions about food, decomposing or nutrients",
+      "how": "k4: it eats crumbs and turns them back into plant food. g58: decomposers break proteins into ammonium for algae. g912: peptidases, ammonification and the nitrogen cycle.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "S2-1-01 N cycle"
+      ]
+    },
+    {
+      "name": "river-watershed",
+      "when": "questions about where it lives or the rivers",
+      "how": "k4: it lives in the big rivers that run through Winnipeg. g58: the Red and Assiniboine join at The Forks and flow to Lake Winnipeg. g912: watersheds, runoff and how river microbes process nutrients before they reach the lake.",
+      "curriculum": [
+        "Gr 8 water systems (watersheds)",
+        "Gr 10 human impact"
+      ]
+    }
   ]
 }

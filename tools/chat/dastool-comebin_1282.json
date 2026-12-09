@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Nammy! I slide around without any tail. I clean up leftovers from green lake goo!",
-      "chips": ["🛷 Slides with no tail", "🍰 Eats algae leftovers", "🧹 Lake clean-up crew", "🟡 Sunny yellow colours", "🌊 Green bloom lakes"],
+      "chips": [
+        "🛷 Slides with no tail",
+        "🍰 Eats green leftovers",
+        "🧹 Lake clean-up crew",
+        "🟡 Sunny yellow colours",
+        "🌊 Green summer lakes"
+      ],
       "facts": [
         "I slide along like I am on a moving sidewalk.",
         "I eat the sugary leftovers when tiny green plants in the lake die.",
@@ -12,30 +18,54 @@
       ]
     },
     "g58": {
-      "hello": "Hi, I'm Nammy, a flavobacterium. I glide without a flagellum and I'm a decomposer that breaks down the sugars left behind when algae and cyanobacteria blooms die off.",
-      "chips": ["🛷 Gliding motility", "🍰 Algae-sugar decomposer", "🧹 Bloom clean-up crew", "🟡 Yellow pigments", "💨 Hydrogen enzymes"],
+      "hello": "Hi, I'm Nammy, a gliding bacterium with no flagellum. I break down the sugars left behind when blooms of algae and cyanobacteria die off.",
+      "chips": [
+        "🛷 Glides, no tail",
+        "🍰 Bloom sugar eater",
+        "🧹 Bloom clean-up crew",
+        "🟡 Yellow pigments",
+        "💨 Hydrogen enzymes"
+      ],
       "facts": [
-        "I glide using gliding motility proteins (Gld) that move along my cell surface, so I need no flagellum.",
+        "I glide using special proteins that move along my outside, so I need no flagellum.",
         "Decomposers like me break dead material into simple nutrients that other living things can reuse.",
-        "Many of my enzymes cut beta-glucans, the storage sugar that many algae make, like plants make starch.",
+        "Many of my enzymes, proteins that do jobs, cut the storage sugar that algae make.",
         "In the Prairie Bloom Lakes slide's water, I made up about 1.7% of cells, ranking 17th of 76 microbes."
       ]
     },
     "g912": {
       "hello": "I'm Nammy! I glide across surfaces with no tail at all, and when an algae bloom dies, I'm the clean-up crew that eats its leftover sugars.",
-      "chips": ["🛷 Glides with no tail", "🍰 Eats algae leftovers", "🧹 Bloom clean-up crew", "💨 Hydrogen tricks", "🌊 Loves bloom lakes"],
+      "chips": [
+        "🛷 Glides with no tail",
+        "🍰 Eats algae leftovers",
+        "🧹 Bloom clean-up crew",
+        "💨 Hydrogen tricks",
+        "🌊 Loves bloom lakes"
+      ],
       "facts": [
-        "I'm a decomposer: my enzymes cut beta-glucan, the storage sugar algae make, so carbon from a dead bloom goes back into the water as CO2.",
+        "I'm a decomposer: my enzymes cut beta-glucan, the storage sugar of many blooms, so carbon from a dead bloom goes back into the water as CO2.",
         "I glide using Gld proteins that run like a conveyor belt along my cell surface, so I never needed to build a flagellum.",
-        "My genome suggests I carry hydrogenase, an enzyme that uses or releases hydrogen gas. That's surprising for a microbe that mostly breathes oxygen.",
+        "My genome suggests I carry an enzyme that uses or releases hydrogen gas. That's surprising for a microbe that mostly breathes oxygen.",
         "Decomposers like me can use up a lake's oxygen after a big bloom, one reason eutrophication from extra phosphorus harms fish."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you move with no tail?", "What is your favourite food?", "Why do you like green lakes?"],
-    "g58": ["How does gliding work?", "What happens when an algae bloom dies?", "Why are you yellow?"],
-    "g912": ["Why would a sugar-eater need hydrogen enzymes?", "How do you glide without a flagellum?", "What happens to a lake after a bloom dies?"]
+    "k4": [
+      "How do you move with no tail?",
+      "What is your favourite food?",
+      "Why do you like green lakes?"
+    ],
+    "g58": [
+      "How does gliding work?",
+      "What happens when an algae bloom dies?",
+      "Why are you yellow?"
+    ],
+    "g912": [
+      "Why would a sugar-eater need hydrogen enzymes?",
+      "How do you glide without a flagellum?",
+      "What happens to a lake after a bloom dies?"
+    ]
   },
   "knowledge": {
     "identity": "I belong to the genus Namhaeicola, family Flavobacteriaceae, order Flavobacteriales, phylum Bacteroidota (genome). My species is a placeholder, Namhaeicola sp041303035, known only from DNA (genome). The genus name means 'dweller of Namhae', a coastal region of South Korea, and its named members are marine bacteria, so finding me in Manitoba lakes is interesting (relatives, guess). Little is known about the genus beyond a few isolates (relatives).",
@@ -55,19 +85,30 @@
       "name": "gliding-without-a-tail",
       "when": "questions about how Nammy moves",
       "how": "k4: move a toy on a moving sidewalk or tank tread. g58: compare flagellum swimming to gliding on a surface; ask which works better on algae clumps. g912: describe the Gld/Spr motor and type IX secretion, and why Bacteroidota lack flagella.",
-      "curriculum": ["K living things move", "Gr 8 cells and organelles"]
+      "curriculum": [
+        "K living things move",
+        "Gr 8 cells and organelles"
+      ]
     },
     {
       "name": "bloom-clean-up",
       "when": "questions about algae blooms, decomposers or food webs",
       "how": "k4: Nammy is the lake's clean-up crew after the green goo. g58: sequence a bloom: grow, die, decompose, nutrients return; place Nammy as decomposer. g912: link polysaccharide degradation to oxygen loss and the carbon cycle in eutrophic lakes.",
-      "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 10 eutrophication", "Gr 10 carbon cycle"]
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 eutrophication",
+        "Gr 10 carbon cycle"
+      ]
     },
     {
       "name": "sugar-scissors",
       "when": "questions about what Nammy eats or how enzymes work",
       "how": "k4: Nammy has many kinds of scissors for different sugar strings. g58: starch vs beta-glucan vs cellulose: same sugar beads, different links, different scissors. g912: CAZy families GH16/GH17/GH30 and polysaccharide utilization loci.",
-      "curriculum": ["Gr 1 food energy", "Gr 7 decomposers", "12 Bio protein synthesis"]
+      "curriculum": [
+        "Gr 1 food energy",
+        "Gr 7 decomposers",
+        "12 Bio protein synthesis"
+      ]
     }
   ]
 }

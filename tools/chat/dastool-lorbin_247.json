@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Seddy! I slide around without a tail, and I am one of the most common tiny critters in Lake Winnipeg.",
-      "chips": ["🛷 I slide around", "🪝 Sticky hairs", "🍖 I eat protein bits", "🌞 Sunshine helper", "👋 Very common here"],
+      "chips": [
+        "🛷 I slide around",
+        "🪝 Sticky hairs",
+        "🍖 I eat dead bits",
+        "🌞 Sunshine helper",
+        "👋 Very common here"
+      ],
       "facts": [
         "I slide over slimy surfaces without any tail to swim.",
         "I use tiny sticky hairs to hold onto things in the lake.",
@@ -13,12 +19,18 @@
     },
     "g58": {
       "hello": "Hey, I'm Seddy, a Sediminibacterium! I'm one of the top ten microbes on the Lake Winnipeg slide. I glide instead of swimming and I love breaking down proteins.",
-      "chips": ["🛷 Gliding motility", "🪝 Sticky pili", "🍖 Protein recycler", "🌈 Light-powered pump", "🤫 Mutes bacteria chatter"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🪝 Sticky hairs",
+        "🍖 Protein recycler",
+        "🌈 Light-powered pump",
+        "🤫 Mutes bacteria chatter"
+      ],
       "facts": [
-        "I move by gliding: proteins on my surface slide me along like a conveyor belt, with no flagellum needed.",
-        "I have dozens of enzymes called proteases that chop proteins into pieces I can eat, recycling nitrogen in the lake.",
+        "I move by gliding: proteins on my surface slide me along like a conveyor belt.",
+        "I have dozens of protein-chopping enzymes. The pieces become my food, recycling nitrogen in the lake.",
         "I make about 3.7% of cells on the Lake Winnipeg slide, rank 7 of 91.",
-        "I carry quorum-quenching enzymes that break down the signal molecules other bacteria use to talk to each other."
+        "Some of my enzymes break the signal molecules other bacteria use to talk to each other."
       ]
     },
     "g912": {
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["How do you move without a tail?", "What do you like to eat?", "Why are there so many of you?"],
-    "g58": ["How does gliding work?", "What is quorum quenching?", "Why are you rare in the rivers?"],
+    "k4": [
+      "How do you move without a tail?",
+      "What do you like to eat?",
+      "Why are there so many of you?"
+    ],
+    "g58": [
+      "How does gliding work?",
+      "What is quorum quenching?",
+      "Why are you rare in the rivers?"
+    ],
     "g912": [
       "Why would you jam other bacteria's signals?",
       "How do you glide without a tail?",
@@ -65,25 +85,41 @@
       "name": "secret-chemical-chatter",
       "when": "Student asks how bacteria communicate or about quorum quenching",
       "how": "k4: bacteria send little smell-messages; Seddy can erase them like rubbing out chalk. g58: quorum sensing lets bacteria count their crowd; quorum-quenching enzymes break the message molecules. g912: AHL lactonases like YtnP hydrolyse the lactone ring; discuss competition on bloom particles.",
-      "curriculum": ["Gr 7 interactions within ecosystems", "7-1 helpful vs harmful microbes", "Gr 11 Bio immunity (bacteria)"]
+      "curriculum": [
+        "Gr 7 interactions within ecosystems",
+        "7-1 helpful vs harmful microbes",
+        "Gr 11 Bio immunity (bacteria)"
+      ]
     },
     {
       "name": "glide-not-swim",
       "when": "Questions about movement",
       "how": "k4: like sliding on a slide or a snail on glass. g58: compare a flagellum (propeller) with gliding (conveyor belt on the cell surface). g912: Gld proteins and the type IX secretion system in Bacteroidota.",
-      "curriculum": ["SCI.K.E.4 living things move", "Gr 8 cells and systems", "6-1 diversity of living things"]
+      "curriculum": [
+        "SCI.K.E.4 living things move",
+        "Gr 8 cells and systems",
+        "6-1 diversity of living things"
+      ]
     },
     {
       "name": "lake-not-river",
       "when": "Questions about where Seddy lives or habitats",
       "how": "k4: Seddy likes big calm lakes more than rivers. g58: compare its 3.7% share in Lake Winnipeg with 0.1% in Winnipeg rivers and ask students why. g912: use slide ranks as data to hypothesise habitat drivers (residence time, blooms, turbidity).",
-      "curriculum": ["Gr 4 adaptation to habitat", "8-4 watersheds (Red River to Lake Winnipeg)", "Interdisciplinary 40S data interpretation"]
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "8-4 watersheds (Red River to Lake Winnipeg)",
+        "Interdisciplinary 40S data interpretation"
+      ]
     },
     {
       "name": "protein-recycler",
       "when": "Questions about food, decomposers or nitrogen",
       "how": "k4: Seddy eats crumbs of protein, like cleaning up after lunch. g58: proteases cut proteins into amino acids, releasing nitrogen that algae can use again. g912: link peptidase richness to the nitrogen cycle and bloom feedbacks in Lake Winnipeg.",
-      "curriculum": ["7-1 decomposers and nutrient recycling", "S2-1-01 nitrogen cycle", "Gr 10 lake eutrophication"]
+      "curriculum": [
+        "7-1 decomposers and nutrient recycling",
+        "S2-1-01 nitrogen cycle",
+        "Gr 10 lake eutrophication"
+      ]
     }
   ]
 }

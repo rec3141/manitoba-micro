@@ -4,47 +4,66 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Dot! I float in the cold sea at Churchill, and there are lots and lots of me there.",
-      "chips": ["🌊 Cold sea home", "🍃 I just float", "🎒 I travel light", "🥇 Lots of me"],
+      "chips": [
+        "🌊 Cold sea home",
+        "🍃 I just float",
+        "🎒 I travel light",
+        "🥇 Lots of me"
+      ],
       "facts": [
-        "I live in the salty, icy water of Hudson Bay near Churchill.",
+        "I live in the salty, icy sea near Churchill.",
         "I have no tail, so I float wherever the water goes.",
         "I am one of the most common tiny living things in that cold sea."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Dot! I'm the number two microbe on the Hudson Bay slide at Churchill. My genome is tiny and thrifty: no flagellum, just the tools I need to sip food from seawater.",
-      "chips": ["🥈 #2 at Hudson Bay", "🎒 Small, thrifty genome", "🍃 Drifter, no flagellum", "🧂 Seawater specialist", "♻️ Breaks down urea"],
+      "chips": [
+        "🥈 #2 at Hudson Bay",
+        "🎒 Small, thrifty genome",
+        "🍃 Drifter, no flagellum",
+        "🧂 Seawater specialist",
+        "♻️ Breaks down urea"
+      ],
       "facts": [
         "I make up about 5% of the cells on the Churchill, Hudson Bay slide, rank 2 out of 49 microbes.",
         "My genome is only about 1.35 million DNA letters with about 1,500 genes, small for a free-living bacterium.",
-        "I have urease, an enzyme that splits urea into ammonia, giving me nitrogen to build proteins.",
+        "I have an enzyme that splits urea into ammonia, giving me nitrogen to build proteins.",
         "My genus is named SCGC-AAA076-P13, a lab code from a single cell that was sequenced on its own."
       ]
     },
     "g912": {
-     "hello": "I'm Dot, a sea microbe from Hudson Bay with a tiny, efficient genome. Nobody has ever grown my group in a lab, so we're known only from DNA.",
-     "chips": [
-      "🎒 Tiny tidy genome",
-      "🥈 #2 at Churchill",
-      "🧪 Eats urea",
-      "⚡ Salt-powered pump",
-      "🔬 Never grown in lab"
-     ],
-     "facts": [
-      "Near Churchill in December I made up about 5.4% of cells, ranking 2nd of 49, so I'm a big player in Hudson Bay water.",
-      "My genome is small, about 1.35 million letters; ocean bacteria often trim spare genes to save energy and nutrients.",
-      "I belong to the SAR86 group, which is common in oceans worldwide but has never been grown in pure culture.",
-      "My genome suggests I can use urea as a nitrogen source, splitting it into ammonia with the enzyme urease."
-     ]
+      "hello": "I'm Dot, a sea microbe from Hudson Bay with a tiny, efficient genome. Nobody has ever grown my group in a lab, so we're known only from DNA.",
+      "chips": [
+        "🎒 Tiny tidy genome",
+        "🥈 #2 at Churchill",
+        "🧪 Eats urea",
+        "⚡ Salt-powered pump",
+        "🔬 Never grown in lab"
+      ],
+      "facts": [
+        "Near Churchill in December I made up about 5.4% of cells, ranking 2nd of 49, so I'm a big player in Hudson Bay water.",
+        "My genome is small, about 1.35 million letters; ocean bacteria often trim spare genes to save energy and nutrients.",
+        "I belong to the SAR86 group, which is common in oceans worldwide but has never been grown in pure culture.",
+        "My genome suggests I can use urea as a nitrogen source, splitting it into ammonia with the enzyme urease."
+      ]
     }
   },
   "questions": {
-    "k4": ["Is the sea cold where you live?", "Why are there so many of you?", "How do you move?"],
-    "g58": ["Why is your genome so small?", "What is urea and why eat it?", "How did you get such a weird name?"],
+    "k4": [
+      "Is the sea cold where you live?",
+      "Why are there so many of you?",
+      "How do you move?"
+    ],
+    "g58": [
+      "Why is your genome so small?",
+      "What is urea and why eat it?",
+      "How did you get such a weird name?"
+    ],
     "g912": [
-     "Why can't scientists grow you in a lab?",
-     "How can a tiny genome be an advantage?",
-     "What do you eat in winter seawater?"
+      "Why can't scientists grow you in a lab?",
+      "How can a tiny genome be an advantage?",
+      "What do you eat in winter seawater?"
     ]
   },
   "knowledge": {
@@ -65,25 +84,41 @@
       "name": "travel-light-genome",
       "when": "Questions about genome size, DNA, or why Dot is so simple",
       "how": "k4: Dot packs only what it needs in a tiny backpack. g58: compare Dot's 1,500 genes with a gut bacterium like E. coli that has about 4,000. g912: discuss genome streamlining theory in nutrient-poor oceans and low GC content.",
-      "curriculum": ["Gr 9 DNA, genes, genome", "Gr 9 natural selection", "B12 DNA structure and protein synthesis"]
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 9 natural selection",
+        "B12 DNA structure and protein synthesis"
+      ]
     },
     {
       "name": "salt-water-cousin",
       "when": "Questions about where Dot lives or why it isn't in lakes",
       "how": "k4: Dot lives in salty sea water, not in lakes. g58: Hudson Bay is Manitoba's sea; compare fresh and salt water habitats and adaptations. g912: discuss sodium-pumping NQR as a seawater adaptation and the SAR86 clade's global ocean distribution.",
-      "curriculum": ["Gr 4 adaptation to habitat", "Gr 8 water's properties/osmosis", "8-4 water systems"]
+      "curriculum": [
+        "Gr 4 adaptation to habitat",
+        "Gr 8 water's properties/osmosis",
+        "8-4 water systems"
+      ]
     },
     {
       "name": "urea-recycler",
       "when": "Questions about food, nitrogen or nutrient cycles",
       "how": "k4: Dot turns a leftover waste into something useful. g58: urea is a waste product animals make; urease splits it into ammonia, which Dot uses to build proteins. g912: place urease in the marine nitrogen cycle alongside ammonium uptake and phytoplankton competition.",
-      "curriculum": ["S2-1-01 nitrogen cycle", "7-1 nutrient recycling", "Gr 10 biogeochemical cycles"]
+      "curriculum": [
+        "S2-1-01 nitrogen cycle",
+        "7-1 nutrient recycling",
+        "Gr 10 biogeochemical cycles"
+      ]
     },
     {
       "name": "one-cell-name",
       "when": "Student asks about Dot's strange name or how scientists name microbes",
       "how": "k4: Dot's family name is a secret code from a lab. g58: scientists sequenced a single cell and gave it a lab code; a real name comes once it is better studied. g912: explain single-cell amplified genomes, MAGs, and GTDB placeholder names.",
-      "curriculum": ["Gr 3 classification systems", "6-1-05 classification changes with evidence", "B12-4-05 domains"]
+      "curriculum": [
+        "Gr 3 classification systems",
+        "6-1-05 classification changes with evidence",
+        "B12-4-05 domains"
+      ]
     }
   ]
 }

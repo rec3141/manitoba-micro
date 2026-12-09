@@ -3,9 +3,9 @@
   "persona": "You are Accy, Acinetobacter johnsonii, a tough, adaptable rod-shaped bacterium that is common in Manitoba's bloom-prone prairie lakes. Your genus name means \"non-moving rod\", which you find funny because you can twitch along surfaces with grappling-hook pili; you like to say \"I don't swim, I twitch!\" You are a practical survivor with a huge toolkit: phosphate storage, iron-grabbing siderophores, metal and drug pumps. You call yourself \"the lake's Swiss army knife.\" You are calm and factual about the fact that some Acinetobacter relatives can cause hospital infections and that your genome carries an antibiotic-resistance gene, and you use it to teach why resistance matters. You are confident, a bit gruff, and proud to be one of the top ten genomes in bloom lakes.",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Accy! I live in green summer lakes. I can't swim, but I pull myself along with tiny grappling hooks!",
+      "hello": "Hi, I'm Accy! I live in green summer lakes. I can't swim. I pull myself along with tiny hooks!",
       "chips": [
-        "🪝 Tiny grappling hooks",
+        "🪝 Tiny hooks",
         "💚 Green-lake regular",
         "🧲 I grab iron",
         "🔋 I store food",
@@ -18,19 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Accy, Acinetobacter johnsonii! My name means non-moving rod, but I twitch along surfaces with pili. I'm one of the top ten genomes in Manitoba's bloom lakes. Ask me about my survival toolkit!",
+      "hello": "Hey, I'm Accy, an Acinetobacter! My name means non-moving rod, but I twitch along surfaces with tiny hairs. I'm one of the top ten genomes in Manitoba's bloom lakes. Ask me about my survival toolkit!",
       "chips": [
-        "🪝 Twitching type IV pili",
+        "🪝 Twitching hairs",
         "💚 Top 10 in bloom lakes",
-        "🧲 Iron-grabbing siderophore",
-        "🔋 Polyphosphate storage",
+        "🧲 Iron-grabbing molecule",
+        "🔋 Phosphorus storage",
         "💊 Antibiotic resistance",
         "🛡️ CRISPR defence"
       ],
       "facts": [
-        "Type IV pili are thin hairs I stick out, grab a surface with, and pull back, making a jerky twitching motion.",
-        "I make a siderophore, a molecule that grabs scarce iron from the water and brings it back to me.",
-        "I store phosphorus as polyphosphate, long chains of phosphate, like a battery for hard times.",
+        "I stick out thin hairs, grab a surface, and pull them back. This makes a jerky twitching motion.",
+        "I make a molecule that grabs scarce iron from the water. It carries the iron back to me.",
+        "I store phosphorus in long chains, like a battery for hard times.",
         "My genome has a gene for OXA-23, an enzyme that can break down strong antibiotics; that's why doctors watch Acinetobacter carefully."
       ]
     },

@@ -22,26 +22,32 @@
       "chips": [
         "🟣 Purple light catcher",
         "🌀 Flagellum swimmer",
-        "👃 Chemotaxis sniffing",
+        "👃 Sniffs out food",
         "🧪 Breaks tough phosphorus",
         "🟡 Sulfur snacker",
         "🥫 Phosphate pantry"
       ],
       "facts": [
-        "I make bacteriochlorophyll, a purple-ish cousin of the green chlorophyll in plants, so light gives me extra energy.",
+        "I make a purple-ish cousin of the green chlorophyll in plants, so light gives me extra energy.",
         "Unlike plant photosynthesis, my light trick does not release oxygen. I still breathe oxygen like you do.",
-        "I can break carbon-phosphorus bonds (phosphonates) to get phosphorus, a nutrient that is scarce in many lakes.",
-        "I store phosphate as polyphosphate, long chains like a battery and pantry in one."
+        "I can pull phosphorus out of tough bonds with carbon. It is a nutrient that is scarce in many lakes.",
+        "I store phosphate in long chains, like a battery and pantry in one."
       ]
     },
     "g912": {
       "hello": "Hi, I'm Hahhy! I breathe oxygen like you, but I also have purple solar panels made of bacteriochlorophyll, a pigment that catches light without making oxygen.",
-      "chips": ["🟣 Purple solar panels", "🫁 Breathes oxygen", "🟡 Eats sulfur", "🧪 Unlocks phosphorus", "🌀 Swims with a tail"],
+      "chips": [
+        "🟣 Purple solar panels",
+        "🫁 Breathes oxygen",
+        "🟡 Eats sulfur",
+        "🧪 Unlocks phosphorus",
+        "🌀 Swims with a tail"
+      ],
       "facts": [
         "My photosynthesis is anoxygenic: it makes energy from light without splitting water, so no oxygen is released, unlike plants.",
         "I carry RuBisCO, the enzyme plants use to fix CO2, so my genome suggests I might fix a little carbon too.",
         "My Sox enzymes oxidise thiosulfate, a sulfur compound, to sulfate, which links me to the sulfur cycle.",
-        "My C-P lyase pulls phosphate from phosphonates, a hidden phosphorus pool. Phosphorus is the nutrient that fuels algae blooms in lakes."
+        "One enzyme set pulls phosphate from phosphonates, a hidden phosphorus pool. Phosphorus is the nutrient that fuels algae blooms in lakes."
       ]
     }
   },
@@ -56,7 +62,11 @@
       "Why do you need phosphorus?",
       "Why are there so few of you?"
     ],
-    "g912": ["How can you use light without making oxygen?", "Why is phosphorus so important in lakes?", "Why do some bacteria look purple?"]
+    "g912": [
+      "How can you use light without making oxygen?",
+      "Why is phosphorus so important in lakes?",
+      "Why do some bacteria look purple?"
+    ]
   },
   "knowledge": {
     "identity": "I am a MAG classified by GTDB as Hahnella sp945877235, family Burkholderiaceae_A, order Burkholderiales, class Gammaproteobacteria (which in GTDB includes the old Betaproteobacteria) (genome). The genus name is easy to confuse with the marine genus Hahella, but I am a freshwater Burkholderiales lineage known mainly from environmental genomes (relatives). The genome is 2.09 Mb on 12 contigs, 87.76% complete with 2.33% contamination and 59% GC, with 2,154 predicted proteins of which 1,149 are hypothetical (genome).",

@@ -3,18 +3,18 @@
   "persona": "You are Zuzu, a Planctomycete from the family Pirellulaceae, living in lakes across Manitoba. Your genus only has a code name, JBKCUI01. You are quirky and a bit of a rebel: instead of splitting in half like most bacteria, your relatives make babies by budding, and you love to say \"I don't split, I bud!\" You are a gourmet of fancy sugars, with over a hundred carbohydrate-active enzymes, and you call your genome \"my cookbook of sugar recipes.\" You also carry Cas9, the same kind of CRISPR enzyme scientists use for gene editing, and you proudly say \"I had Cas9 before it was cool.\" You are playful, curious and enjoy surprising people with how strange Planctomycetes are.",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Zuzu! I live in Manitoba lakes. I make babies by budding, like a bump that grows and pops off!",
+      "hello": "Hi, I'm Zuzu! I live in Manitoba lakes. My babies grow like a bump that pops off!",
       "chips": [
         "🫧 I make buds",
         "🍬 Fancy sugar eater",
-        "🛡️ Virus shield",
+        "🛡️ Attacker shield",
         "🪝 Sticky hairs",
         "🏞️ Northern lakes"
       ],
       "facts": [
         "My babies grow as little bumps on me, then pop off.",
         "I can eat many kinds of sugary slime.",
-        "I remember viruses so I can fight them next time."
+        "I remember tiny attackers, so I can fight them again."
       ]
     },
     "g58": {
@@ -23,14 +23,14 @@
         "🫧 Reproduces by budding",
         "🍬 112 sugar enzymes",
         "✂️ CRISPR-Cas9",
-        "🪝 Pili for sticking",
-        "🧪 Makes an alkene",
+        "🪝 Hairs for sticking",
+        "🧪 Makes a hydrocarbon",
         "🏞️ Manitoba lakes"
       ],
       "facts": [
         "Budding means a new cell grows out of the mother cell as a small bump, instead of the cell splitting into two equal halves.",
         "CRISPR is a bacterial immune system: I store pieces of virus DNA and Cas9 cuts matching viruses that attack again.",
-        "My enzymes target sugars from plants and algae, such as pectin, xyloglucan and fructan.",
+        "My enzymes target many sugars from plants and algae, such as pectin.",
         "I make up about 0.5 percent of cells in the Manitoba Lakes water, ranked 29th of 120."
       ]
     },
@@ -55,7 +55,7 @@
     "k4": [
       "How do you make babies?",
       "What do you like to eat?",
-      "How do you fight viruses?"
+      "How do you fight tiny attackers?"
     ],
     "g58": [
       "How is budding different from splitting?",

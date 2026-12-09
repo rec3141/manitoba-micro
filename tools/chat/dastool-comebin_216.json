@@ -8,7 +8,7 @@
         "🛷 I slide, no tail",
         "☀️ Sunshine pump",
         "🦐 Shell muncher",
-        "🍞 Starch lover",
+        "🍞 Loves plant food",
         "🗺️ Lakes everywhere"
       ],
       "facts": [
@@ -18,19 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Fizz, a gliding bacterium found across Manitoba lakes and Winnipeg's rivers. I use proteorhodopsin to catch light for bonus energy and eat chitin and starch as a decomposer.",
+      "hello": "Hey, I'm Fizz, a gliding bacterium found across Manitoba lakes and Winnipeg's rivers. I use a special protein to catch light for bonus energy, and I eat bug shells and starch.",
       "chips": [
-        "☀️ Proteorhodopsin",
+        "☀️ Light-powered pump",
         "🛷 Gliding motor",
-        "🦐 Chitin eater",
+        "🦐 Shell eater",
         "🍞 Starch breaker",
         "🗺️ Lakes and rivers",
         "🎒 Small genome"
       ],
       "facts": [
-        "Proteorhodopsin is a protein that uses sunlight to pump protons out of my cell. When they flow back in, I make energy.",
+        "I have a protein that uses sunlight to pump tiny charged bits out of my cell. When they flow back in, I make energy.",
         "I glide using a motor in my cell envelope that drags sticky proteins along my surface, like a tank tread.",
-        "Chitin is the hard material in crustacean and insect shells. My chitinase enzyme breaks it into sugars.",
+        "The hard part of insect and shrimp shells is made of a tough sugar chain. My enzyme breaks it into sugars.",
         "I am in the top 11 of 120 microbes in the pooled water from lakes across Manitoba."
       ]
     },
@@ -45,8 +45,8 @@
       ],
       "facts": [
         "My genome is nearly complete and has only about 1,900 genes. Many successful lake bacteria are streamlined like this, saving energy on copying DNA.",
-        "Proteorhodopsin uses light to pump protons out of my cell; when they flow back, I make ATP. It's energy from light without photosynthesis.",
-        "My chitinase breaks down chitin from zooplankton moults, returning carbon and nitrogen to the water as part of the lake's nutrient cycles.",
+        "Proteorhodopsin uses light to pump protons out of my cell; when they flow back, I make energy. It is power from light without photosynthesis.",
+        "My enzymes break down chitin from the shed shells of tiny animals, returning carbon and nitrogen to the water as part of the lake's nutrient cycles.",
         "I'm in the top 11 of 120 microbes in Manitoba's smaller lakes but rare in Lake Winnipeg, a clue that habitat matters even for microbes."
       ]
     }
@@ -58,7 +58,7 @@
       "How do you slide?"
     ],
     "g58": [
-      "How does proteorhodopsin make energy?",
+      "How do you make energy from light?",
       "Why is a small genome useful?",
       "How does gliding work?"
     ],

@@ -4,20 +4,20 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Momo from Lake Winnipeg! I have a tiny sun-powered pump that gives me a little extra energy.",
-      "chips": ["☀️ Sun-powered pump", "🍬 I eat sugars", "🛡️ I remember viruses", "🟠 Orange colours", "🌊 Lake Winnipeg"],
+      "chips": ["☀️ Sun-powered pump", "🍬 I eat sugars", "🛡️ I remember germs", "🟠 Orange colours", "🌊 Lake Winnipeg"],
       "facts": [
         "I use sunlight to help me, but I still need to eat food.",
-        "I can remember bad viruses so they can't hurt me again.",
+        "I can remember bad germs so they can't hurt me again.",
         "I float around Lake Winnipeg with lots of friends."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Momo, a Kapaibacteriales bacterium from Lake Winnipeg. I'm a consumer that eats sugars, but my rhodopsin pump turns sunlight into a little bonus energy.",
-      "chips": ["☀️ Rhodopsin light pump", "🛡️ Cas9 CRISPR defence", "🍬 Starch and sugar eater", "🟠 Carotenoid pigments", "📖 100% complete genome"],
+      "hello": "Hey, I'm Momo, a Kapaibacteriales bacterium from Lake Winnipeg. I'm a consumer that eats sugars, but my light pump turns sunlight into a little bonus energy.",
+      "chips": ["☀️ Light-powered pump", "🛡️ Cas9 CRISPR defence", "🍬 Starch and sugar eater", "🟠 Orange pigments", "📖 100% complete genome"],
       "facts": [
-        "Rhodopsin is a light-catching protein, related to one in your eyes, that pumps ions to give me extra energy without making oxygen.",
+        "My light pump is a protein, related to one in your eyes. It pumps charged particles to give me extra energy without making oxygen.",
         "I have Cas9, part of a CRISPR system that stores pieces of virus DNA as a memory to fight future attacks.",
-        "I have enzymes to break down starch-like sugars (alpha-glucans) and other plant and algal sugars.",
+        "I have enzymes to break down starch-like sugars and other sugars from plants and algae.",
         "My whole genome was recovered (100% complete), so we know which genes I really lack."
       ]
     },
@@ -31,16 +31,16 @@
         "🧬 Complete genome"
       ],
       "facts": [
-        "My rhodopsin uses retinal, the same light-catching molecule your eyes use, and my genome suggests I can make that retinal myself.",
+        "My rhodopsin uses the same light-catching molecule your eyes use. My genome suggests I can make that molecule myself.",
         "I carry Cas9, part of a CRISPR system that stores virus DNA as a memory. It belongs to the same family as the gene-editing tool.",
-        "My genome is 100% complete, so missing genes are truly missing: I have no flagellum, pili or chemotaxis, and I simply drift.",
-        "My genome suggests I make astaxanthin-type carotenoids, red-orange pigments that shield cells from light damage."
+        "My genome is 100% complete, so missing genes are truly missing: I have no flagellum, grabbing hairs or food-sensing system, and I simply drift.",
+        "My genome suggests I make red-orange pigments like astaxanthin, which shield cells from light damage."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you use sunlight?", "How do you fight viruses?", "Can you swim?"],
-    "g58": ["How is rhodopsin different from chlorophyll?", "What is CRISPR?", "What do you eat in the lake?"],
+    "k4": ["How do you use sunlight?", "How do you fight germs?", "Can you swim?"],
+    "g58": ["How is your light pump different from chlorophyll?", "What is CRISPR?", "What do you eat in the lake?"],
     "g912": [
       "Is your rhodopsin like the one in my eyes?",
       "How does CRISPR remember a virus?",

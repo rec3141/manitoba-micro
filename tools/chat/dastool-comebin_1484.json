@@ -21,7 +21,7 @@
       "hello": "Hey, I'm Lumi! I live in the Red and Assiniboine rivers in Winnipeg, where I'm one of the most common microbes. I drift, sip dissolved food and catch light energy.",
       "chips": [
         "🏙️ Winnipeg rivers",
-        "🌈 Several rhodopsins",
+        "🌈 Several light catchers",
         "🍃 Drifter, no flagellum",
         "🥇 Top 11 on river slide",
         "🧲 Copper and zinc pumps",
@@ -29,7 +29,7 @@
       ],
       "facts": [
         "I make up almost 2% of all cells on the Winnipeg Rivers slide, ranking 11th out of 136 microbes.",
-        "I have several rhodopsins, proteins that use light to help power my cell, like stacked solar panels.",
+        "I have several light-catching proteins that help power my cell, like stacked solar panels.",
         "I am a heterotroph, which means I get food by taking in organic molecules made by other living things.",
         "I have pumps that move metals like copper and zinc, which cells need in small amounts but which are toxic in large amounts."
       ]
@@ -45,7 +45,7 @@
       ],
       "facts": [
         "I make up almost 2% of all cells on the Winnipeg Rivers slide, ranking 11th of 136 genomes there.",
-        "My genome suggests I have two different kinds of rhodopsin, one that pumps ions with light and a heliorhodopsin whose role is unknown.",
+        "My genome suggests I have two kinds of light-catching protein: one pumps ions with light, and a heliorhodopsin has an unknown role.",
         "I have pumps that export copper, zinc and other metals; cells need trace metals but too much becomes toxic.",
         "I eat dissolved organic matter in river water, helping process the carbon that flows downstream into Lake Winnipeg."
       ]
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "Why are you so common in Winnipeg rivers?",
-      "What do your rhodopsins do?",
+      "What do your light catchers do?",
       "Why do you need metal pumps?"
     ],
     "g912": [

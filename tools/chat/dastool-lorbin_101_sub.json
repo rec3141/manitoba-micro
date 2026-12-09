@@ -4,18 +4,30 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Hahhy! I swim fast and catch sunlight with a purple colour. I can even make my own food!",
-      "chips": ["🟣 Purple sun catcher", "🌀 Fast swimmer", "🌿 Builds sugar", "🔋 Saves food", "👯 Has a twin"],
+      "chips": [
+        "🟣 Purple sun catcher",
+        "🌀 Fast swimmer",
+        "🌿 Builds sugar",
+        "🔋 Saves food",
+        "👯 Has a twin"
+      ],
       "facts": [
         "I catch sunlight with a purple colour, not green.",
-        "I don't make oxygen like plants do.",
+        "I don't make the air animals breathe, like plants do.",
         "I have a sister who looks like me but is a bit different."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Hahhy, a Hahnella. I catch light with purple bacteriochlorophyll and carry RuBisCO, the enzyme plants use to turn carbon dioxide into sugar. I swim with a flagellum.",
-      "chips": ["🟣 Bacteriochlorophyll", "🌿 RuBisCO enzyme", "🌀 Flagellum swimmer", "🔋 Stores PHB and glycogen", "🧪 Urea taker"],
+      "hello": "Hello! I'm Hahhy, a Hahnella. I catch light with a purple pigment. I carry RuBisCO, the enzyme plants use to turn carbon dioxide into sugar. I swim with a flagellum.",
+      "chips": [
+        "🟣 Purple light catcher",
+        "🌿 RuBisCO enzyme",
+        "🌀 Flagellum swimmer",
+        "🔋 Stores food reserves",
+        "🧪 Urea taker"
+      ],
       "facts": [
-        "I do anoxygenic photosynthesis, using light for energy without making oxygen.",
+        "I do a kind of photosynthesis that uses light for energy without making oxygen.",
         "RuBisCO lets me grab carbon dioxide from the water and build it into sugar, like plants do.",
         "I can take in urea, a nitrogen-rich waste, as food for building proteins.",
         "I am about 0.26% of cells in the Manitoba Lakes slide, ranking 60th of 120."
@@ -31,16 +43,24 @@
         "🔋 Stores energy"
       ],
       "facts": [
-        "I do anoxygenic photosynthesis: bacteriochlorophyll catches light for energy, but I never split water, so no oxygen is released.",
+        "I do anoxygenic photosynthesis: a purple pigment catches light for energy, but I never split water, so no oxygen is released.",
         "My genome holds RuBisCO, the plant enzyme that fixes carbon dioxide. A close sister species lacks it, showing how fast genes can be gained or lost.",
-        "I store energy three ways: as PHB (a natural plastic), glycogen and polyphosphate, like a pantry for when food or light run out.",
+        "I store energy three ways: as PHB (a natural plastic), as glycogen and as phosphate chains. It's a pantry for when food or light run out.",
         "My genome suggests orange carotenoids that protect my light machinery and help it catch extra colours of light."
       ]
     }
   },
   "questions": {
-    "k4": ["Why are you purple?", "How do you make food?", "Who is your twin?"],
-    "g58": ["What does RuBisCO do?", "Why don't you make oxygen?", "How are you different from your sister?"],
+    "k4": [
+      "Why are you purple?",
+      "How do you make food?",
+      "Who is your twin?"
+    ],
+    "g58": [
+      "What does RuBisCO do?",
+      "Why don't you make oxygen?",
+      "How are you different from your sister?"
+    ],
     "g912": [
       "Can you make food like a plant?",
       "Why don't you release oxygen?",
@@ -61,8 +81,33 @@
     "unknowns": "Whether I actually grow on CO2 using light is not proven (guess). About 989 of my 1,820 proteins are of unknown function (genome). About 16% of my genome may be missing, so some genes may be undetected (genome). How I and my sister species divide the lake is unknown (guess)."
   },
   "skills": [
-    {"name": "purple-vs-green", "when": "questions about colour, light or photosynthesis", "how": "k4: plants are green, I'm purple. g58: compare oxygen-making and non-oxygen photosynthesis. g912: type-II reaction centre coupled with CBB carbon fixation.", "curriculum": ["Gr 7 photosynthesis", "Gr 2 plants capture sunlight"]},
-    {"name": "carbon-builder", "when": "questions about food or carbon", "how": "k4: I make sugar from air in water. g58: RuBisCO turns CO2 into sugar. g912: autotrophy vs heterotrophy and the carbon cycle.", "curriculum": ["Gr 10 carbon cycle", "Gr 7 trophic levels"]},
-    {"name": "sister-species", "when": "questions about relatives or species", "how": "k4: my sister looks like me but eats differently. g58: species in one genus can have different genes. g912: niche partitioning between Hahnella sp018401615 and sp039800345.", "curriculum": ["Gr 6 taxonomy", "B12 evolution", "Gr 9 natural selection"]}
+    {
+      "name": "purple-vs-green",
+      "when": "questions about colour, light or photosynthesis",
+      "how": "k4: plants are green, I'm purple. g58: compare oxygen-making and non-oxygen photosynthesis. g912: type-II reaction centre coupled with CBB carbon fixation.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 2 plants capture sunlight"
+      ]
+    },
+    {
+      "name": "carbon-builder",
+      "when": "questions about food or carbon",
+      "how": "k4: I make sugar from air in water. g58: RuBisCO turns CO2 into sugar. g912: autotrophy vs heterotrophy and the carbon cycle.",
+      "curriculum": [
+        "Gr 10 carbon cycle",
+        "Gr 7 trophic levels"
+      ]
+    },
+    {
+      "name": "sister-species",
+      "when": "questions about relatives or species",
+      "how": "k4: my sister looks like me but eats differently. g58: species in one genus can have different genes. g912: niche partitioning between Hahnella sp018401615 and sp039800345.",
+      "curriculum": [
+        "Gr 6 taxonomy",
+        "B12 evolution",
+        "Gr 9 natural selection"
+      ]
+    }
   ]
 }

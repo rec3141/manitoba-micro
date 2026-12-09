@@ -11,19 +11,19 @@ window.MM_REAL = {
    "color": "#f43d3d",
    "mag": "dastool-semibin_040",
    "lineage": "d__Bacteria;p__Acidobacteriota;c__Holophagae;o__Holophagales;f__Holophagaceae;g__Acidiparvus;s__Acidiparvus lacustris",
-   "hello": "Hey, I'm Accy, Acidiparvus lacustris. I'm about 13% of all cells in Lake Winnipeg water, the top microbe there, and I get by with a tiny, streamlined genome.",
+   "hello": "Hey, I'm Accy, Acidiparvus! I'm about 13% of all living things in Lake Winnipeg water, the top microbe there. I get by with a tiny genome.",
    "facts": [
-    "My genome is only about 1.2 million base pairs with about 1,200 genes, one of the smallest in the game; scientists call this 'streamlined'.",
-    "A rhodopsin is a light-powered pump that helps me make energy without photosynthesis.",
-    "I have many peptidases, enzymes that cut small proteins, so I probably eat dissolved peptides in the water.",
+    "My genome, my full set of genes, has only about 1,200 genes, one of the smallest here.",
+    "A light-powered pump helps me make energy without photosynthesis.",
+    "I have many enzymes, cutting proteins, so I probably eat tiny bits of protein in the water.",
     "I appear on three slides: Lake Winnipeg, Manitoba Lakes and Churchill on Hudson Bay."
    ],
    "traits": [
-    "\ud83e\udd47 13% of cells",
-    "\ud83c\udf92 1.2 Mb genome",
-    "\ud83c\udf43 drifter",
-    "\ud83c\udf08 rhodopsin pump",
-    "\ud83d\udd2a peptide nibbler",
+    "\ud83e\udd47 13% of the drop",
+    "\ud83c\udf92 Tiny genome",
+    "\ud83c\udf43 floater",
+    "\ud83c\udf08 light-catching pump",
+    "\ud83d\udd2a protein nibbler",
     "\ud83e\udded lakes to Hudson Bay"
    ],
    "genomeMb": 1.2,
@@ -51,12 +51,12 @@ window.MM_REAL = {
    "color": "#628bed",
    "mag": "dastool-maxbin_001",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Fontibacterium;s__Fontibacterium temperatum",
-   "hello": "Hey, I'm Fonny, from the SAR11 family, the most common bacteria in Earth's waters. I drift and sip food, and I was number one in Manitoba lakes!",
+   "hello": "Hey, I'm Fonny, from SAR11, the most common bacteria in Earth's waters. I drift and sip food. I was number one in Manitoba lakes!",
    "facts": [
-    "In the Manitoba Lakes slide, about 27% of all the cells are me, more than any other microbe.",
-    "My genome is less than one million DNA letters, which is very small for a free-living bacterium.",
-    "I eat dissolved organic matter: food molecules so small they are mixed into the water like sugar in tea.",
-    "I have no flagellum, the whip-like tail many bacteria use to swim, so I drift."
+    "About 27% of cells on the Manitoba Lakes slide are me, more than anyone.",
+    "My genome is under one million DNA letters, tiny for a free-living bacterium.",
+    "I eat food molecules so small they mix into water like sugar in tea.",
+    "I have no flagellum, the spinning tail many bacteria swim with."
    ],
    "traits": [
     "\ud83c\udfc6 #1 in Manitoba lakes",
@@ -105,15 +105,15 @@ window.MM_REAL = {
     "\ud83e\udd49 #3 on three slides",
     "\ud83c\udf0d Global lake dweller",
     "\ud83e\udd0f Small genome",
-    "\ud83e\uddea Sulfur oxidizer",
+    "\ud83e\uddea Sulfur energy",
     "\ud83d\udfe3 Some light genes",
     "\ud83c\udf43 Drifter"
    ],
    "facts": [
     "I make up 6-7.5% of cells in Lake Winnipeg and other Manitoba lakes, among the most common microbes there.",
     "My genome is small, about 1.6 million letters, which helps me grow efficiently on small amounts of food.",
-    "My Sox genes let me get energy from thiosulfate, a sulfur compound.",
-    "Some Polynucleobacter live inside single-celled ciliates; I'm a free-living one."
+    "My Sox genes let me get energy from a sulfur compound.",
+    "Some Polynucleobacter live inside tiny hairy pond creatures; I'm a free-living one."
    ],
    "ownText": true
   },
@@ -127,13 +127,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__IMCC26256;f__PALSA-555;g__SHUY01;s__SHUY01 sp009694435",
    "hello": "Hey, I'm Nori, a sun-catching drifter. I'm the 4th most common microbe on the Lake Winnipeg slide. I breathe oxygen and use light pumps for extra energy.",
    "facts": [
-    "I have a xanthorhodopsin, a light-powered pump, plus a heliorhodopsin, a light sensor whose job is still a mystery.",
+    "I have two light-catching proteins. One is a light-powered pump. The other senses light, but its job is still a mystery.",
     "I make up about 4% of cells in Lake Winnipeg, ranked 4th of 91 microbes there.",
-    "I have a complete phosphate pump and can store phosphate as polyphosphate, a backup supply.",
-    "I respire, meaning I use oxygen to burn food for energy, like you do."
+    "I have a full pump for a key nutrient, and I store extra in long chains for later.",
+    "I use oxygen to burn food for energy, like you do."
    ],
    "traits": [
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83c\udf08 Two light proteins",
     "\ud83c\udf43 No flagellum",
     "\ud83e\udec1 Breathes oxygen",
     "\ud83d\udc8e Phosphate saver",
@@ -174,7 +174,7 @@ window.MM_REAL = {
    "geneFacts": [
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
-   "hello": "Psst, I'm Nano, Nanopelagicus abundans. My name means 'abundant', and I'm the 2nd most common genome on the Manitoba Lakes slide, about 1 in 10 cells! My genome is tiny and thrifty.",
+   "hello": "Psst, I'm Nano, Nanopelagicus! My species name means 'plentiful'. I'm the 2nd most common genome on the Manitoba Lakes slide, about 1 in 10 cells!",
    "traits": [
     "\ud83d\udc6f 10% of lake cells",
     "\ud83c\udf92 Tiny genome",
@@ -184,10 +184,10 @@ window.MM_REAL = {
     "\ud83c\udf6c Sips small molecules"
    ],
    "facts": [
-    "On the Manitoba Lakes slide I make up about 10% of all cells, ranking 2nd out of 120 genomes.",
+    "On the Manitoba Lakes slide I make up about 10% of all cells. I rank 2nd out of 120 genomes.",
     "My genome has only about 1,000 genes found so far, one of the smallest in the game. Small genomes save energy and nutrients.",
     "I take up small dissolved molecules like amino acids and sugars, the leftovers from algae and other cells.",
-    "Relatives in my group carry a light pump called actinorhodopsin, but it was not found in my partial genome."
+    "Relatives in my group carry a light-catching pump, but it was not found in my partial genome."
    ],
    "ownText": true
   },
@@ -215,20 +215,20 @@ window.MM_REAL = {
     "My genome has CRISPR, a memory system that helps me fight off viruses."
    ],
    "nickname": "Noodle",
-   "hello": "Yo, I'm Noodle, a Flavobacterium! I glide on surfaces, break down tough molecules like alginate and chitin, and I'm the 6th most common genome in Lake Winnipeg.",
+   "hello": "Yo, I'm Noodle, a Flavobacterium! I glide on surfaces and break down tough slimes and shells. I'm the 6th most common genome in Lake Winnipeg.",
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83e\udd47 #6 in Lake Winnipeg",
-    "\u2600\ufe0f Proteorhodopsin",
-    "\ud83d\udcd2 CRISPR immunity",
-    "\ud83e\udee7 Alginate cutter",
-    "\ud83e\udd90 Chitin chewer"
+    "\u2600\ufe0f Light-powered pump",
+    "\ud83d\udcd2 Virus memory",
+    "\ud83e\udee7 Slime cutter",
+    "\ud83e\udd90 Shell chewer"
    ],
    "facts": [
-    "I make up almost 4% of all cells on the Lake Winnipeg slide, 6th out of 91 microbes.",
-    "I glide using Gld proteins that run along my surface like a conveyor belt.",
-    "My proteorhodopsin is a light-powered pump that helps my cell make energy.",
-    "CRISPR genes let me store pieces of virus DNA to recognize and fight them later."
+    "I make up almost 4% of all cells on the Lake Winnipeg slide. I rank 6th out of 91 microbes.",
+    "I glide using proteins that run along my surface like a moving belt.",
+    "I have a light-catching protein that pumps charged bits to help me make energy.",
+    "I keep pieces of virus DNA in my genome. That helps me spot and fight them later."
    ],
    "ownText": true
   },
@@ -242,14 +242,14 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Sediminibacterium;s__Sediminibacterium sp937911175",
    "hello": "Hey, I'm Seddy, a Sediminibacterium! I'm one of the top ten microbes on the Lake Winnipeg slide. I glide instead of swimming and I love breaking down proteins.",
    "facts": [
-    "I move by gliding: proteins on my surface slide me along like a conveyor belt, with no flagellum needed.",
-    "I have dozens of enzymes called proteases that chop proteins into pieces I can eat, recycling nitrogen in the lake.",
+    "I move by gliding: proteins on my surface slide me along like a conveyor belt.",
+    "I have dozens of protein-chopping enzymes. The pieces become my food, recycling nitrogen in the lake.",
     "I make about 3.7% of cells on the Lake Winnipeg slide, rank 7 of 91.",
-    "I carry quorum-quenching enzymes that break down the signal molecules other bacteria use to talk to each other."
+    "Some of my enzymes break the signal molecules other bacteria use to talk to each other."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83e\ude9d Sticky pili",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83e\ude9d Sticky hairs",
     "\ud83c\udf56 Protein recycler",
     "\ud83c\udf08 Light-powered pump",
     "\ud83e\udd2b Mutes bacteria chatter"
@@ -285,17 +285,17 @@ window.MM_REAL = {
    "color": "#68ed62",
    "mag": "dastool-metabat_783",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Luteolibacter;s__",
-   "hello": "Hey, I'm Lutty, a Luteolibacter from Lake Winnipeg, where I'm about 3% of the cells. I grab particles with pili and break down knotted sugars from algae and plants.",
+   "hello": "Hey, I'm Lutty, a Luteolibacter from Lake Winnipeg, where I'm about 3% of the cells. I grab particles with sticky hairs and break down knotted sugars from algae and plants.",
    "facts": [
     "Pectin is the sugary glue in plant and algae cell walls; I have several enzymes that break it down, so I help decompose plant material.",
-    "I have genes for rhamnose- and fucose-cutting enzymes, which unlock unusual sugars found in algae slime.",
+    "I have genes for enzymes that unlock unusual sugars found in algae slime.",
     "CRISPR is a genetic memory of viruses: I store pieces of their DNA so I can recognize them later.",
     "My relative Akkermansia lives in human intestines and eats gut mucus, which is also made of complex sugars."
    ],
    "traits": [
-    "\ud83e\ude9d sticky pili",
+    "\ud83e\ude9d sticky hairs",
     "\ud83c\udf6c pectin breaker",
-    "\ud83e\uddf6 rhamnose & fucose",
+    "\ud83e\uddf6 rare-sugar cutter",
     "\ud83e\uddec CRISPR memory",
     "\ud83d\udcca 3.4% of cells",
     "\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1 cousin of Akkermansia"
@@ -338,19 +338,19 @@ window.MM_REAL = {
     "I have a heliorhodopsin, a light-catching protein whose job scientists are still trying to figure out."
    ],
    "nickname": "Comet",
-   "hello": "Psst! I'm Comet, from the acI group, often the most common bacteria in lakes. I'm 9th most common in Lake Winnipeg, and I catch light with a rhodopsin.",
+   "hello": "Psst! I'm Comet, from the acI group, often the most common bacteria in lakes. I'm 9th most common in Lake Winnipeg. I catch light for energy.",
    "traits": [
-    "\ud83e\udd0f Ultra-small cell",
+    "\ud83e\udd0f Ultra-small",
     "\ud83e\udd47 #9 in Lake Winnipeg",
-    "\u2600\ufe0f Rhodopsin pump",
+    "\u2600\ufe0f Light-catching pump",
     "\ud83e\udd1d Needs neighbours",
     "\ud83e\uddc2 Even in Hudson Bay",
     "\u2744\ufe0f Cold-shock proteins"
    ],
    "facts": [
     "The acI group is often the single most common type of bacterium in freshwater lakes.",
-    "My genome is small, about 1.4 million letters, so I depend on neighbours for some vitamins.",
-    "My rhodopsin uses light to pump protons and help make energy.",
+    "My genome, my full set of genes, is small, about 1.4 million letters. So I depend on neighbours for some vitamins.",
+    "I have a light-catching protein that pumps tiny charged bits to help make energy.",
     "I make up about 2.8% of cells on the Lake Winnipeg slide, 9th of 91."
    ],
    "ownText": true
@@ -363,15 +363,15 @@ window.MM_REAL = {
    "color": "#3db0f4",
    "mag": "dastool-comebin_4741",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__Casp-actino8;s__",
-   "hello": "Hi, I'm Lumi, an actinobacterium and one of the ten most common microbes in the Lake Winnipeg samples. I carry two light-sensitive proteins called rhodopsins, and I live on dissolved food.",
+   "hello": "Hi, I'm Lumi, one of the ten most common microbes in the Lake Winnipeg samples. I carry two light-sensitive proteins, and I live on dissolved food.",
    "facts": [
-    "A rhodopsin is a protein with a light-catching molecule (retinal), the same kind of molecule your eyes use to see.",
-    "One of my rhodopsins likely pumps protons with light energy; the other, a heliorhodopsin, has a job scientists are still figuring out.",
+    "Each light catcher is a protein holding a special molecule, the same kind your eyes use to see.",
+    "One likely pumps tiny charged particles using light. Scientists are still figuring out what the other one does.",
     "I'm about 2.5% of the cells in the Lake Winnipeg samples, ranked 10th out of 91.",
     "I'm a consumer: I take up small dissolved molecules, and light just gives me bonus energy."
    ],
    "traits": [
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83c\udf08 Two light catchers",
     "\ud83c\udfc6 Top 10 in Lake Winnipeg",
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83c\udf7d\ufe0f Dissolved food eater",
@@ -422,20 +422,20 @@ window.MM_REAL = {
     "I get energy by turning sulfur compounds like thiosulfate into sulfate."
    ],
    "nickname": "Clover",
-   "hello": "Hi, I'm Clover, a Polynucleobacter. My family lives in nearly every lake on Earth. Surprise: my genome has a purple light-catching kit that makes no oxygen, and flagellum genes too!",
+   "hello": "Hi, I'm Clover, a Polynucleobacter. My family lives in nearly every lake on Earth. Surprise: I have genes for a purple light catcher, and a flagellum too!",
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll kit",
+    "\ud83d\udfe3 Purple light catcher",
     "\ud83c\udf0d Lives almost everywhere",
     "\ud83c\udf00 Flagellum genes",
-    "\ud83e\uddc2 Sulfur oxidizer",
-    "\ud83e\udde1 Carotenoid pigment",
+    "\ud83e\uddc2 Sulfur snacker",
+    "\ud83e\udde1 Orange colour too",
     "\ud83c\udfde\ufe0f Lake Winnipeg #11"
    ],
    "facts": [
-    "Bacteriochlorophyll is a purple-brown cousin of chlorophyll that some bacteria use to catch light without making oxygen.",
-    "I have the full Sox kit, genes that get energy from thiosulfate, a sulfur compound in lake water.",
-    "Most Polynucleobacter are not known to swim or use light, so my genes are a surprise worth checking.",
-    "Some Polynucleobacter relatives live inside single-celled ciliates, which cannot survive without them."
+    "My purple light catcher is a cousin of green plant colour. It grabs light without making oxygen.",
+    "I have a full set of genes that get energy from a sulfur salt in lake water.",
+    "Most of my relatives are not known to swim or use light, so my genes are a surprise.",
+    "Some relatives live inside tiny hairy one-celled swimmers, which cannot survive without them."
    ],
    "ownText": true
   },
@@ -447,16 +447,16 @@ window.MM_REAL = {
    "color": "#d062ed",
    "mag": "dastool-lorbin_054",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__B-17B0;f__Aurantibacillaceae;g__Aurantibacillus;s__Aurantibacillus sp945887955",
-   "hello": "Hey, I'm Aurry, an Aurantibacillus from Lake Winnipeg. I glide without a flagellum, top up energy with a rhodopsin light pump, and recycle proteins and sugars from algae. Ask me about gliding!",
+   "hello": "Hey, I'm Aurry, an Aurantibacillus from Lake Winnipeg. I glide without a flagellum and top up energy with a light-powered pump. I recycle proteins and sugars from algae. Ask me about gliding!",
    "facts": [
-    "Gliding motility means moving across surfaces with proteins in my outer layer, a trick special to my phylum, the Bacteroidota.",
-    "Rhodopsin is a light-catching protein that pumps particles across my membrane to help make energy, different from photosynthesis.",
+    "I glide across surfaces using proteins in my outer layer, a trick of my group, the Bacteroidota.",
+    "My light pump is a protein that pushes tiny particles out to help make energy. It is different from photosynthesis.",
     "I am a decomposer: my enzymes break down proteins and sugars from dead algae, returning nutrients to the lake.",
     "I make up about 2% of cells in the Lake Winnipeg slide, ranking 12th out of 91 microbes there."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\u2600\ufe0f rhodopsin light pump",
+    "\ud83d\udef7 gliding mover",
+    "\u2600\ufe0f light-powered pump",
     "\ud83e\udde1 pigment genes",
     "\ud83c\udf7d\ufe0f decomposer of algae",
     "\ud83c\udf0a even in Hudson Bay",
@@ -493,7 +493,7 @@ window.MM_REAL = {
    "hello": "Hello, I'm Jellybean! I'm a round Verrucomicrobiota bacterium that breaks down the complex sugars algae make. I'm one of the top 15 microbes on the Lake Winnipeg slide.",
    "facts": [
     "I am a decomposer: I break big sugar chains from algae into small sugars, returning carbon to the lake food web.",
-    "My enzymes target unusual sugars like fucose and rhamnose, found in the slime around algae and cyanobacteria.",
+    "My enzymes target unusual sugars found in the slime around algae and cyanobacteria.",
     "I make up almost 2% of cells on the Lake Winnipeg slide, ranking 13th out of 91 microbes.",
     "My genus has no real name yet, only the code UBA967, because nobody has grown it in a lab."
    ],
@@ -501,8 +501,8 @@ window.MM_REAL = {
     "\u2702\ufe0f Sugar-chain recycler",
     "\ud83c\udf3f Eats algae slime",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83e\ude9d Grabby pili",
-    "\ud83c\udf6f Stores glycogen",
+    "\ud83e\ude9d Sticky hairs",
+    "\ud83c\udf6f Stores sugar",
     "\u2753 Only a code name"
    ],
    "genomeMb": 2.6,
@@ -538,15 +538,15 @@ window.MM_REAL = {
    "hello": "Slide on over! I'm Pano, a Daejeonella. I'm one of the more common bacteria in Lake Winnipeg, and I glide instead of swimming.",
    "facts": [
     "I glide using special motor proteins in my outer layers, so I need no flagellum (a whip-like swimming tail).",
-    "Proteorhodopsin is a purple-pink protein that uses sunlight to pump protons, giving me a little extra energy alongside the food I eat.",
-    "I am a decomposer: I cut sugar chains off dead cells, mucus and shells, including chitin from tiny crustaceans.",
+    "My pink-purple light protein uses sunlight to pump charged bits, giving me a little extra energy alongside my food.",
+    "I am a decomposer: I cut sugar chains off dead cells, slime and the shells of tiny shrimp-like animals.",
     "I made up about 1.8% of cells in Lake Winnipeg samples, ranking 14th of 91 microbes there."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Proteorhodopsin pump",
-    "\u2702\ufe0f 21 sialidase genes",
-    "\ud83e\udd90 Can break chitin",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Sunlight pump",
+    "\u2702\ufe0f 21 sugar-snipping genes",
+    "\ud83e\udd90 Can break shells",
     "\ud83c\udfde\ufe0f Top 15 in Lake Wpg",
     "\ud83e\udd2b Signal jammer"
    ],
@@ -580,16 +580,16 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__M0103 sp947491305",
    "hello": "Hi, I'm Domino, from a lineage known only by its code name M0103. I glide, I use a light-powered pump, and I break down algae sugars in Lake Winnipeg.",
    "facts": [
-    "Proteorhodopsin is a light-catching protein that pumps protons, giving me extra energy, though I still need to eat organic food.",
+    "My light pump is a protein that pumps protons, giving me extra energy. I still need to eat food, though.",
     "I glide on surfaces using special proteins, not a flagellum (a whip-like tail).",
-    "My enzymes cut sugar chains such as xylan and starch from algae and plants, so I am a decomposer.",
+    "My enzymes cut long sugar chains, like starch, from algae and plants. That makes me a decomposer.",
     "I made up about 1.7% of cells in Lake Winnipeg, ranking 15th of 91."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf08 proteorhodopsin pump",
-    "\ud83e\udde1 flexirubin-like pigment",
-    "\ud83c\udf6c xylan and starch eater",
+    "\ud83d\udef7 glides, no tail",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83e\udde1 orange-yellow pigment",
+    "\ud83c\udf6c plant sugar eater",
     "\ud83c\udfc5 15th of 91 in lake"
    ],
    "genomeMb": 2.5,
@@ -631,18 +631,18 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
    "nickname": "Rascal",
-   "hello": "Hey, I'm Rascal, a Planktophila from the acI group, one of the most common bacteria in Lake Winnipeg. I have three rhodopsin genes and depend on neighbours for vitamins. Ask me about my mystery heliorhodopsins!",
+   "hello": "Hey, I'm Rascal, a Planktophila and one of the most common bacteria in Lake Winnipeg. I have three light-catching proteins. I borrow vitamins from neighbours. Ask me about my mystery light proteins!",
    "traits": [
     "\u2600\ufe0f light-powered pump",
-    "\u2753 2 heliorhodopsins",
+    "\u2753 2 mystery light proteins",
     "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 top 20, Lake Winnipeg",
     "\ud83e\udd1d vitamin borrower",
     "\ud83c\udf43 no flagellum",
     "\u2744\ufe0f cold-shock proteins"
    ],
    "facts": [
-    "My genome has a rhodopsin light pump that moves protons out of the cell using light, giving me bonus energy.",
-    "I also have two heliorhodopsins, a light-sensitive protein family discovered only recently; scientists still don't know exactly what they do.",
+    "One of my proteins is a light pump: it pushes charged bits out of me, giving me bonus energy.",
+    "I also have two newly found light-catching proteins; scientists still don't know exactly what they do.",
     "I make up about 1.7% of cells in the Lake Winnipeg slide's water, ranking 16th of 91 microbes there.",
     "My genes for making vitamin B1 and B12 are mostly missing, so I probably take these from other microbes."
    ],
@@ -656,10 +656,10 @@ window.MM_REAL = {
    "color": "#ed62bf",
    "mag": "dastool-vamb_595",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Nitrosomonadaceae;g__VFJL01;s__VFJL01 sp013450215",
-   "hello": "Hey, I'm Basil, an ammonia oxidizer in Lake Winnipeg. I turn ammonia into nitrite, the first step of nitrification, and I make my own food from carbon dioxide. Ammonia in, nitrite out!",
+   "hello": "Hey, I'm Basil from Lake Winnipeg. I turn ammonia, a waste, into nitrite. That is the first step in making nitrate. I make my own food from carbon dioxide!",
    "facts": [
-    "Nitrification is when microbes turn ammonia into nitrite and then nitrate; I do the first step.",
-    "I am a chemoautotroph: I get energy from a chemical (ammonia) instead of light, and carbon from CO2 instead of food.",
+    "Microbes turn ammonia into nitrite and then into nitrate, and I do the first step.",
+    "I get energy from a chemical, ammonia, instead of light, and carbon from carbon dioxide instead of food.",
     "RuBisCO is the same carbon-fixing enzyme plants use in photosynthesis.",
     "Ammonia can harm fish at high levels, so microbes like me help keep lake water healthy."
    ],
@@ -699,7 +699,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rickettsiales;f__UBA1997;g__CAILUF01;s__",
    "hello": "Hello! I'm Truffle, from an order of bacteria called Rickettsiales. Many of my relatives live inside other cells, like protists. I'm common in Lake Winnipeg, but no one knows for sure where I live.",
    "facts": [
-    "Rickettsiales are bacteria known for living inside other cells, called endosymbionts; some live in amoebas and ciliates.",
+    "Rickettsiales are bacteria known for living inside other cells, such as amoebas and other tiny creatures.",
     "My genome is small, about 1.7 million letters, which is common for bacteria that rely on a host.",
     "I have a CRISPR system, which stores pieces of virus DNA so I can recognise them again.",
     "I was about 1.5% of cells in Lake Winnipeg samples, rank 18 of 91."
@@ -746,10 +746,10 @@ window.MM_REAL = {
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
    "nickname": "Juniper",
-   "hello": "Hi, I'm Juniper, an acI actinobacterium. In the Manitoba Lakes slide I'm the 4th most common microbe, about 7% of cells. I drift, use a light pump and borrow vitamins from neighbours.",
+   "hello": "Hi, I'm Juniper, a tiny acI bacterium. In the Manitoba Lakes slide I'm the 4th most common microbe, about 7% of cells. I drift, use a light pump and borrow vitamins.",
    "traits": [
     "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 4th of 120 in lakes",
-    "\u2600\ufe0f actinorhodopsin pump",
+    "\u2600\ufe0f light-catching pump",
     "\ud83e\udd1d vitamin borrower",
     "\ud83c\udf5e eats starchy sugars",
     "\ud83c\udf43 no flagellum",
@@ -757,7 +757,7 @@ window.MM_REAL = {
    ],
    "facts": [
     "acI bacteria are often the most common bacteria in lakes worldwide, and in Manitoba lakes I make up about 7% of cells.",
-    "Actinorhodopsin is a light-catching protein that pumps particles out of my cell to help make energy, without doing photosynthesis.",
+    "I have a light-catching protein that pumps particles out of my cell to help make energy, without doing photosynthesis.",
     "My genome is 97% complete yet lacks most genes to make vitamins B1, B2 and B12, so I depend on other microbes, a kind of community teamwork.",
     "I have ten genes for enzymes that break starch-like sugars, so I can use stored sugars released by algae."
    ],
@@ -771,17 +771,17 @@ window.MM_REAL = {
    "color": "#a262ed",
    "mag": "dastool-lorbin_315_sub",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__BACL27;s__",
-   "hello": "Hey, I'm Tango, a curved drifter from Lake Winnipeg, where I'm in the top 20 microbes. I eat dissolved food and carry rare recipes for unusual peptides.",
+   "hello": "Hey, I'm Tango, a curved drifter in Lake Winnipeg's top 20 microbes. I eat dissolved food and carry rare recipes for odd ring-shaped chains.",
    "facts": [
     "I make up about 1.1% of cells on the Lake Winnipeg slide, 20th of 91.",
-    "I have two crocagin-type gene clusters; in other bacteria these make unusual ring-shaped peptides.",
+    "I have two sets of genes for a rare recipe. In other bacteria, these make small rings of protein bits.",
     "Only about 55% of my genome was recovered, so many of my genes are unknown.",
     "I can take up nitrate and phosphate, nutrients that also feed algae."
    ],
    "traits": [
     "\ud83e\udd47 Top 20 in Lake Wpg",
     "\ud83c\udf43 Drifter",
-    "\ud83e\uddea Crocagin-type genes",
+    "\ud83e\uddea Rare ring recipes",
     "\ud83c\udf7d\ufe0f Eats dissolved food",
     "\u2753 Half a genome",
     "\ud83e\uddf2 Metal pump"
@@ -827,20 +827,20 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
    "nickname": "Toffee",
-   "hello": "Hi, I'm Toffee, a Polynucleobacter from Lake Winnipeg. My genus lives almost everywhere in fresh water, but I'm special: I have genes to catch light with bacteriochlorophyll, a purple pigment.",
+   "hello": "Hi, I'm Toffee, a Polynucleobacter from Lake Winnipeg. My genus lives almost everywhere in fresh water, but I'm special: I have genes to catch light with a purple pigment.",
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light catcher",
     "\ud83c\udfde\ufe0f Common in Lake Winnipeg",
     "\ud83c\udf43 No flagellum",
-    "\ud83e\uddea Sulfur oxidizer",
-    "\ud83e\udde1 Carotenoid pigment",
+    "\ud83e\uddea Gets energy from sulfur",
+    "\ud83e\udde1 Orange pigment",
     "\ud83c\udf0d Found worldwide"
    ],
    "facts": [
-    "I can do anoxygenic photosynthesis: I capture light energy without making oxygen, using a purple pigment called bacteriochlorophyll.",
+    "I capture light energy with a purple pigment. Unlike plants, I make no oxygen doing it.",
     "Most Polynucleobacter don't have these light genes, so I'm an unusual member of my family.",
     "I make up about 1% of cells on the Lake Winnipeg slide, ranking 21st out of 91.",
-    "I have Sox genes to get energy from thiosulfate, a sulfur compound."
+    "I have genes to get energy from a sulfur compound in the water."
    ],
    "ownText": true
   },
@@ -852,10 +852,10 @@ window.MM_REAL = {
    "color": "#f43d54",
    "mag": "dastool-comebin_3630",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Gallionellaceae;g__Nitrotoga;s__Nitrotoga sp002470125",
-   "hello": "Hello, I'm Vife, a Nitrotoga. I'm a nitrite oxidizer: I turn nitrite into nitrate and use that energy to build sugar from carbon dioxide. I'm common in Lake Winnipeg.",
+   "hello": "Hello, I'm Vife, a Nitrotoga. I turn nitrite into nitrate. That gives me energy to build sugar from carbon dioxide. I'm common in Lake Winnipeg.",
    "facts": [
     "Nitrite is a nitrogen compound that is toxic to fish; I change it into nitrate, which is less harmful and feeds algae and plants.",
-    "I am a chemoautotroph: I make my own food from carbon dioxide using chemical energy instead of sunlight.",
+    "I make my own food from carbon dioxide using chemical energy instead of sunlight.",
     "My relatives grow best in cool water, around 10 to 17 \u00b0C, colder than most nitrite eaters like.",
     "I was about 1% of cells in Lake Winnipeg samples, 22nd most common of 91 microbes."
    ],
@@ -864,7 +864,7 @@ window.MM_REAL = {
     "\ud83c\udf31 fixes carbon dioxide",
     "\u2744\ufe0f cold specialist",
     "\ud83d\udd17 nitrogen cycle step 2",
-    "\ud83d\udd70\ufe0f circadian clock genes"
+    "\ud83d\udd70\ufe0f daily clock genes"
    ],
    "genomeMb": 1.5,
    "morph": "rod",
@@ -892,17 +892,17 @@ window.MM_REAL = {
    "color": "#629ded",
    "mag": "dastool-lorbin_140",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylopumilus;s__",
-   "hello": "Hello! I'm Metty, a Methylopumilus. My family specializes in one-carbon foods like methanol, which algae and plants release. I keep my genome small and simple, like a hiker with a tiny backpack.",
+   "hello": "Hello! I'm Metty, a Methylopumilus. My family eats foods with just one carbon atom, which algae and plants let out. I keep my genome small, like a hiker with a tiny backpack.",
    "facts": [
-    "My relatives are methylotrophs: microbes that grow on methanol and similar one-carbon chemicals that algae and decaying plants give off.",
-    "My genome has only about 1,800 genes, which is very small for a bacterium; it is called genome streamlining.",
-    "I carry rhodopsin genes, light-catching proteins that may give me a little bonus energy from sunlight.",
+    "My relatives grow on tiny one-carbon foods, like a simple alcohol that algae and rotting plants give off.",
+    "My genome has only about 1,800 genes. That is very small for a bacterium.",
+    "I carry genes for light-catching proteins. They may give me a little bonus energy from sunlight.",
     "I was in the top 25 most common microbes in Lake Winnipeg and the Winnipeg rivers."
    ],
    "traits": [
-    "\ud83c\udf6c One-carbon foodie",
+    "\ud83c\udf6c One-carbon eater",
     "\ud83c\udf92 Tiny, tidy genome",
-    "\ud83c\udf08 Rhodopsin light pumps",
+    "\ud83c\udf08 Light-powered pumps",
     "\ud83c\udf43 No tail, just drifts",
     "\ud83c\udf0a Lake Winnipeg regular"
    ],
@@ -933,8 +933,8 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__UBA955;s__UBA955 sp041192805",
    "hello": "Hey, I'm Willow! I drift through Lake Winnipeg with no flagellum at all. I eat algae leftovers and use sunlight as an energy top-up. Ask me how!",
    "facts": [
-    "I have a proteorhodopsin, a protein that uses sunlight to pump particles out of my cell. That pumping helps me make energy, but I still need food.",
-    "I am a decomposer of sugars: I break down long sugar chains called beta-glucans that algae make, recycling them in the lake food web.",
+    "I have a light-catching protein that pumps charged bits out of my cell. That gives me energy, but I still need food.",
+    "I am a decomposer of sugars. I break down long sugar chains that algae make, recycling them in the lake food web.",
     "I show up on four game slides: Lake Winnipeg, Manitoba lakes, Winnipeg rivers and even salty Hudson Bay at Churchill.",
     "About four out of five of my genes code for proteins nobody has figured out yet."
    ],
@@ -981,9 +981,9 @@ window.MM_REAL = {
    ],
    "traits": [
     "\ud83c\udf4f Pectin specialist",
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udfde\ufe0f Top 25 in Lake Wpg",
-    "\ud83c\udf08 Rhodopsin",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83e\uddf2 Mercury resistance",
     "\u267b\ufe0f Decomposer"
    ],
@@ -1012,17 +1012,17 @@ window.MM_REAL = {
    "color": "#62edc4",
    "mag": "dastool-comebin_6335",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Miltoncostaeales;f__Miltoncostaeaceae;g__SYFI01;s__SYFI01 sp945876305",
-   "hello": "I'm Quill, an actinobacterium from a family scientists barely know. I drift in Lake Winnipeg, use light-powered proteins for extra energy, and may break down cellulose from plant bits.",
+   "hello": "I'm Quill, a thrifty bacterium from a family scientists barely know. I drift in Lake Winnipeg and use light-powered proteins for extra energy. I may also break down cellulose from plant bits.",
    "facts": [
-    "A rhodopsin is a coloured protein that catches light. One of mine pumps particles to make energy; the other, heliorhodopsin, has an unknown job.",
-    "Cellulose is the tough fibre in plant cell walls. I have a cellulase enzyme and cellulose-binding parts to help break it down.",
+    "I have two coloured proteins that catch light. One pumps particles to make energy. The other has an unknown job.",
+    "Cellulose is the tough fibre in plant cell walls. I have an enzyme and sticky parts that help break it down.",
     "I have no flagellum, so I cannot swim. I drift with currents.",
     "In the Lake Winnipeg slide I make up almost 1% of cells, 26th of 91 microbes."
    ],
    "traits": [
-    "\ud83c\udf08 Rhodopsin pump",
-    "\u2753 Heliorhodopsin",
-    "\ud83c\udf3f Cellulase enzyme",
+    "\ud83c\udf08 Light-powered pump",
+    "\u2753 Mystery light sensor",
+    "\ud83c\udf3f Fibre-cutting enzyme",
     "\ud83c\udf43 Drifter",
     "\ud83c\udfde\ufe0f Lake Winnipeg #26",
     "\ud83e\uddec Small genome"
@@ -1057,7 +1057,7 @@ window.MM_REAL = {
    "hello": "Hi, I'm Mife, a Luteolibacter from Lake Winnipeg. I can't swim, but I'm a busy decomposer that breaks down many kinds of sugar chains, and I have CRISPR to fight viruses.",
    "facts": [
     "I have no flagellum genes at all, so I drift with the water instead of swimming.",
-    "I have dozens of CAZymes, enzymes that cut carbohydrates like xylan, mannan, chitin and starch into small sugars I can eat.",
+    "I have dozens of enzymes, proteins that cut long sugar chains like starch into small sugars I can eat.",
     "CRISPR is a bacterial immune system: I save bits of virus DNA and use them to recognise and cut up the same virus later.",
     "I am one of the more common microbes on the Lake Winnipeg slide, about 0.9% of cells."
    ],
@@ -1096,16 +1096,16 @@ window.MM_REAL = {
    "color": "#533df4",
    "mag": "dastool-comebin_004",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M2408;s__",
-   "hello": "Hey, I'm Kori, a gliding bacterium from Lake Winnipeg. I'm a decomposer that chops up proteins from dead plankton, and I carry a rhodopsin, a light-catching protein, for bonus energy.",
+   "hello": "Hey, I'm Kori, a gliding bacterium from Lake Winnipeg. I'm a decomposer that chops up proteins from dead plankton. I also carry a light-catching pump for bonus energy.",
    "facts": [
     "I have no flagellum (the whip-like tail many bacteria swim with). My genes for gliding let me slide over surfaces instead.",
-    "A rhodopsin is a coloured protein that uses sunlight to pump particles across my cell membrane, giving me a little extra energy.",
+    "My light pump is a coloured protein. It uses sunlight to push tiny charged bits out of my body, giving me extra energy.",
     "I am a decomposer: my enzymes break proteins and sugars from dead plankton into small pieces I can absorb.",
     "In Lake Winnipeg samples I made up almost 1 out of every 100 cells counted, ranking 28th of 91 microbes."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
-    "\u2600\ufe0f Rhodopsin light pump",
+    "\u2600\ufe0f Light-catching pump",
     "\u2702\ufe0f Protein-chopping enzymes",
     "\u267b\ufe0f Decomposer",
     "\ud83c\udfde\ufe0f Common in Lake Winnipeg"
@@ -1138,15 +1138,15 @@ window.MM_REAL = {
    "color": "#7aed62",
    "mag": "dastool-comebin_6405",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__JABMMZ01;s__JABMMZ01 sp044341025",
-   "hello": "Hello, I'm Hasu, from a group so new it only has code names (UBA955). I drift in Lake Winnipeg and use a light-powered pump called proteorhodopsin for extra energy.",
+   "hello": "Hello, I'm Hasu, from a group so new it only has code names (UBA955). I drift in Lake Winnipeg and use a light-powered pump for extra energy.",
    "facts": [
     "My family was discovered only by reading DNA from water, so nobody has grown me in a lab.",
-    "Proteorhodopsin captures light and pumps protons, giving me extra energy while I eat organic food.",
-    "I have pumps that push out toxic metals like cadmium and arsenic.",
+    "My light pump is a protein that captures light. It pushes charged particles out, giving me extra energy while I eat.",
+    "I have pumps that push out toxic metals like cadmium. Arsenic gets pumped out too.",
     "I made up about 0.69% of cells on the Lake Winnipeg slide, ranking 29th of 91."
    ],
    "traits": [
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf43 open-water drifter",
     "\ud83d\udd22 known from DNA only",
     "\ud83e\udde1 orange pigment genes",
@@ -1182,17 +1182,17 @@ window.MM_REAL = {
    "hello": "Hey, I'm Suki, a gliding Ferruginibacter from Lake Winnipeg. I snip apart proteins, catch light with a pump, and push out toxic metals like cadmium.",
    "facts": [
     "I glide using Gld proteins, a motor system that slides proteins along my outside, like a tank tread.",
-    "Peptidases are enzymes that cut proteins into small pieces; I have dozens of them, so I eat protein from dead cells.",
-    "I have pumps for cadmium, chromate and mercury, which help me survive small amounts of these harmful metals.",
+    "I have dozens of enzymes that cut proteins into small pieces, so I eat protein from dead cells.",
+    "I have pumps that push out harmful metals like cadmium and mercury, so small amounts don't hurt me.",
     "A quorum-quenching enzyme breaks down signal molecules other bacteria use to 'talk', which may disrupt their teamwork."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 glides, no tail",
     "\u2702\ufe0f protein snipper",
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83c\udf08 light pump",
     "\ud83d\udeaa metal pumps",
     "\ud83e\udd2b quorum quencher",
-    "\ud83e\udd6b glycogen store"
+    "\ud83e\udd6b sugar store"
    ],
    "genomeMb": 2.8,
    "morph": "rod",
@@ -1222,19 +1222,19 @@ window.MM_REAL = {
    "color": "#3dc7f4",
    "mag": "dastool-vamb_617",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Methylococcales;f__Methylomonadaceae;g__Methylobacter_C;s__Methylobacter_C sp903939355",
-   "hello": "I'm Mipa, a Methylobacter from Lake Winnipeg. I'm a methanotroph: I use methane gas from lake mud as both food and energy. That stops some methane, a strong greenhouse gas, from reaching the air.",
+   "hello": "I'm Mipa, a Methylobacter from Lake Winnipeg. I use methane gas from lake mud as both food and energy. That stops some methane, a strong greenhouse gas, from reaching the air.",
    "facts": [
     "Methane is made by archaea in oxygen-free mud; I live where it meets oxygen and eat it.",
     "My methane enzyme (pMMO) is a close cousin of the ammonia enzyme, so the game also calls me an ammonia eater.",
-    "Methane traps much more heat than carbon dioxide, so methane eaters are important climate helpers.",
+    "Methane traps much more heat than carbon dioxide, so gas eaters like me are important climate helpers.",
     "My genome is 97% complete, so scientists can trust most of my gene list."
    ],
    "traits": [
     "\ud83d\udca8 Methane eater",
     "\ud83c\udf0d Greenhouse gas filter",
-    "\ud83e\ude9d Type IV pili",
+    "\ud83e\ude9d Tiny sticky hairs",
     "\u2744\ufe0f Cold-shock proteins",
-    "\ud83e\uddea Methanol enzyme",
+    "\ud83e\uddea Gas-eating enzyme",
     "\ud83c\udf0a Lake Winnipeg"
    ],
    "genomeMb": 2.7,
@@ -1265,18 +1265,18 @@ window.MM_REAL = {
    "color": "#ede762",
    "mag": "dastool-comebin_5793",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Ignavibacteria;o__Kapaibacteriales;f__UBA961;g__UBA961;s__UBA961 sp049317525",
-   "hello": "Hey, I'm Robo, a Kapaibacteriales bacterium from Lake Winnipeg. I'm a consumer that eats sugars, but my rhodopsin pump turns sunlight into a little bonus energy.",
+   "hello": "Hey, I'm Robo, a Kapaibacteriales bacterium from Lake Winnipeg. I'm a consumer that eats sugars, but my light pump turns sunlight into a little bonus energy.",
    "facts": [
-    "Rhodopsin is a light-catching protein, related to one in your eyes, that pumps ions to give me extra energy without making oxygen.",
+    "My light pump is a protein, related to one in your eyes. It pumps charged particles to give me extra energy without making oxygen.",
     "I have Cas9, part of a CRISPR system that stores pieces of virus DNA as a memory to fight future attacks.",
-    "I have enzymes to break down starch-like sugars (alpha-glucans) and other plant and algal sugars.",
+    "I have enzymes to break down starch-like sugars and other sugars from plants and algae.",
     "My whole genome was recovered (100% complete), so we know which genes I really lack."
    ],
    "traits": [
-    "\u2600\ufe0f Rhodopsin light pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83d\udee1\ufe0f Cas9 CRISPR defence",
     "\ud83c\udf6c Starch and sugar eater",
-    "\ud83d\udfe0 Carotenoid pigments",
+    "\ud83d\udfe0 Orange pigments",
     "\ud83d\udcd6 100% complete genome"
    ],
    "genomeMb": 2.6,
@@ -1306,19 +1306,19 @@ window.MM_REAL = {
    "color": "#be62ed",
    "mag": "dastool-comebin_6693",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__",
-   "hello": "Hey, I'm Maple, a Pollutibacter found in Lake Winnipeg and, even more, in Hudson Bay at Churchill. I glide, catch light with a rhodopsin and break down many kinds of sugars.",
+   "hello": "Hey, I'm Maple, a Pollutibacter found in Lake Winnipeg and, even more, in Hudson Bay at Churchill. I glide, catch light and break down many kinds of sugars.",
    "facts": [
     "I make up almost 3% of cells on the Churchill, Hudson Bay slide, ranking 9th out of 49.",
-    "I have a gene related to MlrC, an enzyme some bacteria use to break down microcystin, a toxin made by bloom cyanobacteria.",
-    "Rhodopsins are light-catching proteins that help pump particles to make energy.",
-    "I glide on surfaces using Gld proteins instead of a flagellum."
+    "I have a gene like one some bacteria use to break down a poison made by cyanobacteria in blooms.",
+    "My light-catching proteins help pump charged bits to make energy.",
+    "I glide on surfaces using special proteins instead of a flagellum."
    ],
    "traits": [
     "\ud83e\uddc2 Fresh and salt water",
     "\ud83d\udc3b\u200d\u2744\ufe0f Top 10 at Churchill",
-    "\u26f8\ufe0f Gliding motility",
-    "\ud83c\udf08 Rhodopsin",
-    "\ud83e\uddea Toxin-clean-up gene?",
+    "\u26f8\ufe0f Glides, no tail",
+    "\ud83c\udf08 Light catcher",
+    "\ud83e\uddea Poison-clean-up gene?",
     "\ud83c\udf6c Sugar breaker"
    ],
    "genomeMb": 2.7,
@@ -1352,7 +1352,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Pasu, a common drifter in Lake Winnipeg. My cousin Lumi is in the same genus but a different species, and it lives in Winnipeg's rivers instead.",
    "facts": [
     "On the Lake Winnipeg slide I make up about 0.5% of all cells, ranking 34th out of 91 microbes.",
-    "My rhodopsin is a light-catching protein that helps power my cell, like a small solar charger.",
+    "I have a light-catching protein that helps power my cell, like a small solar charger.",
     "I am a heterotroph: I eat organic molecules dissolved in the water, many released by algae.",
     "Lumi and I share a genus (like a family name) but are different species, adapted to lake versus river."
    ],
@@ -1397,10 +1397,10 @@ window.MM_REAL = {
     "I am about 0.49% of cells in Lake Winnipeg samples, rank 35 of 91."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides along",
     "\ud83c\udf92 Small 1.4 Mb genome",
     "\ud83c\udf6c Protein and sugar recycler",
-    "\ud83e\udde1 Carotenoid pigment",
+    "\ud83e\udde1 Orange sun-shield colour",
     "\ud83c\udf0a Sea-named genus"
    ],
    "genomeMb": 1.4,
@@ -1428,15 +1428,15 @@ window.MM_REAL = {
    "color": "#6280ed",
    "mag": "dastool-comebin_6458",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__F1-60-MAGs027;s__",
-   "hello": "Hello! I'm Juha, an actinobacterium from a group with only a code name. I drift in Lake Winnipeg and use two light-catching rhodopsins to stretch my food supply.",
+   "hello": "Hello! I'm Juha, a thrifty bacterium from a group with only a code name. I drift in Lake Winnipeg. Two light-catching proteins help stretch my food supply.",
    "facts": [
-    "A rhodopsin is a protein that uses light to move charged particles. It is like a tiny solar panel, not photosynthesis.",
+    "My light proteins use light to move charged particles. They work like tiny solar panels, not photosynthesis.",
     "My genome is small, about 1.7 million letters, so I live simply on dissolved food in open water.",
-    "I have genes to pump out arsenic, chromate and heavy metals like cadmium and mercury.",
+    "I have genes to pump out arsenic. Heavy metals like cadmium and mercury get pushed out too.",
     "I am about 0.48% of cells in the Lake Winnipeg slide, ranking 36th of 91 microbes."
    ],
    "traits": [
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83c\udf08 Two light proteins",
     "\ud83c\udf43 No flagellum, drifts",
     "\ud83c\udf5e Eats dissolved crumbs",
     "\ud83e\uddec Small, tidy genome",
@@ -1468,19 +1468,19 @@ window.MM_REAL = {
    "color": "#99f43d",
    "mag": "dastool-metabat_6270",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__",
-   "hello": "Hey, I'm Fego from Lake Winnipeg! I glide, I use a sunlight pump, and I can turn nitrous oxide, a greenhouse gas, into harmless nitrogen. Ask me about my long menu!",
+   "hello": "Hey, I'm Fego from Lake Winnipeg! I glide, I use a sunlight pump, and I can turn a strong greenhouse gas into harmless nitrogen. Ask me about my long menu!",
    "facts": [
-    "I have nosZ, a gene for an enzyme that changes nitrous oxide (a strong greenhouse gas) into nitrogen gas, which makes up most of our air.",
-    "My chitinase enzymes can break down chitin, the tough material in insect and tiny crustacean shells.",
+    "I have nosZ, a gene for an enzyme that changes laughing gas (a strong greenhouse gas) into nitrogen gas, which makes up most of our air.",
+    "My enzymes can break down the tough material in insect and tiny crustacean shells.",
     "I glide with Gld proteins instead of swimming, so I probably live on particles and algae.",
     "I'm about 0.45% of cells on the Lake Winnipeg slide."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83c\udf0d Greenhouse gas cleaner",
-    "\ud83c\udf5e Starch and chitin eater",
+    "\ud83c\udf5e Starch and shell eater",
     "\ud83c\udf08 Light-powered pump",
-    "\ud83e\udd90 Chitinase genes"
+    "\ud83e\udd90 Shell-eating genes"
    ],
    "genomeMb": 3.0,
    "morph": "rod",
@@ -1510,20 +1510,20 @@ window.MM_REAL = {
    "color": "#ed62d1",
    "mag": "dastool-lorbin_028",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_D;g__Pernthalerella;s__Pernthalerella communis",
-   "hello": "A little bit of everything! I'm Perry, Pernthalerella communis. I swim, I eat food from the water, and I can catch sunlight with a purple-bacteria style light kit.",
+   "hello": "A little bit of everything! I'm Perry, a Pernthalerella. I swim, I eat food from the water, and I can catch sunlight with a purple-bacteria style light kit.",
    "facts": [
     "I swim with a flagellum, a whip-like tail that spins like a propeller.",
-    "I carry genes for bacteriochlorophyll, a light-catching pigment different from the chlorophyll in plants, and it does not release oxygen.",
+    "I carry genes for a light-catching pigment that differs from plant chlorophyll. It does not release oxygen.",
     "I have RuBisCO, the same carbon-fixing enzyme plants use, so I might turn some CO2 into food.",
-    "I have urease, an enzyme that splits urea (a waste in animal urine) into ammonia that I can use as nitrogen."
+    "I have an enzyme that splits urea, a waste in animal pee, into nitrogen I can use."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\u2600\ufe0f Bacteriochlorophyll",
+    "\u2600\ufe0f Light-catching pigment",
     "\ud83c\udf31 RuBisCO genes",
     "\ud83e\uddea Splits urea",
     "\ud83c\udfde\ufe0f Lakes + Winnipeg rivers",
-    "\ud83d\udfe0 Carotenoid pigments"
+    "\ud83d\udfe0 Orange pigments"
    ],
    "genomeMb": 2.6,
    "morph": "rod",
@@ -1553,19 +1553,19 @@ window.MM_REAL = {
    "color": "#62ede1",
    "mag": "dastool-lorbin_074",
    "lineage": "d__Bacteria;p__Armatimonadota;c__Armatimonadia;o__Armatimonadales;f__Armatimonadaceae;g__CAIRTT01;s__CAIRTT01 sp041192625",
-   "hello": "Hello! I'm Piki, from a rare group called Armatimonadota. I grip particles with pili and break down tough plant sugars like xylan in Lake Winnipeg.",
+   "hello": "Hello! I'm Piki, from a rare group called Armatimonadota. I grip bits in the water with tiny hairs. I break down tough plant sugars in Lake Winnipeg.",
    "facts": [
-    "Pili are thin hairs on a cell. I have dozens of pilus genes, so I can stick to and maybe crawl on surfaces.",
-    "I have xylanase and cellulase enzymes that cut plant cell-wall fibres into sugars I can eat.",
+    "I have dozens of genes for tiny hairs, so I can stick to and maybe crawl on surfaces.",
+    "I have enzymes, proteins that cut plant fibres into sugars I can eat.",
     "About 3,152 of my 3,698 genes have no known job, so I am mostly a mystery.",
     "I am about 0.42% of cells in the Lake Winnipeg slide, ranking 39th of 91."
    ],
    "traits": [
-    "\ud83e\ude9d Lots of pili",
+    "\ud83e\ude9d Lots of tiny hairs",
     "\ud83c\udf3e Plant-wall sugar eater",
     "\u2753 85% mystery genes",
     "\ud83d\udd0b Stores phosphorus",
-    "\ud83e\uddea Two terpene clusters"
+    "\ud83e\uddea Two chemical recipes"
    ],
    "genomeMb": 3.5,
    "morph": "rod",
@@ -1593,16 +1593,16 @@ window.MM_REAL = {
    "color": "#f4af3d",
    "mag": "dastool-semibin_057",
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMII01;g__OMII01;s__OMII01 sp903920005",
-   "hello": "Hey, I'm Govi from Lake Winnipeg! My phylum is named after Bdellovibrio, a bacteria-eating hunter, but my branch is so new that nobody knows if I hunt. I do have a full flagellum!",
+   "hello": "Hey, I'm Govi from Lake Winnipeg! My big group is named after a bacteria-eating hunter. My branch is so new that nobody knows if I hunt. I do have a full tail!",
    "facts": [
-    "A flagellum is a whip-like tail that spins like a propeller; I have every flagellum gene scientists check for.",
-    "Bdellovibrio, the namesake of my phylum, swims into other bacteria and eats them from the inside.",
-    "About 3,267 of my 3,692 proteins have no known job, one of the most mysterious genomes in the game.",
-    "I have very few chemotaxis genes, the genes that let cells steer toward food, so I may swim without steering much."
+    "A flagellum is a whip-like tail that spins like a propeller, and I have every part for one.",
+    "Bdellovibrio, the hunter my group is named after, swims into other bacteria and eats them from inside.",
+    "About 3,267 of my 3,692 proteins have no known job, so I am a big mystery.",
+    "I have very few genes for steering toward food, so I may swim without steering much."
    ],
    "traits": [
-    "\ud83c\udf00 Full flagellum kit",
-    "\ud83c\udff9 Hunter phylum name",
+    "\ud83c\udf00 Full tail kit",
+    "\ud83c\udff9 Named for a hunter",
     "\u2753 88% unknown genes",
     "\ud83c\udf0a Lake Winnipeg",
     "\ud83e\uddea 3 mystery recipes",
@@ -1633,20 +1633,20 @@ window.MM_REAL = {
    "color": "#9062ed",
    "mag": "dastool-comebin_5984",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Luteolibacter;s__Luteolibacter sp044354135",
-   "hello": "Hey, I'm Piju, a Luteolibacter from Lake Winnipeg and Winnipeg's rivers. I'm a round drifter that grabs particles with pili, breaks down plant sugars and makes many special chemicals.",
+   "hello": "Hey, I'm Piju, a Luteolibacter from Lake Winnipeg and Winnipeg's rivers. I'm a round drifter that grabs bits with tiny hairs. I break down plant sugars and make many special chemicals.",
    "facts": [
-    "Pili are thin, hair-like structures that let me stick to particles, algae or other surfaces.",
+    "Tiny hairs on my outside let me stick to particles, algae or other surfaces.",
     "I carry nine biosynthetic gene clusters, sets of genes that build special chemicals like pigments and maybe antibiotics.",
-    "My esterases and xylanases unlock xylan and xyloglucan, which are parts of plant cell walls.",
-    "I have a chromate efflux pump to push out chromium, a toxic metal."
+    "My enzymes unlock tough sugars that are part of plant cell walls.",
+    "I have a pump that pushes out chromium, a toxic metal."
    ],
    "traits": [
-    "\ud83e\ude9d 16 pili genes",
+    "\ud83e\ude9d 16 tiny-hair genes",
     "\ud83e\uddea 9 chemical recipes",
     "\ud83c\udf3f Plant-sugar breaker",
     "\ud83d\udfe1 Yellow pigments",
     "\ud83c\udf43 Drifter, no flagellum",
-    "\ud83d\udee1\ufe0f Chromate pump"
+    "\ud83d\udee1\ufe0f Toxic metal pump"
    ],
    "genomeMb": 3.3,
    "morph": "coccus",
@@ -1674,19 +1674,19 @@ window.MM_REAL = {
    "color": "#62ed67",
    "mag": "dastool-vamb_045",
    "lineage": "d__Bacteria;p__Armatimonadota;c__Fimbriimonadia;o__Fimbriimonadales;f__Fimbriimonadaceae;g__Fimbriimonas;s__Fimbriimonas sp031430115",
-   "hello": "Hello, I'm Fimmy, from the phylum Armatimonadota. I swim with a flagellum, sense food with chemotaxis, and break down rare sugars from algae and plants in Lake Winnipeg.",
+   "hello": "Hello, I'm Fimmy, from a rare group called Armatimonadota. I swim with a flagellum, a spinning tail. I find and break down rare sugars from algae and plants.",
    "facts": [
-    "Chemotaxis means moving toward chemicals; I have all six chemotaxis genes the game checks for.",
-    "I have nine enzymes for rhamnose, a rare sugar in algae and plant cell walls.",
-    "Fimbriae are thin hair-like threads; my genus is named after them, and I have many pilus genes.",
+    "I can sense food and swim toward it. I have all six genes the game checks for this.",
+    "I have nine enzymes, cutting proteins, for one rare sugar found in algae and plant walls.",
+    "My genus is named after tiny hair-like threads, and I have many genes for making them.",
     "I am about 0.4% of cells in Lake Winnipeg samples, rank 42 of 91."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Full chemotaxis kit",
-    "\ud83c\udf6c Rhamnose and fucose eater",
-    "\ud83e\ude9d Fimbriae (pili)",
-    "\ud83d\udfe4 Copper resistance"
+    "\ud83d\udc43 Swims toward food",
+    "\ud83c\udf6c Rare-sugar eater",
+    "\ud83e\ude9d Tiny sticky hairs",
+    "\ud83d\udfe4 Copper-careful"
    ],
    "genomeMb": 2.7,
    "morph": "rod",
@@ -1718,18 +1718,18 @@ window.MM_REAL = {
    "color": "#f43d6c",
    "mag": "dastool-lorbin_276_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
-   "hello": "Hey, I'm Bovi, a Ferruginibacter from Lake Winnipeg. I break down chitin from zooplankton shells, split urea to get nitrogen, and use a rhodopsin light pump for extra energy.",
+   "hello": "Hey, I'm Bovi, a Ferruginibacter from Lake Winnipeg. I break down tiny shells, split urea to get nitrogen, and use a light pump for extra energy.",
    "facts": [
-    "Chitin is the tough material in the shells of tiny crustaceans like water fleas. My chitinase enzymes break it into sugars.",
-    "Urease is an enzyme that splits urea into ammonia, a form of nitrogen I can use to build proteins.",
+    "Tiny animals like water fleas have tough shells. My enzymes break that shell material into sugars.",
+    "One enzyme splits urea into ammonia, a form of nitrogen I use to build proteins.",
     "I am a decomposer, recycling nutrients from dead animals and algae back into the lake.",
     "I make up about 0.37% of cells on the Lake Winnipeg slide, ranking 43 of 91."
    ],
    "traits": [
-    "\ud83e\udd90 Chitinase enzymes",
-    "\ud83d\udd13 Urease for nitrogen",
-    "\ud83c\udf08 Rhodopsin pump",
-    "\ud83c\udf43 Drifts, no flagellum",
+    "\ud83e\udd90 Shell-eating enzymes",
+    "\ud83d\udd13 Splits urea",
+    "\ud83c\udf08 Light pump",
+    "\ud83c\udf43 Drifts, no tail",
     "\ud83e\udd76 Cold shock protein"
    ],
    "genomeMb": 3.3,
@@ -1757,16 +1757,16 @@ window.MM_REAL = {
    "color": "#62aeed",
    "mag": "dastool-comebin_1281",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__M0103 sp945868555",
-   "hello": "Hey, I'm Piha, a gliding bacterium in Lake Winnipeg. I carry two rhodopsin genes for light-powered energy and many pigment genes, but I still eat leftovers from algae as a decomposer.",
+   "hello": "Hey, I'm Piha, a gliding bacterium in Lake Winnipeg. I have two light-catching proteins for extra energy and many color genes, but I still eat leftovers from algae.",
    "facts": [
-    "A rhodopsin is a light-sensitive protein, related to the one in your eye, that I use to pump particles and make extra energy.",
-    "Carotenoids are orange and yellow pigments, like those in carrots. My terpene genes may make them to shield me from strong light.",
+    "My two light-catching proteins are related to the one in your eye. I use them to pump tiny particles and make extra energy.",
+    "My genes may make orange and yellow pigments, like those in carrots, to shield me from strong light.",
     "I am a decomposer: I break down sugars and proteins left behind when algae and plankton die.",
     "I made up about 4 of every 1,000 cells in the pooled Lake Winnipeg water, ranking 44th of 91 microbes."
    ],
    "traits": [
-    "\u2600\ufe0f Two rhodopsin genes",
-    "\ud83e\uddf4 Carotenoid pigments",
+    "\u2600\ufe0f Two light catchers",
+    "\ud83e\uddf4 Orange pigments",
     "\ud83d\udef7 Gliding, no flagellum",
     "\u267b\ufe0f Algae leftovers eater",
     "\ud83c\udfde\ufe0f Lake Winnipeg"
@@ -1796,19 +1796,19 @@ window.MM_REAL = {
    "color": "#d7ed62",
    "mag": "dastool-comebin_1414",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_D;g__Pernthalerella;s__Pernthalerella sp945866125",
-   "hello": "Hey, I'm Dewdrop, a swimmer from the Red and Assiniboine rivers and Lake Winnipeg. I recycle urea into ammonia, oxidise sulfide, and store PHB, a natural plastic, as my food reserve.",
+   "hello": "Hey, I'm Dewdrop, a swimmer from the Red and Assiniboine rivers and Lake Winnipeg. I turn pee waste into ammonia. I store a natural plastic as my food.",
    "facts": [
-    "Urea is a nitrogen waste made by animals. My urease enzyme splits it into ammonia and carbon dioxide, returning nitrogen to the water.",
-    "PHB (polyhydroxybutyrate) is a natural plastic bacteria make to store energy, like fat in our bodies. My genes can build it.",
-    "Sulfide smells like rotten eggs. My sulfide:quinone oxidoreductase turns it into less harmful sulfur, which may give me energy.",
-    "In the pooled Winnipeg rivers water I made up about 1 in 100 cells, more common than in Lake Winnipeg."
+    "Animals make a nitrogen waste called urea. My enzyme, a protein helper, splits it into ammonia and carbon dioxide.",
+    "I can build PHB, a natural plastic that stores energy, like fat in our bodies.",
+    "Some lake gas smells like rotten eggs. My genes can turn it into less harmful stuff, which may give me energy.",
+    "In Winnipeg river water I made up about 1 in 100 cells. I am rarer in Lake Winnipeg."
    ],
    "traits": [
-    "\ud83c\udf00 Polar flagellum",
-    "\ud83e\ude9d Type IV pili",
-    "\ud83d\udebd Urease enzyme",
-    "\ud83e\udd6b PHB food storage",
-    "\ud83e\udd5a Sulfide oxidiser",
+    "\ud83c\udf00 One spinning tail",
+    "\ud83e\ude9d Tiny grabbing hairs",
+    "\ud83d\udebd Pee-waste splitter",
+    "\ud83e\udd6b Plastic food storage",
+    "\ud83e\udd5a Eats rotten-egg gas",
     "\ud83c\udf0a Common in rivers"
    ],
    "genomeMb": 2.9,
@@ -1839,19 +1839,19 @@ window.MM_REAL = {
    "color": "#dc3df4",
    "mag": "dastool-semibin_022",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
-   "hello": "I'm Fema, a Ferruginibacter from Lake Winnipeg. I'm orange from flexirubin and carotenoid pigments, I glide on surfaces, I use a rhodopsin to harvest light, and I break down chitin and starch as a decomposer.",
+   "hello": "I'm Fema, from Lake Winnipeg. Orange colours paint my body. I glide on surfaces. I catch light for extra energy. I break down shells and starch as a decomposer.",
    "facts": [
-    "Chitin is the tough material in the shells of tiny crustaceans like water fleas; my chitinase enzyme breaks it down.",
-    "Rhodopsin is a light-catching protein that pumps protons, giving me extra energy without photosynthesis.",
-    "My nosZ gene turns nitrous oxide, a strong greenhouse gas, into harmless nitrogen gas.",
-    "My genome is 95% complete with very low contamination, so it is a reliable picture of me."
+    "Water fleas have tough shells, and my enzymes, cutting proteins, break the shells into food.",
+    "I have a light-catching protein that gives me extra energy without photosynthesis.",
+    "One of my genes turns laughing gas, which warms the planet, into harmless nitrogen gas.",
+    "My genome is 95% complete with very little mix-up, so it is a good picture of me."
    ],
    "traits": [
-    "\ud83d\udfe0 Flexirubin pigment",
-    "\ud83c\udf08 Rhodopsin light pump",
-    "\ud83d\udef7 Gliding motility",
-    "\ud83e\udd90 Chitinase",
-    "\ud83c\udf0d nosZ: eats N2O",
+    "\ud83d\udfe0 Orange colours",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83d\udef7 Glides on things",
+    "\ud83e\udd90 Shell cutter",
+    "\ud83c\udf0d Eats a warming gas",
     "\ud83c\udf0a Lake Winnipeg"
    ],
    "genomeMb": 3.0,
@@ -1882,18 +1882,18 @@ window.MM_REAL = {
    "color": "#62edb3",
    "mag": "dastool-comebin_337",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Rhodoferax;s__Rhodoferax sp945861195",
-   "hello": "Hi, I'm Mivi, a Rhodoferax from Lake Winnipeg. I'm a decomposer with a bonus: purple bacteriochlorophyll that captures light. And I swim toward food using a flagellum and chemical 'smell'.",
+   "hello": "Hi, I'm Mivi, a Rhodoferax from Lake Winnipeg. I'm a decomposer with a bonus: a purple pigment that captures light. And I swim toward food using a flagellum and chemical 'smell'.",
    "facts": [
-    "I do anoxygenic photosynthesis: I use light for energy but, unlike plants, I don't split water or release oxygen.",
-    "Chemotaxis means I sense chemicals in the water and swim toward food, like following a smell.",
-    "I have urease, an enzyme that breaks urea (a waste in urine) into ammonia, a nitrogen source I can use.",
+    "I do a kind of photosynthesis that uses light for energy but, unlike plants, I don't split water or release oxygen.",
+    "I sense chemicals in the water and swim toward food, like following a smell.",
+    "I have an enzyme that breaks a waste in pee into ammonia, a nitrogen source I can use.",
     "I mostly eat dissolved bits of dead material, so I'm a decomposer that recycles nutrients."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
-    "\ud83e\udde1 Orange carotenoids",
+    "\ud83d\udfe3 Purple light catcher",
+    "\ud83e\udde1 Orange pigments",
     "\ud83c\udf00 Flagellum propeller",
-    "\ud83d\udc43 Chemotaxis (smells food)",
+    "\ud83d\udc43 Smells food",
     "\ud83c\udf42 Decomposer",
     "\ud83e\uddea Eats urea too"
    ],
@@ -1941,18 +1941,18 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
    "nickname": "Pilu",
-   "hello": "Hi, I'm Pilu, part of the acI group, one of the most common bacteria in lakes. I drift in Lake Winnipeg and carry two light-catching rhodopsin proteins. Ask me how I live on so little!",
+   "hello": "Hi, I'm Pilu, part of the acI group, one of the most common bacteria in lakes. I drift in Lake Winnipeg and carry two light-catching proteins. Ask me how I live on so little!",
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
-    "\ud83c\udf08 Actinorhodopsin pump",
-    "\u2600\ufe0f Heliorhodopsin too",
+    "\ud83c\udf08 Light-driven pump",
+    "\u2600\ufe0f Mystery light sensor",
     "\ud83e\udd64 Sips small molecules",
     "\ud83e\udd1d Borrows vitamin B12",
     "\u2744\ufe0f Cold-shock proteins"
    ],
    "facts": [
-    "Actinorhodopsin is a membrane protein that uses light to pump protons, helping me make energy without photosynthesis.",
-    "I also have heliorhodopsin, a different light-sensing protein whose job scientists are still working out.",
+    "My light pump is a protein that uses light to pump protons, helping me make energy without photosynthesis.",
+    "I also have a different light-sensing protein whose job scientists are still working out.",
     "My relatives specialise in absorbing tiny molecules like amino acids and sugars that other organisms leak into the water.",
     "Some of my enzymes need vitamin B12, which I probably get from neighbouring microbes."
    ],
@@ -1966,9 +1966,9 @@ window.MM_REAL = {
    "color": "#3d3ef4",
    "mag": "dastool-comebin_272",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__UBA12327;f__UBA12327;g__AcAMD-2;s__",
-   "hello": "Hey, I'm Bean, an actinobacterium. My genome is small and came out in one piece. I drift in Lake Winnipeg and Hudson Bay, using a light-powered pump for bonus energy.",
+   "hello": "Hey, I'm Bean. My genome is small and came out in one piece. I drift in Lake Winnipeg and Hudson Bay, using a light-powered pump for bonus energy.",
    "facts": [
-    "I have an actinorhodopsin, a protein that uses light to pump protons (tiny charged particles) out of my cell, like charging a battery.",
+    "I have a protein that uses light to pump tiny charged particles out of my cell, like charging a battery.",
     "I am a consumer that takes up small dissolved molecules, not a true plant-like producer: light is just my bonus energy.",
     "My genome is about 1.7 million DNA letters with around 2,000 genes, much smaller than many bacteria.",
     "I show up in both the Lake Winnipeg slide's fresh water and the Hudson Bay slide's salty water near Churchill, and I'm more common in the Hudson Bay samples."
@@ -1979,7 +1979,7 @@ window.MM_REAL = {
     "\ud83c\udf88 No flagellum, drifts",
     "\ud83c\udf0a Lake Winnipeg + Hudson Bay",
     "\ud83c\udf7d\ufe0f Sips dissolved food",
-    "\ud83e\ude9d Twitchy pili"
+    "\ud83e\ude9d Twitchy hairs"
    ],
    "genomeMb": 1.7,
    "morph": "vibrio",
@@ -2010,19 +2010,19 @@ window.MM_REAL = {
    "color": "#8ced62",
    "mag": "dastool-semibin_028",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Gemmatales;f__Gemmataceae;g__REEB421;s__REEB421 sp945875585",
-   "hello": "Hey, I'm Poppy, a Planctomycete! I'm found in every kind of water in the game. I reproduce by budding, stick to things with dozens of pili, and chew chitin.",
+   "hello": "Hey, I'm Poppy! I'm found in every kind of water in the game. I make new copies by budding. I stick to things with dozens of tiny hairs.",
    "facts": [
-    "Budding means a small new cell grows out of the parent cell instead of splitting in half.",
-    "Pili are hair-like structures that help me stick to particles and maybe pull myself along.",
-    "I make up almost 2% of cells on the Prairie Bloom Lakes slide, 14th of 76.",
-    "I have a gene related to microcystinase, an enzyme that breaks down a toxin from bloom cyanobacteria."
+    "Budding means a small new body grows out of the parent instead of splitting in half.",
+    "Tiny hairs help me stick to floating bits and maybe pull myself along.",
+    "I make up almost 2% of all living things on the Prairie Bloom Lakes slide.",
+    "I have a gene, a body instruction, that may help break down a poison made in blooms."
    ],
    "traits": [
-    "\ud83e\ude9d ~49 pili genes",
-    "\ud83c\udf88 Budding cell",
-    "\ud83d\udc43 Chemotaxis",
+    "\ud83e\ude9d ~49 tiny-hair genes",
+    "\ud83c\udf88 Budding body",
+    "\ud83d\udc43 Swims toward food",
     "\ud83c\udf0d On all 5 slides",
-    "\ud83e\udd90 Chitin chewer",
+    "\ud83e\udd90 Shell chewer",
     "\ud83e\uddea Toxin-breaker gene?"
    ],
    "genomeMb": 4.8,
@@ -2053,20 +2053,20 @@ window.MM_REAL = {
    "color": "#ed62b4",
    "mag": "dastool-comebin_1755",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M2408;s__",
-   "hello": "Hey, I'm Hata, a gliding decomposer in Lake Winnipeg. I have a rhodopsin light pump, and gene clusters for lanthipeptides and lassopeptides, small peptides that some bacteria use to fight or signal neighbours.",
+   "hello": "Hey, I'm Hata, a gliding decomposer in Lake Winnipeg. I have a light pump. My genes can build tiny knotted and ringed protein bits that bacteria use to fight neighbours.",
    "facts": [
-    "A lassopeptide is a short protein chain tied into a knot, like a lasso. Some bacteria use them to kill competing bacteria.",
-    "A lanthipeptide is a peptide with chemical rings. Nisin, a food preservative, is a famous lanthipeptide.",
-    "My rhodopsin is a light-catching protein that pumps particles across my membrane to make extra energy.",
-    "I share my genus with Nib, but my genome has these peptide clusters and Nib's does not."
+    "One of my protein bits is a short chain tied into a knot, like a lasso. Some bacteria use them to kill rivals.",
+    "Another has rings built into it. Nisin, a food keeper in cheese, belongs to that family.",
+    "I have a light-catching protein that pumps tiny bits across my skin to make extra energy.",
+    "Nib and I are close cousins, but only I have the genes for these knotted bits."
    ],
    "traits": [
-    "\u2600\ufe0f Rhodopsin light pump",
-    "\ud83e\udea2 Lasso-shaped peptide",
-    "\ud83d\udc8d Ring-shaped peptide",
+    "\u2600\ufe0f Light-catching pump",
+    "\ud83e\udea2 Lasso-shaped protein",
+    "\ud83d\udc8d Ring-shaped protein",
     "\ud83d\udef7 Gliding, no flagellum",
     "\u2702\ufe0f Protein recycler",
-    "\ud83d\udc6f Same genus as Nib"
+    "\ud83d\udc6f Cousin of Nib"
    ],
    "genomeMb": 3.4,
    "morph": "rod",
@@ -2096,18 +2096,18 @@ window.MM_REAL = {
    "color": "#3ddff4",
    "mag": "dastool-comebin_1054",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__UBA1268;g__QWOQ01;s__QWOQ01 sp003669585",
-   "hello": "Hi, I'm Ripi, a planctomycete. I reproduce by budding and work as a decomposer, breaking down big sugar molecules from algae in Lake Winnipeg and Hudson Bay.",
+   "hello": "Hi, I'm Ripi, from a group called Planctomycetes. I reproduce by budding and work as a decomposer, breaking down big sugar molecules from algae in Lake Winnipeg and Hudson Bay.",
    "facts": [
     "I reproduce by budding: a small new cell grows from the parent, unlike most bacteria that split into two equal halves.",
-    "I have many CAZymes, enzymes that cut carbohydrates (sugar chains) such as xylan from plants and slimy coats from algae.",
+    "I have many enzymes, proteins that cut long sugar chains from plant walls and slimy algae coats.",
     "I show up in the Lake Winnipeg and Hudson Bay slides, so I may handle different saltiness.",
-    "I have pumps that push out metals like cobalt, zinc and cadmium, which helps me survive polluted spots."
+    "I have pumps that push out harmful metals like zinc, which helps me survive polluted spots."
    ],
    "traits": [
     "\ud83c\udf88 Budding, not splitting",
-    "\ud83c\udf6c Polysaccharide chewer",
+    "\ud83c\udf6c Sugar-chain chewer",
     "\ud83c\udf0a Fresh and salt water",
-    "\ud83e\ude9d Pili for sticking",
+    "\ud83e\ude9d Tiny sticky hairs",
     "\ud83d\udee1\ufe0f Heavy-metal pumps"
    ],
    "genomeMb": 3.6,
@@ -2138,19 +2138,19 @@ window.MM_REAL = {
    "color": "#edd562",
    "mag": "dastool-comebin_1395",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__Opitutaceae;g__Lacunisphaera;s__Lacunisphaera sp002304425",
-   "hello": "Hello, I'm Boko, a round Verrucomicrobiota bacterium. I break down complex sugars and proteins in Lake Winnipeg and in the Churchill River estuary on Hudson Bay.",
+   "hello": "Hello, I'm Boko, a round Verrucomicrobiota bacterium. I break down hard-to-eat sugars and proteins in Lake Winnipeg and where the Churchill River meets Hudson Bay.",
    "facts": [
-    "I am a coccus, a round bacterium, and I have no working flagellum, so I drift.",
-    "My CAZymes are enzymes that cut sugar chains; I have many for galactans and the sugar tips of other cells' coats.",
+    "I am a round bacterium, and I have no working flagellum, so I drift.",
+    "My enzymes, protein tools, cut sugar chains, including the sugar tips on other cells' coats.",
     "I am about 0.55% of cells at the Churchill station and 0.3% in Lake Winnipeg samples.",
-    "I make many peptidases, enzymes that break proteins into amino acids, so I am a decomposer."
+    "I make many enzymes that break proteins into small pieces, so I am a decomposer."
    ],
    "traits": [
-    "\u26aa Coccus shape",
-    "\ud83c\udf6c Complex sugar eater",
+    "\u26aa Round shape",
+    "\ud83c\udf6c Fancy sugar eater",
     "\ud83d\udd2a Protein-chopping enzymes",
     "\u2744\ufe0f Hudson Bay too",
-    "\ud83e\ude9d Twitching pili"
+    "\ud83e\ude9d Twitching hairs"
    ],
    "genomeMb": 2.7,
    "morph": "coccus",
@@ -2178,19 +2178,19 @@ window.MM_REAL = {
    "color": "#ad62ed",
    "mag": "dastool-semibin_041",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__JAIPAN01;s__JAIPAN01 sp947458775",
-   "hello": "Hello, I'm Zami, a Sphingobacteriaceae bacterium in Lake Winnipeg. I glide without a flagellum, catch light with a rhodopsin, and can break up the chemical signals other bacteria use to talk.",
+   "hello": "Hello, I'm Zami, a bacterium in Lake Winnipeg. I glide without a flagellum, a whip-like tail. I catch light for energy. I can break up the signals other bacteria use to talk.",
    "facts": [
-    "My gliding motility proteins (GldC, GldD, GldH, GldL) let me crawl over surfaces like a tank tread.",
-    "Bacteria use signal molecules to sense crowds, called quorum sensing; my lactonase may break those signals.",
-    "Astaxanthin is the same pink pigment that colours salmon and flamingos, and my genes may make it.",
-    "I am about 0.3% of cells in Lake Winnipeg samples, rank 54 of 91."
+    "My gliding proteins let me crawl over surfaces like a tank tread.",
+    "Bacteria send signals to sense when they are crowded, and one of my enzymes may break those signals.",
+    "My genes may make the same pink colour that tints salmon and flamingos.",
+    "I am about 0.3% of all living things in Lake Winnipeg samples, rank 54 of 91."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
-    "\ud83e\udde1 Astaxanthin pigment",
-    "\ud83e\udd2b Quorum quencher",
-    "\ud83d\udce6 Compact genome"
+    "\ud83d\udef7 Glides on things",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83e\udde1 Pink colour",
+    "\ud83e\udd2b Chatter blocker",
+    "\ud83d\udce6 Small genome"
    ],
    "genomeMb": 1.7,
    "morph": "rod",
@@ -2229,18 +2229,18 @@ window.MM_REAL = {
    "geneFacts": [
     "I have a heliorhodopsin, a light-catching protein whose job scientists are still trying to figure out."
    ],
-   "hello": "Mmm, hi... I'm Cyl, from the CL500-11 group. My relatives rule the cold deep water of big lakes. I carry Cas9, CRISPR's famous DNA scissors, and two light-sensing rhodopsins.",
+   "hello": "Mmm, hi... I'm Cyl, from the CL500-11 group. My relatives rule the cold deep water of big lakes. I carry Cas9, CRISPR's famous DNA scissors, and two light-sensing proteins.",
    "traits": [
     "\u2702\ufe0f Cas9 CRISPR scissors",
-    "\u2600\ufe0f Two rhodopsins",
+    "\u2600\ufe0f Two light sensors",
     "\ud83e\uddca Cold-water family",
     "\ud83c\udf43 Drifter, no flagellum",
-    "\ud83e\udd90 Chitin enzymes",
+    "\ud83e\udd90 Shell-eating enzymes",
     "\ud83e\uddec Tiny genome"
    ],
    "facts": [
     "Cas9 is a CRISPR enzyme that cuts virus DNA it recognises. Scientists borrowed it from bacteria to edit genes.",
-    "Heliorhodopsin is a light-sensitive protein discovered in 2018. Scientists are still working out what it does.",
+    "One of my light sensors is a protein type discovered in 2018. Scientists are still working out what it does.",
     "My group's code name CL500-11 comes from a DNA sample taken 500 metres deep in Crater Lake, USA.",
     "I appear in both Lake Winnipeg and Hudson Bay near Churchill, at about 3 of every 1,000 cells."
    ],
@@ -2257,13 +2257,13 @@ window.MM_REAL = {
    "hello": "Hello! I'm Tesu, a Ferruginibacter. I glide over surfaces using special motor proteins instead of a flagellum. I'm a decomposer that recycles algae in Lake Winnipeg and Hudson Bay water.",
    "facts": [
     "Gliding is a way to move along surfaces with motor proteins in the cell envelope, with no tail at all.",
-    "I carry a rhodopsin, a light-catching protein that pumps charged particles to make extra energy.",
-    "Bacteria 'talk' with signal chemicals. My lactonase enzymes break those signals, called quorum quenching.",
+    "I carry a light-catching protein that pumps charged particles to make extra energy.",
+    "Bacteria 'talk' with signal chemicals. My enzymes break those signals. This trick is called quorum quenching.",
     "I am 0.45% of cells in the Churchill, Hudson Bay slide and 0.29% in the Lake Winnipeg slide."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf42 Decomposer of algae",
     "\ud83e\udd2b Quorum quenching",
     "\u2620\ufe0f Mercury and cadmium pumps"
@@ -2293,16 +2293,16 @@ window.MM_REAL = {
    "color": "#6292ed",
    "mag": "dastool-comebin_471",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Gaiellales;f__F1-60-MAGs149;g__F1-60-MAGs149;s__",
-   "hello": "Hey, I'm Viju, from a bacterial group usually found in soil, but I live in Lake Winnipeg. I catch light with rhodopsins and can break down urea for nitrogen.",
+   "hello": "Hey, I'm Viju, from a bacterial group usually found in soil, but I live in Lake Winnipeg. I catch light with special proteins and can break down urea for nitrogen.",
    "facts": [
     "My class, Thermoleophilia, is mostly known from soils, so finding me in a lake is interesting.",
-    "I have urease, an enzyme that breaks urea into ammonia, a form of nitrogen I can use to grow.",
+    "I have an enzyme that breaks urea into ammonia, a form of nitrogen I can use to grow.",
     "I carry genes for making hydrogen cyanide; some soil bacteria use it to fight competitors.",
-    "Rhodopsins are light-catching proteins; one of mine is a heliorhodopsin, whose job is still unknown."
+    "I have two light-catching proteins. The job of one of them is still unknown."
    ],
    "traits": [
     "\ud83e\uded8 Curved drifter",
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83c\udf08 Two light catchers",
     "\ud83d\udca7 Urea breaker",
     "\ud83e\uddea Cyanide genes",
     "\u2753 Code-name family",
@@ -2334,16 +2334,16 @@ window.MM_REAL = {
    "color": "#b1f43d",
    "mag": "dastool-lorbin_069",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__SXXK01;s__SXXK01 sp003669615",
-   "hello": "Bud-bud-hello! I'm Cricket, a planctomycete. I reproduce by budding, I can swim and smell food, and I'm one of the most common bacteria in Winnipeg's rivers.",
+   "hello": "Bud-bud-hello! I'm Cricket, a tiny living thing that makes babies by budding. I can swim and smell food. I'm one of the most common bacteria in Winnipeg's rivers.",
    "facts": [
-    "Most bacteria divide by splitting in half (binary fission), but planctomycetes like me grow a bud that becomes a new cell.",
-    "I have chemotaxis genes, which let me sense chemicals and swim toward food.",
-    "CRISPR is a memory system: I store snippets of virus DNA so I can recognize and cut those viruses later.",
+    "Most bacteria divide by splitting in half. My family grows a bud that becomes a new cell instead.",
+    "I have genes that let me sense chemicals in the water and swim toward food.",
+    "CRISPR is a memory system: I store bits of virus DNA so I can spot and cut those viruses later.",
     "In Winnipeg's rivers I make up about 2% of cells, ranking 8th of 136 microbes."
    ],
    "traits": [
     "\ud83e\udee7 Reproduces by budding",
-    "\ud83c\udf00 Flagellum + chemotaxis",
+    "\ud83c\udf00 Swims toward food",
     "\ud83d\udee1\ufe0f CRISPR virus memory",
     "\u2702\ufe0f Trims sugars off slime",
     "\ud83c\udfd9\ufe0f Top 10 in rivers",
@@ -2380,20 +2380,20 @@ window.MM_REAL = {
    "color": "#ed62e3",
    "mag": "dastool-comebin_6431",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA952;s__UBA952 sp945902115",
-   "hello": "Hey, I'm Mavi from Lake Winnipeg! I glide on surfaces, catch light with a proteorhodopsin, eat starch and proteins, and can disrupt other bacteria's chemical chats.",
+   "hello": "Hey, I'm Mavi from Lake Winnipeg! I glide on surfaces and catch light with a light-powered pump. I eat starch and proteins. I can also disrupt other bacteria's chemical chats.",
    "facts": [
-    "A proteorhodopsin is a light-powered pump that moves protons out of my cell to help make energy.",
-    "Quorum sensing is how bacteria count their numbers with chemicals; my lactonase enzyme can break those signals.",
+    "My light pump is a protein that moves charged particles out of my cell. This helps me make energy.",
+    "Bacteria count their numbers with chemical signals. One of my enzymes can break those signals.",
     "I glide using Gld proteins, without any flagellum.",
-    "My ArsB pump pushes arsenite, a toxic form of arsenic, out of my cell."
+    "My ArsB pump pushes a toxic form of arsenic out of my cell."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
-    "\u2600\ufe0f Proteorhodopsin",
+    "\u26f8\ufe0f Glides, no tail",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83e\udd2b Quorum quencher",
     "\ud83c\udf5e Starch and protein",
     "\u2744\ufe0f Cold-shock protein",
-    "\ud83e\uddea Arsenite pump"
+    "\ud83e\uddea Arsenic pump"
    ],
    "genomeMb": 2.5,
    "morph": "rod",
@@ -2423,17 +2423,17 @@ window.MM_REAL = {
    "color": "#62edcf",
    "mag": "dastool-comebin_6181",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__AKYH767-A;f__OLB10;g__JALRAP01;s__JALRAP01 sp046340555",
-   "hello": "Hey, I'm Paza from Lake Winnipeg. My family only has a code name, OLB10. I glide, catch light with a rhodopsin pump, and break down gooey slimes like alginate that other organisms make.",
+   "hello": "Hey, I'm Paza from Lake Winnipeg. My family only has a code name, OLB10. I glide and catch light with a light-powered pump. I also break down gooey slimes that other living things make.",
    "facts": [
-    "Alginate is a jelly-like sugar chain made by some algae and bacteria; my alginate lyase enzyme snips it into pieces I can eat.",
-    "My rhodopsin is a membrane protein that uses light to pump protons, giving me extra energy.",
+    "Some algae and bacteria make a jelly-like sugar chain. My enzyme, a protein helper, snips it into pieces I can eat.",
+    "My light pump is a protein in my cell membrane. It uses light to give me extra energy.",
     "I make up about 0.27 percent of cells in the Lake Winnipeg water, ranked 60th of 91 genomes.",
     "I have genes to pump out arsenic, a toxic element that can occur naturally in water."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf6e Alginate lyase",
-    "\ud83c\udf08 Rhodopsin pump",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf6e Slime-cutting enzyme",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf0a Lake Winnipeg",
     "\ud83e\uddea Fatty amino acids",
     "\ud83d\udee1\ufe0f Arsenic resistance"
@@ -2466,19 +2466,19 @@ window.MM_REAL = {
    "color": "#f4973d",
    "mag": "dastool-metabat_8465",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA9320;g__JABWCE01;s__",
-   "hello": "Hello, I'm Luza, a Bacteroidota bacterium from Lake Winnipeg. I eat algae storage sugars, use a light-catching protein for bonus energy, and may make an antibiotic.",
+   "hello": "Hello, I'm Luza, a tiny living thing from Lake Winnipeg. I eat stored sugars from algae, tiny water plants. I catch light for bonus energy. I may make a germ-killer!",
    "facts": [
-    "A rhodopsin is a protein that uses light to pump charged particles, giving me extra energy without photosynthesis.",
-    "Algae store sugar as laminarin and other \u03b2-glucans, and my GH16 and GH17 enzymes cut it up.",
-    "I carry a gene cluster like those that make darobactin, an antibiotic that kills some other bacteria.",
-    "I can pump out and change arsenic, a toxic element found naturally in some water."
+    "I have a light-catching protein, a body part that grabs sunlight for bonus energy.",
+    "Algae store sugar in long chains, and my enzymes, cutting proteins, chop those chains up.",
+    "My genes hold a recipe like one that makes a new kind of medicine that kills some bacteria.",
+    "I can pump out arsenic, a poison found naturally in some water."
    ],
    "traits": [
-    "\ud83c\udf08 Rhodopsin light pump",
-    "\ud83c\udf6c Laminarin eater",
-    "\ud83d\udee1\ufe0f Antibiotic gene cluster",
-    "\u2620\ufe0f Arsenic resistance",
-    "\ud83c\udf43 Drifter"
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83c\udf6c Algae sugar eater",
+    "\ud83d\udee1\ufe0f Germ-killer recipe",
+    "\u2620\ufe0f Arsenic fighter",
+    "\ud83c\udf43 Floater"
    ],
    "genomeMb": 3.2,
    "morph": "rod",
@@ -2509,14 +2509,14 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__UBA952;s__",
    "hello": "Hey, I'm Miko, a drifting bacterium from Lake Winnipeg. I have a light-powered pump and orange pigments. Most of my genes are a mystery, so you can help me wonder!",
    "facts": [
-    "A rhodopsin is a protein that uses light to pump particles out of my cell, which helps me make energy. It is related to the light-sensing protein in your eyes.",
-    "Carotenoids are orange and yellow pigments, like those in carrots. They protect cells from too much sunlight.",
+    "I have a protein that uses light to pump particles out of my cell, which helps me make energy. It is related to the light-sensing protein in your eyes.",
+    "I make orange and yellow pigments, like those in carrots. They protect cells from too much sunlight.",
     "I am a heterotroph, meaning I eat food made by others, like sugars from algae, instead of making my own.",
     "About 3,190 of my 3,836 proteins have no known job, which shows how much is still unknown about lake microbes."
    ],
    "traits": [
-    "\u2600\ufe0f rhodopsin light pump",
-    "\ud83d\udfe0 carotenoid pigments",
+    "\u2600\ufe0f light-powered pump",
+    "\ud83d\udfe0 orange pigments",
     "\ud83c\udf43 drifter, no flagellum",
     "\ud83c\udf0a Lake Winnipeg slide",
     "\ud83c\udf5e eats sugars and starch",
@@ -2549,20 +2549,20 @@ window.MM_REAL = {
    "color": "#6fed62",
    "mag": "dastool-metabat_9360",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Lacustribacter;s__Lacustribacter communis",
-   "hello": "Hey, I'm Laccy, Lacustribacter communis! I'm one of the most common microbes in Manitoba lakes and rivers. I capture light with bacteriochlorophyll and get energy from sulfur compounds.",
+   "hello": "Hey, I'm Laccy! My science name means 'common lake microbe'. I'm one of the most common microbes in Manitoba lakes and rivers. I catch light with a purple colour.",
    "facts": [
     "I make up about 1.6% of cells on the Manitoba Lakes slide, ranking 8th of 120.",
-    "I have light-harvesting antenna proteins that gather light for my bacteriochlorophyll, a purple pigment.",
-    "This kind of photosynthesis makes no oxygen and doesn't need to fix carbon; it gives me extra energy.",
-    "My Sox genes let me get energy from thiosulfate, a sulfur compound."
+    "Antenna proteins gather light and pass it to my purple colour.",
+    "My kind of photosynthesis, using light for energy, makes no oxygen and gives me extra energy.",
+    "My genes let me get extra energy from a kind of sulfur that is mixed into water."
    ],
    "traits": [
     "\ud83c\udfde\ufe0f #8 in Manitoba lakes",
-    "\ud83d\udfe3 Bacteriochlorophyll",
-    "\ud83d\udce1 Light antennae",
-    "\ud83e\uddea Sulfur oxidizer",
+    "\ud83d\udfe3 Purple light catcher",
+    "\ud83d\udce1 Light antennas",
+    "\ud83d\udd0b Sulfur for energy",
     "\ud83c\udfd9\ufe0f Top 20 in rivers",
-    "\ud83c\udf43 Drifter"
+    "\ud83c\udf43 Floater"
    ],
    "genomeMb": 1.8,
    "morph": "rod",
@@ -2593,14 +2593,14 @@ window.MM_REAL = {
    "hello": "Hey, I'm Lugo, a Planctomycetota bacterium from Lake Winnipeg. I carry CRISPR-Cas9 and a big set of carbohydrate-cutting enzymes. Ask me about the scissors scientists borrowed from bacteria like me!",
    "facts": [
     "My genome has Cas9, the protein scientists use for gene editing; in me it cuts the DNA of viruses I have met before.",
-    "I have enzymes for xylan, cellulose, chitin, starch and pectin, so I can break down many kinds of plant and algae material.",
-    "I have the gene for an enzyme that turns nitrite into ammonium, keeping nitrogen in the lake instead of letting it escape as gas.",
-    "Many of my 25 pilus genes build sticky Flp/Tad pili that help bacteria cling to particles."
+    "My enzymes cut plant fibre, starch, insect shells and fruit jelly. So I can break down many kinds of plant and algae material.",
+    "One of my enzymes changes nitrite into another nitrogen food. This keeps nitrogen in the lake instead of letting it escape as gas.",
+    "Many of my 25 sticky-hair genes build Flp/Tad hairs. These help bacteria cling to particles."
    ],
    "traits": [
     "\u2702\ufe0f CRISPR-Cas9",
     "\ud83c\udf5e many sugar enzymes",
-    "\ud83e\ude9d 25 pilus genes",
+    "\ud83e\ude9d 25 sticky-hair genes",
     "\ud83c\udf00 flagellum genes",
     "\u267b\ufe0f nitrate to ammonium",
     "\u2753 code-name genus"
@@ -2633,10 +2633,10 @@ window.MM_REAL = {
    "color": "#62c0ed",
    "mag": "dastool-lorbin_225",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Gemmatales;f__Gemmataceae;g__UBA969;s__",
-   "hello": "Hey, I'm Mapa, a Planctomycete from the Gemmataceae family. My relatives bud instead of splitting, and over 90% of my genes have unknown jobs. I'm a true mystery microbe.",
+   "hello": "Hey, I'm a Planctomycete from the Gemmataceae family! My relatives bud instead of splitting. Over 90% of my genes have unknown jobs. I'm a true mystery microbe.",
    "facts": [
-    "My genome has about 6,190 predicted genes, and about 5,677 of them have no known function.",
-    "I have all 6 chemotaxis marker genes, which help cells sense chemicals, but no flagellum to swim with.",
+    "My genome has about 6,190 genes. About 5,677 of them have no known job.",
+    "I have all 6 genes for smelling chemicals, but no flagellum to swim with.",
     "My relatives make new cells by budding, where a small bud grows from the mother cell.",
     "I show up in both Lake Winnipeg and the Churchill, Hudson Bay samples."
    ],
@@ -2644,8 +2644,8 @@ window.MM_REAL = {
     "\ud83c\udf81 92% unknown genes",
     "\ud83e\udee7 Budding relatives",
     "\ud83d\udc43 Chemical sensors",
-    "\ud83e\ude9d Flp sticky pili",
-    "\ud83e\uddc8 Fatty-acid PKS cluster"
+    "\ud83e\ude9d Sticky tiny hairs",
+    "\ud83e\uddc8 Fat-making genes"
    ],
    "genomeMb": 4.6,
    "morph": "budding",
@@ -2678,12 +2678,12 @@ window.MM_REAL = {
    "hello": "Hey, I'm Femi! I'm a gliding bacterium from Lake Winnipeg and other Manitoba lakes. I eat starch and sugars, catch a little light energy, and pump out arsenic.",
    "facts": [
     "I glide over surfaces using special proteins on my outside instead of a flagellum (a whip-like tail).",
-    "I have an arsenite pump, a protein that throws out arsenic, a toxic element found naturally in some rocks and water.",
-    "My rhodopsin is a protein that uses sunlight to help charge up my cell.",
-    "I use enzymes to break down starch and other big sugars, making me a decomposer."
+    "I have a protein pump that throws out arsenic, a poison found naturally in some rocks and water.",
+    "I have a protein that uses sunlight to help charge up my cell.",
+    "I use enzymes, proteins that do jobs, to break down starch and other big sugars."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udf5e Starch breaker",
     "\ud83c\udf08 Light-powered pump",
     "\ud83d\udeab Arsenic pump",
@@ -2718,20 +2718,20 @@ window.MM_REAL = {
    "color": "#c53df4",
    "mag": "dastool-vamb_295_sub",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__UBA953;g__UBA953;s__UBA953 sp003569205",
-   "hello": "Hey, I'm Rono, a Verrucomicrobiota bacterium. I show up in Lake Winnipeg and in Hudson Bay, and my enzymes break down pectin, a sticky cell-wall sugar. Only about half my genome was recovered, so I'm full of mysteries!",
+   "hello": "Hey, I'm Rono, a Verrucomicrobiota bacterium. I live in Lake Winnipeg and in Hudson Bay. My enzymes break down a sticky plant sugar. Only half my genome was found!",
    "facts": [
-    "Pectin is a gel-like sugar in plant and algal cell walls; I have lyase enzymes that cut it, so I help decompose dead plant and algal material.",
-    "I appear on two slides: Lake Winnipeg, a freshwater lake, and Hudson Bay, which is salty sea water.",
-    "Completeness tells how much of a genome was found; mine is about 57%, so some of my genes are still missing.",
-    "A polyphosphate kinase lets me store phosphorus in chains, saving it for times when the water runs low."
+    "Pectin is a gel-like sugar in plant and algae walls. My enzymes cut it, so I help rot dead plants.",
+    "I appear in Lake Winnipeg, a freshwater lake, and in Hudson Bay, which is salty sea water.",
+    "About 57% of my genome, my full set of genes, was found. Some of my genes are still missing.",
+    "One of my enzymes, a helper protein, stores phosphorus in chains for times when the water runs low."
    ],
    "traits": [
-    "\ud83c\udf6f pectin-cutting enzymes",
-    "\ud83c\udf0a fresh + salt water",
+    "\ud83c\udf6f Sticky-sugar cutter",
+    "\ud83c\udf0a Fresh + salt water",
     "\ud83e\udde9 57% genome found",
-    "\ud83d\udc8e polyphosphate store",
-    "\ud83d\udd2c no swimming genes found",
-    "\u2753 code-name family"
+    "\ud83d\udc8e Phosphorus saver",
+    "\ud83d\udd2c No swimming genes",
+    "\u2753 Code-name family"
    ],
    "genomeMb": 1.4,
    "morph": "coccus",
@@ -2758,19 +2758,19 @@ window.MM_REAL = {
    "color": "#62eda1",
    "mag": "dastool-lorbin_129",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__Casp-actino8;s__",
-   "hello": "Hello, sunshine! I'm Kite, a Casp-actino8 actinobacterium. I drift in Lake Winnipeg and carry two different rhodopsins: one is a light pump, one is still a mystery.",
+   "hello": "Hello, sunshine! I'm Kite, a bacterium drifting in Lake Winnipeg. I carry two different light-catching proteins. One is a light pump, and one is still a mystery.",
    "facts": [
-    "A rhodopsin is a protein that catches light with a vitamin-A-like molecule called retinal; my xanthorhodopsin uses light to pump protons and make energy.",
-    "Heliorhodopsin sits in the membrane upside-down compared with other rhodopsins, and scientists are still working out what it does.",
-    "My genus name, Casp-actino8, is a code from DNA studies; no one has grown my genus in a lab yet.",
-    "I may be able to breathe nitrate instead of oxygen when oxygen runs low, using a nitrate reductase enzyme."
+    "My light pump is a protein that uses sunlight to push tiny charged bits and make energy.",
+    "My second light catcher sits upside-down in my skin, and scientists still wonder what it does.",
+    "My group name, Casp-actino8, is just a code from DNA studies. No one has grown us in a lab.",
+    "When oxygen runs low, I may breathe nitrate, a nitrogen salt, instead of oxygen."
    ],
    "traits": [
     "\ud83c\udf43 No flagellum, drifts",
-    "\ud83c\udf08 Xanthorhodopsin pump",
-    "\ud83d\udd04 Mystery heliorhodopsin",
-    "\ud83e\uddea Nitrate reductase",
-    "\ud83c\udff7\ufe0f Code-name genus",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83d\udd04 Mystery light catcher",
+    "\ud83e\uddea Can breathe nitrate",
+    "\ud83c\udff7\ufe0f Code-name group",
     "\ud83c\udfde\ufe0f Lake Winnipeg"
    ],
    "genomeMb": 2.4,
@@ -2800,18 +2800,18 @@ window.MM_REAL = {
    "color": "#ed7862",
    "mag": "dastool-semibin_114",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__Solirubrobacteraceae;g__F1-60-MAGs163;s__",
-   "hello": "Hey, I'm Sugo, from a mostly soil-dwelling family, drifting in Lake Winnipeg. I catch light with a rhodopsin and break down urea for nitrogen.",
+   "hello": "Hey, I'm Sugo! My family mostly lives in soil, but I float in Lake Winnipeg. I catch light and break down urea, a waste, for nitrogen.",
    "facts": [
     "My class, Thermoleophilia, is mostly found in soil, so living in a lake is unusual.",
-    "Urease turns urea, a nitrogen waste, into ammonia I can use to grow.",
-    "A rhodopsin is a light-catching protein that helps power my cell.",
-    "About 77% of my proteins have no known function."
+    "One of my enzymes, a helper protein, turns urea, a nitrogen waste, into ammonia. I use that ammonia as nitrogen to grow.",
+    "I have a light-catching protein that helps power my body.",
+    "About 77% of my proteins have no known job."
    ],
    "traits": [
-    "\ud83c\udf31 Soil-family drifter",
-    "\u2600\ufe0f Rhodopsin pump",
-    "\ud83e\uddea Urease",
-    "\u2744\ufe0f Cold-shock protein",
+    "\ud83c\udf31 Soil-family floater",
+    "\u2600\ufe0f Light-catching pump",
+    "\ud83e\uddea Waste recycler",
+    "\u2744\ufe0f Cold-ready",
     "\ud83c\udfde\ufe0f Lake Winnipeg",
     "\u2753 Mostly mystery"
    ],
@@ -2840,17 +2840,17 @@ window.MM_REAL = {
    "color": "#3d55f4",
    "mag": "dastool-comebin_6498",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Ga0077536;f__Ga0077536;g__Ga0077536;s__",
-   "hello": "Hey, I'm Kota, a mystery Gammaproteobacterium from Lake Winnipeg. I swim, steer by chemotaxis, and carry a copper enzyme that may use ammonia or methane. Help me figure it out!",
+   "hello": "Hey, I'm Kota, a mystery Gammaproteobacterium from Lake Winnipeg. I swim and steer toward food. I carry a copper enzyme that may use ammonia or methane. Help me figure it out!",
    "facts": [
-    "Chemotaxis means swimming toward chemicals I like and away from ones I don't, by switching my flagellum's direction.",
-    "I have a monooxygenase, an enzyme that adds oxygen to gases like ammonia or methane; scientists can't yet tell which one mine uses.",
+    "I swim toward chemicals I like and away from ones I don't. I steer by switching my flagellum's direction.",
+    "My copper enzyme adds oxygen to gases like ammonia or methane. Scientists can't yet tell which one mine uses.",
     "Quorum sensing is how bacteria count their neighbours by releasing and sensing signal molecules.",
     "I make up about 0.21 percent of cells in Lake Winnipeg's water."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\ud83d\udc43 Chemotaxis sensors",
-    "\u2697\ufe0f Copper monooxygenase",
+    "\ud83d\udc43 Food-steering sensors",
+    "\u2697\ufe0f Copper enzyme",
     "\ud83d\udcac Quorum-sensing genes",
     "\ud83e\udde9 63% genome found",
     "\ud83c\udf0a Lake Winnipeg"
@@ -2894,20 +2894,20 @@ window.MM_REAL = {
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
    "nickname": "Luju",
-   "hello": "Psst! I'm Luju, a Planktophila from the acI group, often the most common bacteria in lakes. I catch light with rhodopsin and snack on sugars left by algae.",
+   "hello": "Psst! I'm Luju, from the acI group, often the most common bacteria in lakes. I catch light with a protein pump and snack on sugars left by algae.",
    "traits": [
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83c\udf08 Two light pumps",
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83c\udf6c Starch-sugar eater",
     "\ud83e\udd1d Needs neighbours",
     "\ud83d\udd22 Lake superstar group",
-    "\ud83d\udfe0 Carotenoid genes"
+    "\ud83d\udfe0 Orange pigment genes"
    ],
    "facts": [
-    "Rhodopsin is a light-activated protein pump; with light it helps me make energy without doing full photosynthesis.",
+    "My light pump is a protein that uses light to help me make energy, without full photosynthesis.",
     "My family, acI, is often the most common bacterium in freshwater lakes around the world.",
-    "Relatives like me cannot make some vitamins and building blocks, so we depend on other microbes, which made us hard to grow in labs.",
-    "I break down starch-like sugars using GH13 enzymes, food often released by algae."
+    "We can't make some vitamins and building blocks. We depend on other microbes, so labs struggle to grow us.",
+    "I break down starch-like sugars with special enzymes, and algae often release that food."
    ],
    "ownText": true
   },
@@ -2919,16 +2919,16 @@ window.MM_REAL = {
    "color": "#ed62c6",
    "mag": "dastool-comebin_621",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Caulobacteraceae;g__Phenylobacterium;s__Phenylobacterium deserti_A",
-   "hello": "I'm Pheni, a Phenylobacterium in Lake Winnipeg. I swim with a flagellum, eat leftover organic matter, and carry a special toolkit to pull phosphorus out of tough molecules called phosphonates.",
+   "hello": "I'm Pheni, a Phenylobacterium in Lake Winnipeg. I swim with a flagellum and eat leftover organic matter. I also carry special tools to pull phosphorus out of tough molecules.",
    "facts": [
     "My flagellum is a spinning tail driven by a tiny motor in my cell wall. I have most of the genes to build it.",
-    "Phosphorus is often scarce in lakes. My C-P lyase enzymes break carbon-phosphorus bonds in phosphonates so I can use the phosphorus.",
-    "I can make polyhydroxybutyrate (PHB), a natural plastic-like material I store inside as an energy reserve.",
-    "My genus is named for eating phenyl compounds, ring-shaped chemicals found in some pollutants and herbicides."
+    "Phosphorus is often scarce in lakes. My enzymes snap the bonds that tie carbon to phosphorus in tough molecules. This frees the phosphorus for me.",
+    "I can make PHB, a natural plastic-like material I store inside as an energy reserve.",
+    "My genus name points to eating ring-shaped chemicals found in some pollutants and weed killers."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\ud83e\udd6b Phosphonate opener",
+    "\ud83e\udd6b Phosphorus unlocker",
     "\ud83c\udf6f Stores PHB granules",
     "\u267b\ufe0f Decomposer",
     "\ud83e\uddea Metal pumps",
@@ -2959,17 +2959,17 @@ window.MM_REAL = {
    "color": "#3df4f3",
    "mag": "dastool-comebin_6148",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__QWPT01;s__QWPT01 sp003671075",
-   "hello": "Hello! I'm Fero, a planctomycete. I swim with a flagellum and use chemical sensors to find food. I'm found in Lake Winnipeg and in Hudson Bay water at Churchill.",
+   "hello": "Hello! I'm Fero, a Phycisphaerae bacterium. I swim with a flagellum, a whip-like tail. I use chemical sensors to find food. I live in Lake Winnipeg and in Hudson Bay water at Churchill.",
    "facts": [
-    "Chemotaxis means moving toward chemicals you like. I have 5 of 6 key chemotaxis genes, so I can steer toward food.",
-    "I carry a rhodopsin, a protein that catches light and pumps charged particles to make a bit of energy.",
-    "I have alpha-amylase and pullulanase, enzymes that cut starch into sugars I can eat.",
+    "I can swim toward chemicals I like. I have 5 of 6 key steering genes, so I can find food.",
+    "I carry a light-catching protein that pumps charged particles to make a bit of energy.",
+    "I have two enzymes that cut starch into sugars I can eat.",
     "I am about 0.53% of cells in the Churchill, Hudson Bay slide and 0.20% in the Lake Winnipeg slide."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Chemotaxis sensors",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83d\udc43 Food-sniffing sensors",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf5e Starch-eating enzymes",
     "\ud83c\udf0a Fresh and salt water",
     "\ud83e\udde9 85% mystery genes"
@@ -3004,19 +3004,19 @@ window.MM_REAL = {
    "color": "#edc362",
    "mag": "dastool-semibin_089",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__UBA1268;g__BAIKAL-G1-2R;s__BAIKAL-G1-2R sp903877395",
-   "hello": "I'm Kovi, a planctomycete from Lake Winnipeg whose genus is named after Lake Baikal. I sense chemicals, stick with pili, catch light with a rhodopsin, and break down plant fibres like cellulose.",
+   "hello": "Hi from Lake Winnipeg! My group is named after Lake Baikal. I sense food, stick with tiny hairs, catch light, and break down plant fibres.",
    "facts": [
-    "My genus has only a code name, BAIKAL-G1-2R, because nobody has grown it in a lab yet.",
-    "I have chemotaxis genes for sensing chemicals, but no full flagellum was found, which is a puzzle.",
-    "Planctomycetes like me usually reproduce by budding, growing a small daughter cell off one end.",
-    "I carry a gene similar to MlrC, part of a system some bacteria use to break down microcystin, a bloom toxin."
+    "My group has only a code name, BAIKAL-G1-2R, because nobody has grown it in a lab yet.",
+    "I have genes for sensing food, but no full tail was found, which is a puzzle.",
+    "My relatives usually make copies by budding, growing a small new body off one end.",
+    "I carry a gene, a body instruction, a bit like one that helps break down a bloom poison."
    ],
    "traits": [
     "\ud83c\udfd4\ufe0f Named for Lake Baikal",
-    "\ud83d\udc43 Chemotaxis sensors",
-    "\ud83e\ude9d Pili for sticking",
-    "\ud83c\udf08 Rhodopsin pump",
-    "\ud83c\udf3f Cellulose CAZymes",
+    "\ud83d\udc43 Food sensors",
+    "\ud83e\ude9d Tiny sticky hairs",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83c\udf3f Plant-fibre cutter",
     "\ud83e\uddea Toxin-clue gene"
    ],
    "genomeMb": 3.3,
@@ -3050,18 +3050,18 @@ window.MM_REAL = {
    "color": "#9b62ed",
    "mag": "dastool-comebin_034",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__F1-60-MAGs104;s__F1-60-MAGs104 sp903961015",
-   "hello": "Hello! I'm Teno, a budding bacterium found in Lake Winnipeg and in Hudson Bay. I drift, I stick, and I use sunlight as a small energy bonus.",
+   "hello": "Hello! I'm Teno, a budding bacterium found in Lake Winnipeg and in Hudson Bay. I float, I stick, and I use sunlight as a small energy bonus.",
    "facts": [
-    "I have a rhodopsin, a protein that uses light to pump charged particles across my membrane, like a tiny solar charger.",
-    "I have no flagellum (a whip-like tail), so I can't swim; I drift and grab surfaces with pili (sticky hairs).",
-    "My genes can break down chitin, the tough material in the shells of tiny crustaceans, so I help recycle dead animals.",
+    "I have a light-catching protein. It uses light to pump charged bits out of my body, like a tiny sun charger.",
+    "I have no flagellum (a whip-like tail), so I can't swim. I float and grab surfaces with tiny sticky hairs.",
+    "My genes can break down the tough stuff in the shells of tiny shrimp-like animals, so I help recycle dead animals.",
     "I am found in both fresh Lake Winnipeg and salty Hudson Bay, which is unusual for a microbe."
    ],
    "traits": [
-    "\ud83c\udf0a No flagellum: I drift",
-    "\ud83e\ude9d 19 pili genes",
+    "\ud83c\udf0a No flagellum: I float",
+    "\ud83e\ude9d 19 tiny-hair genes",
     "\ud83c\udf08 Light-powered pump",
-    "\ud83e\udd90 Chitin chewer",
+    "\ud83e\udd90 Shell chewer",
     "\ud83e\uddc2 Fresh and salt water",
     "\u2753 Mostly mystery genes"
    ],
@@ -3091,16 +3091,16 @@ window.MM_REAL = {
    "color": "#3df452",
    "mag": "dastool-comebin_4165",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__UBA3006;s__UBA3006 sp036746695",
-   "hello": "Hey, I'm Peppy, a curved drifter from the Actinomycetota, the phylum famous for antibiotic makers. I carry two rhodopsins for using light, and I'm found in lakes across Manitoba and Winnipeg's rivers.",
+   "hello": "Hey, I'm Peppy, a curved drifter from the Actinomycetota, a big group famous for antibiotic makers. I carry two light-catching proteins, and I'm found in lakes across Manitoba and Winnipeg's rivers.",
    "facts": [
-    "My phylum, Actinomycetota, includes Streptomyces, soil bacteria that make many of our antibiotics.",
-    "I have two rhodopsins. One is a heliorhodopsin, a light-sensing protein discovered in 2018 whose job is still unclear.",
-    "I carry a complete transporter for osmoprotectants, molecules that help cells keep the right amount of water inside.",
+    "My big group, Actinomycetota, includes Streptomyces, soil bacteria that make many of our antibiotics.",
+    "I have two light-catching proteins. One is a light sensor of a kind found in 2018, and its job is still unclear.",
+    "I carry a full set of pumps for molecules that help cells keep the right amount of water inside.",
     "I am most common in the pooled water from lakes across Manitoba, about 6 of every 1,000 cells."
    ],
    "traits": [
     "\ud83d\ude42 Curved cell",
-    "\u2600\ufe0f Two rhodopsins",
+    "\u2600\ufe0f Two light catchers",
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83e\uddc2 Salt-stress shields",
     "\ud83e\uddea Small molecule genes",
@@ -3141,9 +3141,9 @@ window.MM_REAL = {
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
    "nickname": "Gori",
-   "hello": "Hi! I'm Gori, from the acI group of freshwater Actinobacteria, often the most common bacteria in lakes. My genome is very small, I drift without a flagellum and I use a rhodopsin pump to catch light energy.",
+   "hello": "Hi! I'm Gori, from the acI group, often the most common bacteria in lakes. My genome is very small. I drift without a tail and catch light with a pump.",
    "traits": [
-    "\ud83c\udf08 rhodopsin pump",
+    "\ud83c\udf08 Light pump",
     "\ud83d\udcd6 tiny genome",
     "\ud83e\udd1d relies on neighbours",
     "\ud83c\udf43 drifter",
@@ -3152,7 +3152,7 @@ window.MM_REAL = {
    "facts": [
     "My genome is less than one million DNA letters, and even that is only about 62% of it. Many bacteria have four to six million.",
     "My relatives cannot make some vitamins and building blocks, so they depend on other microbes in the lake to supply them.",
-    "Rhodopsin uses sunlight to pump charged particles out of my cell, which helps me make energy.",
+    "My light pump is a protein that uses sunlight to push charged bits out, which helps me make energy.",
     "In Manitoba I am rare: about 0.19% of cells in Lake Winnipeg samples, ranked 77th of 91."
    ],
    "ownText": true
@@ -3165,17 +3165,17 @@ window.MM_REAL = {
    "color": "#62a3ed",
    "mag": "dastool-comebin_2643",
    "lineage": "d__Bacteria;p__Bdellovibrionota_B;c__Oligoflexia;o__Oligoflexales;f__RGVZ01;g__CAMDKS01;s__",
-   "hello": "Hi, I'm Viza, an Oligoflexia bacterium from Lake Winnipeg. My cousin Bdellovibrio hunts other bacteria. I swim and have grappling pili, but whether I hunt is still a mystery!",
+   "hello": "Hi, I'm Viza, an Oligoflexia bacterium from Lake Winnipeg. My cousin Bdellovibrio hunts other bacteria. I swim and have hook-like hairs, but whether I hunt is still a mystery!",
    "facts": [
     "About 91% of my proteins are 'hypothetical', meaning scientists cannot match them to any known job.",
-    "I have a flagellum for swimming and part of a chemotaxis system for steering toward chemicals.",
-    "My phylum includes predators that eat other bacteria, but my own lifestyle has never been studied.",
+    "I have a flagellum for swimming and part of a system for steering toward chemicals.",
+    "My big group includes hunters that eat other bacteria, but my own lifestyle has never been studied.",
     "In the Lake Winnipeg slide's water I am rare, about 0.2% of cells, ranking 78th of 91."
    ],
    "traits": [
     "\u26a1 Flagellum darter",
-    "\ud83e\ude9d Pili grappling hooks",
-    "\ud83d\udc43 Partial chemotaxis",
+    "\ud83e\ude9d Hook-like hairs",
+    "\ud83d\udc43 Some steering genes",
     "\u2753 91% mystery proteins",
     "\ud83c\udfde\ufe0f Lake Winnipeg"
    ],
@@ -3209,19 +3209,19 @@ window.MM_REAL = {
    "color": "#c8f43d",
    "mag": "dastool-lorbin_145",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Aquirufa;s__Aquirufa fluvialis_A",
-   "hello": "Hi! I'm Juza, an Aquirufa from Lake Winnipeg. My relatives are red-pigmented freshwater bacteria. I glide over surfaces, eat sugars from algae and use a proteorhodopsin pump to catch extra energy from sunlight.",
+   "hello": "Hi! I'm Juza, an Aquirufa from Lake Winnipeg. My relatives are red freshwater bacteria. I glide over surfaces, eat sugars from algae, and catch extra energy from sunlight.",
    "facts": [
-    "Proteorhodopsin is a light-catching protein that pumps charged particles across my membrane. It gives me bonus energy, but I cannot make sugar like a plant.",
-    "Carotenoids are coloured pigments; my genes for them may give me my family's reddish colour and protect me from bright light.",
-    "My enzymes can break down pectin and other sugary goo made by algae, so I am a decomposer.",
+    "My light pump is a protein that pushes tiny charged bits across my skin. It gives bonus energy, but I cannot make sugar like a plant.",
+    "My genes for red-orange colours may give my family its colour. The colours may also shield me from bright light.",
+    "My enzymes break down sugary goo made by algae and found in fruit. That makes me a decomposer.",
     "I am uncommon in Lake Winnipeg: about 0.18% of cells, ranked 79th of 91."
    ],
    "traits": [
-    "\ud83c\udf08 proteorhodopsin",
-    "\ud83e\ude77 carotenoid colours",
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf50 pectin eater",
-    "\ud83e\uddca cold-shock proteins"
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83e\ude77 Red-orange colours",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf50 Eats fruit goo",
+    "\ud83e\uddca Cold-shock proteins"
    ],
    "genomeMb": 2.4,
    "morph": "rod",
@@ -3251,17 +3251,17 @@ window.MM_REAL = {
    "color": "#e662ed",
    "mag": "dastool-comebin_216",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__JJ008 sp903846615",
-   "hello": "Hey, I'm Fizz, a gliding bacterium found across Manitoba lakes and Winnipeg's rivers. I use proteorhodopsin to catch light for bonus energy and eat chitin and starch as a decomposer.",
+   "hello": "Hey, I'm Fizz, a gliding bacterium found across Manitoba lakes and Winnipeg's rivers. I use a special protein to catch light for bonus energy, and I eat bug shells and starch.",
    "facts": [
-    "Proteorhodopsin is a protein that uses sunlight to pump protons out of my cell. When they flow back in, I make energy.",
+    "I have a protein that uses sunlight to pump tiny charged bits out of my cell. When they flow back in, I make energy.",
     "I glide using a motor in my cell envelope that drags sticky proteins along my surface, like a tank tread.",
-    "Chitin is the hard material in crustacean and insect shells. My chitinase enzyme breaks it into sugars.",
+    "The hard part of insect and shrimp shells is made of a tough sugar chain. My enzyme breaks it into sugars.",
     "I am in the top 11 of 120 microbes in the pooled water from lakes across Manitoba."
    ],
    "traits": [
-    "\u2600\ufe0f Proteorhodopsin",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83d\udef7 Gliding motor",
-    "\ud83e\udd90 Chitin eater",
+    "\ud83e\udd90 Shell eater",
     "\ud83c\udf5e Starch breaker",
     "\ud83d\uddfa\ufe0f Lakes and rivers",
     "\ud83c\udf92 Small genome"
@@ -3296,13 +3296,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Ignavibacteria;o__Kapaibacteriales;f__Kapaibacteriaceae;g__UBA10438;s__UBA10438 sp030830285",
    "hello": "Hey, I'm Viha! I drift in Winnipeg's rivers and Lake Winnipeg. I use a light-powered pump, breathe oxygen and keep a CRISPR memory of viruses.",
    "facts": [
-    "My proteorhodopsin is a light-powered pump that helps me make energy when the sun shines.",
+    "I have a light-powered pump, a protein that helps me make energy when the sun shines.",
     "I carry Cas9, part of a CRISPR system that stores copies of virus DNA to recognize them later.",
     "I'm on two slides: about 0.35% of cells in Winnipeg Rivers and 0.18% in Lake Winnipeg.",
-    "I can pump out arsenite and tag it with a methyl group, ways to handle toxic arsenic."
+    "I can pump out toxic arsenic, or add a tiny tag that makes it less harmful."
    ],
    "traits": [
-    "\ud83c\udf08 Proteorhodopsin",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83d\udee1\ufe0f CRISPR-Cas9",
     "\ud83c\udf43 No flagellum",
     "\ud83e\udec1 Breathes oxygen",
@@ -3335,18 +3335,18 @@ window.MM_REAL = {
    "color": "#f4803d",
    "mag": "dastool-comebin_6443",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__UBA9464;g__SXXZ01;s__SXXZ01 sp039796015",
-   "hello": "I'm Gofe, a Verrucomicrobiota from Lake Winnipeg. I swim with a flagellum, grab surfaces with pili, and break down complex sugars from algae slime and other cells.",
+   "hello": "I'm Gofe, a Verrucomicrobiota from Lake Winnipeg. I swim with a flagellum and grab surfaces with tiny hairs. I break down complex sugars from algae slime and other cells.",
    "facts": [
-    "Pili are thin hair-like threads on my surface. I have dozens of pilus-related genes, which can help me stick to particles.",
-    "I carry enzymes that cut complex sugars, such as sialidases and rhamnose-handling parts, which are found in algal slime and cell coats.",
-    "My family's chemistry kit includes five terpene clusters, which often make pigments or protective molecules.",
+    "Tiny hairs on my surface help me stick to particles. I have dozens of genes for them.",
+    "I carry enzymes that cut complex sugars. These sugars are found in algae slime and cell coats.",
+    "My family's chemistry kit includes five gene sets for scented, oily molecules. They often make pigments or protective molecules.",
     "Of my 4,886 proteins, 4,017 have no known function, more than four in five."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\ud83e\ude9d Lots of pili",
+    "\ud83e\ude9d Lots of tiny hairs",
     "\ud83c\udf6c Complex sugar eater",
-    "\ud83c\udfa8 5 terpene clusters",
+    "\ud83c\udfa8 5 chemistry recipes",
     "\ud83e\udde9 82% unknown proteins",
     "\ud83c\udfde\ufe0f Rare in Lake Winnipeg"
    ],
@@ -3378,18 +3378,18 @@ window.MM_REAL = {
    "color": "#6d62ed",
    "mag": "dastool-lorbin_199",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__UBA3006;s__",
-   "hello": "I'm Zuzu, a drifting bacterium in Winnipeg's rivers. My family has only a code name, but I show up from the Red River all the way to Hudson Bay. I eat small dissolved molecules instead of big sugars.",
+   "hello": "I'm Zuzu, a drifting bacterium in Winnipeg's rivers. My family has only a code name. I show up from the Red River all the way to Hudson Bay!",
    "facts": [
-    "My genus is called UBA3006, a code name, because scientists have only seen my DNA, not grown me in a lab.",
-    "I have pumps for osmoprotectants, small molecules that help a cell keep the right amount of water inside when the water outside changes saltiness.",
-    "I carry a gene to break down DMSP, a sulfur compound made by algae, which is famous in the ocean.",
-    "I am in the top ten most common microbes in the pooled Winnipeg Rivers water."
+    "My genus has a code name, UBA3006. Scientists have only read my DNA, not grown me in a lab.",
+    "I have pumps that bring in small molecules. They help me keep the right amount of water inside when the water gets saltier.",
+    "I carry a gene to break down a sulfur stuff made by algae. In the ocean it gives the 'sea smell'.",
+    "I am in the top ten most common microbes in Winnipeg's river water."
    ],
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83c\udf0a Rivers, lakes and bay",
-    "\ud83e\uddc2 Osmoprotectant pumps",
-    "\ud83c\udf0a DMSP-breaking gene",
+    "\ud83e\uddc2 Salt-balance pumps",
+    "\ud83c\udf0a Sea-smell breaker",
     "\ud83e\uddf3 Small genome",
     "\u2753 Code-named genus"
    ],
@@ -3418,18 +3418,18 @@ window.MM_REAL = {
    "color": "#81ed62",
    "mag": "dastool-comebin_083",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Gemmatales;f__Gemmataceae;g__UBA6894;s__UBA6894 sp903912515",
-   "hello": "Hello! I'm Sparky, a planctomycete. Instead of splitting in half like most bacteria, my relatives grow a bud. I recycle leftovers from algae blooms in prairie lakes.",
+   "hello": "Hello! I'm Sparky, from a family of budding bacteria. Instead of splitting in half like most bacteria, my relatives grow a bud. I recycle leftovers from algae blooms in prairie lakes.",
    "facts": [
     "My family reproduces by budding: a small new cell grows out of the old one, a bit like yeast does.",
-    "I carry a rhodopsin, a light-catching protein that pumps charged particles to give me a little extra energy.",
-    "I have no flagellum (a whip-like tail), so I drift and grab surfaces with pili, thin sticky hairs.",
+    "I carry a light-catching protein that pumps charged bits to give me a little extra energy.",
+    "I have no flagellum (a whip-like tail), so I float and grab surfaces with thin sticky hairs.",
     "I was about 1.4% of cells in prairie bloom lakes, so I am a decomposer that likes rich, green water."
    ],
    "traits": [
     "\ud83e\udee7 Budding, not splitting",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83c\udf42 Breaks down algae goo",
-    "\ud83e\ude9d Pili instead of tails",
+    "\ud83e\ude9d Tiny hairs, no tail",
     "\ud83e\uddec CRISPR virus memory",
     "\ud83e\udde9 80% mystery genes"
    ],
@@ -3477,17 +3477,17 @@ window.MM_REAL = {
    "hello": "Psst, down here! I'm Paha, from the acI group, some of the most common bacteria in lakes worldwide. My genome is tiny, and I borrow vitamins from neighbours.",
    "traits": [
     "\ud83c\udf43 No flagellum, drifts",
-    "\ud83c\udf08 Actinorhodopsin pump",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83e\udd1d Borrows vitamins",
     "\ud83c\udf92 Tiny genome",
     "\ud83d\udee1\ufe0f Peroxide shield",
     "\ud83c\udfde\ufe0f Lakes across Manitoba"
    ],
    "facts": [
-    "Actinorhodopsin is a protein that uses sunlight to pump protons out of my cell, giving me extra energy on top of the food I eat.",
+    "I have a protein that uses sunlight to pump particles out of my cell. That gives me extra energy on top of my food.",
     "My genome is about 1.47 million DNA letters, small for a free-living bacterium; I have lost many genes my relatives still keep.",
-    "I seem unable to make thiamin (vitamin B1) and I import biotin, so other microbes in the lake help feed me.",
-    "Unlike some acI relatives, I carry catalase-peroxidase, an enzyme that destroys hydrogen peroxide made when sunlight hits lake water."
+    "I seem unable to make vitamin B1, and I take in another vitamin from outside. Other microbes in the lake help feed me.",
+    "Unlike some acI relatives, I carry an enzyme that destroys the harsh chemical made when sunlight hits lake water."
    ],
    "ownText": true
   },
@@ -3508,7 +3508,7 @@ window.MM_REAL = {
     "My genome shows no swimming or gliding genes, so I drift wherever the water takes me."
    ],
    "nickname": "Sunny",
-   "hello": "Psst! I'm Sunny, a Planktophila from the acI group. I'm in the top 15 microbes in Manitoba lakes and Winnipeg's rivers, even though scientists have only recovered half my genome.",
+   "hello": "Psst! I'm Sunny, a Planktophila from the acI group. I'm a top-15 microbe in Manitoba lakes and Winnipeg's rivers. Scientists have only recovered half my genome.",
    "traits": [
     "\u2b50 Top 15 in rivers",
     "\ud83c\udf43 Drifter, no flagellum",
@@ -3517,10 +3517,10 @@ window.MM_REAL = {
     "\ud83d\uddfa\ufe0f 52% complete genome"
    ],
    "facts": [
-    "My group, acI, is often the most common type of bacteria in freshwater lakes around the world.",
-    "I am about 1.3% of cells in Manitoba lakes and 1.7% in Winnipeg's rivers, making me a top-15 microbe there.",
-    "Only 52% of my genome was recovered, so many of my genes, maybe even a light-catching rhodopsin, could be missing from the data.",
-    "I eat dissolved organic matter, small food molecules released by algae and other organisms."
+    "My group, acI, is often the most common bacteria in lakes worldwide.",
+    "I am about 1.3% of cells in Manitoba lakes and 1.7% in Winnipeg's rivers.",
+    "Only 52% of my genome was recovered. Many genes may be missing, maybe even one for a light-catching protein.",
+    "I eat small food molecules that algae and other living things leak into water."
    ],
    "ownText": true
   },
@@ -3532,16 +3532,16 @@ window.MM_REAL = {
    "color": "#ede062",
    "mag": "dastool-comebin_3710",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__CAIUPE01;s__CAIUPE01 sp945883115",
-   "hello": "Hey, I'm Tapa! I swim with a flagellum in Lake Winnipeg and other Manitoba lakes. I make vitamin B12, catch light with a rhodopsin, and chat using chemical signals.",
+   "hello": "Hey, I'm Tapa! I swim with a flagellum in Lake Winnipeg and other Manitoba lakes. I make vitamin B12, catch light with a pump protein, and chat using chemical signals.",
    "facts": [
     "A flagellum is a whip-like tail that spins like a propeller; I have all the genes to build one.",
     "I can make vitamin B12, which algae and animals need but cannot make themselves.",
     "Quorum sensing means bacteria release chemical signals to count how many of their kind are nearby.",
-    "I have C-P lyase enzymes that break tough carbon-phosphorus bonds to get phosphorus, a key nutrient."
+    "I have enzymes that break tough bonds between carbon and phosphorus. That frees phosphorus, a key nutrient."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83c\udf08 Rhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83d\udc8a Makes vitamin B12",
     "\ud83d\udde3\ufe0f Quorum sensing",
     "\ud83e\uddea Phosphonate breaker",
@@ -3574,18 +3574,18 @@ window.MM_REAL = {
    "color": "#ad3df4",
    "mag": "dastool-comebin_458",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__Terripilifer;s__Terripilifer sp945878875",
-   "hello": "Hello, I'm Terry, a Terripilifer. I swim with a flagellum, catch light with purple bacteriochlorophyll without making oxygen, and can pull phosphorus out of tough chemicals called phosphonates.",
+   "hello": "Hello, I'm Terry, a Terripilifer. I swim with a flagellum and catch light with a purple pigment. I can also pull phosphorus out of tough chemicals.",
    "facts": [
     "Anoxygenic photosynthesis uses light for energy but does not release oxygen, unlike plants and algae.",
-    "Phosphorus is often scarce in clean water; I have a C-P lyase that breaks carbon-phosphorus bonds to free it.",
-    "My urease turns urea into ammonia, a nitrogen source I can use to build proteins.",
+    "Phosphorus is often scarce in clean water. My enzymes break tough carbon bonds to free it.",
+    "One enzyme of mine turns urea into ammonia, which gives me nitrogen to build proteins.",
     "I am rare: about 0.15% of cells in both Lake Winnipeg and Winnipeg's rivers."
    ],
    "traits": [
     "\ud83d\udfe3 photosynthesis, no oxygen",
     "\ud83c\udf00 flagellum swimmer",
-    "\ud83e\uddea sulfur oxidizer",
-    "\ud83d\udd13 phosphonate cracker",
+    "\ud83e\uddea gets energy from sulfur",
+    "\ud83d\udd13 phosphorus hunter",
     "\ud83e\uddc2 urea user"
    ],
    "genomeMb": 4.2,
@@ -3620,16 +3620,16 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Stagnihabitans;s__Stagnihabitans antarcticus_A",
    "hello": "Hello! I'm Stagi. I eat food like an animal, but I also have a purple light-catching system to boost my energy. I don't make oxygen, unlike plants and cyanobacteria.",
    "facts": [
-    "I make bacteriochlorophyll, a purple cousin of chlorophyll, to catch light, but my photosynthesis does not split water or release oxygen.",
-    "I mainly eat dissolved food in the water; sunlight is an energy bonus, so I am called a photoheterotroph.",
+    "I make a purple cousin of chlorophyll to catch light. My photosynthesis does not split water or release oxygen.",
+    "I mainly eat food that is dissolved in the water. Sunlight is just an energy bonus.",
     "I have genes to make vitamin B12, which many algae cannot make and must get from bacteria.",
-    "I can break carbon-phosphorus bonds in phosphonates to get phosphorus when it is scarce."
+    "When phosphorus is scarce, I can pull it out of unusual carbon compounds."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light catcher",
     "\u2600\ufe0f No oxygen made",
     "\ud83d\udc8a Vitamin B12 maker",
-    "\ud83e\uddea Breaks down phosphonates",
+    "\ud83e\uddea Phosphorus hunter",
     "\ud83d\udc43 Senses chemicals"
    ],
    "genomeMb": 3.3,
@@ -3663,17 +3663,17 @@ window.MM_REAL = {
    "color": "#ed6762",
    "mag": "dastool-comebin_6457",
    "lineage": "d__Bacteria;p__Bdellovibrionota;c__UBA1018;o__UBA1018;f__CAIMNF01;g__CAIMNF01;s__",
-   "hello": "Hey, I'm Jugo, from the Bdellovibrionota, a group famous for bacteria that hunt other bacteria. I swim with a flagellum, sense chemicals and catch a bit of light with rhodopsin.",
+   "hello": "Hey, I'm Jugo, from the Bdellovibrionota, a group famous for bacteria that hunt other bacteria. I swim with a flagellum, sense chemicals and catch a bit of light.",
    "facts": [
-    "My phylum includes Bdellovibrio, which drills into other bacteria and eats them from the inside, but nobody knows whether my branch hunts.",
-    "I have chemotaxis genes, which let a cell sense chemicals and swim toward food.",
-    "My rhodopsin is a light-powered pump that gives bonus energy without making oxygen.",
+    "Bdellovibrio, a cousin of mine, drills into other bacteria and eats them from inside. Nobody knows whether my branch hunts.",
+    "I have genes that let a cell sense chemicals and swim toward food.",
+    "My light pump is a protein that gives bonus energy without making oxygen.",
     "Only about half my genome was recovered, and 94% of my proteins have unknown jobs."
    ],
    "traits": [
     "\ud83c\udf00 Swims with a flagellum",
-    "\ud83d\udc43 Chemotaxis sensors",
-    "\u2600\ufe0f Rhodopsin light pump",
+    "\ud83d\udc43 Food-sensing genes",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udff9 Hunter family",
     "\ud83e\udde9 About half my genome"
    ],
@@ -3707,16 +3707,16 @@ window.MM_REAL = {
    "color": "#3d6df4",
    "mag": "dastool-comebin_6634",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__SG8-41;g__Ga0077527;s__Ga0077527 sp903885665",
-   "hello": "Hey, I'm Mata, a rare swimmer in Lake Winnipeg. I use a flagellum to move, pili to grab surfaces, and I'm good at collecting phosphorus.",
+   "hello": "Hey, I'm Mata, a rare swimmer in Lake Winnipeg. I use a flagellum to move and tiny hairs to grab surfaces. I'm good at collecting phosphorus.",
    "facts": [
     "A flagellum is a whip-like tail that spins like a propeller to push me through water.",
-    "Phosphorus is a key nutrient; I have transporters for phosphate and for phosphonates, molecules with carbon-phosphorus bonds.",
+    "Phosphorus is a key nutrient; I have doors in my skin that let in two different kinds of it.",
     "My cold shock proteins help my cell keep working in icy water.",
     "Only about 55% of my genome was recovered, so some of my genes are missing from the picture."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83e\ude9d Type IV pili",
+    "\ud83e\ude9d Grabbing hairs",
     "\u2744\ufe0f 3 cold-shock proteins",
     "\ud83d\udc8e Rarest on the slide",
     "\ud83e\uddea Phosphorus collector",
@@ -3761,9 +3761,9 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
    "nickname": "Waffle",
-   "hello": "Hey, I'm Planktophila, part of the acI group, often the most common bacteria in lakes. I use light-powered pumps called rhodopsins and survive on tiny dissolved snacks in the water.",
+   "hello": "Hey, I'm Planktophila, part of the acI group, often the most common bacteria in lakes. I use light-powered pumps and live on tiny snacks floating in the water.",
    "traits": [
-    "\ud83c\udf08 Rhodopsin light pumps",
+    "\ud83c\udf08 Light-powered pumps",
     "\ud83c\udf43 No flagellum, drifts",
     "\ud83d\udcc9 Small, streamlined genome",
     "\ud83e\udd1d Borrows some vitamins",
@@ -3771,9 +3771,9 @@ window.MM_REAL = {
    ],
    "facts": [
     "On the Manitoba Lakes slide I make up about 2.3% of all cells, ranking 6th out of 120 genomes.",
-    "A rhodopsin is a coloured protein that uses light to pump protons out of the cell, like charging a battery.",
+    "My light pump is a coloured protein that uses light to push charged bits out of me, like charging a battery.",
     "My genome is small, about 1 million letters found so far, so I rely on neighbours for some vitamins.",
-    "I eat small dissolved molecules like amino acids and sugars released by algae and other cells."
+    "I eat small molecules like sugars and protein pieces released by algae and other cells."
    ],
    "ownText": true
   },
@@ -3785,17 +3785,17 @@ window.MM_REAL = {
    "color": "#ed62d8",
    "mag": "dastool-lorbin_072",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JBKCUI01;s__JBKCUI01 sp903858115",
-   "hello": "I'm Bloop, a planctomycete from Manitoba's lakes. My family reproduces by budding, and I break down the slimy sugar coatings of algae so their carbon gets recycled.",
+   "hello": "Hi, I'm a budding microbe from Manitoba's lakes! My family grows new cells like buds. I break down the slimy sugar coats of algae so their carbon gets recycled.",
    "facts": [
-    "Most bacteria divide by splitting in two, but planctomycetes like me usually bud: a daughter cell grows from one end of the mother.",
-    "I am a decomposer of polysaccharides, long sugar chains such as pectin and the slime that algae release.",
-    "I carry CRISPR-Cas9, the same kind of bacterial virus defence that scientists turned into a gene-editing tool.",
-    "My genome has gas vesicle genes, which in other microbes make floating bubbles, but nobody knows if I use them."
+    "Most bacteria divide by splitting in two. My family usually buds: a new cell grows from one end of the mother.",
+    "I am a decomposer of long sugar chains, like pectin and the slime that algae release.",
+    "I carry CRISPR-Cas9, the same virus defence that scientists turned into a gene-editing tool.",
+    "My genome has genes that make floating bubbles in other microbes, but nobody knows if I use them."
    ],
    "traits": [
     "\ud83e\udee7 Budding reproduction",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Chemotaxis",
+    "\ud83d\udc43 Swims toward food",
     "\ud83c\udf6c Sugar-chain eater",
     "\ud83e\uddec CRISPR-Cas9",
     "\ud83e\uddea 11 chemical factories"
@@ -3833,19 +3833,19 @@ window.MM_REAL = {
    "color": "#3df4db",
    "mag": "dastool-comebin_1274",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JBKCUI01;s__JBKCUI01 sp903930765",
-   "hello": "Hey, I'm Mibo, a planctomycete. I reproduce by budding, I'm one of the more common microbes in Manitoba lake water, and I break down the slimy sugars that algae and other microbes leave behind.",
+   "hello": "Hey, I'm Mibo. I make babies by budding, I'm common in Manitoba lake water, and I break down slimy sugars that algae and other microbes leave behind.",
    "facts": [
-    "Most bacteria divide in half (binary fission), but my family reproduces by budding: a small daughter cell grows out of the mother.",
-    "I carry enzymes that cut up polysaccharides, long sugar chains found in algal slime and cell coatings.",
-    "I have a rhodopsin, a light-powered pump in my membrane that may give me extra energy.",
-    "My genome has a gene cluster known to make 1-heptadecene, an oily hydrocarbon molecule."
+    "Most bacteria split in half, but my family grows buds: a small baby cell grows out of the mother.",
+    "My enzymes, proteins that do jobs, cut up long sugar chains found in slime.",
+    "I have a light-catching pump in my skin that may give me extra energy.",
+    "My genome has genes known to make an oily molecule with 17 carbon atoms."
    ],
    "traits": [
-    "\ud83e\udee7 Reproduces by budding",
-    "\ud83c\udf6c Sugar-slime decomposer",
+    "\ud83e\udee7 Grows buds",
+    "\ud83c\udf6c Sugar-slime eater",
     "\ud83c\udf00 Flagellum + sensing",
     "\ud83c\udf08 Light-driven pump",
-    "\ud83d\udee2\ufe0f Makes a hydrocarbon"
+    "\ud83d\udee2\ufe0f Makes an oil"
    ],
    "genomeMb": 5.8,
    "morph": "budding",
@@ -3879,17 +3879,17 @@ window.MM_REAL = {
    "color": "#edb262",
    "mag": "dastool-lorbin_148",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JBKCUI01;s__",
-   "hello": "Hey, I'm Tuli, a Planctomycete from Manitoba lakes. I reproduce by budding, swim with a flagellum, follow chemical trails and may float using gas vesicles. Most of my genes are a mystery!",
+   "hello": "Hey, I'm Tuli, a lake bacterium that makes babies by budding. I swim with a flagellum, follow chemical trails and may float on gas bubbles. Most of my genes are a mystery!",
    "facts": [
     "Budding means a new cell grows out of the old one, instead of the cell splitting in half.",
-    "Chemotaxis lets me sense chemicals and swim toward food or away from danger.",
-    "Gas vesicles are tiny protein bubbles that can help a cell float.",
+    "Some of my genes let me sense chemicals. Then I swim toward food or away from danger.",
+    "Some of my genes build tiny gas-filled protein bubbles. They can help a cell float.",
     "About 85% of my 5,249 proteins have no known job."
    ],
    "traits": [
     "\ud83c\udf88 Budding cell",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Full chemotaxis kit",
+    "\ud83d\udc43 Follows food smells",
     "\ud83e\udee7 Gas-vesicle genes",
     "\ud83e\uddea Toxin-breaker gene?",
     "\u2753 85% mystery genes"
@@ -3926,17 +3926,17 @@ window.MM_REAL = {
    "color": "#8962ed",
    "mag": "dastool-comebin_3982",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__UBA5976;g__AcAMD-5;s__AcAMD-5 sp002293025",
-   "hello": "Hey, I'm Zephyr, a common lake actinobacterium. I have two kinds of light-catching proteins and a golden pigment. I'm a top-20 microbe in Manitoba lakes. Ask me why tiny genomes win!",
+   "hello": "Hey, I'm Zephyr, one of the most common bacteria in lakes. I have two kinds of light-catching proteins and a golden pigment. I'm a top-20 microbe in Manitoba lakes. Ask me why tiny genomes win!",
    "facts": [
-    "Actinorhodopsin is a protein that uses light to pump particles across my membrane, giving me extra energy without photosynthesis.",
-    "Heliorhodopsin is a different light-catching protein discovered in 2018. Scientists still aren't sure what it does.",
+    "My light pump is a protein that uses light to pump particles across my membrane, giving me extra energy without photosynthesis.",
+    "My other light-catching protein is a kind discovered in 2018. Scientists still aren't sure what it does.",
     "My genome is streamlined, meaning small with few spare genes. That saves energy and helps me thrive where nutrients are scarce.",
     "In the Manitoba Lakes slide I make up about 0.8% of cells, ranking 16 of 120 microbes."
    ],
    "traits": [
-    "\u2600\ufe0f actinorhodopsin pump",
-    "\ud83d\udca1 heliorhodopsin sensor?",
-    "\ud83d\udfe1 carotenoid pigment",
+    "\u2600\ufe0f light-powered pump",
+    "\ud83d\udca1 mystery light sensor",
+    "\ud83d\udfe1 golden pigment",
     "\ud83c\udf92 streamlined genome",
     "\ud83c\udfde\ufe0f rank 16 of 120 in lakes",
     "\ud83c\udf5e eats starch-like sugars"
@@ -3968,19 +3968,19 @@ window.MM_REAL = {
    "color": "#3ff43d",
    "mag": "dastool-comebin_6621_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
-   "hello": "Hi! I'm Tano, a Ferruginibacter from lakes across Manitoba. I glide over surfaces, eat proteins and starch, and use a light-powered pump called rhodopsin to get extra energy from sunlight.",
+   "hello": "Hi! I'm Tano, a Ferruginibacter from lakes across Manitoba. I glide over surfaces and eat proteins and starch. A light-catching protein gives me extra energy from sunlight.",
    "facts": [
-    "Rhodopsin is a protein that uses sunlight to pump charged particles out of my cell, like a tiny solar panel charging a battery.",
-    "I am not a plant: I cannot make food from carbon dioxide. Light only gives me bonus energy while I eat organic matter.",
-    "I glide using about ten gliding-motility genes, sliding along surfaces without a flagellum (a whip-like tail).",
+    "My light-catching protein uses sunlight to pump charged bits out of me, like a tiny solar panel.",
+    "I am not a plant: I cannot make food from carbon dioxide. Light only gives me bonus energy while I eat.",
+    "I glide using about ten genes, sliding along surfaces without a flagellum (a whip-like tail).",
     "I am fairly common: 0.83% of cells in Manitoba lake samples, ranked 17th of 120 microbes."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf08 rhodopsin pump",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83c\udf5e starch + proteins",
     "\ud83c\udfde\ufe0f rank 17 of 120",
-    "\ud83e\udde1 carotenoids"
+    "\ud83e\udde1 Orange colour"
    ],
    "genomeMb": 3.1,
    "morph": "rod",
@@ -4012,17 +4012,17 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__UBA4408;f__UBA4408;g__CAIKXD01;s__",
    "hello": "Hey, I'm Jubo, a common lake bacterium in Manitoba. I pump with sunlight, glide on surfaces and carry lots of lock-and-key defence systems. Ask me about any of them!",
    "facts": [
-    "I carry a rhodopsin, a light-powered pump in my membrane that gives me bonus energy from sunlight, though I still need to eat.",
-    "Gliding motility genes (GldF and GldG) suggest I can slide over surfaces, a way of moving without a flagellum.",
-    "I have many toxin-antitoxin pairs: a toxin that can stop the cell and an antitoxin that keeps it switched off until stress hits.",
+    "I carry a light-powered pump in my membrane that gives me bonus energy from sunlight, though I still need to eat.",
+    "Gliding genes (GldF and GldG) suggest I can slide over surfaces, a way of moving without a flagellum.",
+    "I have many poison-and-guard pairs: a poison that can pause the cell, and a guard that keeps it switched off until stress hits.",
     "I make up about 0.78% of the cells on the Manitoba Lakes slide, ranking 19th of 120 microbes."
    ],
    "traits": [
-    "\u2600\ufe0f rhodopsin light pump",
-    "\ud83d\udef7 gliding motility",
-    "\ud83e\udde1 carotenoid pigments",
-    "\ud83d\udee1\ufe0f toxin-antitoxin guards",
-    "\ud83e\udd80 breaks down chitin",
+    "\u2600\ufe0f light-powered pump",
+    "\ud83d\udef7 glides on surfaces",
+    "\ud83e\udde1 orange pigments",
+    "\ud83d\udee1\ufe0f poison-and-guard pairs",
+    "\ud83e\udd80 breaks down shells",
     "\ud83d\uddfa\ufe0f common in MB lakes"
    ],
    "genomeMb": 3.2,
@@ -4063,19 +4063,19 @@ window.MM_REAL = {
     "I carry photosystem genes, so I make food from sunlight and give off oxygen."
    ],
    "nickname": "Kisu",
-   "hello": "Good morning! I'm Kisu, a picocyanobacterium (Cyanobium). I do photosynthesis like a plant, giving off oxygen. I'm one of the most common sunlight-users in Manitoba lakes.",
+   "hello": "Good morning! I'm Kisu, a tiny Cyanobium cyanobacterium. I do photosynthesis like a plant, giving off oxygen. I'm one of the most common sunlight-users in Manitoba lakes.",
    "traits": [
     "\u2600\ufe0f Photosynthesis",
     "\ud83c\udf3f Makes oxygen",
     "\u23f0 KaiC daily clock",
-    "\ud83d\udc99 Phycocyanin antennae",
+    "\ud83d\udc99 Blue light antennas",
     "\ud83e\uddea Uses nitrate and urea",
     "\ud83c\udf43 No tail, just floats"
    ],
    "facts": [
-    "I have both photosystems and RuBisCO, so I turn light, water and carbon dioxide into sugar and oxygen. That is photosynthesis.",
+    "I have all the parts for photosynthesis. I turn light, water and carbon dioxide into sugar and oxygen.",
     "My KaiC protein is a clock that tells me day from night, so I can get ready for sunrise.",
-    "I collect light with phycobilisomes, antenna packs of blue pigment called phycocyanin.",
+    "I collect light with antenna packs full of a blue pigment.",
     "I am about 0.75% of cells in the Manitoba Lakes slide, ranking 20th of 120 microbes there."
    ],
    "ownText": true
@@ -4090,7 +4090,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcoleaceae;g__Capilliphycus;s__Capilliphycus robustus",
    "hello": "Hey, I'm Cappy, a cyanobacterium that does photosynthesis and nitrogen fixation, turning nitrogen gas from the air into ammonia that living things can use. I also float on gas vesicles!",
    "facts": [
-    "I have nitrogenase genes (NifH and NifK), so I can fix nitrogen, turning N2 gas into ammonia, a natural fertilizer.",
+    "I have genes to fix nitrogen, turning N2 gas from the air into ammonia, a natural fertilizer.",
     "Gas vesicles are hollow protein bubbles that let me float up toward sunlight.",
     "My KaiA, KaiB and KaiC clock proteins keep a 24-hour rhythm, like a body clock.",
     "I'm about 0.75% of cells in the Manitoba Lakes slide's water, ranked 21st of 120."
@@ -4100,7 +4100,7 @@ window.MM_REAL = {
     "\ud83c\udf2c\ufe0f Nitrogen fixer",
     "\ud83c\udf88 Gas vesicles",
     "\u23f0 KaiABC clock",
-    "\ud83e\uddea Recipe book of peptides",
+    "\ud83e\uddea Recipe book of chemicals",
     "\ud83d\udee1\ufe0f CRISPR defence"
    ],
    "genomeMb": 7.5,
@@ -4139,18 +4139,18 @@ window.MM_REAL = {
    "color": "#d462ed",
    "mag": "dastool-semibin_030",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__JAIBBG01;s__",
-   "hello": "Hello, I'm Mafe, a gliding Bacteroidota bacterium. I break down proteins and chitin, and a light-driven pump called rhodopsin gives me a solar energy boost.",
+   "hello": "Hello, I'm Mafe, a gliding bacterium. I break down proteins and shells. A light-driven pump gives me a solar energy boost.",
    "facts": [
-    "I move by gliding: proteins in my outer layer move along a track, letting me slide over surfaces without a flagellum.",
-    "Rhodopsin is a light-catching protein, related to the one in your eyes, that pumps charged particles to make energy.",
-    "I have many peptidases, enzymes that cut proteins, so I help recycle dead cells in the lake.",
-    "I can break down chitin, the tough material in the shells of tiny crustaceans like water fleas."
+    "I move by gliding: parts of my outer layer run along a track, so I slide without a flagellum.",
+    "My light-catching protein is a cousin of the one in your eyes, and it helps make energy.",
+    "I have many enzymes, cutting proteins, that chop up dead living things in the lake.",
+    "I can break down the tough shells of tiny water animals like water fleas."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83d\udef7 Glides on things",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83c\udf56 Protein recycler",
-    "\ud83e\udd90 Chitin chewer",
+    "\ud83e\udd90 Shell chewer",
     "\ud83d\udd22 Code name JAIBBG01"
    ],
    "genomeMb": 3.5,
@@ -4184,17 +4184,17 @@ window.MM_REAL = {
    "hello": "Hey, I'm Twig, a Pollutibacter! I'm a decomposer in Manitoba's prairie lakes, especially where cyanobacteria blooms happen. I glide, catch a bit of sunlight, and chop up gooey sugars other microbes leave behind.",
    "facts": [
     "I'm a decomposer: I break down complex sugars like starch, cellulose and slime into small pieces I can eat.",
-    "My rhodopsin is a membrane protein that uses light to pump protons, giving me extra energy without photosynthesis.",
+    "My light pump is a protein that uses light to pump protons, giving me extra energy without photosynthesis.",
     "In the bloom lakes I made up about 1.9 percent of cells, ranking 13th out of 76 genomes.",
-    "I carry pumps that push out metals such as cobalt, zinc, cadmium and copper, which helps me survive in changing water."
+    "I carry pumps that push out metals such as zinc and copper. That helps me survive in changing water."
    ],
    "traits": [
     "\ud83d\udef7 13 gliding genes",
     "\u2702\ufe0f Sugar-chopping enzymes",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83d\udc9a Bloom-lake regular",
     "\ud83d\udee1\ufe0f Metal-efflux pumps",
-    "\ud83e\udde1 Carotenoid pigments"
+    "\ud83e\udde1 Orange pigments"
    ],
    "genomeMb": 3.9,
    "morph": "rod",
@@ -4224,16 +4224,16 @@ window.MM_REAL = {
    "color": "#f4683d",
    "mag": "dastool-lorbin_084",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__UBA955;s__UBA955 sp002293105",
-   "hello": "Hey, I'm River Jelly! I'm the second most common genome in the Red and Assiniboine rivers. I drift, catch light with a proteorhodopsin and eat sugars made by algae.",
+   "hello": "Hey, I'm River Jelly! I'm the second most common genome in the Red and Assiniboine rivers. I drift, catch light with a special pump and eat sugars made by algae.",
    "facts": [
     "I make up almost 5% of all cells on the Winnipeg Rivers slide, ranking 2nd of 136 microbes.",
-    "A proteorhodopsin is a light-powered pump that helps my cell make energy.",
-    "I break down beta-glucans, sugars that algae use to store energy.",
+    "I have a light-powered protein pump that helps my cell make energy.",
+    "I break down the sugars that algae use to store energy.",
     "My group, NS11-12, is known only by code names because no one has grown it in a lab."
    ],
    "traits": [
     "\ud83e\udd48 #2 in the rivers",
-    "\u2600\ufe0f Proteorhodopsin",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf6c Eats algal sugars",
     "\ud83c\udf43 Drifter",
     "\u2753 Code-name family",
@@ -4279,19 +4279,19 @@ window.MM_REAL = {
     "I have chemotaxis genes, so I can \"smell\" food and steer toward it.",
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
-   "hello": "I'm Planky, a Planctopirus from lakes all over Manitoba. I reproduce by budding instead of binary fission, swim with a flagellum, and use chemotaxis to follow food. My hairy pili help me stick to surfaces.",
+   "hello": "I'm Planky, a Planctopirus from lakes all over Manitoba. I reproduce by budding instead of splitting in two, swim with a flagellum, and follow the smell of food. Tiny sticky hairs help me hold on to surfaces.",
    "traits": [
     "\ud83c\udf88 Buds, not splits",
     "\ud83c\udf00 Full flagellum",
-    "\ud83d\udc43 Complete chemotaxis",
-    "\ud83e\ude9d 49 pilus genes",
+    "\ud83d\udc43 Follows food smells",
+    "\ud83e\ude9d 49 sticky-hair genes",
     "\ud83c\udf6c Slime and sugar eater",
     "\ud83e\uddfd Named after a sponge"
    ],
    "facts": [
     "Budding means a small daughter cell grows from one end of the mother cell, unlike the equal split most bacteria use.",
-    "Chemotaxis means sensing chemicals and swimming toward food; I have all six key genes for it.",
-    "My species, Planctopirus ephydatiae, is named after Ephydatia, a freshwater sponge that relatives were found living on.",
+    "I sense chemicals and swim toward food; I have all six key genes for this.",
+    "My species name comes from Ephydatia, a freshwater sponge that relatives were found living on.",
     "I live in the Manitoba Lakes slide's water, which pools samples from Gimli Beach to Assean Lake in the north; I'm 25th of 120 microbes there."
    ],
    "ownText": true
@@ -4317,19 +4317,19 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
    "nickname": "Lumen",
-   "hello": "Good morning! I'm Lumen, Synechococcus lacustris, a cyanobacterium. I do photosynthesis like plants, making sugar and oxygen from light, water and carbon dioxide, and I keep time with an inner clock.",
+   "hello": "Good morning! I'm Lumen, a Synechococcus, one of the cyanobacteria. I do photosynthesis like plants, making sugar and oxygen from light, water and carbon dioxide. I keep time with an inner clock.",
    "traits": [
     "\u2600\ufe0f Photosynthesis",
     "\ud83e\udee7 Makes oxygen",
-    "\u23f0 Circadian clock",
-    "\ud83d\udd35 Phycocyanin pigment",
+    "\u23f0 Day-night clock",
+    "\ud83d\udd35 Blue pigment",
     "\ud83d\udd76\ufe0f Orange sunglasses",
     "\ud83c\udfde\ufe0f Manitoba lakes"
    ],
    "facts": [
     "Photosynthesis uses light energy to turn carbon dioxide and water into sugar, releasing oxygen.",
-    "I have a circadian clock made of Kai proteins that tracks day and night, even in a single cell.",
-    "My orange carotenoid protein protects me from too much sunlight, like sunglasses.",
+    "I have a clock made of Kai proteins. It tracks day and night, even in a single cell.",
+    "My orange protein protects me from too much sunlight, like sunglasses.",
     "I'm a producer at the base of the lake food web; tiny grazers eat me."
    ],
    "ownText": true
@@ -4342,19 +4342,19 @@ window.MM_REAL = {
    "color": "#f43db2",
    "mag": "dastool-lorbin_231",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JBKCUI01;s__",
-   "hello": "Hello! I'm Fern, a planctomycete. My relatives reproduce by budding instead of splitting, and my big genome holds CRISPR virus defences and ten chemical-making gene clusters.",
+   "hello": "Hello! My relatives make new copies by budding instead of splitting. My big genome, my full set of genes, holds a virus memory and ten chemical recipes.",
    "facts": [
-    "Most bacteria split in two, but my planctomycete relatives grow a bud that pinches off as a daughter cell.",
-    "CRISPR is a bacterial memory system: it stores bits of virus DNA so the cell can recognise and cut that virus later.",
+    "Most bacteria split in two. My relatives grow a bud that pinches off as a daughter.",
+    "CRISPR is a bacterial memory: it stores bits of virus DNA so I can cut that virus later.",
     "My genome has 7,490 genes, and about 92% of them have no known job yet.",
-    "I also have pumps that push out cadmium and arsenic, toxic metals that can show up in water."
+    "I have pumps that push out toxic metals like cadmium, which can show up in water."
    ],
    "traits": [
-    "\ud83e\udee7 budding division",
-    "\ud83e\ude9d 28 pili genes",
-    "\ud83e\uddec CRISPR defence",
-    "\ud83e\uddea 10 chemical clusters",
-    "\ud83c\udfde\ufe0f lakes + rivers"
+    "\ud83e\udee7 Buds, not splits",
+    "\ud83e\ude9d 28 hair genes",
+    "\ud83e\uddec Virus memory",
+    "\ud83e\uddea 10 chemical recipes",
+    "\ud83c\udfde\ufe0f Lakes and rivers"
    ],
    "genomeMb": 6.3,
    "morph": "budding",
@@ -4388,15 +4388,15 @@ window.MM_REAL = {
    "facts": [
     "Budding means a new cell grows out of the mother cell as a small bump, instead of the cell splitting into two equal halves.",
     "CRISPR is a bacterial immune system: I store pieces of virus DNA and Cas9 cuts matching viruses that attack again.",
-    "My enzymes target sugars from plants and algae, such as pectin, xyloglucan and fructan.",
+    "My enzymes target many sugars from plants and algae, such as pectin.",
     "I make up about 0.5 percent of cells in the Manitoba Lakes water, ranked 29th of 120."
    ],
    "traits": [
     "\ud83e\udee7 Reproduces by budding",
     "\ud83c\udf6c 112 sugar enzymes",
     "\u2702\ufe0f CRISPR-Cas9",
-    "\ud83e\ude9d Pili for sticking",
-    "\ud83e\uddea Makes an alkene",
+    "\ud83e\ude9d Hairs for sticking",
+    "\ud83e\uddea Makes a hydrocarbon",
     "\ud83c\udfde\ufe0f Manitoba lakes"
    ],
    "genomeMb": 5.1,
@@ -4425,20 +4425,19 @@ window.MM_REAL = {
    "color": "#edce62",
    "mag": "dastool-lorbin_122",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JBKCUI01;s__JBKCUI01 sp021300015",
-   "hello": "Hey, I'm Tasu, a planctomycete from Manitoba's lakes. I reproduce by budding, cling to particles with dozens of pilus genes, and carry Cas9, the same kind of CRISPR tool scientists use for gene editing.",
+   "hello": "Hey, I'm Tasu, a lake bacterium with strange habits. I make babies by budding. I cling to floating bits, and I carry Cas9, a gene-cutting tool scientists borrowed.",
    "facts": [
-    "Budding is a kind of asexual reproduction where a small daughter cell grows from the mother cell, unlike the usual splitting in two of most bacteria.",
-    "Cas9 is a protein that cuts DNA from viruses it remembers; scientists borrowed this bacterial tool for gene editing.",
-    "My enzymes can break down pectin and xylan, tough sugars from plant and algal cell walls, so I'm a decomposer.",
-    "Pili are thin hairs on my surface; my genome has 37 pilus-related genes, which help me stick to particles."
+    "In budding, a small baby cell grows out of the mother cell. Most bacteria just split in two instead.",
+    "Cas9 is a protein that cuts the DNA of viruses I remember. Scientists use it to edit genes.",
+    "My enzymes, proteins that cut things apart, break down tough sugars from plant and algae walls.",
+    "My genome has 37 genes for tiny hairs. They help me stick to floating bits."
    ],
    "traits": [
-    "\ud83c\udf31 divides by budding",
-    "\ud83e\ude9d 37 pilus genes",
-    "\u2702\ufe0f Cas9 CRISPR",
-    "\u2600\ufe0f rhodopsin pump",
-    "\ud83c\udf42 breaks down pectin",
-    "\ud83e\uddec big 4.7 Mb genome"
+    "\ud83c\udf31 Divides by budding",
+    "\ud83e\ude9d 37 genes for hairs",
+    "\u2702\ufe0f Cas9 virus cutter",
+    "\u2600\ufe0f Light-powered pump",
+    "\ud83c\udf42 Breaks down plant fibre"
    ],
    "genomeMb": 4.7,
    "morph": "budding",
@@ -4469,16 +4468,16 @@ window.MM_REAL = {
    "color": "#963df4",
    "mag": "dastool-metabat_787",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__70-9;g__CAIUSP01;s__CAIUSP01 sp903901855",
-   "hello": "Hello! I'm Rino, an actinobacterium from a group scientists only know by codes. I drift in Manitoba lakes, save phosphorus for later and use a light-powered pump.",
+   "hello": "Hello! I'm Rino, a bacterium from a group scientists only know by codes. I drift in Manitoba lakes, save phosphorus for later and use a light-powered pump.",
    "facts": [
-    "I belong to the Actinomycetota, the phylum that also includes Streptomyces, famous for making antibiotics.",
-    "I store phosphorus, a nutrient that limits growth in lakes, as polyphosphate, a chain of phosphates.",
-    "I have a rhodopsin, a light-catching protein that pumps charged particles to give me extra energy.",
+    "I belong to the same big group as Streptomyces, famous for making antibiotics.",
+    "I save phosphorus in long chains for later. It is a nutrient that limits growth in lakes.",
+    "I have a light-catching protein that pumps charged particles to give me extra energy.",
     "I was about 0.5% of cells in samples from lakes across Manitoba, rank 31 of 120."
    ],
    "traits": [
     "\ud83d\udc3f\ufe0f Phosphate saver",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf43 Drifts, no tail",
     "\ud83e\uddea Betalactone genes",
     "\u2753 Code-name family"
@@ -4508,16 +4507,16 @@ window.MM_REAL = {
    "color": "#62ed7d",
    "mag": "dastool-comebin_4125_sub",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__UBA2093;s__UBA2093 sp044342185",
-   "hello": "Hello! I'm Sprinkle, an actinobacterium. I carry two rhodopsins, light-catching proteins, which help me gather energy from sunlight while I eat food in Manitoba's lakes and rivers.",
+   "hello": "Hello! I'm Sprinkle, a lake and river bacterium. I carry two light-catching proteins, which help me gather energy from sunlight while I eat food in Manitoba's lakes and rivers.",
    "facts": [
-    "My xanthorhodopsin is a light-driven pump that moves charged particles across my membrane, giving me extra energy from sunlight.",
-    "I also have a heliorhodopsin, a light-sensing protein discovered in 2018 whose job is still a mystery.",
+    "One is a light-driven pump that moves charged particles across my membrane, giving me extra energy from sunlight.",
+    "The other is a light-sensing protein of a kind found in 2018. Its job is still a mystery.",
     "My genome is small, about 1.9 million letters, which may help me live on little food.",
     "I was about 0.5 to 0.6% of cells on three slides: lakes, rivers and bloom lakes."
    ],
    "traits": [
-    "\ud83c\udf08 Xanthorhodopsin pump",
-    "\ud83d\udd0d Mystery heliorhodopsin",
+    "\ud83c\udf08 Light-driven pump",
+    "\ud83d\udd0d Mystery light sensor",
     "\ud83c\udf92 Small genome",
     "\ud83c\udf43 No flagellum",
     "\ud83e\uddea Uses nitrate"
@@ -4551,15 +4550,15 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JBKCUI01;s__JBKCUI01 sp021298315",
    "hello": "Hey, I'm Bota, a Planctomycete from the Pirellulaceae family. My relatives reproduce by budding instead of splitting, and I'm a decomposer that breaks down complex sugars in Manitoba lakes.",
    "facts": [
-    "Most bacteria divide by splitting in half (binary fission), but my Pirellulaceae relatives grow a bud that pinches off as a new cell.",
-    "I am a decomposer with enzymes for pectin, cellulose, xylan and sticky cell-surface sugars, recycling carbon in lakes.",
-    "My genome has a gene cluster that exactly matches one for 1-heptadecene, an oily hydrocarbon molecule.",
+    "Most bacteria divide by splitting in half. My Pirellulaceae relatives grow a bud that pinches off as a new cell.",
+    "I am a decomposer. My enzymes break down pectin and sticky cell-surface sugars, recycling carbon in lakes.",
+    "My genome has genes that exactly match a recipe for an oily hydrocarbon molecule.",
     "I make up about 0.5% of cells on the Manitoba Lakes slide, ranking 33rd of 120."
    ],
    "traits": [
     "\ud83e\udee7 Budding family",
     "\u2702\ufe0f 100+ sugar enzymes",
-    "\ud83e\ude9d 33 pili genes",
+    "\ud83e\ude9d 33 tiny-hair genes",
     "\ud83d\udee1\ufe0f CRISPR defence",
     "\ud83d\udd6f\ufe0f Makes a hydrocarbon"
    ],
@@ -4591,17 +4590,17 @@ window.MM_REAL = {
    "color": "#3d84f4",
    "mag": "dastool-comebin_413",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Diplorickettsiales;f__Diplorickettsiaceae;g__Aquirickettsiella;s__",
-   "hello": "Hello, I'm Risu, an Aquirickettsiella from Manitoba lakes. My relatives are intracellular bacteria: they live inside the cells of small crustaceans. My small genome shows I rely on a host for lots of things.",
+   "hello": "Hello, I'm Risu, an Aquirickettsiella from Manitoba lakes. My relatives are bacteria that live inside the cells of small shrimp-like animals. My small genome shows I rely on a host for lots of things.",
    "facts": [
-    "My relatives are intracellular, meaning they live inside another organism's cells, here small crustaceans like amphipods.",
+    "My relatives live inside the cells of other living things, such as tiny shrimp-like animals.",
     "My genome is only about 1.5 million letters, about half the size of many free-living lake bacteria, because hosts supply many nutrients.",
-    "I carry genes for a siderophore, a molecule that grabs iron, which is scarce inside a host.",
+    "I carry genes for a molecule that grabs iron, which is scarce inside a host.",
     "I live in the Manitoba Lakes slide's water, which pools 41 lake samples; there I am about 0.5% of cells."
    ],
    "traits": [
     "\ud83e\udd90 lives inside crustaceans",
     "\ud83d\udcc9 small genome",
-    "\ud83e\uddf2 siderophore iron grab",
+    "\ud83e\uddf2 iron grabber",
     "\ud83e\uddea toxin-antitoxin pairs",
     "\ud83c\udfde\ufe0f Manitoba Lakes slide",
     "\ud83c\udf43 no flagellum"
@@ -4631,20 +4630,20 @@ window.MM_REAL = {
    "color": "#c1ed62",
    "mag": "dastool-metabat_4480",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__JBGSIP01;s__",
-   "hello": "Hello! I'm Masu, a planctomycete from Manitoba lakes. My relatives bud instead of splitting, and the new cell often swims away with a flagellum while the mother stays attached.",
+   "hello": "Hello! I'm Masu, a budding bacterium from Manitoba lakes. My relatives bud instead of splitting, and the new cell often swims away with a flagellum while the mother stays attached.",
    "facts": [
     "Planctomycetaceae reproduce by budding; the daughter cell usually swims with a flagellum, a whip-like tail, before settling down.",
-    "I have all six chemotaxis marker genes, so I can sense chemicals and swim toward food.",
+    "I have all six key genes for swimming toward food, so I can sense chemicals and follow them.",
     "My enzymes break down pectin, the sugary glue that holds plant cell walls together.",
     "I was about 0.5% of cells in samples from lakes across Manitoba."
    ],
    "traits": [
     "\ud83e\udee7 Budding life cycle",
     "\ud83c\udf00 Flagellum for swimming",
-    "\ud83d\udc43 Full chemotaxis kit",
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83c\udf08 Two light pumps",
     "\ud83c\udf42 Pectin breaker",
-    "\ud83e\ude9d Sticky pili"
+    "\ud83e\ude9d Sticky hairs"
    ],
    "genomeMb": 4.7,
    "morph": "budding",
@@ -4676,16 +4675,16 @@ window.MM_REAL = {
    "color": "#ed62e9",
    "mag": "dastool-comebin_3523",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Chthoniobacterales;f__UBA6821;g__UBA6821;s__UBA6821 sp044236545",
-   "hello": "Hello! I'm Pibo, a verrucomicrobe. I'm a sugar specialist: my enzymes cut rare sugars like fucose and rhamnose off the slimy coats of algae in Manitoba lakes.",
+   "hello": "Hello! I'm Pibo. I'm a sugar specialist: my enzymes cut rare sugars off the slimy coats of algae in Manitoba lakes.",
    "facts": [
-    "I have enzymes called fucosidases and rhamnosidases that snip rare sugars off algal slime, so I am a decomposer of special leftovers.",
-    "I have all six chemotaxis genes (for sensing chemicals) but no flagellum genes, so maybe I sense food and grab it with pili.",
+    "I have enzymes that snip rare sugars off algae slime, so I am a decomposer of special leftovers.",
+    "I have all six genes for sensing chemicals but no flagellum genes. Maybe I sense food and grab it with tiny hairs.",
     "I carry CRISPR, a gene system that saves pieces of virus DNA so I can recognize and cut them next time.",
     "I was about 0.4% of cells on the Manitoba Lakes slide, rank 38 of 120."
    ],
    "traits": [
-    "\ud83c\udf6c Fucose + rhamnose eater",
-    "\ud83d\udc43 Full chemotaxis kit",
+    "\ud83c\udf6c Rare sugar eater",
+    "\ud83d\udc43 Full smelling kit",
     "\ud83d\udee1\ufe0f CRISPR virus memory",
     "\u23f0 A clock protein",
     "\ud83e\udd6b Stores phosphorus"
@@ -4718,16 +4717,16 @@ window.MM_REAL = {
    "color": "#3df4c4",
    "mag": "dastool-lorbin_117",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Rhodoluna;s__",
-   "hello": "Hey, I'm Rhodi, a Rhodoluna! I drift in Winnipeg's rivers and Manitoba's lakes with a very small genome and a light-powered pump called actinorhodopsin. Ask me how I live simply!",
+   "hello": "Hey, I'm Rhodi, a Rhodoluna! I drift in Winnipeg's rivers and Manitoba's lakes with a very small genome. I have a light-powered protein pump. Ask me how I live simply!",
    "facts": [
-    "Actinorhodopsin is a protein in my membrane that uses light to pump protons, like a tiny solar-powered battery charger.",
+    "I have a protein in my outer skin that uses light to pump particles, like a tiny solar-powered battery charger.",
     "My genome is very small, so I depend on taking up ready-made molecules from the water.",
-    "I have several enzymes for breaking down starch-like sugars (alpha-glucans).",
+    "I have several enzymes, proteins that break down starch-like sugars.",
     "I make up about 0.8 percent of cells in Winnipeg's river water, ranked 43rd of 136."
    ],
    "traits": [
     "\ud83c\udf19 Curved crescent cells",
-    "\u2600\ufe0f Actinorhodopsin pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83c\udf92 Tiny genome",
     "\ud83c\udf6c Starch nibbler",
@@ -4760,18 +4759,18 @@ window.MM_REAL = {
    "color": "#eda062",
    "mag": "dastool-comebin_2536",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JAIYDQ01;s__",
-   "hello": "Hi, I'm Luki, a planctomycete. My family reproduces by budding, not splitting in half. I hang onto algae and break down their sugary slime in lakes all over Manitoba.",
+   "hello": "Hi, I'm Luki. My family makes new cells by budding, not splitting in half. I hang onto algae and break down their sugary slime in lakes all over Manitoba.",
    "facts": [
     "My relatives reproduce by budding: a small daughter cell grows from one end of the mother cell, then separates.",
-    "I am a decomposer: my enzymes cut apart big sugar chains (polysaccharides) made by algae and plants.",
+    "I am a decomposer: my enzymes cut apart big sugar chains made by algae and plants.",
     "About 4 out of every 5 of my proteins have no known job yet, so I'm full of mysteries.",
-    "I may have a rhodopsin, a light-catching protein that helps a cell pump charged particles using sunlight."
+    "I may have a light-catching protein that helps a cell pump charged particles using sunlight."
    ],
    "traits": [
     "\ud83e\udee7 Reproduces by budding",
-    "\ud83e\ude9d 19 pili genes for gripping",
+    "\ud83e\ude9d 19 genes for hairs",
     "\ud83c\udf6c Breaks down algae sugars",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf00 Flagellum for swimming",
     "\u2753 Most genes unknown"
    ],
@@ -4806,18 +4805,18 @@ window.MM_REAL = {
    "color": "#7762ed",
    "mag": "dastool-semibin_026",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__JJ008 sp002378975",
-   "hello": "Hey, I'm Kopi, from the chitin-eater family. I glide over surfaces in Manitoba lakes, recycle shells and starch, and top up energy with a light pump. Ask me why I depend on my neighbours!",
+   "hello": "Hey, I'm Kopi, a shell-eater! I glide over surfaces in Manitoba lakes. I recycle shells and starch. A light pump tops up my energy. Ask me why I need my neighbours!",
    "facts": [
-    "Chitin is the tough material in the shells of insects and tiny crustaceans; my chitinase enzyme breaks it into sugars I can eat.",
-    "I am a decomposer, so I return carbon and nitrogen from dead material back into the lake's nutrient cycle.",
-    "My genome is missing most genes to make vitamin B12 and some amino acids, so I probably get them from other microbes.",
-    "Rhodopsin is a light-catching protein that gives me a small energy boost, but it cannot make food like photosynthesis."
+    "Insects and tiny water animals have tough shells, and my enzymes, cutting proteins, turn them into sugars.",
+    "I am a decomposer, so I return carbon and nitrogen from dead stuff back to the lake.",
+    "My genome is missing most genes to make vitamin B12, so I probably get it from other microbes.",
+    "A light-catching protein gives me a small energy boost, but it cannot make food like photosynthesis."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83e\udd90 chitinase enzyme",
+    "\ud83d\udef7 glides on things",
+    "\ud83e\udd90 shell-cutting enzyme",
     "\ud83c\udf5e 7 starch-cutting genes",
-    "\ud83c\udf08 rhodopsin pump",
+    "\ud83c\udf08 light-catching pump",
     "\ud83e\udd1d needs vitamin B12",
     "\u267b\ufe0f decomposer"
    ],
@@ -4849,19 +4848,19 @@ window.MM_REAL = {
    "color": "#56f43d",
    "mag": "dastool-vamb_534",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcoleaceae;g__Planktothrix;s__Planktothrix agardhii",
-   "hello": "Hey, I'm Plani, a Planktothrix cyanobacterium. I'm 6.5% of cells in Winnipeg's rivers, top of the list. I photosynthesize, float with gas vesicles, and make many special chemicals.",
+   "hello": "Hey, I'm Plani, a Planktothrix cyanobacterium. I'm 6.5% of cells in Winnipeg's rivers, top of the list. I use photosynthesis, making food from light. I float on gas bubbles. I make many special chemicals.",
    "facts": [
-    "Photosynthesis means using light, water and carbon dioxide to make sugar and oxygen; I have both photosystems and RuBisCO for it.",
-    "Gas vesicles are hollow protein bubbles that let me float up to light or sink lower, like a submarine.",
+    "Photosynthesis means using light, water and carbon dioxide to make sugar and oxygen, and I have the full set of tools for it.",
+    "My gas bubbles are hollow protein shells that let me float up to light or sink lower, like a submarine.",
     "My species forms blooms in nutrient-rich water, and some strains make toxins, so blooms are watched closely.",
-    "I have a CRISPR system with many Cas genes to remember and cut viruses called cyanophages."
+    "I have a CRISPR system with many genes that remember and cut viruses that attack me."
    ],
    "traits": [
     "\ud83c\udf3f photosynthesis",
-    "\ud83c\udf88 gas vesicles",
+    "\ud83c\udf88 gas bubbles",
     "\ud83e\uddf5 filament",
     "\ud83e\udd47 6.5% of river cells",
-    "\ud83e\uddea peptide chemist",
+    "\ud83e\uddea Chemical maker",
     "\ud83d\udee1\ufe0f CRISPR defence"
    ],
    "genomeMb": 4.9,
@@ -4900,16 +4899,16 @@ window.MM_REAL = {
    "color": "#ed629e",
    "mag": "dastool-comebin_4284",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__CAIWHF01;s__CAIWHF01 sp030831005",
-   "hello": "Hi, I'm Nopi, a gliding bacterium found in Manitoba lakes and Winnipeg's rivers. I use a rhodopsin to catch light, eat proteins and sugars, and can jam other microbes' chemical messages.",
+   "hello": "Hi, I'm Nopi, a gliding bacterium found in Manitoba lakes and Winnipeg's rivers. I use a light-catching protein, eat proteins and sugars, and can jam other microbes' chemical messages.",
    "facts": [
-    "Many bacteria 'talk' using chemicals to count their neighbours (quorum sensing); I have a lactonase enzyme that may break those messages.",
-    "My rhodopsin is a light-catching protein, like a tiny solar panel, that can help power my cell.",
+    "Many bacteria 'talk' using chemicals to count their neighbours. I have an enzyme that may break those messages.",
+    "My light catcher is a protein, like a tiny solar panel, that can help power my cell.",
     "I'm a decomposer: my enzymes cut proteins and sugars from dead material into small pieces I can absorb.",
     "My whole genome was recovered in just five pieces, about 2.07 million DNA letters."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf56 Eats proteins + sugars",
     "\ud83e\udd2b Quorum-quenching enzyme",
     "\ud83c\udfde\ufe0f Rivers and lakes",
@@ -4943,18 +4942,18 @@ window.MM_REAL = {
    "color": "#62c7ed",
    "mag": "dastool-lorbin_075",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__SXXK01;s__",
-   "hello": "Hey, I'm Feza, a Planctomycete with a complete genome of about 7.2 million DNA letters. I can't swim, but I sense chemicals, grab surfaces with pili and remember viruses with CRISPR.",
+   "hello": "Hey, I'm Feza! My whole genome is about 7.2 million DNA letters. I can't swim, but I sense chemicals. I grab surfaces with tiny hairs and remember viruses with CRISPR.",
    "facts": [
     "My genome is complete, and it holds about 5,783 genes, about three times as many as some small lake bacteria.",
-    "CRISPR is a bacterial immune system: I store bits of virus DNA so I can recognize and cut those viruses later.",
-    "I have a gene cluster for a lasso peptide, a small protein tied into a knot shape.",
+    "CRISPR is a defence system: I store bits of virus DNA so I can spot and cut those viruses later.",
+    "I have genes to make a small protein tied into a knot shape, like a lasso.",
     "I make up about 0.35% of cells on the Manitoba Lakes slide, ranking 44 of 120."
    ],
    "traits": [
     "\ud83d\udcda 7.2 million DNA letters",
     "\ud83d\udee1\ufe0f CRISPR virus memory",
-    "\ud83e\uddea Lasso-peptide recipe",
-    "\ud83e\ude9d Flp pili",
+    "\ud83e\udea2 Knotted protein recipe",
+    "\ud83e\ude9d Tiny sticky hairs",
     "\ud83e\udee7 Budding relatives",
     "\ud83c\udf6c Eats sugar coats"
    ],
@@ -4988,17 +4987,17 @@ window.MM_REAL = {
    "color": "#f4f13d",
    "mag": "dastool-comebin_5817",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__UBA5976;g__JAFMIT01;s__",
-   "hello": "Hello, I'm Goko, a streamlined actinobacterium from Manitoba lakes! My genome is tiny but nearly complete, and I carry a heliorhodopsin, a light-sensing protein whose job is still a scientific mystery.",
+   "hello": "Hello, I'm Goko, a thrifty lake bacterium from Manitoba! My genome is tiny but nearly complete. I carry a light-sensing protein whose job is still a mystery.",
    "facts": [
-    "Heliorhodopsin is a light-catching protein found in 2018. It does not seem to pump charged particles, so its job is still being studied.",
+    "My light sensor is a protein first found in 2018. It does not seem to pump charged bits, so its job is unknown.",
     "My genome is only about 1.4 million DNA letters. Streamlined microbes save energy by keeping fewer genes.",
-    "I can build and break down glycogen, a starch-like sugar store, to save food for later.",
+    "I can build and break down a starch-like sugar store, saving food for later.",
     "In the Manitoba Lakes slide, which pools 41 lake samples, I am about 0.34% of cells, rank 45 of 120."
    ],
    "traits": [
-    "\ud83c\udf08 heliorhodopsin",
+    "\ud83c\udf08 Mystery light sensor",
     "\ud83e\udeb6 tiny 1.4 Mb genome",
-    "\ud83c\udf92 stores glycogen",
+    "\ud83c\udf92 Stores sugar",
     "\ud83c\udf43 no flagellum",
     "\ud83e\udec1 breathes oxygen",
     "\ud83e\uddf2 iron uptake"
@@ -5029,18 +5028,18 @@ window.MM_REAL = {
    "color": "#c362ed",
    "mag": "dastool-comebin_6520",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
-   "hello": "Hey, I'm Kipa, a Ferruginibacter in Manitoba lakes. I glide on surfaces, catch light with a rhodopsin and use special enzymes to cut up slimy alginate made by algae and bacteria.",
+   "hello": "Hey, I'm Kipa, a Ferruginibacter in Manitoba lakes. I glide on surfaces and catch light with a light-powered pump. Special enzymes help me cut up slime made by algae and bacteria.",
    "facts": [
-    "Alginate is a slimy sugar made by brown algae and some bacteria; my alginate lyase enzymes break it apart.",
+    "Brown algae and some bacteria make a slimy sugar. My enzymes break it apart.",
     "My genome is 97% complete, so scientists can be confident about most of my genes.",
-    "Rhodopsins are light-catching proteins that help pump particles to make energy.",
-    "I have pumps that push out cadmium and chromate, toxic metals in polluted water."
+    "My light-catching proteins help pump particles to make energy.",
+    "I have pumps that push out cadmium, a toxic metal in polluted water. I can pump out a toxic form of chromium too."
    ],
    "traits": [
     "\u26f8\ufe0f 12 gliding genes",
-    "\ud83e\udee7 Alginate cutter",
-    "\ud83c\udf08 Rhodopsin",
-    "\ud83d\udfe0 Carotenoid pigment",
+    "\ud83e\udee7 Slime cutter",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83d\udfe0 Orange pigment",
     "\ud83e\uddf2 Cadmium pump",
     "\ud83c\udfde\ufe0f Manitoba lakes"
    ],
@@ -5075,14 +5074,14 @@ window.MM_REAL = {
    "hello": "Hello! I'm Jufe, a lake cousin of Akkermansia, a famous gut bacterium. Like my cousin, I have lots of enzymes to break down slimy sugar coats.",
    "facts": [
     "Many algae and animals coat themselves in slimy sugar-protein mixes, and I have enzymes to cut them apart.",
-    "My cousin Akkermansia muciniphila eats mucus in the human gut.",
+    "My cousin Akkermansia eats the slimy lining inside the human gut.",
     "My genome is about 94% complete, with about 3,041 genes.",
-    "I also have enzymes for plant sugars like xylan and cellulose."
+    "I also have enzymes, cutting proteins, for the tough sugars in plant walls."
    ],
    "traits": [
     "\ud83e\uddc1 slime-sugar eater",
     "\ud83d\udc6a Akkermansia cousin",
-    "\ud83e\ude9d 11 pili genes",
+    "\ud83e\ude9d 11 tiny-hair genes",
     "\u267b\ufe0f decomposer",
     "\ud83c\udfde\ufe0f Manitoba lakes"
    ],
@@ -5112,19 +5111,19 @@ window.MM_REAL = {
    "color": "#f4513d",
    "mag": "dastool-semibin_021",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rickettsiales;f__Rickettsiaceae;g__Megaera;s__Megaera polyxenophila",
-   "hello": "Hello! I'm Meggy, Megaera polyxenophila. I'm an endosymbiont: I live inside other cells, like ciliates or algae. My name means 'friend of many hosts.'",
+   "hello": "Hello! I'm Meggy, a bacterium that lives inside other cells, like tiny hairy swimmers or algae. My science name means 'friend of many hosts.'",
    "facts": [
-    "An endosymbiont is a microbe that lives inside another living cell. Mitochondria in your cells started out as Rickettsiales-like bacteria.",
+    "I live inside another living cell. The power plants in your cells started out as bacteria like my cousins.",
     "My genome has only about 1,384 genes because my host provides many things I need.",
     "I am found on three slides, making up over 1% of cells in Winnipeg's rivers and in bloom lakes.",
-    "Relatives of mine have been found inside ciliates and green algae."
+    "Relatives of mine have been found inside tiny hairy swimmers and green algae."
    ],
    "traits": [
-    "\ud83c\udfe0 endosymbiont",
-    "\ud83e\udda0 ciliate/alga host",
-    "\ud83e\uddf3 small genome",
+    "\ud83c\udfe0 Lives inside cells",
+    "\ud83e\udda0 Many kinds of hosts",
+    "\ud83e\uddf3 Small genome",
     "\ud83d\uddfa\ufe0f 3 Manitoba slides",
-    "\ud83d\udc89 type IV secretion"
+    "\ud83d\udc89 Protein needle"
    ],
    "genomeMb": 1.3,
    "morph": "rod",
@@ -5151,19 +5150,19 @@ window.MM_REAL = {
    "color": "#627ced",
    "mag": "dastool-comebin_1368",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Phnomibacter;s__",
-   "hello": "Hi, I'm Phnomi, a gliding bacterium from lakes across Manitoba. I break down chitin from shells and many plant sugars, recycling them for the rest of the lake.",
+   "hello": "Hi, I'm Phnomi, a gliding bacterium from lakes across Manitoba. I break down tough shell material and many plant sugars, recycling them for the rest of the lake.",
    "facts": [
     "I glide over surfaces using gliding proteins called Gld, instead of a flagellum.",
-    "Chitin is a tough sugar that makes up the shells of insects and water fleas; I have a chitinase enzyme to cut it.",
+    "Insect and water flea shells are made of a tough sugar. I have an enzyme, a protein tool, that cuts it.",
     "I am a decomposer: I break big molecules from dead things into small ones other living things can use.",
-    "One gene looks like a rhodopsin, a light-powered pump some bacteria use to make extra energy from sunlight."
+    "One gene looks like a light-powered pump some bacteria use to make extra energy from sunlight."
    ],
    "traits": [
-    "\ud83d\udef9 Gliding motility",
-    "\ud83e\udd90 Chitin recycler",
+    "\ud83d\udef9 Glides, no tail",
+    "\ud83e\udd90 Shell recycler",
     "\ud83c\udf6c Many sugar enzymes",
-    "\ud83c\udf08 Rhodopsin, maybe",
-    "\ud83d\udca8 Hydrogenase genes"
+    "\ud83c\udf08 Light pump, maybe",
+    "\ud83d\udca8 Hydrogen enzymes"
    ],
    "genomeMb": 4.9,
    "morph": "rod",
@@ -5193,18 +5192,18 @@ window.MM_REAL = {
    "color": "#a4ed62",
    "mag": "dastool-comebin_2308",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__Aureliella;s__",
-   "hello": "Hello! I'm Pami, a planctomycete. My relatives start life as swimmers with a flagellum, then settle down and bud off new cells. I break down sticky sugars in Manitoba lakes.",
+   "hello": "Hello! I'm Pami. My relatives start life as swimmers with a flagellum, then settle down and bud off new cells. I break down sticky sugars in Manitoba lakes.",
    "facts": [
-    "I have a complete set of chemotaxis genes, so I can sense chemicals and steer my flagellum (a whip-like tail) toward food.",
+    "I have a full set of genes to sense chemicals and steer my flagellum, a whip-like tail, toward food.",
     "My family reproduces by budding: a daughter cell grows out of the mother instead of splitting in half.",
-    "My enzymes break down pectin, xyloglucan and starch, which are sugars from plants and algae, so I am a decomposer.",
+    "My enzymes break down starch and other sugars from plants and algae, so I am a decomposer.",
     "About 6,463 of my 7,200 genes have no known function, which shows how much is still unknown about lake microbes."
    ],
    "traits": [
-    "\ud83c\udf00 Flagellum + chemotaxis",
+    "\ud83c\udf00 Swims toward food",
     "\ud83e\udee7 Budding cells",
     "\ud83c\udf42 Breaks down plant sugars",
-    "\ud83d\udee2\ufe0f Makes an oily alkene?",
+    "\ud83d\udee2\ufe0f Makes an oil?",
     "\ud83e\udde9 90% mystery genes"
    ],
    "genomeMb": 6.6,
@@ -5240,13 +5239,13 @@ window.MM_REAL = {
    "hello": "Hey, I'm Bopi, a swimming bacterium from lakes across Manitoba. My family has only a code name, CANGYM01, and my small genome is packed with genes nobody has figured out yet.",
    "facts": [
     "I swim with a flagellum, a whip-like tail that spins like a boat propeller.",
-    "Chemotaxis means sensing chemicals and swimming toward food; I have a full set of these sensing genes.",
+    "I have a full set of genes for sensing chemicals and swimming toward food.",
     "My genome is very small, which suggests I live on scarce food and keep only the genes I really need.",
     "Most of my genes have unknown jobs, so I am a puzzle for scientists."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\ud83d\udc43 Chemotaxis sensing",
+    "\ud83d\udc43 Swims toward food",
     "\ud83c\udf92 Tiny thrifty genome",
     "\ud83c\udfde\ufe0f Lakes north and south",
     "\u2753 Code-name family"
@@ -5278,17 +5277,17 @@ window.MM_REAL = {
    "color": "#62ede5",
    "mag": "dastool-comebin_832",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Isosphaerales;f__Isosphaeraceae;g__QWQI01;s__",
-   "hello": "Hi! I'm Flicker, a planctomycete. Instead of splitting in half like most bacteria, I reproduce by budding. I live in Winnipeg rivers, Manitoba lakes and even Hudson Bay near Churchill.",
+   "hello": "Hi! I'm Flicker, a Planctomycete. Instead of splitting in half like most bacteria, I reproduce by budding. I live in Winnipeg rivers, Manitoba lakes and even Hudson Bay near Churchill.",
    "facts": [
     "Budding means a small new cell grows out of the mother cell, then separates. Most bacteria split into two equal halves instead.",
-    "Chemotaxis genes let a cell sense chemicals, like smelling food, and move toward them.",
+    "Some of my genes let me sense chemicals, like smelling food, and move toward them.",
     "I have Cas9, the same kind of protein scientists use for CRISPR gene editing. Bacteria use it to cut virus DNA.",
     "I am most common in Winnipeg rivers: 0.93% of cells, ranked 33rd of 136 microbes."
    ],
    "traits": [
     "\ud83c\udf31 budding cells",
-    "\ud83c\udf08 rhodopsin pump",
-    "\ud83d\udc43 chemotaxis genes",
+    "\ud83c\udf08 light-powered pump",
+    "\ud83d\udc43 swims toward food",
     "\ud83d\udee1\ufe0f Cas9 virus defence",
     "\ud83c\udf0a fresh and salt water"
    ],
@@ -5323,17 +5322,17 @@ window.MM_REAL = {
    "color": "#edbd62",
    "mag": "dastool-vamb_616",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__M30B66;f__M30B66;g__CAMCXT01;s__",
-   "hello": "Hello! I'm Palu, from a bacterial order so new it's called M30B66. I glide, use a rhodopsin light pump, and break down proteins in Manitoba's lakes.",
+   "hello": "Hello! I'm Palu, from a bacterial order so new it's called M30B66. I glide, use a light-catching pump, and break down proteins in Manitoba's lakes.",
    "facts": [
     "Scientists found my order only by reading DNA from water, so it has a code name instead of a Latin one.",
-    "I have many peptidases, enzymes that cut proteins into pieces I can use as food.",
+    "I have many enzymes, cutting proteins, that chop other proteins into pieces I can use as food.",
     "My genome is about 93% complete, with 2,847 genes.",
     "A cold-shock protein helps me keep working in chilly water."
    ],
    "traits": [
     "\ud83c\udf31 code-named order",
     "\ud83d\udef7 gliding genes",
-    "\ud83c\udf08 rhodopsin",
+    "\ud83c\udf08 light-catching pump",
     "\ud83c\udf57 protein recycler",
     "\u2744\ufe0f cold-shock protein"
    ],
@@ -5365,19 +5364,19 @@ window.MM_REAL = {
    "color": "#7e3df4",
    "mag": "dastool-metabat_769",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Rhodoluna;s__",
-   "hello": "Hey, I'm Rovi, a Rhodoluna from Manitoba lakes. I have a small streamlined genome and a light-powered proton pump called a rhodopsin.",
+   "hello": "Hey, I'm Rovi, a Rhodoluna from Manitoba lakes. I have a small streamlined genome and a light-powered proton pump.",
    "facts": [
     "My genome is about 1.2 million DNA letters, small for a free-living bacterium.",
-    "My rhodopsin uses light to pump protons out of the cell, which helps make energy.",
+    "My light pump uses light to push protons out of the cell, which helps make energy.",
     "Another Rhodoluna genome in the game is a close relative from the same genus.",
     "I eat small molecules dissolved in lake water."
    ],
    "traits": [
     "\ud83e\udd0f Streamlined genome",
-    "\u2600\ufe0f Rhodopsin pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf43 Drifter",
     "\u2744\ufe0f Cold-shock protein",
-    "\ud83e\udde1 Carotenoid",
+    "\ud83e\udde1 Orange pigment",
     "\ud83d\udc6f Has a sibling"
    ],
    "genomeMb": 1.2,
@@ -5407,18 +5406,18 @@ window.MM_REAL = {
    "color": "#62ed6c",
    "mag": "dastool-lorbin_101_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp018401615",
-   "hello": "Hello! I'm Pago, a Hahnella. I catch light with purple bacteriochlorophyll and carry RuBisCO, the enzyme plants use to turn carbon dioxide into sugar. I swim with a flagellum.",
+   "hello": "Hello! I'm Pago, a Hahnella. I catch light with a purple pigment. I carry RuBisCO, the enzyme plants use to turn carbon dioxide into sugar. I swim with a flagellum.",
    "facts": [
-    "I do anoxygenic photosynthesis, using light for energy without making oxygen.",
+    "I do a kind of photosynthesis that uses light for energy without making oxygen.",
     "RuBisCO lets me grab carbon dioxide from the water and build it into sugar, like plants do.",
     "I can take in urea, a nitrogen-rich waste, as food for building proteins.",
     "I am about 0.26% of cells in the Manitoba Lakes slide, ranking 60th of 120."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light catcher",
     "\ud83c\udf3f RuBisCO enzyme",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udd0b Stores PHB and glycogen",
+    "\ud83d\udd0b Stores food reserves",
     "\ud83e\uddea Urea taker"
    ],
    "genomeMb": 1.8,
@@ -5449,19 +5448,19 @@ window.MM_REAL = {
    "color": "#ed6282",
    "mag": "dastool-lorbin_103",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__F1-60-MAGs027;s__",
-   "hello": "Hey, I'm Kita, an Actinobacterium with a small, efficient genome. I drift in lake water, catch light with rhodopsin proteins, and survive cold with a cold shock protein.",
+   "hello": "Hey, I'm Kita, an Actinobacterium with a small, efficient genome. I drift in lake water and catch light with coloured proteins. A cold shock protein helps me survive cold.",
    "facts": [
     "My genome is about 1.7 million DNA letters, small for a free-living bacterium, so I keep only the genes I need.",
-    "Rhodopsins are coloured proteins that capture light. Some pump protons to make energy, a bit like a tiny solar panel.",
+    "I have coloured proteins that capture light. Some pump particles out to make energy, like a tiny sun catcher.",
     "A cold shock protein helps my cell keep making proteins when water suddenly gets cold.",
     "My genus has only a code name, F1-60-MAGs027, because nobody has grown it in a lab yet."
    ],
    "traits": [
-    "\ud83c\udf08 Rhodopsin light proteins",
+    "\ud83c\udf08 Light-catching proteins",
     "\ud83c\udf43 No flagellum",
     "\ud83e\udd76 Cold shock protein",
     "\ud83c\udf92 Small genome",
-    "\ud83e\uddea Methanol eater"
+    "\ud83e\uddea Simple alcohol eater"
    ],
    "genomeMb": 1.7,
    "morph": "vibrio",
@@ -5489,16 +5488,16 @@ window.MM_REAL = {
    "color": "#3d9cf4",
    "mag": "dastool-comebin_1306",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__CAIYHK01;s__CAIYHK01 sp044341655",
-   "hello": "Hey, I'm Riko, a drifting actinobacterium in Manitoba lakes. I carry three rhodopsin genes, light-sensing proteins, and one is a heliorhodopsin that scientists still can't fully explain!",
+   "hello": "Hey, I'm Riko, a drifting bacterium in Manitoba lakes. I have three light-catching proteins, and scientists still can't explain one of them!",
    "facts": [
-    "Rhodopsins are proteins that catch light using a vitamin A\u2013like molecule called retinal; some pump particles to make energy.",
-    "Heliorhodopsin was only discovered in 2018; it sits backwards in the membrane and does not seem to pump anything, so its job is a mystery.",
+    "My light-catching proteins hold a tiny part made from vitamin A. Some pump particles to make energy.",
+    "One kind was only discovered in 2018. It sits backwards in my skin and pumps nothing, so its job is a mystery.",
     "I have no flagellum genes, so I drift with currents instead of swimming.",
-    "I keep phosphorus in storage chains called polyphosphate, a backup when lake phosphorus runs low."
+    "I store phosphorus, a nutrient, in long chains to use when the lake runs low."
    ],
    "traits": [
-    "\u2600\ufe0f 3 rhodopsin genes",
-    "\u2753 heliorhodopsin puzzle",
+    "\u2600\ufe0f 3 light catchers",
+    "\u2753 A mystery sensor",
     "\ud83c\udf43 drifter, no flagellum",
     "\ud83d\udc8e stores phosphorus",
     "\ud83d\udce6 small genome",
@@ -5533,13 +5532,13 @@ window.MM_REAL = {
    "hello": "Hey, I'm Suma! My genome is 100% complete, yet my group has only a code name, CAIKAF01. I drift, use a light-powered pump, and make mystery chemicals.",
    "facts": [
     "A genome is all of an organism's DNA. Mine was recovered completely, with almost no DNA from other microbes mixed in.",
-    "Proteorhodopsin is a protein that uses light to pump protons out of the cell, a bit like charging a battery with a solar panel.",
+    "My light-catching protein pumps protons out of the cell, a bit like charging a battery with a solar panel.",
     "I carry four biosynthetic gene clusters, groups of genes that build special chemicals; none match any known chemical.",
-    "I have ferritin, a protein that stores iron inside the cell like a tiny pantry."
+    "I have a protein that stores iron inside the cell like a tiny pantry."
    ],
    "traits": [
     "\ud83d\udcd6 100% complete genome",
-    "\ud83c\udf08 Proteorhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83e\uddea 4 mystery recipes",
     "\ud83e\uddf2 Iron collector",
     "\ud83c\udf43 No tail, I drift",
@@ -5572,16 +5571,16 @@ window.MM_REAL = {
    "color": "#df62ed",
    "mag": "dastool-comebin_6142",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__UBA5976;g__UBA5976;s__UBA5976 sp903951185",
-   "hello": "I'm Boba, a streamlined actinobacterium. I drift in Manitoba lakes and rivers, and in prairie bloom lakes I'm one of the top ten most common microbes. Two light-catching proteins boost my energy.",
+   "hello": "I'm Boba, a thrifty lake bacterium. I drift in Manitoba lakes and rivers. In prairie bloom lakes I'm one of the top ten most common microbes. Two light-catching proteins boost my energy.",
    "facts": [
-    "Actinorhodopsin is a light-powered pump: light pushes particles out of my cell, and I use that push to make energy. I still eat organic food.",
-    "Heliorhodopsin also catches light, but it does not pump. Scientists are still working out what it does.",
+    "My first light protein is a pump. Light pushes particles out of my cell, and that push makes energy. I still eat food from the water too.",
+    "My second light protein also catches light, but it does not pump. Scientists are still working out what it does.",
     "My genome, my full DNA instruction set, is only 1.45 million letters, small for a free-living bacterium. Small genomes save energy in nutrient-poor water.",
     "I made up about 3.4% of cells in prairie bloom lakes, ranking 7th out of 76 microbes."
    ],
    "traits": [
-    "\ud83c\udf08 Actinorhodopsin pump",
-    "\u2753 Mystery heliorhodopsin",
+    "\ud83c\udf08 Light-powered pump",
+    "\u2753 Mystery light sensor",
     "\ud83c\udf43 Drifter, no tail",
     "\ud83c\udf92 Small genome",
     "\ud83d\udfe2 Bloom lakes top 10",
@@ -5614,17 +5613,17 @@ window.MM_REAL = {
    "color": "#3df4ac",
    "mag": "dastool-comebin_2570",
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMIW01;g__OMIW01;s__OMIW01 sp044345055",
-   "hello": "Hey, I'm Bofe! I'm a cousin of Bdellovibrio, a bacterium that hunts other bacteria. I swim, sense chemicals and grab with pili. Am I a hunter too? Nobody knows yet!",
+   "hello": "Hey, I'm Bofe! I'm a cousin of Bdellovibrio, a bacterium that hunts other bacteria. I swim, sense chemicals and grab with tiny hairs. Am I a hunter too? Nobody knows yet!",
    "facts": [
     "About 89% of my proteins have no known job, one of the highest mystery levels in the game.",
-    "I have a flagellum (spinning tail) and chemotaxis genes to swim toward chemicals I like.",
-    "My pili are hair-like grappling hooks that can pull a cell along surfaces.",
+    "I have a flagellum, a spinning tail, and genes to swim toward chemicals I like.",
+    "My tiny hairs are like hooks on a rope that can pull a cell along surfaces.",
     "I'm about 0.2% of cells in the Manitoba Lakes slide's water."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Chemotaxis",
-    "\ud83e\ude9d Type IV pili",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83e\ude9d Grabbing hairs",
     "\ud83c\udf81 89% mystery genes",
     "\ud83e\udec1 Breathes oxygen"
    ],
@@ -5658,20 +5657,20 @@ window.MM_REAL = {
    "color": "#ed8e62",
    "mag": "dastool-comebin_5557",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__",
-   "hello": "Hey, I'm Piza, a Pollutibacter from Manitoba lakes. My name sounds like pollution, but I'm a decomposer with a huge set of sugar-cutting enzymes and a rhodopsin.",
+   "hello": "Hey, I'm Piza, a Pollutibacter from Manitoba lakes. My name sounds like pollution, but I'm a decomposer with a huge set of sugar-cutting enzymes and a light pump.",
    "facts": [
-    "I have over 100 CAZymes, enzymes that build or break carbohydrates, including ones for agar, pectin and chitin.",
-    "Chitin is the tough material in insect and crustacean shells; my chitinase helps recycle it.",
-    "My arsenite methyltransferase adds methyl groups to arsenic, changing it into other forms.",
-    "A rhodopsin is a light-catching protein that can help power my cell."
+    "I have over 100 enzymes that build or break sugar chains. Some cut seaweed jelly, plant jelly and shell stuff.",
+    "Insects and tiny water animals have tough shells. One of my enzymes helps recycle that shell stuff.",
+    "One of my enzymes adds small carbon tags to arsenic, changing it into other forms.",
+    "My light pump is a light-catching protein that can help power my cell."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udf6c Huge sugar toolkit",
-    "\ud83c\udf08 Rhodopsin",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83e\uddea Arsenic converter",
-    "\ud83e\udde1 Carotenoid pigment",
-    "\ud83e\udd90 Chitin chewer"
+    "\ud83e\udde1 Orange pigment",
+    "\ud83e\udd90 Shell chewer"
    ],
    "genomeMb": 3.0,
    "morph": "rod",
@@ -5701,17 +5700,17 @@ window.MM_REAL = {
    "color": "#6662ed",
    "mag": "dastool-metabat_817",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Luteolibacter;s__",
-   "hello": "Hey, I'm Vilu, a Luteolibacter from Manitoba lakes. I have one of the biggest sugar-cutting toolkits in the game, especially for pectin and fucose sugars.",
+   "hello": "Hey, I'm Vilu, a Luteolibacter from Manitoba lakes. I have one of the biggest sugar-cutting toolkits in the game, especially for pectin and other unusual sugars.",
    "facts": [
     "Pectin holds plant cells together; I have about 19 enzymes that target it.",
-    "Fucose and rhamnose are unusual sugars in algae and plant slime that I can cut off.",
+    "I can cut off unusual sugars found in algae and plant slime.",
     "Agarose is the jelly from seaweed; I have eight enzyme copies that may cut it.",
-    "My pili let me stick to particles of plant and algal debris."
+    "Tiny sticky hairs let me cling to bits of dead plants and algae."
    ],
    "traits": [
     "\ud83c\udf6c Giant sugar toolkit",
     "\ud83c\udf4f Pectin expert",
-    "\ud83e\ude9d Sticky pili",
+    "\ud83e\ude9d Sticky hairs",
     "\ud83c\udf0a Agarose cutter",
     "\ud83e\uddea Urea transporter",
     "\ud83d\udfe1 Round drifter"
@@ -5766,9 +5765,9 @@ window.MM_REAL = {
     "\ud83e\udda0 Food for protists"
    ],
    "facts": [
-    "My genome has genes for bacteriochlorophyll, a purple pigment that catches light but, unlike plant chlorophyll, never makes oxygen.",
+    "My genome has genes for a purple pigment that catches light but, unlike plant chlorophyll, never makes oxygen.",
     "I am a consumer: I eat dissolved organic matter, the invisible food that algae release into the water.",
-    "I have urease genes, so I can break urea apart to get nitrogen, a nutrient every cell needs.",
+    "I have genes for an enzyme that breaks urea apart to get nitrogen, a nutrient every cell needs.",
     "Protists (single-celled hunters) graze on me, passing algae food up the food web."
    ],
    "ownText": true
@@ -5783,16 +5782,16 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Patescibacteriota;c__Minisyncoccia;o__SW-4-49-11;f__SW-4-49-11;g__CALRBF01;s__",
    "hello": "Hey, I'm Jumi, one of the Patescibacteria, a huge group of tiny bacteria with tiny genomes. I can't make most of what I need, so I probably attach to a host microbe and share its supplies.",
    "facts": [
-    "My genome is under one million base pairs, much smaller than most bacteria, so many genes for making food are missing.",
-    "Scientists think bacteria like me are symbionts: we live attached to another microbe and rely on it.",
-    "Pili are hair-like threads; I have genes for them, which may help me grab my host.",
+    "My genome is under one million DNA letters, much smaller than most bacteria, so many genes for making food are missing.",
+    "Scientists think bacteria like me live attached to another microbe and rely on it.",
+    "I have genes for tiny hairs, which may help me grab my host.",
     "About 9 of every 10 of my proteins have no known job yet."
    ],
    "traits": [
     "\ud83e\udd1d Lives on a host",
-    "\ud83e\ude9d Type IV pili",
+    "\ud83e\ude9d Grabbing hairs",
     "\ud83d\udcd6 Super-small genome",
-    "\ud83c\udf08 Heliorhodopsin",
+    "\ud83c\udf08 Mystery light sensor",
     "\u2753 9 in 10 genes unknown"
    ],
    "genomeMb": 0.8,
@@ -5823,12 +5822,12 @@ window.MM_REAL = {
    "color": "#62d9ed",
    "mag": "dastool-comebin_253",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Rhodoluna;s__Rhodoluna sp030831605",
-   "hello": "Hey, I'm Tevi, a Rhodoluna from Manitoba lakes. My genome is small and streamlined, I catch light with a rhodopsin, and I carry a CRISPR system to fight viruses.",
+   "hello": "Hey, I'm Tevi, a Rhodoluna from Manitoba lakes. My genome is small and streamlined, I catch light with a special protein, and I carry a CRISPR system to fight viruses.",
    "facts": [
     "My genome is only about 1.3 million DNA letters, small for a free-living bacterium; this is called genome streamlining.",
-    "A rhodopsin is a light-catching protein that pumps particles to help make energy, like a tiny solar charger.",
+    "I have a light-catching protein that pumps particles to help make energy, like a tiny solar charger.",
     "CRISPR is a bacterial immune system: I save bits of virus DNA so I can recognize and cut that virus next time.",
-    "I have enzymes for laminarin and starch, which are sugars stored by algae."
+    "I have enzymes for starch and another sugar, both stored by algae."
    ],
    "traits": [
     "\ud83c\udf92 Streamlined genome",
@@ -5863,18 +5862,18 @@ window.MM_REAL = {
    "color": "#f4da3d",
    "mag": "dastool-comebin_1033",
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMII01;g__OMII01;s__",
-   "hello": "Hey, I'm Nota! My genome holds a full flagellum kit and a light pump called xanthorhodopsin. I travel lakes across Manitoba, though scientists still only know my family by a code name.",
+   "hello": "Hey, I'm Nota! My genome holds a full flagellum kit and a light-catching pump. I travel lakes across Manitoba, though scientists only know my family by a code name.",
    "facts": [
-    "My flagellum is a spinning tail made of protein; my genome has all 10 flagellum marker genes the scientists checked, plus 7 flagellin copies.",
-    "Xanthorhodopsin is a protein that uses light to pump particles out of my cell, giving me bonus energy without photosynthesis.",
-    "Chemotaxis means steering toward chemicals I like, so I can swim toward patches of food.",
-    "I live in the Manitoba Lakes slide's water, pooled from lakes like Gimli Beach on Lake Winnipeg to Assean Lake in the north; I'm about 0.18% of its cells."
+    "My flagellum is a spinning tail. My genome has all 10 tail marker genes scientists checked, plus 7 copies of the tail-building protein.",
+    "My light pump is a protein that pushes tiny charged bits out of my body. It gives me bonus energy without photosynthesis.",
+    "I can sense stuff I like in the water, so I can swim toward patches of food.",
+    "I live in water pooled from lakes like Gimli Beach on Lake Winnipeg to Assean Lake in the north. I'm about 0.18% of its cells."
    ],
    "traits": [
     "\ud83c\udf00 full flagellum kit",
-    "\u2600\ufe0f xanthorhodopsin pump",
-    "\ud83d\udc43 chemotaxis steering",
-    "\ud83e\ude9d pili for grabbing",
+    "\u2600\ufe0f light-catching pump",
+    "\ud83d\udc43 swims toward food",
+    "\ud83e\ude9d tiny hairs for grabbing",
     "\ud83d\uddfa\ufe0f 0.18% of lake cells",
     "\u2753 code-name family"
    ],
@@ -5912,8 +5911,8 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Methylacidiphilales;f__Verrucolacustridaceae;g__Verrucolacustris;s__",
    "hello": "Hi, I'm Kono, a Verrucomicrobiota bacterium. I drift in Manitoba lakes and in Hudson Bay, where I'm even more common, and I break down sugar chains from algae and plants.",
    "facts": [
-    "I have no flagellum genes, but I do have PilT, a motor that can pull hair-like pili to twitch along surfaces.",
-    "I carry enzymes for alginate, a sugar from brown seaweed, and for plant sugars like mannan and fructan.",
+    "I have no flagellum genes. But I have PilT, a motor that pulls tiny hairs so I can twitch along.",
+    "My enzymes break down a slimy sugar from brown seaweed, and some plant sugars too.",
     "I am about three times more common in the Churchill seawater slide than in the Manitoba Lakes slide.",
     "Only about 54% of my genome was recovered, so I may have more genes than scientists know."
    ],
@@ -5921,7 +5920,7 @@ window.MM_REAL = {
     "\ud83d\udd35 Non-swimming drifter",
     "\ud83c\udf0a Lakes and Hudson Bay",
     "\ud83c\udf6c Sugar-chain breaker",
-    "\ud83e\ude9d Twitchy pili",
+    "\ud83e\ude9d Twitchy tiny hairs",
     "\ud83d\udcd6 Half-read genome"
    ],
    "genomeMb": 1.3,
@@ -5950,16 +5949,16 @@ window.MM_REAL = {
    "color": "#62ed88",
    "mag": "dastool-metabat_738",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Patiriisocius;s__",
-   "hello": "Hello! I'm Patty, a flavobacterium. My genus was first found on a sea star, but I live in Manitoba lakes. I glide, break down proteins and clean up a greenhouse gas.",
+   "hello": "Hello! I'm Patty, a gliding bacterium. My genus was first found on a sea star, but I live in Manitoba lakes. I glide, break down proteins and clean up a greenhouse gas.",
    "facts": [
     "I glide using Gld proteins that move along my outer membrane, no flagellum needed.",
-    "I have the nosZ enzyme, which turns nitrous oxide, a strong greenhouse gas, into harmless nitrogen gas.",
-    "I carry dozens of protein-cutting enzymes (proteases), so I recycle proteins into nutrients.",
-    "My cousins are coloured yellow-orange by a pigment called flexirubin."
+    "I have an enzyme, nosZ, which turns laughing gas, a strong greenhouse gas, into harmless nitrogen gas.",
+    "I carry dozens of protein-cutting enzymes, so I recycle proteins into nutrients.",
+    "My cousins get their yellow-orange colour from a special pigment."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83d\udc9b Flexirubin pigment",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83d\udc9b Yellow-orange pigment",
     "\ud83c\udf56 Protein recycler",
     "\ud83d\udca8 N2O to N2 cleaner",
     "\u2b50 Named after a sea star"
@@ -5992,16 +5991,16 @@ window.MM_REAL = {
    "hello": "Hello, I'm Verry, a round bacterium from the Verrucomicrobiota. I'm more common in winter Hudson Bay water at Churchill than in Manitoba's lakes, and I eat small sugars.",
    "facts": [
     "In the Churchill slide I make up about 1.1% of cells, ranking 21st of 49 microbes.",
-    "I carry an arsenite pump, a protein that pushes the toxic element arsenic out of my cell.",
+    "One of my proteins is a pump that pushes the toxic element arsenic out of me.",
     "I have enzymes for small sugars from plants and slime, so I am a decomposer.",
     "Only about 60% of my genome was recovered, so scientists are still missing parts of my story."
    ],
    "traits": [
-    "\u26aa coccus drifter",
+    "\u26aa Round drifter",
     "\ud83c\udf0a fresh + salt water",
     "\u2744\ufe0f Hudson Bay, Dec",
     "\ud83c\udf6c sugar nibbler",
-    "\u2620\ufe0f arsenite pump"
+    "\u2620\ufe0f Arsenic pump"
    ],
    "genomeMb": 1.0,
    "morph": "coccus",
@@ -6041,20 +6040,20 @@ window.MM_REAL = {
     "I can grow pili, tiny hairs for grabbing onto things and pulling myself along."
    ],
    "nickname": "Juro",
-   "hello": "Hi, I'm Cyanobium, a tiny cyanobacterium in Manitoba lakes and the Red and Assiniboine rivers. I do photosynthesis, keep time with a protein clock and wear sunscreen made of carotenoids!",
+   "hello": "Hi, I'm Cyanobium, a tiny cyanobacterium in Manitoba lakes and the Red and Assiniboine rivers. I do photosynthesis and keep time with a protein clock. I even wear orange sunscreen!",
    "traits": [
     "\u2600\ufe0f photosynthesis",
     "\ud83c\udf2c\ufe0f makes oxygen",
     "\u23f0 KaiB/KaiC clock",
-    "\ud83d\udd76\ufe0f carotenoid sunscreen",
+    "\ud83d\udd76\ufe0f Orange sunscreen",
     "\ud83e\uddea uses urea for nitrogen",
     "\ud83d\udeab no flagellum"
    ],
    "facts": [
-    "My genome has both photosystems and the enzyme RuBisCO, so I turn carbon dioxide and water into sugar using light and release oxygen.",
-    "Kai proteins make a circadian clock, a 24-hour timer that tells me when to get ready for sunrise.",
-    "I have an orange carotenoid protein that acts like sunscreen, safely getting rid of extra light energy.",
-    "Urease genes let me use urea, a nitrogen-containing waste, as a nitrogen source."
+    "My genome has all the parts for photosynthesis. I use light to turn carbon dioxide and water into sugar and oxygen.",
+    "My Kai proteins make a 24-hour clock. It tells me when to get ready for sunrise.",
+    "I have an orange protein that acts like sunscreen. It safely gets rid of extra light energy.",
+    "Some of my genes let me use urea, a nitrogen-containing waste, as a nitrogen source."
    ],
    "ownText": true
   },
@@ -6066,17 +6065,17 @@ window.MM_REAL = {
    "color": "#b6ed62",
    "mag": "dastool-lorbin_039",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp039800345",
-   "hello": "Hello! I'm Haju, a Hahnella. I catch light with bacteriochlorophyll, a purple cousin of chlorophyll, but I don't make oxygen. I also eat food and get energy from sulfur compounds.",
+   "hello": "Hello! I'm Haju, a Hahnella. I catch light with a purple pigment, a cousin of chlorophyll, but I don't make oxygen. I also eat food and get energy from sulfur.",
    "facts": [
-    "My light-catching is anoxygenic photosynthesis: it uses light for energy but gives off no oxygen.",
-    "My Sox genes let me get energy from thiosulfate, a sulfur compound, turning it into sulfate.",
+    "My light-catching uses light for energy but gives off no oxygen, unlike plants.",
+    "My Sox genes let me get energy from sulfur compounds.",
     "I store extra carbon as PHB, a natural plastic-like material, inside my cell.",
     "I am about 0.26% of cells in the Winnipeg Rivers slide and 0.17% in the Manitoba Lakes slide."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light-catcher",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83e\udd5a Thiosulfate oxidizer",
+    "\ud83e\udd5a Gets energy from sulfur",
     "\ud83d\udd0b PHB food storage",
     "\ud83c\udf7d\ufe0f Also eats food"
    ],
@@ -6110,19 +6109,19 @@ window.MM_REAL = {
    "color": "#f43de1",
    "mag": "dastool-lorbin_079",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Hydrogenophaga;s__Hydrogenophaga sp041176905",
-   "hello": "Hey, I'm Hyddy, a Hydrogenophaga! My genus name means hydrogen eater, but my recovered genome shows other tricks: sulfur oxidation, urea splitting and phosphonate breakdown. I swim in Winnipeg's rivers and Manitoba's lakes.",
+   "hello": "Hey, I'm Hyddy, a Hydrogenophaga! My name means hydrogen eater. But my genome shows other tricks. I eat sulfur, split animal waste and free locked-up nutrients. I swim in Manitoba's rivers and lakes.",
    "facts": [
-    "Thiosulfate is a sulfur compound; my Sox enzymes pull electrons from it to make energy.",
-    "Urease splits urea, a waste product of animals, into ammonia I can use as nitrogen.",
-    "Phosphonates have a tough carbon-phosphorus bond; I have enzymes to break it and free the phosphorus.",
+    "Some sulfur stuff in water holds energy, and my enzymes pull that energy out.",
+    "I have an enzyme that splits a waste made by animals into ammonia, which I use as food.",
+    "Some nutrients are locked in tough chemical bonds; I have enzymes to break them and set the phosphorus free.",
     "About 77 percent of my genome was recovered, so my hydrogen-eating genes may simply be missing."
    ],
    "traits": [
-    "\ud83c\udf00 Polar flagellum",
-    "\ud83d\udfe1 Sox sulfur oxidation",
-    "\ud83d\udca7 Urease enzyme",
-    "\ud83d\udd17 Phosphonate breaker",
-    "\ud83e\udda0 Prophage passenger",
+    "\ud83c\udf00 Flagellum on one end",
+    "\ud83d\udfe1 Gets energy from sulfur",
+    "\ud83d\udca7 Splits animal waste",
+    "\ud83d\udd17 Frees locked nutrients",
+    "\ud83e\udda0 Old virus passenger",
     "\ud83c\udfd9\ufe0f Rivers and lakes"
    ],
    "genomeMb": 2.2,
@@ -6156,13 +6155,13 @@ window.MM_REAL = {
    "facts": [
     "Budding means a small new cell grows out of the mother cell, unlike the splitting most bacteria do.",
     "My genome has 7 biosynthetic gene clusters, groups of genes that work together to build special chemicals.",
-    "A xanthorhodopsin is a coloured protein that pumps protons using light, giving me a little extra energy.",
+    "My light pump is a colored protein that uses light to push out tiny charged bits, giving me extra energy.",
     "Only about 0.16% of cells in the Manitoba Lakes samples are me, so I am rare."
    ],
    "traits": [
     "\ud83e\udee7 Budding relatives",
     "\ud83c\udf00 Flagellum genes",
-    "\ud83c\udf08 Xanthorhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83e\uddea 7 chemical recipe clusters",
     "\ud83d\udee1\ufe0f Antioxidant enzymes"
    ],
@@ -6197,19 +6196,19 @@ window.MM_REAL = {
    "color": "#edab62",
    "mag": "dastool-lorbin_046",
    "lineage": "d__Bacteria;p__Armatimonadota;c__Fimbriimonadia;o__Fimbriimonadales;f__Fimbriimonadaceae;g__Fimbriimonas;s__",
-   "hello": "Hey, I'm Note, a Fimbriimonas from a little-known phylum called Armatimonadota. I have a flagellum, a sense of smell for chemicals, a fringe of pili, and enzymes for breaking down plant fibres.",
+   "hello": "Hey, I'm Note, a Fimbriimonas from Armatimonadota, a little-known group. I have a flagellum and I can smell chemicals. I have a fringe of tiny hairs and enzymes that break down plant fibres.",
    "facts": [
-    "Chemotaxis means swimming toward or away from chemicals. I have all 6 chemotaxis marker genes the game checks.",
-    "My genome includes cellulase and xylan enzymes that break down tough plant fibres, so I am a decomposer.",
-    "Pili, also called fimbriae, are thin hairs that help cells stick to surfaces and even crawl.",
-    "My phylum, Armatimonadota, was known only from DNA until scientists finally grew a member in the lab."
+    "I swim toward or away from chemicals. I have all 6 smell-and-steer genes the game checks.",
+    "My genome has enzymes that break down tough plant fibres, so I am a decomposer.",
+    "My tiny hairs help me stick to surfaces and even crawl.",
+    "My group, Armatimonadota, was known only from DNA until scientists finally grew a member in the lab."
    ],
    "traits": [
-    "\ud83d\udc87 About 54 pili genes",
-    "\ud83d\udc43 Chemotaxis: smells food",
+    "\ud83d\udc87 About 54 tiny-hair genes",
+    "\ud83d\udc43 Swims toward food",
     "\ud83c\udf00 Complete flagellum kit",
     "\ud83c\udf08 Light pump protein",
-    "\ud83c\udf3e Cellulose and xylan eater",
+    "\ud83c\udf3e Plant-fibre eater",
     "\u267b\ufe0f Protein recycler"
    ],
    "genomeMb": 2.8,
@@ -6244,10 +6243,10 @@ window.MM_REAL = {
    "color": "#673df4",
    "mag": "dastool-lorbin_328_sub",
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMII01;g__OMII01;s__",
-   "hello": "Hi, I'm Teko! My phylum includes bacteria that hunt other bacteria. I swim with a flagellum, but scientists don't know yet what I eat. Want to help solve my mystery?",
+   "hello": "Hi, I'm Teko! My big family group includes bacteria that hunt other bacteria. I swim with a flagellum, but scientists don't know yet what I eat. Want to help solve my mystery?",
    "facts": [
-    "I have genes for a flagellum, a spinning whip-like tail that pushes a cell through water.",
-    "My phylum, Bdellovibrionota, includes Bdellovibrio, which drills into other bacteria and eats them from the inside.",
+    "I have genes for a flagellum, a spinning tail that pushes me through water.",
+    "My cousin Bdellovibrio drills into other bacteria and eats them from the inside.",
     "Scientists have only found about 60% of my genome, so my story has missing chapters.",
     "Almost 90% of my genes make proteins nobody has studied yet."
    ],
@@ -6283,16 +6282,16 @@ window.MM_REAL = {
    "color": "#6bed62",
    "mag": "dastool-lorbin_412",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__",
-   "hello": "Hello! I'm Kiko, a Pollutibacter. My name sounds like pollution, but I'm a recycler. I glide on surfaces and use a proteorhodopsin to catch light energy.",
+   "hello": "Hello! I'm Kiko, a Pollutibacter. My name sounds like pollution, but I'm a recycler. I glide on surfaces and catch light energy with a special protein.",
    "facts": [
-    "Proteorhodopsin is a light-catching protein that pumps protons out of my cell, like a tiny solar-powered pump.",
-    "I glide using Gld proteins, a common Bacteroidota trick instead of a flagellum.",
-    "Many of my enzymes target 'host glycans', the sugar coats on other cells.",
-    "Only about half my genome was recovered, so some of my genes are still missing from the picture."
+    "My light-catching protein pumps tiny charged bits out of my cell. It works like a solar-powered pump.",
+    "I glide using special proteins instead of a flagellum, a spinning tail.",
+    "Many of my enzymes cut the sugar coats on other cells.",
+    "Only about half my genome was found, so some genes are still missing."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\u2600\ufe0f Proteorhodopsin",
+    "\ud83d\udef7 Glides, no tail",
+    "\u2600\ufe0f Light-catching pump",
     "\ud83c\udf6c Sugar-coat recycler",
     "\ud83e\udd69 Lots of protein snips",
     "\ud83d\uddfa\ufe0f Genome ~53% found"
@@ -6325,20 +6324,20 @@ window.MM_REAL = {
    "color": "#ed6293",
    "mag": "dastool-lorbin_146",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Gloeocapsaceae;g__Gloeocapsa;s__",
-   "hello": "Hi, I'm Gloeoci, a Gloeocapsa cyanobacterium. I do photosynthesis with blue-green pigments, keep time with a circadian clock, and my relatives wrap their cell groups in jelly. Ask me about making oxygen!",
+   "hello": "Hi, I'm Gloeoci, a Gloeocapsa, one of the cyanobacteria. I do photosynthesis with blue-green colours. I keep time with a daily clock. Ask me about making oxygen!",
    "facts": [
-    "Photosynthesis means using light to turn carbon dioxide and water into sugar, releasing oxygen; my genome has a complete photosystem II for splitting water.",
-    "Phycobilisomes are light-catching antennas made of blue pigments, which give cyanobacteria their blue-green colour.",
-    "My KaiA, KaiB and KaiC proteins form a 24-hour circadian clock, so I can prepare for sunrise before it comes.",
-    "My relatives live in small groups held together by layers of jelly, a sheath made of sugars."
+    "Photosynthesis means using light to turn carbon dioxide and water into sugar. My genome has all the parts for splitting water and releasing oxygen.",
+    "Tiny antennas made of blue colours catch light for me. They give cyanobacteria their blue-green colour.",
+    "Three of my proteins work together as a 24-hour clock. So I get ready for sunrise before it comes.",
+    "My relatives live in small groups held together by layers of jelly made of sugars."
    ],
    "traits": [
-    "\ud83c\udf3f photosynthesis",
-    "\ud83d\udd35 blue phycocyanin",
-    "\u23f0 KaiABC clock",
-    "\ud83d\udee1\ufe0f CRISPR defence",
-    "\ud83c\udf6e jelly-coated cousins",
-    "\ud83e\uddea can sense nitrate"
+    "\ud83c\udf3f Photosynthesis",
+    "\ud83d\udd35 Blue light catchers",
+    "\u23f0 24-hour clock",
+    "\ud83d\udee1\ufe0f Virus defence",
+    "\ud83c\udf6e Jelly-coated cousins",
+    "\ud83e\uddea Can sense nitrate"
    ],
    "genomeMb": 2.6,
    "morph": "coccus",
@@ -6369,17 +6368,17 @@ window.MM_REAL = {
    "color": "#3db3f4",
    "mag": "dastool-metabat_8400_sub",
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMII01;g__OMII01;s__",
-   "hello": "Hey, I'm Rota from a group so new it only has code names. I swim with a flagellum, catch light with a rhodopsin, and most of my genes are a mystery.",
+   "hello": "Hey, I'm Rota from a group so new it only has code names. I swim with a flagellum, catch light with a pump, and most of my genes are a mystery.",
    "facts": [
     "Out of 3,970 genes, 3,479 have no known job, so I'm one of the biggest puzzles in the game.",
-    "A xanthorhodopsin is a light-powered pump that gives me extra energy without photosynthesis.",
+    "My light-powered pump gives me extra energy without photosynthesis.",
     "My distant relatives in Bdellovibrionota include Bdellovibrio, which hunts other bacteria, but nobody knows if I hunt.",
     "I have a near-complete flagellum, so I can swim toward or away from things."
    ],
    "traits": [
     "\ud83c\udf00 flagellum swimmer",
     "\u2753 88% unknown genes",
-    "\ud83c\udf08 xanthorhodopsin",
+    "\ud83c\udf08 light-powered pump",
     "\ud83c\udff7\ufe0f code-name family",
     "\ud83c\udff9 hunter cousins?"
    ],
@@ -6411,20 +6410,20 @@ window.MM_REAL = {
    "color": "#e4ed62",
    "mag": "dastool-comebin_4689",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__",
-   "hello": "Hey, I'm Zaju, a gliding bacterium from Manitoba lakes. I break down chitin from crustacean shells and use a light pump for extra energy. Ask me about recycling shells!",
+   "hello": "Hey, I'm Zaju, a gliding bacterium from Manitoba lakes. I break down the hard shells of tiny water animals and use a light pump for extra energy. Ask me about recycling shells!",
    "facts": [
-    "Chitin is the hard material in the shells of tiny crustaceans like water fleas. I have chitinase, an enzyme that breaks it into sugars I can eat.",
-    "Proteorhodopsin is a light-driven pump that helps me make energy, even though I don't do photosynthesis.",
+    "Water fleas and other tiny animals have hard shells. I have an enzyme that breaks that shell stuff into sugars I can eat.",
+    "My light-driven pump helps me make energy, even though I don't do photosynthesis.",
     "Quorum quenching means breaking down the chemical messages bacteria use to sense their neighbours.",
     "I am uncommon: in the Manitoba Lakes slide I am about 0.14% of cells, ranking 95 of 120."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83e\udd90 chitinase enzymes",
-    "\u2600\ufe0f proteorhodopsin pump",
+    "\ud83d\udef7 glides, no tail",
+    "\ud83e\udd90 shell-eating enzymes",
+    "\u2600\ufe0f light-powered pump",
     "\ud83e\udd2b quorum quenching",
     "\ud83d\udee1\ufe0f mercury resistance",
-    "\ud83d\udfe0 carotenoid pigment"
+    "\ud83d\udfe0 orange pigment"
    ],
    "genomeMb": 2.1,
    "morph": "rod",
@@ -6456,15 +6455,15 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp945877235",
    "hello": "Hello! I'm Pino, a rod-shaped bacterium that breathes oxygen but also catches light with a purple pigment. I'm a rare member of the Manitoba Lakes water community.",
    "facts": [
-    "I make bacteriochlorophyll, a purple-ish cousin of the green chlorophyll in plants, so light gives me extra energy.",
+    "I make a purple-ish cousin of the green chlorophyll in plants, so light gives me extra energy.",
     "Unlike plant photosynthesis, my light trick does not release oxygen. I still breathe oxygen like you do.",
-    "I can break carbon-phosphorus bonds (phosphonates) to get phosphorus, a nutrient that is scarce in many lakes.",
-    "I store phosphate as polyphosphate, long chains like a battery and pantry in one."
+    "I can pull phosphorus out of tough bonds with carbon. It is a nutrient that is scarce in many lakes.",
+    "I store phosphate in long chains, like a battery and pantry in one."
    ],
    "traits": [
     "\ud83d\udfe3 Purple light catcher",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Chemotaxis sniffing",
+    "\ud83d\udc43 Sniffs out food",
     "\ud83e\uddea Breaks tough phosphorus",
     "\ud83d\udfe1 Sulfur snacker",
     "\ud83e\udd6b Phosphate pantry"
@@ -6500,15 +6499,15 @@ window.MM_REAL = {
    "color": "#3df495",
    "mag": "dastool-vamb_691",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp018402635",
-   "hello": "Hello! I'm Tako, a Hahnella that breathes oxygen but also catches light with bacteriochlorophyll. I carry RuBisCO, the same enzyme plants use to turn carbon dioxide into sugar.",
+   "hello": "Hello! I'm Tako, a Hahnella that breathes oxygen but also catches light with a purple pigment. I carry RuBisCO, the same enzyme plants use to turn carbon dioxide into sugar.",
    "facts": [
     "RuBisCO is the enzyme plants use to fix carbon, meaning turning carbon dioxide gas into sugar. I have it too.",
-    "My light-catching is anoxygenic: unlike plants, I don't release oxygen.",
-    "I can get energy by oxidizing sulfur compounds such as thiosulfate, using Sox enzymes.",
-    "I have a flagellum but no chemotaxis genes were found, so I may swim without sensing food direction."
+    "My way of catching light is different from plants: I don't release oxygen.",
+    "I can get energy by pulling power out of sulfur stuff dissolved in the water.",
+    "I have a flagellum, a whip-like tail, but no genes for steering toward food were found."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light catcher",
     "\ud83c\udf31 RuBisCO carbon fixer",
     "\ud83d\udc9b Sulfur energy",
     "\ud83e\uddea Phosphonate breaker",
@@ -6544,20 +6543,20 @@ window.MM_REAL = {
    "color": "#ed7d62",
    "mag": "dastool-comebin_4473",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Usitatibacteraceae;g__UKL13-2;s__UKL13-2 sp001602455",
-   "hello": "Hello, I'm Mate from Manitoba lakes! I swim with a flagellum, steer by chemotaxis, and carry genes for a purple light-catching pigment. Only part of my genome was found, so I'm a puzzle.",
+   "hello": "Hello, I'm Mate from Manitoba lakes! I swim with a flagellum, steer toward food, and carry genes for a purple light-catching pigment. Only part of my genome was found, so I'm a puzzle.",
    "facts": [
-    "Chemotaxis means sensing chemicals and swimming toward food or away from danger, using my flagellum as a propeller.",
-    "I carry genes for bacteriochlorophyll, a light-catching pigment that does not release oxygen, so I may use light as a bonus energy source.",
-    "I have a C-P lyase, an enzyme set that breaks tough carbon-phosphorus bonds to get phosphorus, a nutrient that limits lake life.",
+    "I sense chemicals and swim toward food or away from danger, using my flagellum as a propeller.",
+    "I carry genes for a purple light-catching pigment that makes no oxygen. I may use light as a bonus energy source.",
+    "My enzymes can break tough carbon bonds to free phosphorus, a nutrient that limits lake life.",
     "I have CRISPR, a gene memory system that helps me fight viruses."
    ],
    "traits": [
     "\ud83c\udf00 polar flagellum",
-    "\ud83d\udc43 chemotaxis steering",
-    "\ud83d\udfe3 bacteriochlorophyll genes",
-    "\ud83d\udd13 splits phosphonates",
+    "\ud83d\udc43 swims toward food",
+    "\ud83d\udfe3 purple pigment genes",
+    "\ud83d\udd13 phosphorus hunter",
     "\ud83d\udee1\ufe0f CRISPR defence",
-    "\ud83e\ude9d type IV pili"
+    "\ud83e\ude9d tiny sticky hairs"
    ],
    "genomeMb": 2.3,
    "morph": "rod",
@@ -6592,13 +6591,13 @@ window.MM_REAL = {
    "hello": "Hey, I'm Bosu, a Verrucomicrobium from Manitoba lakes. I can't swim, but I carry a big set of enzymes, chemical scissors, for chopping up plant and algae sugars.",
    "facts": [
     "I am a decomposer: I break down big sugar molecules from dead plants and algae so nutrients go back into the lake.",
-    "Enzymes are proteins that speed up chemical reactions. My genome has dozens that cut sugar chains like pectin and xylan.",
-    "Pili are thin hair-like threads on my surface. I may use them to stick to bits of plant material.",
+    "Enzymes are proteins that speed up chemical reactions. My genome has dozens that cut sugar chains like pectin.",
+    "Thin hair-like threads cover my surface. I may use them to stick to bits of plant material.",
     "My genus is so new to science that it only has a code name, JAGRPD01."
    ],
    "traits": [
     "\ud83d\udfe0 Round, no flagellum",
-    "\ud83e\ude9d Pili to grab surfaces",
+    "\ud83e\ude9d Hairs grab surfaces",
     "\u2702\ufe0f Sugar-chopping enzymes",
     "\u267b\ufe0f Decomposer helper",
     "\ud83d\udee1\ufe0f CRISPR memory system",
@@ -6630,7 +6629,7 @@ window.MM_REAL = {
    "color": "#85f43d",
    "mag": "dastool-metabat_9881",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__RUG11792;f__;g__;s__",
-   "hello": "Hello, I'm Mite, an alphaproteobacterium from Manitoba lakes. Only about 55% of my genome was recovered, so I'm a mystery even to scientists. Want to help me solve it?",
+   "hello": "Hello, I'm Mite, a tiny living thing from Manitoba lakes. Only about 55% of my genome was recovered, so I'm a mystery even to scientists. Want to help me solve it?",
    "facts": [
     "A genome is all of an organism's DNA instructions; only about 55% of mine was put together from the samples.",
     "About 765 of my 893 found genes have no known job yet.",
@@ -6708,17 +6707,17 @@ window.MM_REAL = {
    "color": "#62eaed",
    "mag": "dastool-comebin_3341",
    "lineage": "d__Bacteria;p__Patescibacteriota;c__Minisyncoccia;o__SW-4-49-11;f__SW-4-49-11;g__CALRBF01;s__",
-   "hello": "Hi, I'm Bori, an ultra-small bacterium from Manitoba lakes. I likely attach to other microbes for food, using lots of pili, and almost all my genes are a mystery.",
+   "hello": "Hi, I'm Bori, a very small bacterium from Manitoba lakes. I likely attach to other microbes for food, using lots of tiny hairs, and almost all my genes are a mystery.",
    "facts": [
     "My relatives are ultra-small bacteria that likely attach to other cells and take nutrients they can't make.",
-    "I have 26 genes for pili, thin hair-like structures that can grab onto surfaces or other cells.",
+    "I have 26 genes for thin hairs that can grab onto surfaces or other cells.",
     "Heliorhodopsin is a light-catching protein whose job is still unknown, maybe sensing light.",
     "About 94% of my proteins don't match anything scientists understand yet."
    ],
    "traits": [
     "\ud83e\udd17 Lives on other microbes",
     "\ud83e\udd0f Ultra-small cell",
-    "\ud83e\ude9d 26 pili genes",
+    "\ud83e\ude9d 26 genes for hairs",
     "\u2600\ufe0f Heliorhodopsin",
     "\u2753 94% mystery genes",
     "\ud83c\udf6c Ferments sugars"
@@ -6759,7 +6758,7 @@ window.MM_REAL = {
     "My family often lives near algae, eating the proteins and sugars algae release."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83c\udf08 Light-powered pump",
     "\u2702\ufe0f Protein recycler",
     "\ud83e\uddf9 Algae cleanup crew",
@@ -6795,10 +6794,10 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bdellovibrionota_C;c__UBA2361;o__UBA2361;f__OMII01;g__OMII01;s__",
    "hello": "Hey, I'm Gopi, a fast swimmer from Manitoba lakes. I have all my flagellum genes but hardly any steering genes. My family is so unknown it only has code names!",
    "facts": [
-    "My genome has all 10 flagellum markers and six flagellin genes, the protein that builds the whip-like tail that pushes me through water.",
-    "Chemotaxis means steering toward food by sensing chemicals; I have only one of six steering markers, so I may swim without much direction.",
-    "I have pectate lyases, enzymes that cut pectin, a jelly-like sugar in plant and algae cell walls, so I help break down plant material.",
-    "Some cousins in my wider phylum, Bdellovibrionota, hunt other bacteria, but my class is too unstudied to know if I do."
+    "My genome has all 10 flagellum markers. Six genes make the protein that builds my whip-like tail.",
+    "Steering toward food means sensing chemicals. I have only one of six steering markers, so I may not steer much.",
+    "My enzymes cut pectin, a jelly-like sugar in plant and algae cell walls. This helps break down plant material.",
+    "Some cousins in my wider group, Bdellovibrionota, hunt other bacteria. Nobody knows yet if my class hunts too."
    ],
    "traits": [
     "\ud83c\udf00 complete flagellum",
@@ -6836,18 +6835,18 @@ window.MM_REAL = {
    "color": "#62ed77",
    "mag": "dastool-lorbin_092",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__SXXK01;s__",
-   "hello": "I'm Zaha, a rare planctomycete in Manitoba lakes and Winnipeg's rivers. I cling to particles with pili and break down sugar chains from algae and plants. When oxygen runs low, I switch to fermenting.",
+   "hello": "I'm Zaha, a rare budding microbe in Manitoba lakes and Winnipeg's rivers. I cling to bits with tiny hairs and break down sugar chains from algae and plants. When oxygen runs low, I switch to fermenting.",
    "facts": [
-    "Pili are thin hair-like fibres on my surface; I have about 35 pilus-related genes, which help me attach to particles and surfaces.",
-    "I can respire with oxygen, but I also have genes to ferment, which means making energy from sugar without oxygen, producing lactate.",
-    "I break down pectin and other polysaccharides, long chains of sugar from plants and algae.",
+    "I have about 35 genes for thin hairs on my surface. They help me stick to bits and surfaces.",
+    "I can use oxygen. I also have genes to make energy from sugar without oxygen.",
+    "I break down pectin and other long chains of sugar from plants and algae.",
     "My family, Planctomycetaceae, usually reproduces by budding a new cell from one end instead of splitting in half."
    ],
    "traits": [
-    "\ud83e\ude9d Lots of pili",
-    "\ud83c\udf6c Polysaccharide eater",
+    "\ud83e\ude9d Lots of tiny hairs",
+    "\ud83c\udf6c Sugar-chain eater",
     "\ud83d\udd04 Breathes or ferments",
-    "\ud83d\udc43 Chemotaxis genes",
+    "\ud83d\udc43 Swims toward food",
     "\ud83e\udee7 Budding family",
     "\ud83e\uddec CRISPR defence"
    ],
@@ -6882,13 +6881,13 @@ window.MM_REAL = {
    "hello": "I'm Vigo, a rare swimmer in Manitoba lakes. I belong to a branch of the cyanobacteria family tree that lost photosynthesis. No sunshine needed, I find my food instead!",
    "facts": [
     "I am related to cyanobacteria, which make oxygen by photosynthesis, but I have no photosynthesis genes, so I must eat other material.",
-    "I swim with a flagellum, a spinning whip-like tail, and use chemotaxis, which means sensing chemicals, to steer toward food.",
+    "I swim with a flagellum, a spinning whip-like tail. I sense food in the water and steer toward it.",
     "My class is named after Vampirovibrio, a relative that attaches to green algae and feeds on them.",
     "I have CRISPR, a kind of genetic memory that helps me recognise and cut up viruses."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Chemotaxis",
+    "\ud83d\udc43 Swims toward food",
     "\ud83c\udf3f Non-green cyanobacterium",
     "\ud83e\udd87 Vampirovibrionia",
     "\ud83d\udee1\ufe0f CRISPR defence"
@@ -6920,17 +6919,17 @@ window.MM_REAL = {
    "color": "#629fed",
    "mag": "dastool-comebin_6288",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__Pollutibacter sp041167815",
-   "hello": "Hello, I'm Tapi, a Pollutibacter. I glide over surfaces and break down tough plant and algae sugars like pectin and xylan. I also use a light-driven pump for bonus energy.",
+   "hello": "Hello, I'm Tapi, a Pollutibacter. I glide over surfaces and break down tough plant and algae sugars like pectin. I also use a light-driven pump for bonus energy.",
    "facts": [
     "Pectin is the jelly-like glue in plant cell walls; I have 24 enzyme genes linked to breaking it down.",
     "Decomposers break dead material into simpler substances that other living things can reuse.",
-    "Proteorhodopsin is a light-catching protein that pumps protons, a little like a solar-powered battery charger.",
+    "My light pump is a protein that pushes charged particles out. It works a little like a solar-powered battery charger.",
     "I am uncommon: about 0.27% of cells on the Prairie Bloom Lakes slide."
    ],
    "traits": [
     "\ud83c\udf50 pectin specialist",
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-powered pump",
     "\u267b\ufe0f decomposer",
     "\ud83e\uddea mystery molecules"
    ],
@@ -6965,13 +6964,13 @@ window.MM_REAL = {
    "hello": "Hi, I'm Goza, a gliding bacterium in the Bacteroidota group. No flagellum for me: I slide along surfaces. I break down proteins and sugars left over from other living things.",
    "facts": [
     "Gliding means moving over a surface without a flagellum, using motor proteins in the cell's outer layers.",
-    "I'm a decomposer: my peptidases and glycoside hydrolases cut proteins and sugars into pieces small enough to absorb.",
-    "I have a rhodopsin gene, a protein that may use light to help power my cell.",
+    "I'm a decomposer: my enzymes, helper proteins, cut proteins and sugars into pieces small enough to absorb.",
+    "I have a gene for a light-catching protein that may help power my cell.",
     "I'm one of the rarer microbes in my slide, ranked 109 out of 120 by abundance."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf56 Protein-cutting enzymes",
     "\ud83c\udf6c Sugar-cutting enzymes",
     "\ud83e\udd2b Rare in my lakes",
@@ -7008,15 +7007,15 @@ window.MM_REAL = {
    "hello": "Hey, I'm Zavi, a gliding bacterium living in the water of the game's Manitoba Lakes slide. I slide on surfaces and chop up big sugar molecules from plants and algae.",
    "facts": [
     "I move by gliding: proteins in my outer layer run like a tiny conveyor belt, so I slide without a flagellum (whip-like tail).",
-    "I have enzymes called CAZymes that cut big carbohydrates like pectin and starch into small sugars I can eat.",
-    "My rhodopsin is a protein that uses light to help power my cell, like a mini solar charger.",
+    "My enzymes, proteins that cut things, chop big sugar chains like starch into small sugars I can eat.",
+    "I have a protein that uses light to help power my cell, like a mini solar charger.",
     "I am a decomposer, breaking down leftovers from plants and algae so their nutrients get reused."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udf6c Pectin and starch eater",
     "\ud83c\udf08 Light-powered pump",
-    "\ud83e\udde1 Carotenoid pigment",
+    "\ud83e\udde1 Orange sunscreen",
     "\u267b\ufe0f Decomposer",
     "\ud83c\udfde\ufe0f Northern lakes"
    ],
@@ -7048,16 +7047,16 @@ window.MM_REAL = {
    "color": "#62edc2",
    "mag": "dastool-lorbin_057",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__",
-   "hello": "Hey, I'm Miri, an Aquiluna from Winnipeg's rivers and Manitoba lakes. I have a small streamlined genome and two light-catching rhodopsins.",
+   "hello": "Hey, I'm Miri, an Aquiluna from Winnipeg's rivers and Manitoba lakes. I have a small streamlined genome and two light-catching proteins.",
    "facts": [
     "My genome is about 1.1 million DNA letters, small and streamlined, with few extra genes.",
     "My genome was assembled into only two pieces, thanks to long DNA reads.",
-    "I have two rhodopsins; one is a heliorhodopsin, a light-sensing protein whose job is not yet understood.",
+    "I have two light-catching proteins. One is a light sensor whose job is not yet understood.",
     "I eat starch and small molecules dissolved in the water."
    ],
    "traits": [
     "\ud83e\udd0f Streamlined genome",
-    "\ud83c\udf08 Two rhodopsins",
+    "\ud83c\udf08 Two light proteins",
     "\ud83c\udf43 Drifter",
     "\ud83c\udfd9\ufe0f Winnipeg rivers",
     "\ud83c\udf5e Starch eater",
@@ -7093,14 +7092,14 @@ window.MM_REAL = {
    "facts": [
     "Like us, I can breathe oxygen, but when it runs low I can use nitrate instead, a trick called anaerobic respiration.",
     "I store extra carbon as PHB, a natural plastic that people study for making biodegradable plastics.",
-    "I have a full set of Sox genes, which let me get energy by oxidizing sulfur compounds like thiosulfate.",
-    "I can split phosphonates, a less common form of phosphorus, when phosphate is scarce."
+    "I have a full set of Sox genes. They let me get energy from sulfur stuff in the water.",
+    "When my usual phosphorus food runs low, I can split a rarer, tougher kind to get it."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
     "\ud83e\udec1 Oxygen or nitrate",
     "\ud83e\udd6b PHB food storage",
-    "\ud83d\udfe1 Thiosulfate oxidizer",
+    "\ud83d\udfe1 Sulfur eater",
     "\ud83d\udd0d Rare in lakes"
    ],
    "genomeMb": 2.6,
@@ -7130,20 +7129,20 @@ window.MM_REAL = {
    "color": "#503df4",
    "mag": "dastool-comebin_6518_sub",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp039799865",
-   "hello": "Hey, I'm Sulu, an Aquiluna bacterium from Manitoba lakes and Winnipeg's rivers. My genome is streamlined and I use actinorhodopsin for light energy. Ask me why small genomes can be a winning strategy!",
+   "hello": "Hey, I'm Sulu, an Aquiluna bacterium from Manitoba lakes and Winnipeg's rivers. My genome is streamlined and I use a light-powered pump for energy. Ask me why small genomes can be a winning strategy!",
    "facts": [
     "My genome is only about 1.3 million base pairs, among the smallest in the game; small genomes are cheaper to copy when food is scarce.",
-    "Actinorhodopsin is a membrane protein that uses light to pump protons, making bonus energy without photosynthesis.",
-    "I import thiamine (vitamin B1) and biotin with transporters, suggesting I take some vitamins from neighbouring microbes instead of making them.",
-    "I have enzymes for starch-like sugars and fructans, so I feed on sugars that algae and plants release."
+    "My light pump is a protein in my membrane. It uses light to make bonus energy, without photosynthesis.",
+    "I import two vitamins, including B1, instead of making them. I probably take them from neighbouring microbes.",
+    "I have enzymes for starch-like sugars and other sugar chains. So I feed on sugars that algae and plants release."
    ],
    "traits": [
-    "\u2600\ufe0f actinorhodopsin pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf92 streamlined genome",
     "\ud83c\udf43 no flagellum",
     "\ud83c\udf6c starch and sugar eater",
     "\ud83e\udd1d borrows vitamins",
-    "\ud83c\udf08 carotenoid pigment"
+    "\ud83c\udf08 Colourful pigment"
    ],
    "genomeMb": 1.3,
    "morph": "vibrio",
@@ -7174,17 +7173,17 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_D;g__Pernthalerella;s__Pernthalerella sp041176585",
    "hello": "Hi, I'm Piri! I'm a bacterium with a whole toolbox for sunlight: a light-powered pump, pigments that catch light, and genes to grab carbon dioxide. But I eat food too!",
    "facts": [
-    "I have a rhodopsin, a light-powered pump in my membrane that helps make energy from sunlight without making oxygen.",
-    "I also have genes for bacteriochlorophyll, a cousin of the green chlorophyll in plants, plus light-catching antenna proteins.",
-    "Unlike plants, I mostly still eat organic food, so I am a mixer of two lifestyles.",
-    "I live in the Manitoba Lakes slide's water, which pools 41 samples from Ebb & Flow Lake to Split Lake, but only about 1 in 1,000 cells there is me."
+    "I have a light-powered pump in my outer skin. It helps make energy from sunlight without making oxygen.",
+    "I also have genes for a cousin of the green colour in plants, plus light-catching antenna proteins.",
+    "Unlike plants, I mostly still eat food from the lake, so I am a mixer of two lifestyles.",
+    "I live in the Manitoba Lakes slide's water, pooled from Ebb & Flow Lake to Split Lake. Only about 1 in 1,000 cells there is me."
    ],
    "traits": [
     "\ud83c\udf08 Light-powered pump",
     "\u2600\ufe0f Light-catching pigment",
     "\ud83c\udf00 Flagellum swimmer",
     "\ud83c\udf3f Carbon-grabbing RuBisCO",
-    "\ud83e\udde1 Carotenoid colours"
+    "\ud83e\udde1 Orange sunscreen colours"
    ],
    "genomeMb": 2.8,
    "morph": "rod",
@@ -7216,7 +7215,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rickettsiales;f__Midichloriaceae;g__JALQUO01;s__",
    "hello": "Hello! I'm Haki, a Rickettsiales bacterium. My relatives live inside other cells, often single-celled protists. My genome is so small that I must borrow food and energy from my host.",
    "facts": [
-    "An endosymbiont lives inside another organism's cells. My relatives live inside protists, ticks and other hosts.",
+    "My relatives live inside the cells of other living things, such as ticks and one-celled hunters.",
     "I kept genes for breathing (Complex I and III), but lost genes for glycolysis and making many building blocks.",
     "Odd for an inside guest: I carry some flagellum genes, like my relative Midichloria does.",
     "I am one of the rarest microbes on the Manitoba Lakes slide, about 0.08% of cells."
@@ -7253,18 +7252,18 @@ window.MM_REAL = {
    "color": "#3dcbf4",
    "mag": "dastool-lorbin_135",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__Pollutibacter sp044353505",
-   "hello": "I'm Luno, a rare gliding bacterium from Manitoba lakes. I use enzymes like sugar scissors to break down complex sugars, and I have a light-catching protein called rhodopsin.",
+   "hello": "I'm Luno, a rare gliding bacterium from Manitoba lakes. My enzymes work like sugar scissors. I also carry a protein that catches light.",
    "facts": [
-    "I glide on surfaces using motor proteins in my outer layers, with no flagellum, the whip-like tail many bacteria use.",
-    "Rhodopsin is a light-sensitive protein, related to one in your eyes; in bacteria it can pump protons to help make energy.",
-    "I have many enzymes that cut decorations such as fucose off complex sugar chains made by algae and other organisms.",
-    "I carry pumps that push out arsenic, heavy metals and the antibiotic tetracycline."
+    "I glide on surfaces using tiny motors in my outer layer. I have no flagellum, the whip-like tail many bacteria use.",
+    "My light catcher is a protein, a bit like one in your eyes. It pumps tiny charged bits to help make energy.",
+    "My enzymes snip small sugar decorations off long sugar chains made by algae and other living things.",
+    "I carry pumps that push out poisons like arsenic and heavy metals. Another pump pushes out an antibiotic, a germ-killing drug."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\u2702\ufe0f Sugar-snipping enzymes",
-    "\ud83c\udf08 Rhodopsin",
-    "\ud83d\udfe0 Carotenoid pigments",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83d\udfe0 Orange colours",
     "\ud83d\udee1\ufe0f Metal pumps",
     "\ud83d\udc8e Rarest on the slide"
    ],
@@ -7307,18 +7306,18 @@ window.MM_REAL = {
     "I have a rhodopsin, a protein that uses light to power my cell, a cousin of the light sensors in your eyes."
    ],
    "nickname": "Pixel",
-   "hello": "I'm Pixel, an acI bacterium, one of the most common cells in fresh water. In Winnipeg's rivers I'm the 4th most abundant microbe. I drift, use actinorhodopsin to harvest light, and live on tiny scraps of food.",
+   "hello": "I'm Pixel, an acI bacterium, one of the most common cells in fresh water. In Winnipeg's rivers I'm the 4th most abundant microbe. I drift, use a light pump to harvest light, and live on tiny scraps of food.",
    "traits": [
     "\u2728 3.1% of river cells",
-    "\ud83c\udf08 Actinorhodopsin pump",
-    "\ud83d\udfe1 Heliorhodopsin sensor",
+    "\ud83c\udf08 Light-driven pump",
+    "\ud83d\udfe1 Second light protein",
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83c\udf5e Starch and sugar eater",
     "\u2744\ufe0f Cold-shock proteins"
    ],
    "facts": [
-    "Actinorhodopsin is a light-driven pump: sunlight moves protons out of my cell, which helps me make ATP, my energy molecule.",
-    "I also carry heliorhodopsin, a different light-sensitive protein whose job is still being studied.",
+    "My light-driven pump moves protons out of my cell, which helps me make my energy molecule.",
+    "I also carry a different light-sensitive protein whose job is still being studied.",
     "My small, streamlined genome means I depend on neighbours for some nutrients, an example of interdependence in a food web.",
     "About 3 of every 100 cells in the pooled Winnipeg river water belong to me."
    ],
@@ -7334,17 +7333,17 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Verrucomicrobiaceae;g__Prosthecobacter;s__",
    "hello": "Hey, I'm Prosi, a Prosthecobacter! I'm about 3% of the cells in Winnipeg river water, ranking 5th. My big genome is packed with enzymes for slimy sugars and ten chemical factories.",
    "facts": [
-    "Pili are thin hairs on my surface; my genome has PilT, a motor that pulls pili back so I can twitch along surfaces.",
-    "Many of my enzymes target 'host glycans', the sugary coatings on other cells and slime, plus pectin from plants.",
-    "My relatives carry tubulin-like genes; tubulin builds the skeleton of cells with a nucleus, so finding it in bacteria surprised scientists.",
-    "I have ten biosynthetic gene clusters, sets of genes that build special chemicals, including one that may make a bromine-containing compound."
+    "I have thin hairs on my surface. A motor protein pulls them back so I can twitch along surfaces.",
+    "Many of my enzymes target the sugary coatings on other cells and slime, plus a jelly-like sugar from plants.",
+    "My relatives carry genes for a skeleton protein found in cells with a nucleus. Finding it in bacteria surprised scientists.",
+    "I have ten sets of genes that build special chemicals. One may make a chemical with bromine in it."
    ],
    "traits": [
     "\ud83c\udfc6 rank 5 of 136",
     "\ud83c\udf6f slime-sugar specialist",
-    "\ud83e\ude9d twitching pili",
+    "\ud83e\ude9d twitching hairs",
     "\ud83e\uddea 10 chemical gene clusters",
-    "\ud83e\uddb4 relatives have tubulin",
+    "\ud83e\uddb4 skeleton genes",
     "\ud83c\udf3f cuts plant pectin"
    ],
    "genomeMb": 5.4,
@@ -7373,18 +7372,18 @@ window.MM_REAL = {
    "color": "#3df47d",
    "mag": "dastool-metabat_6882",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__SXXK01;s__SXXK01 sp903924405",
-   "hello": "Hello! I'm Nugget, a planctomycete and one of the top ten microbes in Winnipeg's river water. I strip sugar coats off other cells and keep a CRISPR record of viruses.",
+   "hello": "Hello! I'm Nugget, one of the top ten microbes in Winnipeg's river water. I strip sugar coats off other cells and keep a CRISPR record of viruses.",
    "facts": [
     "I was about 2.3% of cells in the Winnipeg Rivers slide, the 6th most common of 136 microbes.",
-    "My CAZymes (carbohydrate-active enzymes) mainly cut sugar chains called glycans off other cells and particles.",
+    "My sugar-cutting enzymes mainly snip sugar chains off other cells and particles.",
     "I have CRISPR: a system that saves snippets of virus DNA, like mug shots, so I can fight them next time.",
     "My genome is large, with nearly 5,000 genes, and about 70% of them have no known job."
    ],
    "traits": [
     "\ud83c\udf0a Rank 6 in rivers",
-    "\ud83c\udf6c Sugar-coat stripper",
+    "\ud83c\udf6c Strips sugar coats",
     "\ud83e\udde0 CRISPR memory",
-    "\ud83e\ude9d 38 pilus genes",
+    "\ud83e\ude9d 38 sticky-hair genes",
     "\ud83e\udde9 Big 6.8 Mb genome"
    ],
    "genomeMb": 6.8,
@@ -7415,17 +7414,17 @@ window.MM_REAL = {
    "color": "#ed6b62",
    "mag": "dastool-comebin_2481",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Ignavibacteria;o__Kapaibacteriales;f__UBA2268;g__JBDNHS01;s__JBDNHS01 sp040383785",
-   "hello": "Hey, I'm Kiki! I'm the 7th most common microbe on the Winnipeg Rivers slide. I swim with a flagellum, steer toward food with chemotaxis, and use a rhodopsin light pump.",
+   "hello": "Hey, I'm Kiki! I'm the 7th most common microbe on the Winnipeg Rivers slide. I swim with a flagellum, steer toward food, and use a light-powered pump.",
    "facts": [
-    "Chemotaxis means sensing chemicals and swimming toward food or away from danger, like following a smell.",
-    "My rhodopsin is a light-powered pump that helps me make energy, a bit like a tiny solar panel.",
-    "I can't seem to make three amino acids (valine, leucine, isoleucine), so I probably get them from my surroundings.",
+    "I can sense chemicals and swim toward food or away from danger, like following a smell.",
+    "I have a light-powered pump protein that helps me make energy, a bit like a tiny solar panel.",
+    "I can't seem to make three protein building blocks, so I probably get them from my surroundings.",
     "I made up about 2.3% of cells in the Winnipeg Rivers slide's water, ranking 7th of 136."
    ],
    "traits": [
-    "\ud83d\udc43 Chemotaxis steering",
+    "\ud83d\udc43 Steers toward food",
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83e\udd1d Borrows amino acids",
     "\ud83c\udfc6 #7 in the rivers"
    ],
@@ -7469,9 +7468,9 @@ window.MM_REAL = {
    "traits": [
     "\ud83c\udf92 attaches to hosts",
     "\ud83d\udcda 880 genes only",
-    "\ud83e\ude9d pili for grabbing",
+    "\ud83e\ude9d hairs for grabbing",
     "\ud83d\udcc8 rank 9 of 136",
-    "\ud83d\udd2c candidate phyla"
+    "\ud83d\udd2c new branch of life"
    ],
    "genomeMb": 0.8,
    "morph": "tiny",
@@ -7502,13 +7501,13 @@ window.MM_REAL = {
    "hello": "Hey, I'm Peanut! I live in the Red and Assiniboine rivers in Winnipeg, where I'm one of the most common microbes. I drift, sip dissolved food and catch light energy.",
    "facts": [
     "I make up almost 2% of all cells on the Winnipeg Rivers slide, ranking 11th out of 136 microbes.",
-    "I have several rhodopsins, proteins that use light to help power my cell, like stacked solar panels.",
+    "I have several light-catching proteins that help power my cell, like stacked solar panels.",
     "I am a heterotroph, which means I get food by taking in organic molecules made by other living things.",
     "I have pumps that move metals like copper and zinc, which cells need in small amounts but which are toxic in large amounts."
    ],
    "traits": [
     "\ud83c\udfd9\ufe0f Winnipeg rivers",
-    "\ud83c\udf08 Several rhodopsins",
+    "\ud83c\udf08 Several light catchers",
     "\ud83c\udf43 Drifter, no flagellum",
     "\ud83e\udd47 Top 11 on river slide",
     "\ud83e\uddf2 Copper and zinc pumps",
@@ -7544,14 +7543,14 @@ window.MM_REAL = {
    "hello": "Hey, I'm Pip, a Verrucomicrobia bacterium. My big genome holds about 200 enzymes for cutting up complex sugars, so I'm a decomposer that recycles slime and plant bits in Winnipeg's rivers.",
    "facts": [
     "I am a decomposer: I break down complex sugars like pectin from plants and sticky coatings on cells, returning nutrients to the water.",
-    "I have all 6 chemotaxis marker genes, the cell's sense of smell, but no flagellum genes were found.",
-    "I have many pili, hair-like threads that can grab surfaces or pull a cell along.",
+    "I have all 6 marker genes for sensing food, a cell's sense of smell, but no flagellum genes were found.",
+    "I have many tiny hair-like threads that can grab surfaces or pull a cell along.",
     "I make up about 1.9% of cells on the Winnipeg Rivers slide, ranking 12th of 136 microbes."
    ],
    "traits": [
     "\u2702\ufe0f 200+ sugar enzymes",
-    "\ud83d\udc43 Full chemotaxis kit",
-    "\ud83e\ude9d Grabby pili",
+    "\ud83d\udc43 Full food-sniffing kit",
+    "\ud83e\ude9d Tiny grabbing hairs",
     "\ud83e\uddea Antibiotic-like genes",
     "\u267b\ufe0f River decomposer"
    ],
@@ -7596,8 +7595,8 @@ window.MM_REAL = {
    "nickname": "Moss",
    "hello": "Hey, I'm Moss, from the acI group, often the most common bacteria in fresh water. I'm in Winnipeg's top 15 river microbes. Ask me how I live with a tiny genome!",
    "traits": [
-    "\u2600\ufe0f bacteriorhodopsin pump",
-    "\ud83d\udca1 heliorhodopsin too",
+    "\u2600\ufe0f light-powered pump",
+    "\ud83d\udca1 mystery light sensor",
     "\ud83e\udd1d vitamin borrower",
     "\ud83c\udfd9\ufe0f rank 13 in WPG rivers",
     "\ud83c\udf5e eats starch sugars",
@@ -7605,7 +7604,7 @@ window.MM_REAL = {
    ],
    "facts": [
     "My group, called acI, is often the most numerous bacterium in lakes around the world.",
-    "I carry a rhodopsin, a light-powered pump that helps make energy, and a heliorhodopsin, a light protein whose job is still a puzzle.",
+    "I carry a light-powered pump that helps make energy. I also have a light protein whose job is still a puzzle.",
     "I seem to use vitamin B12 without making it, so I depend on neighbouring microbes. That is an example of how living things in a habitat depend on each other.",
     "In the Winnipeg Rivers slide I make up about 1.8% of cells, ranking 13 of 136 microbes."
    ],
@@ -7619,10 +7618,10 @@ window.MM_REAL = {
    "color": "#f4ab3d",
    "mag": "dastool-metabat_403",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylopumilus_A;s__Methylopumilus_A sp040383445",
-   "hello": "Hey, I'm Kernel, a Methylopumilus from the Red and Assiniboine rivers. I live on one-carbon molecules like methanol, using a tiny, streamlined genome.",
+   "hello": "Hey, I'm Kernel, a Methylopumilus from the Red and Assiniboine rivers. I live on molecules with just one carbon atom, and my genome is tiny and streamlined.",
    "facts": [
-    "My relatives eat methanol and methylamine, molecules with just one carbon atom, released when algae and plants grow and decay.",
-    "My genome has under one million base pairs, about a fifth the size of E. coli, so I am a 'streamlined' bacterium.",
+    "My relatives eat molecules with just one carbon atom, such as wood alcohol, released when algae and plants grow and decay.",
+    "My genome has under one million DNA letters, about a fifth the size of a common gut bacterium's, so I am a 'streamlined' bacterium.",
     "I have no flagellum genes, so I drift wherever the river water carries me.",
     "On the Winnipeg Rivers slide I am about 1.7% of all cells, rank 15 of 136, one of the commoner microbes there."
    ],
@@ -7658,10 +7657,10 @@ window.MM_REAL = {
    "color": "#8d62ed",
    "mag": "dastool-comebin_1113",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__JAFLCP01;s__JAFLCP01 sp032116775",
-   "hello": "Hey, I'm Button, a planctomycete from the Red and Assiniboine rivers. I reproduce by budding, and I'm a decomposer with a huge set of enzymes for breaking down algae and plant sugars.",
+   "hello": "Hey, I'm Button, a Planctomycetes bacterium from the Red and Assiniboine rivers. I reproduce by budding, and I'm a decomposer with a huge set of enzymes for breaking down algae and plant sugars.",
    "facts": [
     "Budding means I grow a small daughter cell on my side, unlike most bacteria that split in half.",
-    "I am a decomposer: my enzymes break down long sugar chains such as pectin and xylan from plants and algae.",
+    "I am a decomposer: my enzymes break down long sugar chains from the walls of plants and algae.",
     "CRISPR is a memory system: I store pieces of virus DNA so I can recognise and cut them later.",
     "In the Winnipeg Rivers slide's water, which pools samples from the Red and Assiniboine rivers, I made up about 1.6% of cells, ranking 16th of 136 microbes."
    ],
@@ -7702,20 +7701,20 @@ window.MM_REAL = {
    "color": "#62ed65",
    "mag": "dastool-lorbin_123",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__Methylocystis;s__Methylocystis sp014190435",
-   "hello": "Hey, I'm Hopper, a Methylocystis! I'm a methanotroph, a bacterium that eats methane gas. I live in Winnipeg's rivers and help keep methane out of the air.",
+   "hello": "Hey, I'm Hopper! I'm a bacterium that eats methane, a gas that warms the planet. I live in Winnipeg's rivers and help keep that gas out of the air.",
    "facts": [
-    "Methane is a greenhouse gas about 80 times stronger than CO2 over 20 years; I use it as food and energy.",
-    "My enzyme, methane monooxygenase, uses copper and oxygen to turn methane into methanol.",
-    "I make vitamin B12, which algae and animals need but can't make themselves.",
-    "Chemotaxis genes help bacteria sense chemicals and move toward food."
+    "Methane traps about 80 times more heat than carbon dioxide over 20 years. I use it as food and energy.",
+    "My enzyme, a protein helper, uses copper and oxygen to start breaking methane down.",
+    "I make vitamin B12, which algae and animals need but cannot make themselves.",
+    "Some of my genes help me sense food nearby."
    ],
    "traits": [
     "\ud83d\udca8 Methane eater",
-    "\ud83c\udf0d Greenhouse-gas filter",
+    "\ud83c\udf0d Gas filter",
     "\ud83d\udc8a Makes vitamin B12",
-    "\ud83d\udc43 Chemotaxis",
+    "\ud83d\udc43 Senses food",
     "\ud83c\udfd9\ufe0f Top 20 in rivers",
-    "\ud83e\uddf1 Hopanoid membranes"
+    "\ud83e\uddf1 Stiff skin"
    ],
    "genomeMb": 3.3,
    "morph": "rod",
@@ -7749,12 +7748,12 @@ window.MM_REAL = {
    "color": "#f43d6f",
    "mag": "dastool-comebin_6677",
    "lineage": "d__Bacteria;p__Bdellovibrionota_B;c__Oligoflexia;o__Oligoflexales;f__Oligoflexaceae;g__Oligoflexus;s__",
-   "hello": "Hey, I'm Olly, an Oligoflexus from Winnipeg's rivers! I dart around with a flagellum, steer with chemotaxis, break down cellulose, and have 16 gene clusters for making special molecules. My distant cousins are bacteria-hunters, but I'm not!",
+   "hello": "Hey, I'm Olly, an Oligoflexus from Winnipeg's rivers! I dart around with a flagellum and swim toward food. I break down plant fibre and build many special molecules.",
    "facts": [
-    "A biosynthetic gene cluster is a group of genes that work together to build one special molecule, like an antibiotic or pigment.",
-    "Cellulose is the tough fibre in plant cell walls; my cellulase enzymes cut it into sugars.",
+    "My genome has 16 groups of genes, and each group works together to build one special molecule.",
+    "Cellulose is the tough fibre in plant walls; my enzymes cut it into sugars.",
     "I make up about 1.4 percent of cells in Winnipeg's river water, ranked 22nd of 136 genomes.",
-    "I have several genes for dealing with arsenic, a toxic element found naturally in rocks and water."
+    "I have several genes for dealing with arsenic, a poison found naturally in rocks and water."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum, darting",
@@ -7798,7 +7797,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Mochi, a Vampirovibrionia bacterium. I'm related to cyanobacteria, the green bloom-makers, but my genome has no photosynthesis genes. I swim and eat leftover food in Winnipeg's rivers.",
    "facts": [
     "I belong to a branch of the cyanobacteria family tree that does not do photosynthesis, so I must eat food made by others (a consumer).",
-    "My genome has 17 flagellin genes, the protein bricks of a flagellum, the spinning tail I use to swim.",
+    "My genome has 17 genes for the protein bricks of my flagellum, the spinning tail I use to swim.",
     "I carry part of a CRISPR system, a kind of genetic memory that helps bacteria fight viruses.",
     "I make up about 1.3% of the cells in Winnipeg river samples."
    ],
@@ -7834,16 +7833,16 @@ window.MM_REAL = {
    "color": "#d9ed62",
    "mag": "dastool-lorbin_168",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__TMED14;s__TMED14 sp903821715",
-   "hello": "Hey, I'm Bramble, a gliding bacterium from Winnipeg's rivers! My genome is small, but I carry two light-catching rhodopsins and enzymes for breaking down starch.",
+   "hello": "Hey, I'm a gliding bacterium from Winnipeg's rivers! My genome is small. But I carry two light-catching pumps and enzymes for breaking down starch.",
    "facts": [
-    "Rhodopsins are proteins that use light to pump charged particles, giving me energy without photosynthesis.",
-    "I glide using special gliding proteins (Gld) instead of a whip-like flagellum.",
-    "I make up about 1% of cells in Winnipeg river samples, ranking 29th of 136 microbes.",
-    "I am a decomposer that can break down starch-like sugars using GH13 enzymes."
+    "My two light-catching proteins pump charged bits. That gives me energy without photosynthesis.",
+    "I glide using special gliding proteins instead of a whip-like flagellum.",
+    "I make up about 1% of cells in Winnipeg river samples. I rank 29th of 136 microbes.",
+    "I am a decomposer. My enzymes break down starch-like sugars."
    ],
    "traits": [
-    "\ud83c\udf08 2 rhodopsins",
-    "\ud83d\udef7 gliding motility",
+    "\ud83c\udf08 2 light pumps",
+    "\ud83d\udef7 glides, no tail",
     "\ud83c\udf92 compact genome",
     "\ud83c\udf5e starch breaker",
     "\ud83d\udcc8 top 30 in rivers"
@@ -7879,13 +7878,13 @@ window.MM_REAL = {
    "hello": "Hello, I'm Glimmer, a Bacteroidota bacterium from Winnipeg's rivers. My order and genus have code names because scientists have only read my DNA, never grown me. I recycle proteins from dead cells.",
    "facts": [
     "I am about 0.9% of cells in the Winnipeg Rivers samples, one of the more common microbes there.",
-    "Genes like those for flexirubin, an orange pigment of my phylum, may colour me and protect me from bright light.",
-    "I have many peptidases, enzymes that chop proteins into pieces I can absorb, so I help decompose dead material.",
+    "My genes may make an orange pigment, like my relatives, that protects me from bright light.",
+    "My enzymes, proteins that do jobs, chop other proteins into pieces I can take in.",
     "I have no flagellum (whip-like tail), so I drift with the current."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no flagellum",
-    "\ud83e\udde1 Flexirubin-type pigment",
+    "\ud83e\udde1 Orange pigment",
     "\ud83c\udf42 Protein recycler",
     "\ud83e\uddea Lots of sugar coats",
     "\u2753 Code-name family"
@@ -7915,17 +7914,17 @@ window.MM_REAL = {
    "color": "#62edb0",
    "mag": "dastool-vamb_6479",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__Pollutibacter sp039805045",
-   "hello": "Hey, I'm Tadpole, a Pollutibacter in the Red and Assiniboine rivers. I glide, break down sugary cell coats and plant fibres, and catch light with a rhodopsin.",
+   "hello": "Hey, I'm Tadpole, a Pollutibacter in the Red and Assiniboine rivers. I glide, break down sugary cell coats and plant fibres, and catch light with a special protein.",
    "facts": [
     "I make up about 0.9% of cells on the Winnipeg Rivers slide, 34th of 136.",
-    "I have many enzymes for the sugary coats of other cells and for plant fibres like xylan.",
+    "I have many enzymes for the sugary coats of other cells and for tough plant fibres.",
     "My MerC protein and cadmium pump help me deal with toxic metals.",
     "My genome is almost free of contamination, so scientists can trust its gene list."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides along",
     "\ud83c\udf6c Sugar-coat eater",
-    "\u2600\ufe0f Rhodopsin",
+    "\u2600\ufe0f Light-catching pump",
     "\ud83c\udfd9\ufe0f Winnipeg rivers",
     "\ud83e\uddf2 Mercury resistance",
     "\u267b\ufe0f Decomposer"
@@ -7958,18 +7957,18 @@ window.MM_REAL = {
    "color": "#ed8762",
    "mag": "dastool-comebin_2251",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__UBA6163;s__UBA6163 sp002422955",
-   "hello": "Hi, I'm Chickpea, a budding planctomycete common in Winnipeg's rivers. I break down plant and algae sugars, cook up special chemicals, and carry Cas9, the CRISPR scissors scientists borrowed.",
+   "hello": "Hi, I'm Chickpea, a budding bacterium common in Winnipeg's rivers. I break down plant and algae sugars, cook up special chemicals, and carry Cas9, the CRISPR scissors scientists borrowed.",
    "facts": [
     "I have a CRISPR system with Cas9, a protein that cuts virus DNA; scientists copied Cas9 to make a famous gene-editing tool.",
     "My genome has seven biosynthetic gene clusters, sets of genes that build special molecules, possibly for defence or signalling.",
-    "I have enzymes that break down pectin and xylan, tough sugars from plant cell walls washed into rivers.",
+    "I have enzymes that break down tough sugars from plant cell walls washed into rivers.",
     "I make up almost 1% of cells in the Winnipeg rivers water, one of the more common microbes there."
    ],
    "traits": [
-    "\ud83c\udf88 Budding planctomycete",
+    "\ud83c\udf88 Grows by budding",
     "\ud83e\uddea 7 chemical recipes",
     "\u2702\ufe0f Cas9 CRISPR",
-    "\ud83c\udf6c Pectin and xylan eater",
+    "\ud83c\udf6c Plant sugar eater",
     "\ud83d\udee1\ufe0f Metal-pumping skills"
    ],
    "genomeMb": 6.0,
@@ -7998,15 +7997,15 @@ window.MM_REAL = {
    "color": "#3d41f4",
    "mag": "dastool-comebin_3841",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__JABMMZ01;s__",
-   "hello": "Hello! I'm Teri, a river bacterium from the Red and Assiniboine. I carry a rhodopsin light pump, and most of my genes are still unsolved puzzles. Ask me anything!",
+   "hello": "Hello! I'm Teri, a river bacterium from the Red and Assiniboine. I carry a light-powered pump, and most of my genes are still unsolved puzzles. Ask me anything!",
    "facts": [
-    "I have a rhodopsin, a light-catching protein that pumps tiny charged particles to help my cell store energy from sunlight.",
+    "I have a light-catching protein that pumps tiny charged particles to help my cell store energy from sunlight.",
     "I am a consumer: I eat dissolved bits of food in the river, and sunlight just gives me a bonus.",
     "Of my roughly 2,900 genes, about 2,300 have no known job. That is a lot of mystery!",
     "In the Winnipeg Rivers slide, which pools 25 river samples, I rank 36th of 136 microbes, so I am fairly common."
    ],
    "traits": [
-    "\ud83c\udf08 rhodopsin pump",
+    "\ud83c\udf08 light-powered pump",
     "\ud83c\udf43 drifts, no flagellum",
     "\u2753 80% unknown genes",
     "\ud83c\udfde\ufe0f common in rivers",
@@ -8040,19 +8039,19 @@ window.MM_REAL = {
    "color": "#8eed62",
    "mag": "dastool-comebin_1622",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Geojedonia;s__",
-   "hello": "Hello! I'm Geoji, a gliding Flavobacteriaceae bacterium in Winnipeg's rivers. I slide over surfaces without a flagellum, eat algae sugars, and can destroy nitrous oxide, a greenhouse gas.",
+   "hello": "Hello! I'm Geoji, a gliding bacterium in Winnipeg's rivers. I slide without a flagellum and eat algae sugars. I can also destroy a strong greenhouse gas!",
    "facts": [
-    "Gliding motility uses moving proteins on my cell surface, like a tank tread, so I slide without a tail.",
-    "My nitrous oxide reductase turns N2O, a strong greenhouse gas, into nitrogen gas, which is most of the air.",
-    "I have many enzymes for \u03b2-glucans and starch, sugars made by algae, so I help decompose them.",
+    "To glide, proteins on my surface move like a tank tread, so I slide without a tail.",
+    "My enzyme, a protein tool, turns a strong greenhouse gas into nitrogen gas, which is most of the air.",
+    "I have many enzymes for starch and other sugars made by algae, so I help decompose them.",
     "I am about 0.86% of cells in Winnipeg river samples, rank 39 of 136."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf0d Nitrous oxide cleaner",
-    "\ud83c\udf5e Starch and glucan eater",
-    "\ud83e\udde1 Carotenoid pigment",
-    "\ud83d\udfe1 Sulfide oxidation"
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf0d Greenhouse gas cleaner",
+    "\ud83c\udf5e Algae sugar eater",
+    "\ud83e\udde1 Orange colour",
+    "\ud83d\udfe1 Uses rotten-egg gas"
    ],
    "genomeMb": 3.0,
    "morph": "rod",
@@ -8081,10 +8080,10 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__",
    "hello": "Greetings, I'm Myccy, a Mycobacterium from the Red and Assiniboine rivers. A few of my relatives cause disease, but most, like me, are harmless environmental microbes.",
    "facts": [
-    "Mycobacteria have a thick, waxy cell wall made of mycolic acids, which makes them tough and slow-growing.",
-    "I have genes to build vitamin B12 (cobalamin), a vitamin that many other microbes and animals cannot make.",
+    "Mycobacteria have a thick, waxy cell wall, which makes them tough and slow-growing.",
+    "I have genes to build vitamin B12, a vitamin that many other microbes and animals cannot make.",
     "Only a few Mycobacterium species cause diseases like tuberculosis; most live harmlessly in water and soil.",
-    "I may have an actinorhodopsin, a light-catching protein that can help power my cell."
+    "I may have a light-catching protein that can help power my cell."
    ],
    "traits": [
     "\ud83e\udde5 Waxy cell wall",
@@ -8123,19 +8122,19 @@ window.MM_REAL = {
    "color": "#3de2f4",
    "mag": "dastool-comebin_6258",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Steroidobacterales;f__Steroidobacteraceae;g__UBA964;s__UBA964 sp039799645",
-   "hello": "Hello, I'm Kino, a Steroidobacteraceae bacterium from the Red and Assiniboine rivers. I swim with a flagellum, oxidize thiosulfate for energy, and carry genes for bacteriochlorophyll, a pigment that captures light without making oxygen.",
+   "hello": "Hello, I'm Kino, a Steroidobacteraceae bacterium from the Red and Assiniboine rivers. I swim with a flagellum and get energy from sulfur. I also carry genes for a purple light-catching pigment.",
    "facts": [
-    "My Sox enzymes take electrons from thiosulfate, a sulfur compound, and use them to make energy, like burning a different fuel.",
-    "I have genes for bacteriochlorophyll, the light-catching pigment of purple bacteria, so light may give me extra energy.",
-    "I carry a dichloromethane dehalogenase, an enzyme that can break down a chlorinated solvent pollutant.",
+    "My Sox enzymes take electrons from a sulfur compound. I use them to make energy, like burning a different fuel.",
+    "I have genes for the light-catching pigment of purple bacteria. So light may give me extra energy.",
+    "One of my enzymes can break down a factory cleaning liquid that pollutes water.",
     "In the Winnipeg Rivers slide, which pools 25 samples, I am 0.79% of cells, rank 41 of 136."
    ],
    "traits": [
     "\ud83c\udf00 polar flagellum",
-    "\ud83d\udfe1 Sox sulfur oxidation",
-    "\ud83d\udfe3 bacteriochlorophyll genes",
-    "\ud83e\udde1 carotenoid pigment",
-    "\ud83e\uddea breaks dichloromethane",
+    "\ud83d\udfe1 Sulfur-powered enzymes",
+    "\ud83d\udfe3 Light-catching genes",
+    "\ud83e\udde1 Orange pigment",
+    "\ud83e\uddea Breaks a solvent",
     "\ud83d\udee1\ufe0f metal pumps"
    ],
    "genomeMb": 2.4,
@@ -8165,16 +8164,16 @@ window.MM_REAL = {
    "color": "#edd362",
    "mag": "dastool-comebin_2573",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__DEV007;g__Arctic95D-9;s__",
-   "hello": "Hello! I'm Nopa, a verrucomicrobe. I drift in Winnipeg's rivers and use enzymes like scissors to cut up slimy sugars made by algae and other microbes.",
+   "hello": "Hello! I'm Nopa. I drift in Winnipeg's rivers and use enzymes like scissors to cut up slimy sugars made by algae and other microbes.",
    "facts": [
-    "I have no working flagellum (whip-like tail), but my pili are thin hairs that can pull me along surfaces.",
-    "My enzymes cut up many kinds of sugar chains, like beta-glucan, xyloglucan, pectin and even alginate.",
-    "I have arsenate reductase and arsenite methyltransferase, enzymes that change arsenic into other forms.",
+    "I have no working flagellum, a whip-like tail, but I have thin hairs that can pull me along surfaces.",
+    "My enzymes cut up many kinds of sugar chains, from plants, algae and even seaweed-like slime.",
+    "I have enzymes that change arsenic, a poison, into other forms.",
     "I was about 0.8% of cells in Winnipeg's rivers, rank 42 of 136 microbes."
    ],
    "traits": [
     "\ud83c\udf6f Slime-sugar cutter",
-    "\ud83e\ude9d Twitching pili",
+    "\ud83e\ude9d Twitching hairs",
     "\ud83e\udec1 Breathes oxygen",
     "\u2620\ufe0f Arsenic cleanup genes",
     "\ud83e\udde9 85% mystery genes"
@@ -8207,13 +8206,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Lutibacter;s__",
    "hello": "Hey, I'm Zaro, a gliding Lutibacter from the Red and Assiniboine rivers. I carry lots of enzymes for cutting up plant and algae sugars, and most of my relatives live in the sea!",
    "facts": [
-    "Gliding motility means sliding along surfaces using proteins in my outer membrane; my genome has at least nine gliding genes.",
-    "I am a decomposer: my enzymes break long sugar chains like beta-glucans and xylan from plants and algae into small pieces I can eat.",
-    "An uptake hydrogenase lets me use hydrogen gas as an extra energy source.",
+    "Gliding means sliding along surfaces using proteins in my outer skin. My genome has at least nine gliding genes.",
+    "I am a decomposer: my enzymes break long sugar chains from plants and algae into small pieces I can eat.",
+    "A special enzyme lets me use hydrogen gas as an extra energy source.",
     "Most named Lutibacter species come from seawater or coastal sediments, so finding me in prairie rivers is unusual."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 glides, no tail",
     "\ud83e\udd57 sugar-cutting enzymes",
     "\u26a1 eats hydrogen gas",
     "\ud83c\udf0a sea cousins, river me",
@@ -8245,18 +8244,18 @@ window.MM_REAL = {
    "color": "#3df466",
    "mag": "dastool-comebin_5111",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-2747695;s__",
-   "hello": "Hey, I'm Mipi, a gliding bacterium in the Red and Assiniboine rivers. I break down starch and other sugars, and I can turn nitrous oxide, a greenhouse gas, into nitrogen gas.",
+   "hello": "Hey, I'm Mipi, a gliding bacterium in the Red and Assiniboine rivers. I break down starch and other sugars, and I can turn a planet-warming gas into nitrogen gas.",
    "facts": [
-    "Nitrous oxide is a greenhouse gas about 300 times stronger than CO2; my nosZ enzyme turns it into nitrogen gas, the main gas in air.",
-    "I have hydrogenases, enzymes that can use hydrogen gas as an energy source.",
+    "Laughing gas, N2O, traps heat about 300 times better than CO2. One of my enzymes turns it into nitrogen gas, the main gas in air.",
+    "I have enzymes that can use hydrogen gas as an energy source.",
     "I glide using special proteins on my surface instead of a flagellum.",
-    "My many sugar-cutting enzymes let me break down starch and beta-glucans from algae and plants."
+    "My many sugar-cutting enzymes let me break down starch and other sugar chains from algae and plants."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udf0d N2O destroyer",
     "\ud83e\udee7 Hydrogen eater",
-    "\ud83c\udf5e Starch and glucans",
+    "\ud83c\udf5e Starch eater",
     "\ud83c\udfd9\ufe0f Winnipeg rivers",
     "\u267b\ufe0f Decomposer"
    ],
@@ -8288,8 +8287,8 @@ window.MM_REAL = {
    "hello": "I'm Suju, an archaeon from Winnipeg's river water. My family turns ammonia into nitrite, an early step in the nitrogen cycle, and builds sugars from carbon dioxide without sunlight.",
    "facts": [
     "Archaea look like bacteria under a microscope, but their membranes and genes are very different.",
-    "My genome has urease genes, so I can split urea (found in animal waste) into ammonia.",
-    "My relatives get energy by oxidizing ammonia, a process that is part of nitrification.",
+    "My genome has genes to split urea (found in animal waste) into ammonia.",
+    "My relatives get energy by oxidizing ammonia, an early step in the nitrogen cycle.",
     "My genome is only 59% complete, so some of my genes are still missing from the data."
    ],
    "traits": [
@@ -8325,17 +8324,17 @@ window.MM_REAL = {
    "color": "#6294ed",
    "mag": "dastool-comebin_4911",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Legionellales;f__Legionellaceae;g__UBA2653;s__",
-   "hello": "Hello, I'm Ropa, a Legionellaceae bacterium from Winnipeg's rivers. My relatives live inside amoebae, single-celled protists. My genome is 97.5% complete, so you can trust my gene list!",
+   "hello": "Hello, I'm Ropa, a Legionellaceae bacterium from Winnipeg's rivers. My relatives live inside amoebae, blob-like living things made of one cell. My genome is 97.5% complete, so you can trust my gene list!",
    "facts": [
     "Many Legionellaceae live inside amoebae, protists that try to eat bacteria. Instead of being digested, they grow inside.",
-    "My genome has many transposases, enzymes for jumping genes that cut and paste themselves into new spots.",
+    "My genome has many jumping genes, which cut and paste themselves into new spots.",
     "I respire oxygen with a full electron transport chain, like a tiny power station.",
     "I have no flagellum genes, so I cannot swim on my own."
    ],
    "traits": [
     "\ud83c\udfe0 amoeba lodger kin",
     "\ud83e\uddec 97.5% complete genome",
-    "\ud83e\udd98 many transposases",
+    "\ud83e\udd98 many jumping genes",
     "\ud83e\udec1 breathes oxygen",
     "\ud83d\udee1\ufe0f toxin-antitoxin pairs",
     "\ud83c\udf43 no flagellum"
@@ -8365,16 +8364,16 @@ window.MM_REAL = {
    "color": "#b4f43d",
    "mag": "dastool-comebin_1820",
    "lineage": "d__Bacteria;p__Chloroflexota;c__Chloroflexia;o__Chloroflexales;f__Roseiflexaceae;g__UBA965;s__UBA965 sp041300425",
-   "hello": "Hi, I'm Ropi, a Chloroflexota bacterium in Winnipeg's rivers. I have a light-powered pump and genes for bacteriochlorophyll, a cousin of plant chlorophyll. I'm also great at finding phosphorus!",
+   "hello": "Hi, I'm Ropi, a Chloroflexota bacterium in Winnipeg's rivers. I have a light-powered pump and genes for a cousin of plant green colour. I'm also great at finding phosphorus!",
    "facts": [
-    "Bacteriochlorophyll is a pigment like plant chlorophyll, but my relatives use it to make energy without giving off oxygen.",
-    "I also have a rhodopsin, a light-powered pump that helps make energy from sunlight.",
-    "I can break apart phosphonates, tough phosphorus molecules, to get phosphorus, a nutrient every cell needs for DNA.",
+    "My genes build a colour like the green in plants. My relatives use it to make energy without giving off oxygen.",
+    "I also have a light-catching protein that pumps, helping make energy from sunlight.",
+    "I can break apart tough molecules to get phosphorus, a nutrient every cell needs for DNA.",
     "In the Winnipeg Rivers slide's water I made up about 0.6% of cells, ranking 48th of 136."
    ],
    "traits": [
     "\ud83c\udf08 Light-powered pump",
-    "\u2600\ufe0f Bacteriochlorophyll genes",
+    "\u2600\ufe0f Light-catching colour",
     "\ud83d\udc8e Phosphorus finder",
     "\ud83c\udf6c Eats sugars too",
     "\u2753 Code name: UBA965"
@@ -8406,18 +8405,18 @@ window.MM_REAL = {
    "color": "#ed62e5",
    "mag": "dastool-comebin_6350",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__SZUA-36;g__SZUA-36;s__",
-   "hello": "Hey, I'm Mapi, a river bacterium with sulfur-handling enzymes, RuBisCO for capturing carbon dioxide, and backup genes to breathe nitrate when oxygen runs low.",
+   "hello": "Hey, I'm Mapi, a river bacterium with sulfur-handling enzymes. RuBisCO helps me capture carbon dioxide. Extra genes let me breathe nitrate when oxygen runs low.",
    "facts": [
-    "I have enzymes (Sat and Apr) that convert between sulfite and sulfate, probably to get energy by oxidising sulfur.",
+    "Two of my enzymes, Sat and Apr, handle sulfur compounds. They probably help me get energy from sulfur.",
     "I have RuBisCO, the carbon-grabbing enzyme of plants, so I may make some of my own food from carbon dioxide.",
-    "When oxygen is scarce, my nitrate reductase genes let me breathe nitrate instead.",
-    "I resist toxic metals like cadmium, copper and arsenic with special pump proteins."
+    "When oxygen is scarce, some of my genes let me breathe nitrate instead.",
+    "My pumps push out toxic metals like copper and cadmium. I can resist arsenic too."
    ],
    "traits": [
     "\ud83e\udd5a Sulfur chemist",
     "\ud83c\udf2c\ufe0f RuBisCO for CO\u2082",
     "\ud83e\udec1 Breathes nitrate too",
-    "\ud83e\ude9d Grabby pili",
+    "\ud83e\ude9d Sticky hairs",
     "\ud83d\udcaa Metal resistant"
    ],
    "genomeMb": 2.8,
@@ -8448,20 +8447,20 @@ window.MM_REAL = {
    "color": "#62edcd",
    "mag": "dastool-vamb_526",
    "lineage": "d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Arcobacteraceae;g__Aliarcobacter;s__Aliarcobacter cryaerophilus_A",
-   "hello": "Zip-zip! I'm Paju, an Aliarcobacter. I'm a curved swimmer that likes low oxygen. My group is often linked to sewage and animal waste, so scientists use us as clues about water quality.",
+   "hello": "Zip-zip! I'm Paju, an Aliarcobacter. I'm a curved swimmer that likes low oxygen. My group is often linked to sewage, so we are clues about water quality.",
    "facts": [
-    "My species name, cryaerophilus, means I like cold and a little air; relatives grow at cool temperatures with low oxygen.",
-    "Some Aliarcobacter relatives can cause stomach illness, so finding many of us can mean manure or sewage reached the water.",
-    "When oxygen is low I can use nitrate instead, a trick called anaerobic respiration.",
-    "I can get energy from sulfur compounds like thiosulfate, with my Sox enzymes."
+    "My species name means I like cold and a little air. Relatives grow at cool temperatures with low oxygen.",
+    "Some relatives can cause stomach illness, so finding many of us can mean manure or sewage reached the water.",
+    "When oxygen is low, I can breathe nitrate, a nitrogen salt, instead.",
+    "My enzymes, helper proteins, get energy from a sulfur salt in the water."
    ],
    "traits": [
-    "\ud83c\udf00 Curved flagellum swimmer",
+    "\ud83c\udf00 Curved swimmer",
     "\ud83c\udf2c\ufe0f Likes low oxygen",
     "\ud83d\udd0e Water-quality clue",
     "\ud83d\udfe1 Sulfur energy",
     "\ud83e\uddea Breathes nitrate",
-    "\ud83d\udee1\ufe0f Has CRISPR parts"
+    "\ud83d\udee1\ufe0f Virus defence parts"
    ],
    "genomeMb": 1.6,
    "morph": "spiral",
@@ -8490,18 +8489,18 @@ window.MM_REAL = {
    "color": "#f4943d",
    "mag": "dastool-comebin_484",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Isosphaerales;f__Isosphaeraceae;g__QWQI01;s__",
-   "hello": "Hi! I'm Hari, a planctomycete in the Winnipeg rivers. My family grows by budding, and my enzymes break down pectin, the jelly that holds plant cell walls together.",
+   "hello": "Hi! I'm Hari, a round bacterium in the Winnipeg rivers. My family grows by budding, and my enzymes break down pectin, the jelly that holds plant cell walls together.",
    "facts": [
     "Pectin is the glue between plant cells; my enzymes break it down, making me a decomposer of plant leftovers.",
-    "I have no flagellum, but my pili, thin sticky hairs, help me attach to particles.",
+    "I have no flagellum, but thin sticky hairs help me attach to particles.",
     "About 4,322 of my 4,879 genes have no known job, so I am a big genetic mystery.",
     "I was about 0.5% of cells on the Winnipeg Rivers slide, rank 55 of 136."
    ],
    "traits": [
     "\ud83e\udee7 Buds, doesn't split",
     "\ud83c\udf53 Pectin breaker",
-    "\ud83e\ude9d 35 pilus genes",
-    "\ud83d\udc43 Chemotaxis genes",
+    "\ud83e\ude9d 35 sticky-hair genes",
+    "\ud83d\udc43 Food-sniffing genes",
     "\ud83e\udde9 89% mystery genes"
    ],
    "genomeMb": 4.4,
@@ -8532,20 +8531,20 @@ window.MM_REAL = {
    "color": "#7c62ed",
    "mag": "dastool-semibin_449",
    "lineage": "d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__Nitrososphaeraceae;g__TH1177;s__TH1177 sp036520175",
-   "hello": "Hey, I'm Subo, an ammonia-oxidizing archaeon from the Red and Assiniboine rivers. I turn ammonia into nitrite for energy and build myself from carbon dioxide.",
+   "hello": "Hey! I'm an archaeon, a microbe from the third big group of life. I live in Winnipeg's rivers. I turn ammonia into nitrite for energy.",
    "facts": [
-    "Archaea are one of three big domains of life; we look like bacteria but our membranes and many genes are very different.",
-    "I turn ammonia into nitrite, the first step of nitrification, which moves nitrogen through the river's nitrogen cycle.",
-    "I can use urea, which is in animal waste and fertilizer, by splitting it into ammonia with urease.",
-    "My family, the Nitrososphaeraceae, is common in soils, so I may have washed into the river from farm fields."
+    "Archaea are one of three big groups of life. We look like bacteria, but our skins and many genes are very different.",
+    "I turn ammonia into nitrite, the first step in changing ammonia to nitrate. This moves nitrogen through the river.",
+    "I can use urea, a waste in animal pee and fertilizer. An enzyme, a helper protein, splits it into ammonia.",
+    "My family is common in soils, so I may have washed into the river from farm fields."
    ],
    "traits": [
-    "\ud83c\udfdb\ufe0f archaeon",
-    "\u267b\ufe0f ammonia oxidizer",
-    "\ud83c\udf2c\ufe0f CO2 to food",
-    "\ud83e\uddea urease",
-    "\ud83c\udf43 drifter",
-    "\ud83c\udf3e soil family"
+    "\ud83c\udfdb\ufe0f Archaeon",
+    "\u267b\ufe0f Ammonia burner",
+    "\ud83c\udf2c\ufe0f Food from air",
+    "\ud83e\uddea Waste recycler",
+    "\ud83c\udf43 Floater",
+    "\ud83c\udf3e Soil family"
    ],
    "genomeMb": 4.0,
    "morph": "squircle",
@@ -8573,17 +8572,17 @@ window.MM_REAL = {
    "color": "#72ed62",
    "mag": "dastool-semibin_071",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__V1-33;g__CAJBME01;s__",
-   "hello": "Hello! I'm Tiko, a Verrucomicrobium from Winnipeg's rivers. I carry ten gene clusters for making special chemicals, and enzymes for breaking down slimy sugar coatings.",
+   "hello": "Hello! I'm Tiko, from Winnipeg's rivers. I carry ten gene recipes for making special chemicals. I also have enzymes that break down slimy sugar coatings.",
    "facts": [
-    "Biosynthetic gene clusters are sets of genes that work together like a recipe to build a special molecule, such as an antibiotic or pigment.",
+    "Some genes work together like a recipe to build a special molecule, such as a medicine or a colour.",
     "About 3,908 of my 4,605 genes have no known job yet.",
     "I break down sugar coatings on cells and slime, recycling carbon in the river.",
-    "I have genes to make my own vitamin B1 (thiamine)."
+    "I have genes to make my own vitamin B1."
    ],
    "traits": [
-    "\ud83e\uddea 10 chemical clusters",
+    "\ud83e\uddea 10 chemical recipes",
     "\ud83e\uddc1 slime-sugar eater",
-    "\ud83e\ude9d 17 pili genes",
+    "\ud83e\ude9d 17 tiny-hair genes",
     "\u2753 85% unknown genes",
     "\ud83c\udfd9\ufe0f Red & Assiniboine"
    ],
@@ -8613,15 +8612,15 @@ window.MM_REAL = {
    "color": "#f43d86",
    "mag": "dastool-comebin_325",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rickettsiales;f__Rickettsiaceae;g__Megaera_A;s__Megaera_A venefica",
-   "hello": "Hello, I'm Tafe, a Megaera. My family lives inside other cells, a lifestyle called endosymbiosis. I live in the water of Winnipeg's Red and Assiniboine rivers.",
+   "hello": "Hello, I'm Tafe, a Megaera. My family lives inside other cells, like guests in a house. I live in the water of Winnipeg's Red and Assiniboine rivers.",
    "facts": [
-    "An endosymbiont is a microbe that lives inside another cell; my relatives live inside single-celled creatures called ciliates and other protists.",
+    "My relatives live inside other cells, like hairy one-celled swimmers.",
     "My genome has very few genes for breaking down sugar, so I probably take ready-made energy molecules from my host.",
-    "I still have the machinery to breathe oxygen and make ATP, the energy 'money' of cells.",
+    "I still have the machinery to breathe oxygen and make the energy 'money' of cells.",
     "I made up about half a percent of cells in Winnipeg river samples."
    ],
    "traits": [
-    "\ud83c\udfe0 endosymbiont lifestyle",
+    "\ud83c\udfe0 lives inside others",
     "\ud83c\udf7d\ufe0f borrows host food",
     "\u26a1 breathes oxygen",
     "\ud83e\uddf3 many jumping genes",
@@ -8652,18 +8651,18 @@ window.MM_REAL = {
    "color": "#62c3ed",
    "mag": "dastool-comebin_6523",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Parvicellaceae;g__JBKHVV01;s__",
-   "hello": "I'm Pisu, a flavobacterium-type bacterium in the Red and Assiniboine rivers. I glide on surfaces, recycle leftover proteins and sugars, and make pigments that may protect me from sunlight.",
+   "hello": "I'm Pisu, a gliding bacterium in the Red and Assiniboine rivers. I recycle leftover proteins and sugars. I make pigments that may protect me from sunlight.",
    "facts": [
     "I have gliding genes (Gld proteins). Gliding is moving along a surface without a flagellum, the whip-like tail many bacteria use.",
-    "I carry many peptidases, enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
-    "One of my gene clusters looks a bit like those that make carotenoids, orange or yellow pigments that can act like sunscreen.",
+    "I carry many enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
+    "One gene set looks a bit like a recipe for orange or yellow pigments. These can act like sunscreen.",
     "My genome is about 2.2 million DNA letters, fairly small, with only 36% G and C letters."
    ],
    "traits": [
     "\ud83d\udef7 Gliding genes",
     "\ud83c\udf6a Protein nibbler",
     "\u267b\ufe0f River recycler",
-    "\ud83d\udfe0 Carotenoid pigment",
+    "\ud83d\udfe0 Orange pigment",
     "\u2753 Code-name genus",
     "\u2744\ufe0f Cold-shock proteins"
    ],
@@ -8692,19 +8691,19 @@ window.MM_REAL = {
    "color": "#ebed62",
    "mag": "dastool-lorbin_174",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Xanthomonadales;f__Xanthomonadaceae;g__Arenimonas;s__",
-   "hello": "Hi! I'm Rofe, an Arenimonas from Winnipeg's rivers and prairie bloom lakes. I break down proteins with enzymes, and I store energy in plastic-like granules and phosphorus in polyphosphate chains.",
+   "hello": "Hi! I'm Rofe, an Arenimonas from Winnipeg's rivers and prairie lakes. I break down proteins with enzymes. I store food in plastic-like grains for later.",
    "facts": [
-    "PHA (polyhydroxyalkanoate) is a natural plastic some bacteria store as fat-like energy. People study it for making biodegradable plastics.",
-    "Polyphosphate is a chain of phosphate that I build to save phosphorus, a nutrient that also feeds algal blooms.",
-    "Peptidases are enzymes that cut proteins into small pieces I can absorb, which helps recycle nitrogen.",
-    "I am about 0.49% of cells in Winnipeg river samples (rank 60 of 136) and rarer in bloom lakes."
+    "Some bacteria store a natural plastic as energy, like fat. People study it to make plastics that rot away.",
+    "I build long chains to save phosphorus, a nutrient that also feeds algae blooms.",
+    "My enzymes cut proteins into small pieces I can absorb. This helps recycle nitrogen.",
+    "I am about 0.5% of cells in Winnipeg river samples. I am rarer in bloom lakes."
    ],
    "traits": [
-    "\ud83d\udc3f\ufe0f PHA energy store",
-    "\ud83d\udd17 polyphosphate pantry",
-    "\u2702\ufe0f protein snipper",
-    "\ud83c\udf43 no flagellum",
-    "\ud83e\udde9 rough-draft genome"
+    "\ud83d\udc3f\ufe0f Plastic-like food store",
+    "\ud83d\udd17 Phosphorus pantry",
+    "\u2702\ufe0f Protein snipper",
+    "\ud83c\udf43 No flagellum",
+    "\ud83e\udde9 Rough-draft genome"
    ],
    "genomeMb": 2.2,
    "morph": "rod",
@@ -8731,17 +8730,17 @@ window.MM_REAL = {
    "color": "#c13df4",
    "mag": "dastool-comebin_6681",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__JJ008 sp947458625",
-   "hello": "Hi! I'm Pebble, a gliding bacterium from Winnipeg rivers and prairie bloom lakes. I eat chitin from tiny animal shells and starch, and I use a light-powered rhodopsin pump for bonus energy.",
+   "hello": "Hi! I'm Pebble, a gliding bacterium from Winnipeg rivers and prairie bloom lakes. I eat tiny animal shells and starch. A light-powered pump gives me bonus energy.",
    "facts": [
-    "Chitin is the tough material in insect and water-flea shells. I carry a chitinase enzyme that breaks it into sugars I can eat.",
-    "Rhodopsin uses light to pump charged particles out of my cell, giving me extra energy while I eat, but I do not make my own food.",
+    "Insect and water-flea shells are made of a tough material. I carry an enzyme that breaks it into sugars I can eat.",
+    "My light-catching protein pumps charged bits out of me for extra energy, but I do not make my own food.",
     "My genome is 100% complete, so scientists are fairly sure which genes I really have.",
     "I live in two places: Winnipeg rivers (0.48% of cells) and prairie lakes with cyanobacteria blooms (0.32%)."
    ],
    "traits": [
-    "\ud83e\udd90 chitin eater",
-    "\ud83c\udf08 rhodopsin pump",
-    "\ud83d\udef7 gliding motility",
+    "\ud83e\udd90 Shell eater",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83d\udcd6 100% complete genome",
     "\ud83e\uddf2 metal pumps"
    ],
@@ -8773,17 +8772,17 @@ window.MM_REAL = {
    "color": "#62ed9e",
    "mag": "dastool-metabat_726",
    "lineage": "d__Bacteria;p__Patescibacteriota;c__Minisyncoccia;o__Phycocordibacterales;f__JAACPR01;g__CAYLNC01;s__",
-   "hello": "Hey, I'm Bote! I'm from the Candidate Phyla Radiation, bacteria with tiny genomes. I can't make many things myself, so I probably cling to a bigger host cell and borrow supplies.",
+   "hello": "Hey, I'm Bote! I'm from a huge group of ultra-small bacteria with tiny genomes. I can't make many things myself, so I probably cling to a bigger host cell and borrow supplies.",
    "facts": [
     "My genome has only about 800 genes, while many lake bacteria have 3,000 or more.",
     "I am missing the genes for breathing oxygen and for making many amino acids, so I likely borrow them from a host.",
-    "I have pili, tiny hair-like grabbers that may help me hold on to my host.",
+    "I have tiny hair-like grabbers that may help me hold on to my host.",
     "I'm about 0.47% of cells on the Winnipeg Rivers slide."
    ],
    "traits": [
     "\ud83c\udf92 Hitches on a host",
     "\ud83d\udce6 Tiny genome",
-    "\ud83e\ude9d Sticky pili",
+    "\ud83e\ude9d Sticky hairs",
     "\ud83c\udfde\ufe0f Red & Assiniboine",
     "\u2753 4 in 5 genes unknown"
    ],
@@ -8838,8 +8837,8 @@ window.MM_REAL = {
     "\ud83e\udda0 No sugar diet"
    ],
    "facts": [
-    "Nitrification means turning ammonia into nitrite and then nitrate. Most microbes do one step, but comammox Nitrospira do both.",
-    "I have urease, an enzyme that splits urea into ammonia, so I can make my own ammonia food.",
+    "Turning ammonia into nitrate takes two steps. Most microbes do one step, but Nitrospira like me do both.",
+    "I have an enzyme that splits a waste found in pee into ammonia, so I can make my own ammonia food.",
     "I get energy from nitrogen chemicals instead of sugar, and build my body from carbon dioxide.",
     "I was about 0.5% of cells in Winnipeg's rivers, rank 63 of 136."
    ],
@@ -8853,20 +8852,20 @@ window.MM_REAL = {
    "color": "#3d59f4",
    "mag": "dastool-lorbin_047",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_E;g__UBA3064;s__UBA3064 sp005787245",
-   "hello": "Hey, I'm Zalu from Winnipeg's rivers! I'm an aerobic anoxygenic phototroph: I capture light with bacteriochlorophyll but make no oxygen, and I still eat organic food. I swim, store PHB pearls, and snack on sulfur.",
+   "hello": "Hey, I'm Zalu from Winnipeg's rivers! I catch light with a purple pigment but make no oxygen. I still eat food from the water. I swim, store food pearls, and snack on sulfur.",
    "facts": [
-    "Bacteriochlorophyll is a cousin of the chlorophyll in plants; it absorbs light in a different colour range, including invisible near-infrared.",
-    "Anoxygenic means my light reactions do not split water, so I never release oxygen like plants and algae do.",
+    "My purple pigment is a cousin of the chlorophyll in plants. It soaks up light colours we can't see.",
+    "My light-catching does not split water, so I never release oxygen like plants and algae do.",
     "I store extra carbon as PHB granules, a natural plastic inside my cell.",
-    "My Sox enzymes can take energy from thiosulfate, a sulfur compound in the water."
+    "My Sox enzymes can take energy from sulfur compounds in the water."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light-catcher",
     "\u2600\ufe0f No-oxygen photosynthesis",
     "\ud83c\udf00 Full flagellum",
     "\ud83e\uddcb PHB food pearls",
-    "\ud83d\udfe1 Sox sulfur oxidiser",
-    "\ud83d\udca7 Urease enzyme"
+    "\ud83d\udfe1 Gets energy from sulfur",
+    "\ud83d\udca7 Urea splitter"
    ],
    "genomeMb": 3.0,
    "morph": "rod",
@@ -8898,17 +8897,17 @@ window.MM_REAL = {
    "color": "#a0ed62",
    "mag": "dastool-comebin_5303",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__CAYPEC01;f__CAYPEC01;g__CAYPEC01;s__",
-   "hello": "Hello, I'm Zama, a gliding Bacteroidota from the Red and Assiniboine rivers. My whole order is known only as CAYPEC01. I glide with special motor proteins and eat proteins with peptidase enzymes.",
+   "hello": "Hello, I'm Zama, a gliding Bacteroidota from the Red and Assiniboine rivers. My whole order is known only as CAYPEC01. I glide with special motor proteins and eat proteins using enzymes that cut them.",
    "facts": [
-    "Gliding motility means moving along surfaces using moving proteins in the cell envelope, with no flagellum.",
-    "Peptidases are enzymes that cut proteins into small pieces that I can absorb as food.",
-    "I have a gene cluster like those that make carotenoids, orange or yellow pigments that protect against sunlight.",
+    "Gliding means moving along surfaces using moving proteins in my outer layers, with no flagellum.",
+    "Many of my enzymes cut proteins into small pieces that I can absorb as food.",
+    "I have a set of genes like those that make orange or yellow pigments that protect against sunlight.",
     "In the Winnipeg Rivers slide, which pools 25 samples, I am about 0.46% of cells."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\u2702\ufe0f many peptidases",
-    "\ud83e\udde1 carotenoid pigment",
+    "\ud83d\udef7 glides, no tail",
+    "\u2702\ufe0f protein-cutting enzymes",
+    "\ud83e\udde1 orange pigment",
     "\ud83e\udec1 breathes oxygen",
     "\u2753 code-named order",
     "\ud83d\udee1\ufe0f quorum-quencher"
@@ -8938,19 +8937,19 @@ window.MM_REAL = {
    "color": "#ed62c9",
    "mag": "dastool-comebin_6538",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Chthoniobacterales;f__Terrimicrobiaceae;g__UBA967;s__",
-   "hello": "Hey! I'm Mino, a verrucomicrobium. I swim with a flagellum and follow chemical smells to sugars from plants and algae in the Red and Assiniboine rivers.",
+   "hello": "Hey! I'm Mino, a Verrucomicrobiota bacterium. I swim with a flagellum, a whip-like tail. I follow chemical smells to plant and algae sugars in the Red and Assiniboine rivers.",
    "facts": [
-    "I have most flagellum genes and a motor, so I can swim. Chemotaxis sensors help me swim toward food.",
-    "My enzymes cut rhamnose sugars off plant and algal molecules, then I eat them.",
-    "I store extra food as glycogen, a starch-like sugar, for hungry times.",
+    "I have most flagellum genes and a motor, so I can swim. Sensors help me swim toward food.",
+    "My enzymes cut a rare sugar off plant and algae molecules. Then I eat it.",
+    "I store extra food as a starch-like sugar for hungry times.",
     "I am about 0.42% of cells in the Winnipeg Rivers slide, ranking 67th of 136."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum swimmer",
-    "\ud83d\udc43 Chemotaxis sensors",
-    "\ud83c\udf6c Rhamnose sugar eater",
+    "\ud83d\udc43 Food-sniffing sensors",
+    "\ud83c\udf6c Rare sugar eater",
     "\ud83c\udfa8 Pigment gene clusters",
-    "\ud83d\udd0b Stores glycogen"
+    "\ud83d\udd0b Stores sugar"
    ],
    "genomeMb": 2.9,
    "morph": "coccus",
@@ -8982,18 +8981,18 @@ window.MM_REAL = {
    "color": "#3df4ef",
    "mag": "dastool-comebin_6162",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__VMCP01;s__VMCP01 sp945877575",
-   "hello": "Hello, I'm Pabo, a VMCP01 bacterium from Winnipeg's rivers. My genome is 98% complete. I carry a rhodopsin light pump and enzymes for breaking down plant and algae sugars.",
+   "hello": "Hello, I'm Pabo, a VMCP01 bacterium from Winnipeg's rivers. My genome is 98% complete. I carry a light-powered pump and enzymes that break down plant and algae sugars.",
    "facts": [
-    "A rhodopsin is a protein that uses light to pump charged particles out of my cell, storing energy like a charged battery.",
-    "I have enzymes called glycoside hydrolases that cut big sugar chains from algae and plants into small sugars I can eat.",
-    "Sulfide:quinone oxidoreductase lets me take electrons from sulfide, the gas that smells like rotten eggs.",
+    "My light pump is a protein that pushes charged particles out of my cell. It stores energy like a charged battery.",
+    "My enzymes cut big sugar chains from algae and plants into small, tasty sugars.",
+    "One enzyme lets me take electrons from sulfide, the gas that smells like rotten eggs.",
     "In the Winnipeg Rivers slide, which pools 25 samples, I am about 0.41% of cells."
    ],
    "traits": [
-    "\ud83c\udf08 rhodopsin light pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83d\udcd6 98% complete genome",
     "\ud83c\udf6c sugar-cutting enzymes",
-    "\ud83e\udd5a sulfide oxidation",
+    "\ud83e\udd5a Uses rotten-egg gas",
     "\ud83c\udf43 no flagellum",
     "\u2753 78% unknown proteins"
    ],
@@ -9022,12 +9021,12 @@ window.MM_REAL = {
    "color": "#edc162",
    "mag": "dastool-maxbin_368",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Rhodothermia;o__Balneolales;f__HLUCCA01;g__CAMTWZ01;s__",
-   "hello": "I'm Misu, a river drifter from Winnipeg. I'm a decomposer: I break down starch, plant gums and pectin that algae and plants leave behind, recycling them for the river food web.",
+   "hello": "I'm Misu, a river drifter from Winnipeg. I break down starch and plant gums that algae and plants leave behind. That recycles food for the river.",
    "facts": [
-    "I have dozens of enzymes called CAZymes, tools that cut big sugar molecules into small pieces I can absorb.",
-    "Most of my cousins live in salty or hot places, so living in fresh river water makes me unusual.",
-    "I carry a CRISPR system, a memory bank that helps me recognise and cut up viruses that attacked before.",
-    "I live in the Winnipeg Rivers slide's water, which pools samples from sites such as The Forks and St. Norbert; I make up about 0.4% of its cells."
+    "I have dozens of enzymes, tools that cut big sugar molecules into small pieces.",
+    "Most of my cousins live in salty or hot places, so river life is unusual.",
+    "My CRISPR system is a memory bank for cutting up viruses I've met.",
+    "I make up about 0.4% of cells on the Winnipeg Rivers slide. Its samples come from sites like The Forks and St. Norbert."
    ],
    "traits": [
     "\ud83c\udf43 No flagellum, drifts",
@@ -9101,18 +9100,18 @@ window.MM_REAL = {
    "color": "#3df44e",
    "mag": "dastool-comebin_243_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_A;g__Hahnella;s__Hahnella sp041171045",
-   "hello": "Hey, I'm Felu from Winnipeg's rivers. I use bacteriochlorophyll, a purple cousin of chlorophyll, to catch light, but unlike plants and algae my kind of photosynthesis does not make oxygen.",
+   "hello": "Hey, I'm Felu from Winnipeg's rivers. I catch light with a purple cousin of chlorophyll, but unlike plants and algae my kind of photosynthesis does not make oxygen.",
    "facts": [
-    "I carry genes for a reaction centre, a protein machine that turns light into energy using bacteriochlorophyll.",
-    "This is anoxygenic photosynthesis: it captures light energy but does not split water or release oxygen.",
+    "I carry genes for a protein machine that turns light into energy using a purple pigment.",
+    "My kind of photosynthesis captures light energy but does not split water or release oxygen.",
     "I have RuBisCO, the same carbon-grabbing enzyme plants use, so I may fix some carbon dioxide.",
-    "I make carotenoids, orange pigments that help catch light and protect my cell."
+    "I make orange pigments that help catch light and protect my cell."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
+    "\ud83d\udfe3 Purple light catcher",
     "\u2600\ufe0f No-oxygen photosynthesis",
     "\ud83c\udf00 Polar flagellum",
-    "\ud83e\udde1 Carotenoid pigments",
+    "\ud83e\udde1 Orange pigments",
     "\ud83c\udf31 RuBisCO genes"
    ],
    "genomeMb": 1.3,
@@ -9145,18 +9144,18 @@ window.MM_REAL = {
    "color": "#ed627e",
    "mag": "dastool-lorbin_224",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Opitutales;f__UBA953;g__UBA953;s__",
-   "hello": "Hello! I'm Kopa, a verrucomicrobe from Winnipeg's rivers. Scientists only know my group by a code, UBA953. I help recycle the sugary slime made by algae and other microbes.",
+   "hello": "Hello! I'm Kopa, from Winnipeg's rivers. Scientists only know my group by a code, UBA953. I help recycle the sugary slime made by algae and other microbes.",
    "facts": [
-    "My phylum, Verrucomicrobiota, is famous for breaking down complex sugars that other bacteria struggle with.",
-    "My enzymes target 'host glycans', the sugar coats on other cells and on algae.",
+    "My big group of bacteria is famous for breaking down tough sugars that others can't.",
+    "My enzymes target the sugar coats on other cells and on algae.",
     "I have no flagellum, the whip-like tail many bacteria use to swim, so I drift.",
     "I was about 0.36% of cells in Winnipeg river samples."
    ],
    "traits": [
-    "\u26bd Round coccus",
+    "\u26bd Round as a ball",
     "\ud83c\udf6c Sugar-slime recycler",
     "\ud83c\udf0a Red and Assiniboine",
-    "\ud83e\ude9d Pili, no tail",
+    "\ud83e\ude9d Tiny hairs, no tail",
     "\u2753 Code-name group"
    ],
    "genomeMb": 2.1,
@@ -9185,19 +9184,19 @@ window.MM_REAL = {
    "color": "#62a6ed",
    "mag": "dastool-lorbin_180",
    "lineage": "d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Chthoniobacterales;f__Terrimicrobiaceae;g__UBA967;s__",
-   "hello": "Hey, I'm Nosu, a verrucomicrobium from Winnipeg's rivers. I swim toward food, break down rare sugars like rhamnose and fucose, and recycle chitin from shells. Most of my genes are still unknown!",
+   "hello": "Hey, I'm Nosu, from Winnipeg's rivers! I swim toward food. I break down rare sugars and recycle the hard stuff in shells. Most of my genes are still unknown!",
    "facts": [
-    "Chitin is the tough material in the shells of insects and crustaceans; my genome has three chitinase enzymes that break it down.",
-    "I have six enzymes for rhamnose, an unusual sugar found in plant cell walls and bacterial slime.",
-    "Chemotaxis means swimming toward or away from chemicals; I have most of the genes for it plus a flagellum.",
-    "Verrucomicrobia means 'wart microbes', named after the bumpy shape of the first species described."
+    "Insects and shrimp have tough shells. My genome has three enzymes that break that shell stuff down.",
+    "I have six enzymes for one unusual sugar found in plant walls and bacteria slime.",
+    "I can smell food and swim toward it. A whip-like flagellum pushes me along.",
+    "My group's name means 'wart microbes', after the bumpy shape of the first one found."
    ],
    "traits": [
-    "\ud83c\udf00 flagellum swimmer",
-    "\ud83d\udc43 chemotaxis",
-    "\ud83c\udf6c rhamnose specialist",
-    "\ud83e\udd90 chitin recycler",
-    "\ud83c\udf31 soil-family cousin",
+    "\ud83c\udf00 Flagellum swimmer",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83c\udf6c Rare-sugar specialist",
+    "\ud83e\udd90 Shell recycler",
+    "\ud83c\udf31 Soil-family cousin",
     "\u2753 82% mystery proteins"
    ],
    "genomeMb": 2.1,
@@ -9230,17 +9229,17 @@ window.MM_REAL = {
    "color": "#ccf43d",
    "mag": "dastool-comebin_3184",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__M0103 sp903930085",
-   "hello": "Hey, I'm Tepa, a gliding decomposer in the Red and Assiniboine rivers. I use a rhodopsin light pump for bonus energy and protein-cutting enzymes to recycle leftovers. My genus-mate Tuli lives in Lake Winnipeg.",
+   "hello": "Hey, I'm Tepa, a gliding decomposer in the Red and Assiniboine rivers. I use a light pump for bonus energy and protein-cutting enzymes to recycle leftovers. My genus-mate Tuli lives in Lake Winnipeg.",
    "facts": [
-    "My rhodopsin is a light-sensitive protein that pumps particles across my membrane, giving me extra energy on sunny days.",
-    "Peptidases are enzymes that cut proteins into small pieces. I carry many of them to eat proteins from dead plankton.",
+    "I have a light-sensitive protein that pumps particles across my outer skin, giving me extra energy on sunny days.",
+    "I carry many enzymes that cut proteins into small pieces. They let me eat proteins from dead plankton.",
     "Tuli and I are in the same genus but are different species: I live in rivers, Tuli in Lake Winnipeg.",
     "I make up about 3 or 4 of every 1,000 cells in the pooled Winnipeg rivers water."
    ],
    "traits": [
-    "\u2600\ufe0f Rhodopsin pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83d\udef7 Gliding, no flagellum",
-    "\u2702\ufe0f Peptidase toolkit",
+    "\u2702\ufe0f Protein cutters",
     "\ud83e\uddc2 Sodium-pumping enzyme",
     "\ud83c\udf09 Winnipeg rivers",
     "\ud83d\udc6f Same genus as Tuli"
@@ -9273,20 +9272,20 @@ window.MM_REAL = {
    "color": "#e362ed",
    "mag": "dastool-metabat_7240",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Pollutibacter;s__",
-   "hello": "Hey, I'm Puddle, a Pollutibacter in Manitoba's bloom lakes. I glide, break down more than 150 kinds of sugar-bonds, eat hydrogen, and destroy nitrous oxide.",
+   "hello": "Hey, I'm Puddle, a Pollutibacter in Manitoba's bloom lakes. I glide, break down more than 150 kinds of sugar-bonds, eat hydrogen, and destroy a strong greenhouse gas.",
    "facts": [
-    "Nitrous oxide is a strong greenhouse gas; my nosZ enzyme turns it into harmless nitrogen gas.",
-    "I have a hydrogenase, an enzyme that can use hydrogen gas for energy.",
-    "My many fucosidases cut fucose, a sugar found in the slimy coats of algae and other cells.",
+    "Laughing gas is a strong greenhouse gas; my nosZ enzyme turns it into harmless nitrogen gas.",
+    "I have an enzyme that can use hydrogen gas for energy.",
+    "Many of my enzymes cut a sugar found in the slimy coats of algae and other cells.",
     "I make up about 2% of cells on the Prairie Bloom Lakes slide, 11th of 76."
    ],
    "traits": [
     "\ud83c\udf6c Huge sugar toolkit",
     "\ud83c\udf0d N2O destroyer",
     "\ud83e\udee7 Hydrogen eater",
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udf3f #11 in bloom lakes",
-    "\ud83c\udf08 Rhodopsin"
+    "\ud83c\udf08 Light pump"
    ],
    "genomeMb": 4.3,
    "morph": "rod",
@@ -9318,13 +9317,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Patescibacteriota;c__Minisyncoccia;o__Phycocordibacterales;f__CAYZPE01;g__CAYZPE01;s__",
    "hello": "Hello! I'm Noko, a CPR bacterium. My genome has only about 990 genes, so I can't make many of my own building blocks. I probably live attached to a bigger host cell.",
    "facts": [
-    "An episymbiont is a microbe that lives stuck to the outside of another cell and takes nutrients from it.",
+    "I am likely a microbe that lives stuck to the outside of another cell and takes nutrients from it.",
     "I am missing genes to make most amino acids and to breathe oxygen, so I borrow those things from my host.",
-    "I carry alpha-amylase and glucoamylase, enzymes that cut starch into glucose, a sugar I can ferment.",
+    "I carry two enzymes that cut starch into glucose, a sugar I can ferment.",
     "My order's name starts with 'Phyco', from the Greek word for seaweed or algae."
    ],
    "traits": [
-    "\ud83c\udf92 Episymbiont lifestyle",
+    "\ud83c\udf92 Rides on a host",
     "\ud83d\udce6 Only ~990 genes",
     "\ud83c\udf6c Starch-cutting enzymes",
     "\ud83d\udeab No breathing chain",
@@ -9378,13 +9377,13 @@ window.MM_REAL = {
     "\ud83c\udf88 Gas vesicle floats",
     "\ud83d\udfe2 Bloom maker",
     "\u23f0 Built-in clock",
-    "\u26a0\ufe0f Microcystin toxin genes",
+    "\u26a0\ufe0f Liver toxin genes",
     "\ud83d\udee1\ufe0f CRISPR defence"
    ],
    "facts": [
     "I do photosynthesis, using light, water and carbon dioxide to make sugar and release oxygen, just like plants do.",
     "Gas vesicles are hollow protein bubbles inside my cells that act like life jackets, letting my colony rise to the sunlit surface.",
-    "I carry genes for microcystin, a toxin that can harm the liver of animals and people, which is why green scummy water should be avoided.",
+    "I carry genes for a toxin that can harm the liver of animals and people. That is why green scummy water should be avoided.",
     "Too much phosphorus and nitrogen from farms, lawns and sewage feeds blooms like mine in Lake Winnipeg."
    ],
    "ownText": true
@@ -9400,7 +9399,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Feko, an ultra-small bacterium from Winnipeg's rivers. I have a tiny genome and probably depend on another microbe for food and building blocks.",
    "facts": [
     "My genome is about 1.1 million DNA letters, missing many genes other cells need.",
-    "My relatives in the Candidate Phyla Radiation likely live attached to other microbes.",
+    "My relatives, a huge group of ultra-small bacteria, likely live attached to other microbes.",
     "About 84% of my proteins have no known function.",
     "I have a pump to push out cadmium, a toxic metal."
    ],
@@ -9436,17 +9435,17 @@ window.MM_REAL = {
    "color": "#83ed62",
    "mag": "dastool-comebin_5806",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Caulobacteraceae;g__CAISGS01;s__",
-   "hello": "Hello! I'm Suza, a Caulobacteraceae bacterium. My family has swimmer cells and settled cells. I steer toward food, use a rhodopsin light pump and store food as PHB.",
+   "hello": "Hello! I'm Suza, a Caulobacteraceae bacterium. My family has swimmer cells and settled cells. I steer toward food, use a light-powered pump and store food as tiny plastic beads.",
    "facts": [
     "My relatives divide into two different cells: a swimmer with a flagellum (whip-like tail) and a stalked cell that sticks to surfaces.",
-    "A rhodopsin is a light-catching protein that pumps charged particles to make extra energy, without chlorophyll.",
+    "My light pump is a protein that catches light. It pushes out charged bits to make extra energy, with no chlorophyll.",
     "I can make PHB, a natural plastic that bacteria use like a lunchbox for stored carbon.",
     "I was about 0.3% of cells on the Winnipeg Rivers slide, rank 83 of 136."
    ],
    "traits": [
     "\ud83c\udf00 Flagellum 9/10 genes",
-    "\ud83d\udc43 Chemotaxis",
-    "\ud83c\udf08 Rhodopsin pump",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf71 PHB storage beads",
     "\ud83c\udf77 Alcohol enzyme"
    ],
@@ -9477,18 +9476,18 @@ window.MM_REAL = {
    "color": "#f43d9e",
    "mag": "dastool-comebin_6463",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Pirellulaceae;g__UBA6163;s__UBA6163 sp040375695",
-   "hello": "Hello, I'm Zabo, a planctomycete from Winnipeg's rivers! My relatives reproduce by budding instead of splitting in half. I carry 12 gene clusters for making special molecules and lots of sugar-cutting enzymes.",
+   "hello": "Hello, I'm Zabo, a Planctomycetota bacterium from Winnipeg's rivers! My relatives reproduce by budding instead of splitting in half. I carry 12 gene clusters for making special molecules and lots of sugar-cutting enzymes.",
    "facts": [
     "Budding is a kind of asexual reproduction where a small daughter cell grows out of the mother cell and then separates.",
     "I have 12 biosynthetic gene clusters, sets of genes that build special molecules. Some might be antibiotics, but none are identified yet.",
-    "I carry enzymes that cut sugars from slimy coatings on other cells, such as sialidases.",
+    "I carry enzymes that cut sugars from slimy coatings on other cells.",
     "My genome is big, about 5.6 million DNA letters, much bigger than most river bacteria."
    ],
    "traits": [
     "\ud83e\udee7 budding reproduction",
     "\ud83e\uddea 12 chemical recipes",
-    "\ud83c\udf08 rhodopsin pump",
-    "\ud83d\udc43 chemotaxis genes",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83d\udc43 Food-sensing genes",
     "\ud83c\udf6c sugar-cutting enzymes",
     "\ud83d\udee1\ufe0f metal pumps"
    ],
@@ -9526,7 +9525,7 @@ window.MM_REAL = {
    "hello": "Hey! I'm Bopa, a rod-shaped bacterium from the Red and Assiniboine rivers. I swim with a flagellum and tidy up sulfur chemicals while I eat bits of organic matter.",
    "facts": [
     "I swim with a flagellum, a whip-like tail turned by a tiny motor in my cell wall.",
-    "I can oxidize sulfide and thiosulfate, turning smelly sulfur chemicals into safer forms.",
+    "I can change smelly sulfur chemicals into safer forms.",
     "Cold-shock proteins help my cell keep working when river water gets icy in winter.",
     "Most known Pseudohongiella come from seawater, so finding me in Winnipeg rivers is a surprise."
    ],
@@ -9565,16 +9564,16 @@ window.MM_REAL = {
    "color": "#eddd62",
    "mag": "dastool-comebin_090",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__JJ008;s__JJ008 sp041738795",
-   "hello": "Hey, I'm Feha, a gliding bacterium from the Red and Assiniboine rivers. I recycle tough plant and insect material and catch a bit of light energy with a pump called rhodopsin.",
+   "hello": "Hey, I'm Feha, a gliding bacterium from the Red and Assiniboine rivers. I recycle tough plant and insect material. I catch a bit of light energy with a light-powered pump.",
    "facts": [
     "I have no flagellum (a spinning tail). Instead, proteins on my surface let me glide across particles.",
-    "I make chitinase, an enzyme that breaks down chitin, the hard material in insect and crustacean shells.",
-    "My rhodopsin is a light-powered pump in my cell membrane; it gives me extra energy when the sun shines.",
+    "I make an enzyme that breaks down the hard material in insect and crab-like shells.",
+    "My light-powered pump sits in my outer skin. It gives me extra energy when the sun shines.",
     "As a decomposer, I return nutrients from dead material to the river food web."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83e\udd97 Chitin recycler",
+    "\ud83d\udef7 Gliding, no tail",
+    "\ud83e\udd97 Bug-shell recycler",
     "\ud83c\udf08 Light-driven pump",
     "\ud83c\udf42 Breaks down pectin",
     "\ud83c\udfd9\ufe0f Winnipeg rivers"
@@ -9607,20 +9606,20 @@ window.MM_REAL = {
    "color": "#aa3df4",
    "mag": "dastool-lorbin_301",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__MWH-TA3;s__",
-   "hello": "Hey, I'm Luma, an actinobacterium from Winnipeg's rivers. Only about half my genome was recovered, so I'm part mystery. Ask me how scientists study a microbe they can only half read!",
+   "hello": "Hey, I'm Luma, a bacterium from Winnipeg's rivers. Only about half my genome was found, so I'm part mystery. Ask how scientists study a half-read microbe!",
    "facts": [
-    "Only about 55% of my genome was recovered, so when a gene seems missing, it may just be in the part scientists could not read.",
-    "I carry a gene cluster similar to ones that make carotenoids, colourful pigments that work like sunscreen for cells.",
-    "Many peptidase genes suggest I feed on proteins, breaking them into amino acids, the building blocks I can absorb.",
-    "About 3 out of 4 of my proteins have no known job, a reminder of how much is left to discover."
+    "Only about 55% of my genome was recovered. A gene that seems missing may be in the unread part.",
+    "My genes look like ones that make orange and yellow colours, which work like sunscreen.",
+    "Many genes for cutting proteins suggest I eat proteins, chopping them into small building blocks.",
+    "About 3 out of 4 of my proteins have no known job yet."
    ],
    "traits": [
     "\ud83c\udfde\ufe0f Red & Assiniboine rivers",
-    "\ud83c\udf56 protein scavenger",
-    "\ud83e\udde1 carotenoid pigments",
-    "\ud83d\udee1\ufe0f oxygen-damage shields",
-    "\ud83e\uddca cold shock protein",
-    "\u2753 half-read genome"
+    "\ud83c\udf56 Protein scavenger",
+    "\ud83e\udde1 Orange sunscreen colours",
+    "\ud83d\udee1\ufe0f Oxygen-damage shields",
+    "\ud83e\uddca Cold shock protein",
+    "\u2753 Half-read genome"
    ],
    "genomeMb": 1.0,
    "morph": "vibrio",
@@ -9649,9 +9648,9 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Berkiellales;f__Berkiellaceae;g__CANJXG01;s__",
    "hello": "Hi, I'm Pimi, a Berkiellales bacterium from Winnipeg's rivers. My relatives live inside amoebae, and my small genome is missing many tools, so I may borrow food from a host.",
    "facts": [
-    "My closest named relatives, Berkiella, are endosymbionts: bacteria that live inside other cells, in their case inside amoebae.",
+    "My closest named relatives, Berkiella, live inside other cells, in their case inside amoebae.",
     "My genome is only about 1.1 million letters long and lacks many pathways for making amino acids, a sign of depending on a host.",
-    "I have genes for a type IV pilus, a thin hair that can help bacteria stick to or enter other cells.",
+    "I have genes for a thin hair that can help bacteria stick to or enter other cells.",
     "Most of my proteins, about 86%, have no known job, so I'm one of the river's mysteries."
    ],
    "traits": [
@@ -9659,7 +9658,7 @@ window.MM_REAL = {
     "\ud83c\udfe0 relatives live in amoebae",
     "\ud83e\uddec small 1.1 Mb genome",
     "\ud83e\udd2b 86% mystery proteins",
-    "\ud83e\ude9d type IV pilus genes"
+    "\ud83e\ude9d grabbing hair genes"
    ],
    "genomeMb": 1.1,
    "morph": "rod",
@@ -9686,18 +9685,18 @@ window.MM_REAL = {
    "color": "#ed6462",
    "mag": "dastool-comebin_1100",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__UBA5518;g__UBA5518;s__",
-   "hello": "Hey, I'm Rivi from the Red and Assiniboine rivers. I swim with a flagellum, capture light with bacteriochlorophyll, and keep a CRISPR record of past virus attacks.",
+   "hello": "Hey, I'm Rivi from the Red and Assiniboine rivers. I swim with a flagellum, catch light with a purple colour, and keep a CRISPR record of past virus attacks.",
    "facts": [
-    "Bacteriochlorophyll is a cousin of plant chlorophyll. I use it to catch light, but unlike plants I do not split water or release oxygen.",
-    "Chemotaxis means sensing chemicals and swimming toward food. I have chemotaxis genes and a flagellum to do it.",
+    "My purple colour is a cousin of plant chlorophyll. I use it to catch light, but unlike plants I do not split water or release oxygen.",
+    "I can sense chemicals and swim toward food. I have the genes and a flagellum to do it.",
     "My genome has RuBisCO, the same carbon-fixing enzyme plants use, so I might build sugar from carbon dioxide.",
-    "CRISPR is a bacterial immune memory: I save snippets of virus DNA so I can recognise and cut that virus later."
+    "CRISPR is my virus memory. I save pieces of virus DNA so I can spot and cut that virus later."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\ud83d\udfe3 Bacteriochlorophyll",
-    "\ud83d\udc43 Chemotaxis",
-    "\ud83e\ude9d Type IV pili",
+    "\ud83d\udfe3 Purple light-catcher",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83e\ude9d Tiny sticky hairs",
     "\ud83e\uddec CRISPR defence",
     "\ud83c\udf3f May fix CO2"
    ],
@@ -9734,16 +9733,16 @@ window.MM_REAL = {
    "color": "#3d70f4",
    "mag": "dastool-lorbin_141",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA955;g__JABMMZ01;s__",
-   "hello": "Hey, I'm Sumi, a river bacterium from a group so new it only has code names. I use a rhodopsin light pump and eat beta-glucans, the storage sugars of algae like diatoms.",
+   "hello": "Hey, I'm Sumi, a river bacterium from a group so new it only has code names. I use a light pump and eat the sugars algae store.",
    "facts": [
-    "Beta-glucans are chains of glucose sugar. Many algae store food this way, like we store energy as fat.",
-    "A rhodopsin is a coloured protein that uses light to pump particles across my membrane, charging my energy supply.",
-    "My order, family and genus all have code names, which means scientists have not studied my group in a lab.",
+    "Many algae store food as long chains of sugar, like we store energy as fat. I eat those chains.",
+    "My light pump is a coloured protein that uses light to push tiny bits across my skin. That charges my energy supply.",
+    "My order, family and genus all have code names, so no one has studied my group in a lab.",
     "My genome is in only 9 large pieces, so scientists recovered it quite cleanly."
    ],
    "traits": [
-    "\ud83c\udf08 Rhodopsin light pump",
-    "\ud83c\udf6c Beta-glucan eater",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83c\udf6c Eats algae sugar",
     "\ud83c\udf43 No flagellum",
     "\ud83c\udfde\ufe0f Winnipeg rivers",
     "\u2753 Code-name family"
@@ -9778,13 +9777,13 @@ window.MM_REAL = {
    "hello": "Hey, I'm Novi, a drifting bacterium from the Red and Assiniboine rivers. My group is so poorly known it only has code names, and most of my genes have unknown jobs.",
    "facts": [
     "I have no flagellum, so I travel by drifting with the water.",
-    "My rhodopsin is a light-powered pump that can help me make energy when the sun shines.",
+    "I have a light-powered pump protein that can help me make energy when the sun shines.",
     "About 2,768 of my 3,239 proteins have no known job, one of the highest shares in the game.",
     "My order is called NS11-12, a code name scientists gave before anyone could grow it."
    ],
    "traits": [
     "\ud83c\udf43 Drifts, no flagellum",
-    "\ud83c\udf08 Rhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\u2753 85% unknown genes",
     "\ud83c\udff7\ufe0f Code-name family",
     "\ud83c\udf6c Sugar and protein eater"
@@ -9814,19 +9813,19 @@ window.MM_REAL = {
    "color": "#ed62da",
    "mag": "dastool-lorbin_238",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__UBA2093;s__",
-   "hello": "Hi! I'm Tate, an actinobacterium from the Ilumatobacteraceae family in Winnipeg's rivers. I drift without a flagellum, catch light with a rhodopsin pump, and I can pump out toxic metals.",
+   "hello": "Hi! I'm Tate, from Winnipeg's rivers. I drift without a tail. I catch light with a light-powered pump, and I push out toxic metals.",
    "facts": [
-    "Rhodopsin is a light-catching protein that pumps charged particles, giving me extra energy while I eat organic food.",
-    "I have a pump that pushes lead, cadmium, zinc and mercury out of my cell. These metals can poison living things.",
-    "Only about 58% of my genome was recovered, so if a gene seems missing, it may just not have been found.",
+    "My light-catching protein pumps tiny charged bits, giving me extra energy while I eat food.",
+    "One pump pushes lead, cadmium, zinc and mercury out of me. These metals can poison living things.",
+    "Only about 58% of my genome, my full set of genes, was found. A missing gene may just be hidden.",
     "I am uncommon: about 0.25% of cells in Winnipeg river samples, ranked 95th of 136."
    ],
    "traits": [
-    "\ud83c\udf08 rhodopsin pump",
-    "\ud83c\udf43 drifter",
-    "\ud83e\uddf2 metal pumps",
-    "\ud83e\udec1 nitrate backup?",
-    "\ud83e\udde9 half-drawn genome"
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83c\udf43 Drifter",
+    "\ud83e\uddf2 Metal pumps",
+    "\ud83e\udec1 Nitrate backup?",
+    "\ud83e\udde9 Half-found genome"
    ],
    "genomeMb": 2.1,
    "morph": "vibrio",
@@ -9853,18 +9852,18 @@ window.MM_REAL = {
    "color": "#3df4d8",
    "mag": "dastool-comebin_183",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Sanyastnellaceae;g__JAIXWP01;s__JAIXWP01 sp027491215",
-   "hello": "Hey, I'm Teta, a gliding bacterium from the Red and Assiniboine rivers. My family, Sanyastnellaceae, is barely studied. I glide, catch light with a rhodopsin, and recycle proteins and sugars.",
+   "hello": "Hey, I'm Teta, a gliding bacterium from the Red and Assiniboine rivers. My family, Sanyastnellaceae, is barely studied. I glide, catch light with a special protein, and recycle proteins and sugars.",
    "facts": [
     "Gliding is sliding over surfaces using proteins on my outer membrane; my genome has gliding genes GldC, F, L and N.",
-    "My rhodopsin is a light-catching protein that can pump particles to make extra energy without photosynthesis.",
-    "Lots of peptidases, enzymes that cut proteins, let me eat proteins from dead cells in the river.",
+    "I have a light-catching protein that pumps tiny charged bits to make extra energy, without photosynthesis.",
+    "Lots of enzymes, proteins that cut other proteins, let me eat proteins from dead cells in the river.",
     "I'm rare: about 0.24% of cells in the pooled Winnipeg river water."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\u2600\ufe0f rhodopsin pump",
+    "\ud83d\udef7 slides on surfaces",
+    "\u2600\ufe0f light-powered pump",
     "\ud83c\udf56 protein recycler",
-    "\ud83e\uddea thiosulfate user",
+    "\ud83e\uddea uses a sulfur salt",
     "\ud83c\udfd9\ufe0f 0.24% of river cells",
     "\u2753 barely studied family"
    ],
@@ -9896,9 +9895,9 @@ window.MM_REAL = {
    "color": "#edaf62",
    "mag": "dastool-comebin_246",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingorhabdus_B;s__Sphingorhabdus_B sp027490455",
-   "hello": "Hey, I'm Pigo, a drifting bacterium from the Red and Assiniboine rivers. I have a xanthorhodopsin light pump, store PHB as an energy reserve, and break down plant materials like pectin.",
+   "hello": "Hey, I'm Pigo, a drifting bacterium from the Red and Assiniboine rivers. I have a light pump, store a fat-like fuel for later, and break down tough plant sugars.",
    "facts": [
-    "Xanthorhodopsin is a light-driven pump. In other bacteria it holds a carotenoid pigment that acts like an antenna, catching more light.",
+    "My light pump is a protein run by sunlight. In other bacteria it holds an orange pigment that acts like an antenna, catching more light.",
     "I have no flagellum, the whip-like tail used for swimming, so currents move me around.",
     "PHB is a natural plastic I can make to store carbon and energy, like a squirrel storing nuts.",
     "I make up only about 2 of every 1,000 cells in the pooled Winnipeg rivers water."
@@ -9906,7 +9905,7 @@ window.MM_REAL = {
    "traits": [
     "\ud83c\udf43 Drifter, no flagellum",
     "\u2600\ufe0f Xanthorhodopsin",
-    "\ud83d\udfe0 Carotenoid genes",
+    "\ud83d\udfe0 Orange pigment genes",
     "\ud83e\udd6b PHB storage",
     "\ud83c\udf42 Pectin breaker",
     "\ud83c\udf0a Rare in rivers"
@@ -9940,17 +9939,17 @@ window.MM_REAL = {
    "color": "#8762ed",
    "mag": "dastool-comebin_5962",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Rubrivivax;s__",
-   "hello": "Hello, I'm Rubby, a Rubrivivax. I'm a purple non-sulfur bacterium: I can photosynthesize without making oxygen, or breathe oxygen and eat organic food. I swim around Winnipeg's rivers.",
+   "hello": "Hello, I'm Rubby, a Rubrivivax. I can use light for energy without making oxygen. I can also breathe oxygen and eat food from the water. I swim around Winnipeg's rivers.",
    "facts": [
-    "Purple non-sulfur bacteria use bacteriochlorophyll to catch light but do not split water, so they release no oxygen.",
-    "Chemotaxis means swimming toward good chemicals and away from bad ones; I have all 6 key chemotaxis marker genes.",
-    "I carry a gene that resembles microcystinase C, part of a system some bacteria use to break down microcystin, a cyanobacteria toxin.",
+    "My family uses a purple pigment to catch light. Unlike plants, we do not split water, so we release no oxygen.",
+    "I can swim toward good chemicals and away from bad ones. I have all 6 key genes for steering.",
+    "One of my genes looks like part of a toxin-breaking kit. Some bacteria use that kit to destroy a poison made by cyanobacteria.",
     "I made up about 0.23% of cells on the Winnipeg Rivers slide."
    ],
    "traits": [
     "\ud83d\udfe3 photosynthesis, no oxygen",
     "\ud83d\udd04 switches lifestyles",
-    "\ud83d\udc43 full chemotaxis kit",
+    "\ud83d\udc43 Swims toward food",
     "\ud83e\uddea toxin-breaker gene?",
     "\ud83e\uddc2 urea user"
    ],
@@ -9986,20 +9985,20 @@ window.MM_REAL = {
    "color": "#42f43d",
    "mag": "dastool-comebin_362",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__Terripilifer;s__",
-   "hello": "Hey, I'm Febo, a river drifter with lots of tricks. I catch light with bacteriochlorophyll, oxidise sulfur compounds, break tough phosphonates for phosphorus, and send chemical messages to neighbours.",
+   "hello": "Hey, I'm Febo, a river drifter with lots of tricks. I catch light with a purple pigment and get energy from sulfur. I break tough molecules for nutrients and send chemical messages to neighbours.",
    "facts": [
-    "Bacteriochlorophyll is a light-catching pigment like chlorophyll. I use it for energy, but unlike plants I make no oxygen.",
+    "I have a purple light-catching pigment like chlorophyll. I use it for energy, but unlike plants I make no oxygen.",
     "Thiosulfate is a sulfur compound in water. My Sox enzymes oxidise it, which can give me extra energy.",
-    "Phosphonates are molecules with a very strong carbon-phosphorus bond. My C-P lyase enzymes break that bond so I can use the phosphorus.",
+    "Some molecules have a very strong carbon-phosphorus bond. My enzymes break that bond so I can use the phosphorus.",
     "Quorum sensing means bacteria release signal chemicals to sense how many neighbours are nearby."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
-    "\ud83d\udfe0 Carotenoid pigments",
-    "\ud83e\udd5a Sulfur oxidiser",
+    "\ud83d\udfe3 Purple light catcher",
+    "\ud83d\udfe0 Orange pigments",
+    "\ud83e\udd5a Eats sulfur stuff",
     "\ud83e\uddea Phosphonate breaker",
     "\ud83d\udce3 Quorum sensing",
-    "\ud83e\ude9d Tad pili"
+    "\ud83e\ude9d Sticky hairs"
    ],
    "genomeMb": 4.3,
    "morph": "rod",
@@ -10032,18 +10031,18 @@ window.MM_REAL = {
    "color": "#ed628f",
    "mag": "dastool-lorbin_160",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aurantimicrobium;s__",
-   "hello": "I'm Tavi, an orange Aurantimicrobium drifting in Winnipeg's rivers. I break down starch-like sugars and chitin, and my orange carotenoid pigments may protect me from bright sunlight.",
+   "hello": "I'm Tavi, an orange Aurantimicrobium drifting in Winnipeg's rivers. I break down starch and the tough stuff in shells. My orange colours may protect me from bright sun.",
    "facts": [
-    "Carotenoids are orange and yellow pigments, the same type that colour carrots; they can protect cells from sunlight damage.",
-    "I have 11 enzymes in the GH13 family, which break down starch and similar sugars made by algae and plants.",
-    "I make chitinase, an enzyme that breaks down chitin, the tough material in insect and crustacean shells.",
-    "Only about 75% of my genome was recovered, so some of my genes are still missing from the picture."
+    "My orange and yellow colours are the same type that colour carrots. They can protect cells from sun damage.",
+    "I have 11 enzymes, protein helpers, that break down starch and similar sugars made by algae and plants.",
+    "Another enzyme breaks down the tough stuff in the shells of insects and tiny shrimp-like animals.",
+    "Only about 75% of my genome was recovered, so some of my genes are still missing."
    ],
    "traits": [
-    "\ud83d\udfe0 Carotenoid pigments",
+    "\ud83d\udfe0 Orange colours",
     "\ud83c\udf43 No flagellum, drifts",
     "\ud83c\udf5e Starch-breaking enzymes",
-    "\ud83e\udd90 Chitinase",
+    "\ud83e\udd90 Shell-breaking enzyme",
     "\ud83c\udf0a Red & Assiniboine rivers"
    ],
    "genomeMb": 1.6,
@@ -10071,16 +10070,16 @@ window.MM_REAL = {
    "color": "#62b8ed",
    "mag": "dastool-comebin_1015",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Cyclobacteriaceae;g__ELB16-189;s__",
-   "hello": "Hey, I'm Luro, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer with dozens of sugar-cutting enzymes, and I can turn nitrous oxide, a greenhouse gas, into plain nitrogen gas.",
+   "hello": "Hey, I'm Luro, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer with dozens of sugar-cutting enzymes. I can also turn laughing gas, which traps heat, into plain nitrogen gas.",
    "facts": [
-    "Chitin is the tough material in the shells of tiny crustaceans and insects. I carry chitinase enzymes that cut it into sugars I can eat.",
-    "Nitrous oxide (N2O) traps heat about 300 times better than carbon dioxide. My nosZ enzyme turns it into nitrogen gas, which is harmless.",
-    "I have no flagellum (a whip-like tail). My gliding genes let me slide along surfaces like leaves and sediment.",
+    "The shells of tiny shrimp-like animals and insects are made of tough stuff. My enzymes cut it into sugars I can eat.",
+    "Laughing gas (N2O) traps heat about 300 times better than carbon dioxide. One of my enzymes turns it into harmless nitrogen gas.",
+    "I have no flagellum (a whip-like tail). My gliding genes let me slide along surfaces like leaves and mud.",
     "I am rare: in Winnipeg river samples I was only about 2 of every 1,000 cells."
    ],
    "traits": [
     "\ud83d\udef7 Glider, no flagellum",
-    "\ud83e\udd90 Chitin chewer",
+    "\ud83e\udd90 Shell chewer",
     "\ud83c\udf42 Pectin breaker",
     "\ud83c\udf0d Greenhouse gas fixer",
     "\u26a1 Can use hydrogen gas",
@@ -10111,20 +10110,20 @@ window.MM_REAL = {
    "color": "#e3f43d",
    "mag": "dastool-semibin_090",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylotenera_A;s__",
-   "hello": "Hey, I'm Vima, a Methylotenera from Winnipeg's rivers. I eat one-carbon molecules like methanol, and when oxygen runs low I breathe nitrate. Ask me how that helps clean rivers!",
+   "hello": "Hey, I'm Vima, from Winnipeg's rivers. I eat tiny food molecules with just one carbon. When air runs low, I breathe nitrate instead. Ask me how that cleans rivers!",
    "facts": [
-    "I am a methylotroph, meaning I grow on one-carbon compounds such as methanol, which come from decaying plants and algae.",
-    "Denitrification is breathing nitrate instead of oxygen, turning it into gases that float away, which removes extra nitrogen from rivers.",
-    "Type IV pili are thin, hair-like threads that can help me grab onto surfaces or particles in the river.",
+    "I grow on food molecules, tiny bits of stuff, with just one carbon, which come from rotting plants and algae.",
+    "When air runs low I breathe nitrate, a nitrogen salt, turning it into gas that floats away.",
+    "Thin, hair-like threads help me grab onto surfaces or floating bits in the river.",
     "My genome has genes to pump out arsenic and heavy metals, a useful skill in city rivers."
    ],
    "traits": [
-    "\ud83c\udf7d\ufe0f methanol eater",
+    "\ud83c\udf7d\ufe0f one-carbon eater",
     "\ud83d\udca8 breathes nitrate",
-    "\ud83e\uddf9 denitrifier",
-    "\ud83e\ude9d type IV pili",
+    "\ud83e\uddf9 nitrogen remover",
+    "\ud83e\ude9d tiny grabbing hairs",
     "\ud83c\udfde\ufe0f Red & Assiniboine",
-    "\u2697\ufe0f arsenic resistance"
+    "\u2697\ufe0f arsenic fighter"
    ],
    "genomeMb": 2.2,
    "morph": "rod",
@@ -10157,14 +10156,14 @@ window.MM_REAL = {
    "hello": "Hey, I'm Feki, a Pernthalerella. I'm a river bacterium with genes to eat organic food, take in carbon dioxide, and break apart urea to get nitrogen.",
    "facts": [
     "I have RuBisCO, the same carbon-grabbing enzyme plants use, though I probably get most of my energy from eating organic food.",
-    "My urease breaks urea, a waste made by animals, into ammonia, which cells use as a nitrogen nutrient.",
-    "I have special transporters for phosphonates, unusual phosphorus molecules, so I can find phosphorus when it is scarce.",
+    "One of my enzymes breaks urea, a waste made by animals, into ammonia, which cells use as a nitrogen nutrient.",
+    "When phosphorus is scarce, I have special pumps that grab it from unusual molecules.",
     "Only about 73% of my genome was recovered, so some of my genes are still unknown."
    ],
    "traits": [
-    "\ud83e\ude9d Grabby pili",
+    "\ud83e\ude9d Tiny grabbing hairs",
     "\ud83c\udf2c\ufe0f RuBisCO for CO\u2082",
-    "\u2697\ufe0f Urease for urea",
+    "\u2697\ufe0f Splits urea",
     "\ud83e\uddea Phosphorus scavenger",
     "\ud83d\udcd6 73% of my genome"
    ],
@@ -10194,15 +10193,15 @@ window.MM_REAL = {
    "color": "#62eda9",
    "mag": "dastool-comebin_2504",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__UBA7662;f__UBA7662;g__SYHX01;s__SYHX01 sp027485465",
-   "hello": "Hey, I'm Paro, a rare drifter in Winnipeg's rivers. I carry a proteorhodopsin light pump and eat starchy sugars, but 87% of my proteins are a total mystery to scientists!",
+   "hello": "Hey, I'm Paro, a rare drifter in Winnipeg's rivers. I carry a light-powered pump and eat starch-like sugars, but 87% of my proteins are a total mystery to scientists!",
    "facts": [
-    "Proteorhodopsin is a protein that uses sunlight to pump particles out of my cell, which I can use to make extra energy.",
-    "My genome has many GH13 enzymes, which break down starch-like sugars called alpha-glucans.",
-    "A hypothetical protein is one whose job is unknown; 2,343 of my 2,688 proteins are hypothetical.",
+    "I have a protein that uses sunlight to pump particles out of my cell, which I can use to make extra energy.",
+    "My genome has many enzymes that break down starch-like sugars.",
+    "Scientists do not know the job of 2,343 of my 2,688 proteins.",
     "My order has only a code name, UBA7662, because it was discovered through DNA, not a microscope or lab culture."
    ],
    "traits": [
-    "\u2600\ufe0f proteorhodopsin pump",
+    "\u2600\ufe0f light-powered pump",
     "\ud83c\udf43 drifter, no flagellum",
     "\ud83c\udf6c starch eater",
     "\u2753 87% mystery proteins",
@@ -10238,15 +10237,15 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__CAMDTE01;s__",
    "hello": "Hey, I'm Kivi, a river bacterium from Winnipeg. Almost 9 out of 10 of my proteins are unknown to science. Want to help me crack the case?",
    "facts": [
-    "Of my 2,217 predicted proteins, 1,953 have no known function, which makes me one of the biggest mysteries in the game.",
-    "I have several terpene gene clusters, one similar to clusters that make carotenoids, pigments that protect cells from light damage.",
-    "I carry a tetracycline efflux pump, a protein that pushes an antibiotic out of my cell before it can harm me.",
-    "Only about 56% of my genome was recovered, so many of my traits could be hidden in the missing part."
+    "Of my 2,217 proteins, 1,953 have no known job. That makes me a big mystery!",
+    "Some of my genes may make orange colours that block harmful light.",
+    "I carry a protein pump that pushes an antibiotic out before it harms me.",
+    "Only about 56% of my genome was recovered, so many traits could be hidden."
    ],
    "traits": [
     "\ud83d\udd75\ufe0f 88% mystery proteins",
     "\ud83c\udfde\ufe0f Red & Assiniboine",
-    "\ud83e\udde1 carotenoid paint",
+    "\ud83e\udde1 Orange sunscreen paint",
     "\ud83c\udf56 protein scavenger",
     "\ud83d\udee1\ufe0f antibiotic pump",
     "\ud83e\uddca drifting in cold rivers"
@@ -10276,15 +10275,15 @@ window.MM_REAL = {
    "color": "#626ded",
    "mag": "dastool-comebin_2085",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Holosporales;f__Holosporaceae;g__;s__",
-   "hello": "Hello, I'm Holly, from the Holosporaceae. My relatives live inside single-celled protists such as Paramecium. My genome is so small that I probably borrow food and energy from my host.",
+   "hello": "Hello, I'm Holly, from the Holosporaceae. My relatives live inside bigger one-celled creatures, such as Paramecium. My genome is so small that I probably borrow food and energy from my host.",
    "facts": [
-    "An endosymbiont is a living thing that lives inside the cells of another living thing.",
+    "My family lives inside the cells of another living thing, like a guest in a house.",
     "My genome has only about 950 genes, far fewer than free-living bacteria, because my host supplies many needs.",
     "About 862 of my 950 proteins have no known job, so I am a true mystery.",
     "My relatives Holospora live inside the nucleus of Paramecium, a protist you can see in pond water."
    ],
    "traits": [
-    "\ud83c\udfe0 Endosymbiont family",
+    "\ud83c\udfe0 Lives inside others",
     "\ud83d\udce6 Tiny 0.8 Mb genome",
     "\ud83e\udda0 Protist host?",
     "\u2753 9 in 10 genes unknown"
@@ -10316,13 +10315,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__BJGN01;s__",
    "hello": "Hello! I'm Suro, a river bacterium from the Saprospiraceae family. I break down sugary slime and proteins, and I use a light-powered pump for bonus energy.",
    "facts": [
-    "I am a decomposer: I break down slimy sugars and proteins from dead or leaky cells, recycling them for the river food web.",
-    "My proteorhodopsin is a light-catching protein that pumps protons, a bit like a tiny solar panel charging a battery.",
+    "I am a decomposer. I break down slimy sugars and proteins from dead cells, recycling them for the river.",
+    "My light pump is a protein that uses light to push tiny charged bits, like a solar panel charging a battery.",
     "About 4,271 of my 5,090 genes have no known job. Even scientists have a lot to discover about me!",
     "I am rare in Winnipeg's rivers, making up only about 0.18% of cells."
    ],
    "traits": [
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83c\udf08 light-powered pump",
     "\ud83c\udf6c slime-sugar eater",
     "\u267b\ufe0f decomposer",
     "\u2753 84% unknown genes",
@@ -10355,18 +10354,18 @@ window.MM_REAL = {
    "color": "#f43db5",
    "mag": "dastool-metabat_862_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__BACL12;g__UBA11426;s__",
-   "hello": "Hey, I'm Vimi, a river microbe with a code-name genus, UBA11426. I break down starch, make an orange carotenoid pigment, and drift through Winnipeg's rivers.",
+   "hello": "Hey, I'm Vimi, a river microbe with a code-name group, UBA11426. I break down starch, make an orange colour, and float through Winnipeg's rivers.",
    "facts": [
-    "I have eight GH13 enzymes, a family that cuts starch and glycogen, the energy-storage sugars of plants and many microbes.",
-    "Carotenoids are orange or yellow pigments, like those in carrots, that protect cells from light damage.",
+    "I have eight enzymes, proteins that cut starch, the food plants and many microbes store.",
+    "My orange colour is like the colour in carrots, and it guards me from strong light.",
     "Most of my 3,158 proteins have no known job, so I am still a big mystery.",
-    "I have a phosphonate gene, a clue that I can use unusual phosphorus compounds."
+    "One of my genes hints that I can get phosphorus from unusual kinds of food."
    ],
    "traits": [
     "\ud83e\udd54 8 starch-cutting genes",
-    "\ud83e\udde1 Carotenoid pigment",
+    "\ud83e\udde1 Orange colour",
     "\ud83c\udfd9\ufe0f Red and Assiniboine",
-    "\ud83c\udf43 Drifter",
+    "\ud83c\udf43 Floater",
     "\u2753 83% unknown proteins",
     "\ud83e\uddf2 Stores iron"
    ],
@@ -10395,16 +10394,16 @@ window.MM_REAL = {
    "color": "#62e6ed",
    "mag": "dastool-comebin_5857",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__AKYH767-A;f__OLB10;g__DASUFP01;s__",
-   "hello": "Hey, I'm Juma! My family, OLB10, is so poorly known it only has a code name. I glide around Winnipeg's rivers, break down chitin from tiny animal shells, and carry a molecule-building gene cluster.",
+   "hello": "Hey, I'm Juma! My family, OLB10, is so poorly known it only has a code name. I glide around Winnipeg's rivers and break down tiny animal shells. I also carry genes that build a mystery molecule.",
    "facts": [
-    "Chitin is the tough material in the shells of water fleas and insects; my chitinase enzyme cuts it into sugars I can eat.",
-    "An NRPS is a gene cluster that builds small peptides step by step, like a factory assembly line.",
+    "Water fleas and insects have tough shells. My enzyme, a protein helper, cuts the shell stuff into sugars I can eat.",
+    "My NRPS genes build a small molecule step by step. They work like a factory assembly line.",
     "I'm uncommon in the rivers: about 0.17 percent of cells.",
     "I glide using special surface proteins instead of a whip-like flagellum."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83e\udd90 Chitinase enzyme",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83e\udd90 Shell-cutting enzyme",
     "\ud83d\udd27 NRPS assembly line",
     "\ud83c\udfd9\ufe0f Red & Assiniboine",
     "\ud83e\udde9 86% complete genome"
@@ -10474,19 +10473,19 @@ window.MM_REAL = {
    "color": "#933df4",
    "mag": "dastool-comebin_038",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__PBB1;s__",
-   "hello": "Hey, I'm Hako, a PBB1 bacterium from the Red and Assiniboine rivers. I breathe oxygen and eat dissolved food, but I also have light-catching pigments for a bonus energy boost.",
+   "hello": "Hey, I'm Hako, a PBB1 bacterium from the Red and Assiniboine rivers. I breathe oxygen and eat dissolved food. I also have light-catching colours for a bonus energy boost.",
    "facts": [
-    "My genes include bacteriochlorophyll, a light-catching pigment, so I may use sunlight for extra energy without splitting water or making oxygen.",
-    "I swim with a flagellum, a whip-like tail, and use chemotaxis, meaning I sense chemicals and swim toward food.",
-    "I store phosphate as polyphosphate, chains of phosphate kept like beads in a pantry.",
+    "My genes can build a light-catching colour. I may use sunlight for extra energy without splitting water or making oxygen.",
+    "I swim with a flagellum, a whip-like tail. I sense food in the water and swim toward it.",
+    "I store phosphate as long chains, kept like beads in a pantry.",
     "I am a decomposer helper: I eat dissolved leftovers from other living things in the river."
    ],
    "traits": [
-    "\ud83c\udf00 Polar flagellum",
+    "\ud83c\udf00 Flagellum at one end",
     "\u2600\ufe0f Light bonus, no oxygen",
-    "\ud83d\udc43 Smells food (chemotaxis)",
+    "\ud83d\udc43 Smells food",
     "\ud83e\uded9 Phosphate pantry",
-    "\ud83e\udde1 Carotenoid pigments"
+    "\ud83e\udde1 Orange colours"
    ],
    "genomeMb": 2.2,
    "morph": "rod",
@@ -10521,16 +10520,16 @@ window.MM_REAL = {
    "hello": "Hi! I'm Julu, from a bacterial group so little-studied it only has code names. I drift in Winnipeg's rivers, breathe oxygen and eat sugars. Most of my genes are still unsolved puzzles.",
    "facts": [
     "My family is called UBA961, a code name, because scientists know it only from DNA found in the environment, not from growing it in a lab.",
-    "I respire: like you, I use oxygen to release energy from food, using enzymes such as cytochrome c oxidase.",
-    "I can store sugar as glycogen, a starch-like energy reserve that I can break down when food is scarce.",
+    "Like you, I use oxygen to release energy from food.",
+    "I can store sugar as a starch-like reserve that I break down when food is scarce.",
     "I am rare: about 0.16% of cells in the Winnipeg Rivers samples, ranked 114th of 136."
    ],
    "traits": [
     "\ud83c\udf43 drifter, no flagellum",
     "\u2753 code-name family",
     "\ud83e\udec1 breathes oxygen",
-    "\ud83c\udf6c stores glycogen",
-    "\ud83e\udde1 carotenoid genes"
+    "\ud83c\udf6c stores sugar",
+    "\ud83e\udde1 orange colour genes"
    ],
    "genomeMb": 2.4,
    "morph": "rod",
@@ -10557,17 +10556,17 @@ window.MM_REAL = {
    "color": "#ed6273",
    "mag": "dastool-lorbin_118",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Planctomycetales;f__Planctomycetaceae;g__SXXK01;s__SXXK01 sp947463775",
-   "hello": "Hi! I'm Wiggles, a planctomycete from prairie lakes with cyanobacteria blooms. I swim with a flagellum, follow food smells with chemotaxis genes, catch light with rhodopsin, and reproduce by budding.",
+   "hello": "Hi! I'm Wiggles, a budding microbe from prairie lakes with cyanobacteria blooms. I swim with a flagellum and follow food smells. I catch light with a protein pump.",
    "facts": [
     "I reproduce by budding: a new cell grows out of me and then breaks off, instead of splitting into two equal halves.",
-    "Chemotaxis means sensing chemicals and swimming toward food. I have all six main chemotaxis genes scientists check for.",
-    "Rhodopsin uses sunlight to pump charged particles, giving me bonus energy, but I still need to eat.",
+    "I can sense chemicals and swim toward food. I have all six main genes scientists check for this.",
+    "A light-catching protein uses sunlight to pump charged particles, giving me bonus energy, but I still need to eat.",
     "I am common in bloom lakes: about 1.2% of cells, ranked 20th of 76 microbes."
    ],
    "traits": [
     "\ud83c\udf00 flagellum swimmer",
-    "\ud83d\udc43 chemotaxis",
-    "\ud83c\udf08 rhodopsin pump",
+    "\ud83d\udc43 swims toward food",
+    "\ud83c\udf08 light-powered pump",
     "\ud83c\udf31 budding cells",
     "\ud83e\uddea 7 recipe clusters"
    ],
@@ -10605,16 +10604,16 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Halieaceae;g__Marimicrobium;s__",
    "hello": "Ahoy from the river! I'm Gopa, a Marimicrobium. My genus is named for the sea, but my genome was found in Winnipeg's Red and Assiniboine rivers.",
    "facts": [
-    "I have no flagellum (a whip-like tail for swimming), so I drift and stick to surfaces with pili, thin hair-like hooks.",
-    "I store sugar as glycogen, a packed chain of glucose, so I can eat later when food runs low.",
-    "I breathe oxygen like you do, using a cycle called the TCA cycle to pull energy from food.",
+    "I have no flagellum (a whip-like tail for swimming), so I float and stick to surfaces with thin hair-like hooks.",
+    "I store sugar packed in long chains, so I can eat later when food runs low.",
+    "I breathe oxygen like you do, using a cycle of steps to pull energy from food.",
     "Most of my relatives live in seawater or sea sand, so a river is an unusual home for my family."
    ],
    "traits": [
     "\ud83c\udf0a Sea genus in a river",
-    "\ud83e\ude9d Type IV pili hooks",
+    "\ud83e\ude9d Tiny hair hooks",
     "\ud83d\udeab No flagellum",
-    "\ud83c\udf6c Glycogen storage",
+    "\ud83c\udf6c Stores sugar",
     "\ud83e\uddea Phosphate hoarder",
     "\u267b\ufe0f Recycles proteins"
    ],
@@ -10647,8 +10646,8 @@ window.MM_REAL = {
    "hello": "Hello, I'm Rite, a Nitrososphaera archaeon. Archaea look like bacteria but are a separate domain of life. My family oxidizes ammonia, the first step of turning waste nitrogen into nitrate.",
    "facts": [
     "Archaea are single cells without a nucleus, like bacteria, but their membranes and genes for reading DNA are very different.",
-    "My relatives turn ammonia into nitrite, the first step of nitrification, and use that energy to grow.",
-    "I have urease genes, so I may split urea, a fertilizer, to make my own ammonia.",
+    "My relatives turn ammonia into nitrite, the first step toward nitrate, and use that energy to grow.",
+    "I have genes for an enzyme that may split urea, a fertilizer, to make my own ammonia.",
     "I was rare in Winnipeg's rivers, about 0.14% of cells."
    ],
    "traits": [
@@ -10656,7 +10655,7 @@ window.MM_REAL = {
     "\ud83e\uddea ammonia oxidizer",
     "\ud83d\udd17 nitrogen cycle step 1",
     "\ud83c\udf3e soil relatives",
-    "\ud83e\uddc2 urease for urea"
+    "\ud83e\uddc2 splits urea"
    ],
    "genomeMb": 2.3,
    "morph": "squircle",
@@ -10683,17 +10682,17 @@ window.MM_REAL = {
    "color": "#ed62ec",
    "mag": "dastool-semibin_126",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Sediminibacterium;s__",
-   "hello": "Hey there, from the Forks! I'm Rote, a Sediminibacterium. I glide over surfaces, catch light with a rhodopsin pump, and break down plant and algae sugars in Winnipeg's rivers.",
+   "hello": "Hey there, from the Forks! I'm Rote, a Sediminibacterium. I glide over surfaces and catch light. I break down plant and algae sugars in Winnipeg's rivers.",
    "facts": [
-    "I am a decomposer: I break down sugars from plants and algae, like pectin from fruit and alginate from algae slime.",
-    "Rhodopsin is a light-catching protein that pumps charged particles across my membrane to make a little energy.",
-    "Only about 70% of my genome was recovered, so I may have genes scientists have not yet seen.",
-    "I am one of the rarer microbes in the Winnipeg Rivers slide's water, about 0.14% of cells."
+    "I am a decomposer: I break down sugars from plants, like the jelly in fruit. I also break down the slimy sugar algae make.",
+    "I have a light-catching protein that pumps tiny charged bits across my skin. That makes a little energy.",
+    "Only about 70% of my genome, my full set of genes, was found. I may have genes scientists have not seen.",
+    "I am one of the rarer microbes in the Winnipeg Rivers water, about 0.14% of cells."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
-    "\ud83c\udf3f Pectin and plant sugars",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83c\udf3f Plant sugar chewer",
     "\ud83c\udfde\ufe0f Red and Assiniboine",
     "\ud83e\udde9 Partial genome"
    ],
@@ -10725,14 +10724,14 @@ window.MM_REAL = {
    "hello": "Hello! I'm Rita, a gliding bacterium from the Red and Assiniboine rivers. I'm a decomposer that breaks down proteins and sugars, but only about half of my genome has been found so far.",
    "facts": [
     "I glide: special proteins in my outer layer let me slide over surfaces without a flagellum (a whip-like tail).",
-    "I am a decomposer. Enzymes called peptidases cut up proteins from dead cells so the nutrients can be reused.",
-    "My genes can make carotenoids, orange pigments like the ones in carrots, which can protect cells from sunlight damage.",
+    "I am a decomposer. My enzymes cut up proteins from dead cells so the nutrients can be reused.",
+    "My genes can make orange pigments like the ones in carrots. These can protect cells from sunlight damage.",
     "I am rare: about 0.13% of cells in Winnipeg river samples, ranked 122nd of 136 microbes."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\u267b\ufe0f decomposer",
-    "\ud83e\udde1 carotenoid pigment",
+    "\ud83e\udde1 Orange pigment",
     "\ud83c\udfd9\ufe0f Winnipeg rivers",
     "\ud83e\udde9 57% complete genome"
    ],
@@ -10761,16 +10760,16 @@ window.MM_REAL = {
    "color": "#ed9d62",
    "mag": "dastool-metabat_6999",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Pontimonas;s__Pontimonas sp044341675",
-   "hello": "Hello! I'm Ponny, a curved Pontimonas actinobacterium. I'm rare in Winnipeg's rivers, and I use a rhodopsin to get bonus energy from sunlight.",
+   "hello": "Hello! I'm Ponny, a curved Pontimonas bacterium. I'm rare in Winnipeg's rivers, and I use a light pump to get bonus energy from sunlight.",
    "facts": [
-    "Rhodopsins are light-catching proteins that pump charged particles, helping me make energy without photosynthesis.",
+    "My light-catching protein pumps charged particles, helping me make energy without photosynthesis.",
     "The name Pontimonas comes from the Greek word for sea, and known relatives come from salty water.",
     "I make up only 0.13% of cells in Winnipeg river samples, so I am rare there.",
     "My genome is small, about 1.2 million DNA letters in this bin."
    ],
    "traits": [
     "\ud83e\uded8 curved rod",
-    "\ud83c\udf08 rhodopsin",
+    "\ud83c\udf08 light pump",
     "\ud83c\udf0a sea-named genus",
     "\ud83d\udd0d rank 125 of 136",
     "\ud83e\uddf2 iron collector"
@@ -10813,9 +10812,9 @@ window.MM_REAL = {
    "nickname": "Havi",
    "hello": "Zoom zoom! I'm Havi, a Limnohabitans. My genus is one of the most common bacteria in lakes and ponds. I grow fast on food that algae release.",
    "traits": [
-    "\ud83c\udf00 Polar flagellum",
+    "\ud83c\udf00 One-tail swimmer",
     "\ud83c\udf6c Eats algal leftovers",
-    "\ud83e\udda0 Protist snack",
+    "\ud83e\udda0 Snack for hunters",
     "\ud83d\udcc8 Fast grower",
     "\ud83e\uddea Phosphate collector",
     "\ud83d\udcd6 Missing pages in genome"
@@ -10823,7 +10822,7 @@ window.MM_REAL = {
    "facts": [
     "I swim with a polar flagellum, a whip-like tail at one end of my cell.",
     "Algae leak sugars and other small molecules into the water, and Limnohabitans bacteria grow quickly on them.",
-    "Protists, single-celled hunters, eat lots of Limnohabitans, passing that energy up the food web to zooplankton and fish.",
+    "Protists, single-celled hunters, eat lots of Limnohabitans. That passes energy up to tiny animals and fish.",
     "This genome is only about 72% complete, so some of my genes are simply missing from the data."
    ],
    "ownText": true
@@ -10838,17 +10837,17 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__CAMDTE01;s__",
    "hello": "Hey, I'm Zaki from the Red and Assiniboine rivers. My group only has a code name, CAMDTE01, and half my genome is missing, so help me solve my own mystery!",
    "facts": [
-    "I glide over surfaces using gliding-motility proteins instead of a whip-like flagellum.",
-    "My proteorhodopsin is a light-powered pump: a protein in my membrane that uses sunlight to push protons out, like charging a battery.",
+    "I glide over surfaces using special proteins instead of a whip-like flagellum.",
+    "My light-powered pump is a protein in my membrane that uses sunlight to push protons out, like charging a battery.",
     "I am rare in the rivers: only about 0.1 percent of cells in the samples were me.",
     "My genome is about 51 percent complete, so many of my genes are still unknown."
    ],
    "traits": [
     "\ud83d\udef7 Gliding, no flagellum",
-    "\ud83c\udf08 Proteorhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83e\udde9 Half a genome found",
     "\ud83c\udfd9\ufe0f Winnipeg rivers",
-    "\ud83e\udde1 Carotenoid pigments"
+    "\ud83e\udde1 Orange pigments"
    ],
    "genomeMb": 1.6,
    "morph": "rod",
@@ -10880,17 +10879,17 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales_D;f__Crocinitomicaceae;g__M0103;s__",
    "hello": "Hello, I'm Hano, a gliding Crocinitomicaceae bacterium. I live in Prairie bloom lakes and Winnipeg's rivers. I glide with special surface proteins and eat proteins left over from algal blooms.",
    "facts": [
-    "Gliding motility means I move over surfaces using proteins that slide along my cell envelope; I have no flagellum.",
+    "Gliding means I move over surfaces using proteins that slide along my outer layer. I have no flagellum.",
     "I am about six times more common in the Prairie Bloom Lakes slide than in the Winnipeg Rivers slide.",
-    "Peptidases are enzymes that cut proteins into small pieces. I have many, so proteins from dead algae are probably my main food.",
-    "An algal bloom is a huge burst of algae or cyanobacteria growth, often caused by extra nutrients like phosphorus."
+    "I have many enzymes that cut proteins into small pieces. So proteins from dead algae are probably my main food.",
+    "An algae bloom is a huge burst of algae or cyanobacteria growth. Extra nutrients like phosphorus often cause it."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83d\udc9a bloom-lake lover",
-    "\u2702\ufe0f dozens of peptidases",
+    "\u2702\ufe0f Many protein cutters",
     "\ud83e\udec1 breathes oxygen",
-    "\ud83d\udfe1 sulfide oxidation",
+    "\ud83d\udfe1 Uses rotten-egg gas",
     "\ud83d\udcd6 95% complete genome"
    ],
    "genomeMb": 3.4,
@@ -10923,13 +10922,13 @@ window.MM_REAL = {
     "I glide using a special motor system called Gld, found in Bacteroidota, that moves proteins along my surface like a tank tread.",
     "I make enzymes that break down sugars and proteins, so I am a decomposer that turns dead bloom material back into nutrients.",
     "CRISPR is a genetic memory: I store bits of virus DNA so I can recognize and cut those viruses if they return.",
-    "A proteorhodopsin is a light-powered pump that gives me a little extra energy on sunny days."
+    "My light-powered pump gives me a little extra energy on sunny days."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 glides, no tail",
     "\ud83e\udd47 12% of cells",
     "\u267b\ufe0f bloom recycler",
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83c\udf08 light pump",
     "\ud83e\uddec CRISPR defence",
     "\ud83c\udf5e sugar & protein eater"
    ],
@@ -10963,19 +10962,19 @@ window.MM_REAL = {
    "color": "#f4ee3d",
    "mag": "dastool-metabat_10050",
    "lineage": "d__Bacteria;p__Bacillota;c__Bacilli;o__Exiguobacteriales;f__Exiguobacteriaceae;g__Exiguobacterium_A;s__Exiguobacterium_A undae",
-   "hello": "Hey, I'm Exxy, Exiguobacterium undae! My genus survives extremes from permafrost to hot springs. I'm the 2nd most common genome in Manitoba's prairie bloom lakes.",
+   "hello": "Hey, I'm Exxy, an Exiguobacterium! My cousins survive frozen ground and hot springs. I'm the 2nd most common microbe in Manitoba's prairie bloom lakes.",
    "facts": [
-    "I make up about 8.5% of cells on the Prairie Bloom Lakes slide, ranking 2nd of 76.",
-    "Exiguobacterium species have been found in Siberian permafrost, hot springs and salty lakes.",
-    "My rhodopsin is a light-powered pump; a relative's rhodopsin from permafrost is studied by scientists.",
-    "I can breathe oxygen or ferment sugars into lactic acid when oxygen is low."
+    "I make up about 8.5% of cells on the Prairie Bloom Lakes slide.",
+    "My cousins have been found in frozen Siberian ground, hot springs and salty lakes.",
+    "I have a light-powered pump protein. Scientists study the same kind of pump from a cousin in frozen ground.",
+    "I breathe oxygen, or turn sugar into a sour acid when oxygen is low."
    ],
    "traits": [
     "\ud83e\udd48 #2 in bloom lakes",
     "\ud83c\udfd4\ufe0f Extreme survivor",
     "\ud83c\udf00 Flagella swimmer",
-    "\ud83c\udf08 Rhodopsin pump",
-    "\ud83e\udde1 Orange carotenoid",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83e\udde1 Orange colour",
     "\ud83c\udf5e Starch eater"
    ],
    "genomeMb": 2.8,
@@ -11005,19 +11004,19 @@ window.MM_REAL = {
    "color": "#c062ed",
    "mag": "dastool-metabat_810_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Weeksellaceae;g__Cloacibacterium;s__",
-   "hello": "I'm Sprocket, a Cloacibacterium, the 3rd most common microbe in Manitoba's bloom lakes. I glide on surfaces, decompose the starch, slime and proteins from algae blooms, and turn nitrous oxide into nitrogen gas.",
+   "hello": "I'm Sprocket, a Cloacibacterium, the 3rd most common microbe in Manitoba's bloom lakes. I glide on surfaces, decompose the starch, slime and proteins from algae blooms, and turn laughing gas, a greenhouse gas, into nitrogen gas.",
    "facts": [
-    "Nitrous oxide is a powerful greenhouse gas; my nosZ enzyme turns it into nitrogen gas, which makes up most of our air.",
+    "Laughing gas is a powerful greenhouse gas; my nosZ enzyme turns it into nitrogen gas, which makes up most of our air.",
     "I glide using Gld proteins that move sticky molecules along my outer surface.",
-    "I have about 140 carbohydrate enzymes for starch, beta-glucans, chitin and other sugars from algae and plants.",
+    "I have about 140 carbohydrate enzymes for starch, shell material and other sugars from algae and plants.",
     "Cloacibacterium means sewer bacterium, because the first species was found in wastewater."
    ],
    "traits": [
     "\ud83c\udfc6 8% of bloom-lake cells",
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83e\uddf9 Bloom decomposer",
-    "\ud83c\udf0d Destroys nitrous oxide",
-    "\ud83c\udf5e Starch and chitin eater",
+    "\ud83c\udf0d Destroys laughing gas",
+    "\ud83c\udf5e Starch and shell eater",
     "\ud83d\udebd Name means sewer"
    ],
    "genomeMb": 2.6,
@@ -11062,17 +11061,17 @@ window.MM_REAL = {
    ],
    "hello": "Hey, I'm Flavi, a gliding decomposer. When cyanobacteria blooms fade, I break their leftovers into small pieces and recycle the nutrients back into the lake.",
    "traits": [
-    "\ud83d\udef9 Gliding motility",
+    "\ud83d\udef9 Glides, no tail",
     "\u267b\ufe0f Decomposer",
     "\ud83c\udf08 Light-powered pump",
     "\ud83e\uddec CRISPR virus memory",
-    "\ud83e\udd90 Chitin chopper",
+    "\ud83e\udd90 Shell chopper",
     "\ud83d\udc9b Yellow pigments"
    ],
    "facts": [
-    "I have 15 gliding-motility genes. Tiny surface motors pull me along without a flagellum (tail).",
-    "I make enzymes that break starch, chitin (shell material) and algal sugars, so I'm a decomposer, a recycler of dead matter.",
-    "My proteorhodopsin is a light-powered pump that helps me make energy in sunlight.",
+    "I have 15 genes for gliding. Tiny motors on my outside pull me along without a flagellum (tail).",
+    "My enzymes, protein tools, break down starch, shell material and sugars from algae.",
+    "I have a light-powered pump that helps me make energy in sunlight.",
     "I'm about 5.6% of cells in prairie bloom lakes, ranked 4th of 76 microbes."
    ],
    "ownText": true
@@ -11085,20 +11084,20 @@ window.MM_REAL = {
    "color": "#f44d3d",
    "mag": "dastool-lorbin_246_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__Polaromonas;s__",
-   "hello": "Hey, I'm Pickle, a Polaromonas! I'm the 5th most common genome in prairie bloom lakes. I capture light with bacteriochlorophyll and with a rhodopsin, and I make vitamin B12.",
+   "hello": "Hey, I'm Pickle, a Polaromonas! I'm the 5th most common genome in prairie bloom lakes. I catch light in two ways, and I make vitamin B12.",
    "facts": [
     "I make up about 3.6% of cells on the Prairie Bloom Lakes slide, ranking 5th of 76.",
-    "Anoxygenic photosynthesis uses bacteriochlorophyll to capture light without making oxygen.",
-    "I can break down phosphonates, phosphorus-containing molecules, to get phosphorus.",
-    "My genus name means 'polar unit' because relatives were found in cold polar places."
+    "My purple pigment catches light without making oxygen. I also have a second light-powered pump.",
+    "I can break down rare molecules to get phosphorus, a nutrient that living things need.",
+    "My group name means 'polar unit' because relatives were found in cold polar places."
    ],
    "traits": [
-    "\ud83d\udfe3 Bacteriochlorophyll",
-    "\ud83c\udf08 Rhodopsin too",
+    "\ud83d\udfe3 Purple light catcher",
+    "\ud83c\udf08 Light pump too",
     "\ud83e\udd47 #5 in bloom lakes",
     "\ud83d\udc8a Makes vitamin B12",
-    "\ud83e\uddea Phosphonate miner",
-    "\u2744\ufe0f Cold-loving genus"
+    "\ud83e\uddea Phosphorus miner",
+    "\u2744\ufe0f Cold-loving family"
    ],
    "genomeMb": 3.7,
    "morph": "rod",
@@ -11132,18 +11131,18 @@ window.MM_REAL = {
    "color": "#627eed",
    "mag": "dastool-comebin_6265",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter johnsonii",
-   "hello": "Hey, I'm Tumble, Acinetobacter johnsonii! My name means non-moving rod, but I twitch along surfaces with pili. I'm one of the top ten genomes in Manitoba's bloom lakes. Ask me about my survival toolkit!",
+   "hello": "Hey, I'm Tumble, an Acinetobacter! My name means non-moving rod, but I twitch along surfaces with tiny hairs. I'm one of the top ten genomes in Manitoba's bloom lakes. Ask me about my survival toolkit!",
    "facts": [
-    "Type IV pili are thin hairs I stick out, grab a surface with, and pull back, making a jerky twitching motion.",
-    "I make a siderophore, a molecule that grabs scarce iron from the water and brings it back to me.",
-    "I store phosphorus as polyphosphate, long chains of phosphate, like a battery for hard times.",
+    "I stick out thin hairs, grab a surface, and pull them back. This makes a jerky twitching motion.",
+    "I make a molecule that grabs scarce iron from the water. It carries the iron back to me.",
+    "I store phosphorus in long chains, like a battery for hard times.",
     "My genome has a gene for OXA-23, an enzyme that can break down strong antibiotics; that's why doctors watch Acinetobacter carefully."
    ],
    "traits": [
-    "\ud83e\ude9d Twitching type IV pili",
+    "\ud83e\ude9d Twitching hairs",
     "\ud83d\udc9a Top 10 in bloom lakes",
-    "\ud83e\uddf2 Iron-grabbing siderophore",
-    "\ud83d\udd0b Polyphosphate storage",
+    "\ud83e\uddf2 Iron-grabbing molecule",
+    "\ud83d\udd0b Phosphorus storage",
     "\ud83d\udc8a Antibiotic resistance",
     "\ud83d\udee1\ufe0f CRISPR defence"
    ],
@@ -11189,17 +11188,17 @@ window.MM_REAL = {
    "nickname": "Gizmo",
    "hello": "Yo, I'm Gizmo, a Flavobacterium. During cyanobacteria blooms in prairie lakes I'm one of the most common microbes, gliding over particles and breaking down big molecules from dead and dying cells.",
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides on surfaces",
     "\ud83c\udf7d\ufe0f Bloom decomposer",
-    "\ud83c\udf08 Proteorhodopsin",
-    "\ud83e\udd97 Chitin breaker",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83e\udd97 Shell breaker",
     "\ud83c\udf21\ufe0f Turns N2O into N2"
    ],
    "facts": [
     "I have no flagellum. I glide using a conveyor belt of proteins that moves along my cell surface.",
-    "I make enzymes that break big molecules like starch, chitin and proteins into small pieces I can eat.",
-    "Proteorhodopsin is a light-powered pump; it helps me make energy when the sun shines.",
-    "I can convert nitrous oxide, a heat-trapping gas, into harmless nitrogen gas."
+    "I make enzymes that break big molecules like starch, bug shells and proteins into small pieces I can eat.",
+    "I have a light-powered pump; it helps me make energy when the sun shines.",
+    "I can turn laughing gas, a heat-trapping gas, into harmless nitrogen gas."
    ],
    "ownText": true
   },
@@ -11225,19 +11224,19 @@ window.MM_REAL = {
     "I have gliding genes: tiny conveyor belts on my surface pull me along."
    ],
    "nickname": "Marble",
-   "hello": "Yo, I'm Marble, a Flavobacterium! I glide without a flagellum, catch light with a proteorhodopsin, and I'm the 10th most common microbe in prairie bloom lakes.",
+   "hello": "Yo, I'm Marble, a Flavobacterium! I glide without a flagellum, catch light with a pump, and I'm the 10th most common microbe in prairie bloom lakes.",
    "traits": [
     "\ud83d\udef7 12 gliding genes",
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83c\udf08 light pump",
     "\ud83d\udc9b pigment genes",
-    "\ud83e\udd90 chitin nibbler",
+    "\ud83e\udd90 shell nibbler",
     "\ud83d\udcc8 rank 10 of 76"
    ],
    "facts": [
     "Flavobacteria glide using surface proteins that move like a conveyor belt or tank tread.",
     "I make up about 2.3% of cells in prairie bloom lake samples.",
-    "I am a decomposer: I break down starch, chitin and proteins from dead algae and tiny animals.",
-    "I carry a copper nitrite reductase, an enzyme that turns nitrite into a gas, one step of denitrification."
+    "I am a decomposer: I break down starch, shell material and proteins from dead algae and tiny animals.",
+    "I carry an enzyme with copper that turns nitrite into a gas, one step in removing nitrogen from water."
    ],
    "ownText": true
   },
@@ -11251,15 +11250,15 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Leptolyngbyales;f__Leptolyngbyaceae;g__Phormidesmis_A;s__Phormidesmis_A priestleyi_B",
    "hello": "Hey, I'm Phori, a thread-shaped cyanobacterium from Manitoba's bloom lakes. I photosynthesize, keep a 24-hour clock, and use CRISPR to remember viruses. Ask me how I feed the lake!",
    "facts": [
-    "I am a producer: I use photosystems I and II and the Calvin cycle to turn carbon dioxide and water into sugar, releasing oxygen.",
-    "My KaiA, KaiB and KaiC proteins form a circadian clock, a timer that helps me prepare for sunrise and sunset.",
-    "An orange carotenoid protein acts like sunglasses, protecting my light-harvesting machinery when sunlight is too strong.",
+    "I am a producer: I use two light-catching systems and the Calvin cycle to turn carbon dioxide and water into sugar, releasing oxygen.",
+    "My KaiA, KaiB and KaiC proteins form a 24-hour clock, a timer that helps me prepare for sunrise and sunset.",
+    "An orange protein acts like sunglasses, protecting my light-harvesting machinery when sunlight is too strong.",
     "CRISPR is a memory system: I store snippets of virus DNA and use Cas proteins to cut those viruses if they return."
    ],
    "traits": [
     "\ud83c\udf3f oxygen photosynthesis",
-    "\u23f0 Kai circadian clock",
-    "\ud83e\udde1 orange carotenoid shield",
+    "\u23f0 Kai day-night clock",
+    "\ud83e\udde1 orange sun shield",
     "\ud83d\udee1\ufe0f CRISPR virus memory",
     "\ud83d\udc8a makes vitamin B12-type",
     "\ud83e\uddf5 thread-like cells"
@@ -11305,12 +11304,12 @@ window.MM_REAL = {
    "hello": "Hi! I'm Echo, a Pollutibacter from prairie lakes with cyanobacteria blooms. I glide over surfaces, eat the sugars algae release, and I have pumps that push harmful metals out of my cell.",
    "facts": [
     "When algae and cyanobacteria bloom, they release sugars. I am a decomposer that breaks those sugars down so carbon gets recycled.",
-    "I carry hydrogenase enzymes, which can use hydrogen gas as an extra energy source.",
-    "I have pumps for arsenic, cadmium, chromium and mercury, metals that can be toxic to living cells.",
+    "I carry enzymes that can use hydrogen gas as an extra energy source.",
+    "I have pumps that push out toxic metals, like mercury, that can harm living cells.",
     "I am common in bloom lakes: about 1.7% of all cells, ranked 15th of 76 microbes."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 gliding mover",
     "\ud83c\udf6c algal sugar eater",
     "\ud83e\udee7 hydrogen enzymes",
     "\ud83e\uddf2 metal pumps",
@@ -11354,16 +11353,16 @@ window.MM_REAL = {
    "hello": "Good morning! I'm Syn, a Cyanobium. I'm a tiny cyanobacterium that does photosynthesis, making sugar and oxygen from sunlight, water and carbon dioxide in Manitoba's prairie lakes.",
    "traits": [
     "\ud83c\udf3f Oxygen photosynthesis",
-    "\ud83d\udd35 Phycocyanin antennae",
+    "\ud83d\udd35 Blue light catchers",
     "\u23f0 KaiC body clock",
     "\ud83d\udd76\ufe0f Orange sunscreen",
     "\ud83e\uddea Uses urea and nitrate"
    ],
    "facts": [
     "I am a producer: I make food by photosynthesis and release oxygen, like algae and plants.",
-    "My light-catching antennae, called phycobilisomes, use a blue pigment, phycocyanin, that gives cyanobacteria their colour.",
+    "My light-catching antennae use a blue pigment that gives cyanobacteria their colour.",
     "I have a KaiC clock protein that keeps a 24-hour rhythm, so I can prepare for sunrise and sunset.",
-    "An orange carotenoid protein protects me from too much light, like sunscreen."
+    "An orange protein protects me from too much light, like sunscreen."
    ],
    "ownText": true
   },
@@ -11375,16 +11374,16 @@ window.MM_REAL = {
    "color": "#62ed69",
    "mag": "dastool-comebin_1282",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Namhaeicola;s__Namhaeicola sp041303035",
-   "hello": "Hi, I'm Nammy, a flavobacterium. I glide without a flagellum and I'm a decomposer that breaks down the sugars left behind when algae and cyanobacteria blooms die off.",
+   "hello": "Hi, I'm Nammy, a gliding bacterium with no flagellum. I break down the sugars left behind when blooms of algae and cyanobacteria die off.",
    "facts": [
-    "I glide using gliding motility proteins (Gld) that move along my cell surface, so I need no flagellum.",
+    "I glide using special proteins that move along my outside, so I need no flagellum.",
     "Decomposers like me break dead material into simple nutrients that other living things can reuse.",
-    "Many of my enzymes cut beta-glucans, the storage sugar that many algae make, like plants make starch.",
+    "Many of my enzymes, proteins that do jobs, cut the storage sugar that algae make.",
     "In the Prairie Bloom Lakes slide's water, I made up about 1.7% of cells, ranking 17th of 76 microbes."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf70 Algae-sugar decomposer",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf70 Bloom sugar eater",
     "\ud83e\uddf9 Bloom clean-up crew",
     "\ud83d\udfe1 Yellow pigments",
     "\ud83d\udca8 Hydrogen enzymes"
@@ -11417,15 +11416,15 @@ window.MM_REAL = {
    "hello": "Hi, I'm Pinny, a gliding recycler from Manitoba's bloom lakes. I break down shells, plant goo and old algae so their nutrients can be used again.",
    "facts": [
     "I glide over surfaces using special motor proteins instead of a flagellum, the whip-like tail many bacteria use to swim.",
-    "I make chitinase, an enzyme that breaks down chitin, the tough material in insect and crustacean shells.",
+    "I make an enzyme that breaks down the tough material in insect and shrimp shells.",
     "I am a decomposer: I turn dead algae and plant material back into nutrients other living things can use.",
-    "I carry a gene for nitrous oxide reductase, which turns nitrous oxide, a strong greenhouse gas, into harmless nitrogen gas."
+    "I carry a gene for an enzyme that turns laughing gas, a strong greenhouse gas, into harmless nitrogen gas."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83e\udd90 Chitin chomper",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83e\udd90 Shell chomper",
     "\ud83c\udf42 Decomposer",
-    "\ud83c\udf08 Light-catching rhodopsin",
+    "\ud83c\udf08 Light-catching protein",
     "\ud83c\udf0d Cleans up a greenhouse gas"
    ],
    "genomeMb": 2.9,
@@ -11459,14 +11458,14 @@ window.MM_REAL = {
    "hello": "Hello! I'm Ember, a gliding bacterium from prairie bloom lakes. My whole group is so new it only has code names. I glide, eat starchy sugars and use a light pump.",
    "facts": [
     "I glide using special Gld proteins in my outer membrane, a trick many Bacteroidota use instead of a flagellum.",
-    "A rhodopsin protein lets me turn sunlight into a bit of extra energy, without chlorophyll.",
-    "My alpha-amylase and beta-glucosidase enzymes break starch and other glucose chains into sugar.",
+    "A light-catching protein lets me turn sunlight into a bit of extra energy, without chlorophyll.",
+    "My enzymes break starch and other long sugar chains into single sugars I can eat.",
     "I was about 1.2% of cells in prairie bloom lakes, rank 22 of 76."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Rhodopsin light pump",
-    "\ud83c\udf5e Starch and glucan eater",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light pump",
+    "\ud83c\udf5e Starch eater",
     "\ud83d\udc9a Bloom-lake regular",
     "\u2620\ufe0f Arsenic pump",
     "\u2753 Code-name group"
@@ -11506,7 +11505,7 @@ window.MM_REAL = {
    "traits": [
     "\ud83d\udee1\ufe0f CRISPR virus memory",
     "\ud83d\udef7 Gliding, 13 genes",
-    "\ud83c\udf08 Proteorhodopsin",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83c\udf00 Coiled-body name",
     "\ud83e\uddea 8 chemical recipes",
     "\u2699\ufe0f Metal-pump guards"
@@ -11543,15 +11542,15 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Usitatibacteraceae;g__UKL13-2;s__UKL13-2 sp025359985",
    "hello": "Hey, I'm Pudding! I live in Manitoba's green bloom lakes. I can't swim, but I'm a sulfur-snacking, virus-fighting bacterium. Ask me how I move without a tail!",
    "facts": [
-    "My genome has no flagellum genes at all, but it has many pilus genes: hair-like fibres that can stick to things and pull the cell along.",
-    "I have the Sox genes, a set of enzymes that strip electrons from thiosulfate, a sulfur compound, to make extra energy.",
+    "My genome has no flagellum genes at all. It has many genes for tiny hairs that can stick to things and pull the cell along.",
+    "I have a set of enzymes that pull electrons from a sulfur compound to make extra energy.",
     "CRISPR is like a scrapbook of virus DNA pieces; it lets me recognise and cut up viruses that attacked my ancestors.",
-    "I can store carbon as plastic-like PHB granules and phosphorus as polyphosphate, like a pantry for hard times."
+    "I can store carbon as plastic-like grains and keep phosphorus in chains, like a pantry for hard times."
    ],
    "traits": [
-    "\ud83e\ude9d type IV pili",
-    "\ud83d\udc43 chemotaxis sensors",
-    "\ud83e\udd5a sulfur oxidizer",
+    "\ud83e\ude9d tiny pulling hairs",
+    "\ud83d\udc43 food sensors",
+    "\ud83e\udd5a sulfur snacker",
     "\ud83d\udee1\ufe0f CRISPR memory",
     "\ud83c\udf6f stores PHB and phosphorus",
     "\ud83e\uddea orange-yellow pigments"
@@ -11587,18 +11586,18 @@ window.MM_REAL = {
    "color": "#3df4a9",
    "mag": "dastool-comebin_3913",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Sphingobacteriales;f__Sphingobacteriaceae;g__Pseudopedobacter;s__",
-   "hello": "Hello, I'm Pseudi, a Pseudopedobacter. I glide over surfaces, break down algae sugars, and use proteorhodopsin, a light-driven pump, to collect extra energy in prairie bloom lakes.",
+   "hello": "Hello, I'm Pseudi, a Pseudopedobacter. I glide over surfaces, break down algae sugars, and use a light-driven pump to collect extra energy in prairie bloom lakes.",
    "facts": [
     "Gliding means moving across surfaces using proteins in the cell envelope, not a whip-like flagellum.",
-    "Proteorhodopsin is a protein that uses light to pump protons out of the cell, like a tiny solar panel charging a battery.",
-    "I am a decomposer: my enzymes break starch, pectin and other algal sugars into food.",
+    "My light pump is a protein that uses light to pump protons out of the cell, like a tiny solar panel charging a battery.",
+    "I am a decomposer: my enzymes break starch and other sugars from algae into food.",
     "I was nearly 1% of cells in Manitoba lakes with cyanobacteria blooms."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf08 proteorhodopsin",
+    "\ud83d\udef7 glides, no tail",
+    "\ud83c\udf08 light-driven pump",
     "\ud83c\udf6c starch and pectin eater",
-    "\ud83e\udde1 carotenoid pigments",
+    "\ud83e\udde1 orange pigments",
     "\u267b\ufe0f decomposer"
    ],
    "genomeMb": 3.1,
@@ -11631,18 +11630,18 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
    "hello": "Hey, I'm Ferry, a gliding bacterium from Manitoba's bloom lakes. I break down proteins from dead cells, which is how nutrients get recycled. Ask me how I move with no tail!",
    "facts": [
-    "I move by gliding motility: proteins in my outer skin crawl me along surfaces, no flagellum needed.",
-    "My genome has dozens of peptidases, enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
-    "I have genes for quorum-quenching lactonases, enzymes that may scramble the chemical messages other bacteria use to talk.",
-    "I can store phosphorus inside my cell as polyphosphate, a long chain of phosphate saved for later."
+    "I move by gliding: proteins in my outer skin crawl me along surfaces, no flagellum needed.",
+    "My genome has dozens of enzymes that cut proteins into small pieces I can absorb. That makes me a decomposer.",
+    "I have genes for enzymes that may scramble the chemical messages other bacteria use to talk.",
+    "I can store phosphate inside my cell as a long chain saved for later."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
+    "\ud83d\udef7 glides on surfaces",
     "\u2702\ufe0f protein-cutting enzymes",
     "\ud83e\uddf9 decomposer",
     "\ud83d\udee1\ufe0f antibiotic defences",
     "\ud83e\udd2b jams bacterial chatter",
-    "\ud83d\udc8e polyphosphate store"
+    "\ud83d\udc8e stores phosphate"
    ],
    "genomeMb": 3.2,
    "morph": "rod",
@@ -11708,20 +11707,20 @@ window.MM_REAL = {
    "color": "#71f43d",
    "mag": "dastool-metabat_10516",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Lacisediminihabitans;s__",
-   "hello": "Hey, I'm Vibo, an actinobacterium from prairie lakes with algal blooms. I swim, stick, catch a bit of light and keep a pantry of stored food.",
+   "hello": "Hey, I'm Vibo, a tiny bacterium from prairie lakes with algal blooms. I swim, stick, catch a bit of light and keep a pantry of stored food.",
    "facts": [
-    "I carry 12 genes for GH13 enzymes, which cut starch-like sugar chains (alpha-glucans) into pieces small enough to eat.",
-    "A rhodopsin is a light-catching protein that pumps charged particles, giving me a little extra energy, like a tiny solar panel.",
-    "I store extra phosphate as polyphosphate, long chains I can use later when the lake runs low.",
-    "I have urease genes, which turn urea into ammonia, a nitrogen nutrient I can use to build proteins."
+    "I carry 12 genes for enzymes that cut starch-like sugar chains into pieces small enough to eat.",
+    "My light-catching protein pumps charged particles, giving me a little extra energy, like a tiny solar panel.",
+    "I store extra phosphate in long chains I can use later when the lake runs low.",
+    "I have genes that turn urea, a waste in the water, into a nutrient I use to build proteins."
    ],
    "traits": [
     "\ud83c\udf00 flagellum swimmer",
-    "\ud83e\ude9d sticky pili",
+    "\ud83e\ude9d sticky hairs",
     "\ud83c\udf5e starch chopper",
-    "\ud83e\udd6b glycogen pantry",
+    "\ud83e\udd6b food pantry",
     "\ud83c\udf08 light-driven pump",
-    "\ud83d\udfe0 carotenoid colour"
+    "\ud83d\udfe0 orange colour"
    ],
    "genomeMb": 3.2,
    "morph": "vibrio",
@@ -11757,16 +11756,16 @@ window.MM_REAL = {
    "hello": "I'm Arry, an Arcicella from lakes that get cyanobacteria blooms. I glide without a flagellum, use a light-powered pump for bonus energy, and decompose the starch, slime and proteins left by blooms.",
    "facts": [
     "I glide using a set of Gld proteins that act like tiny conveyor belts on my surface.",
-    "Proteorhodopsin is a light-catching protein that pumps protons, helping me make energy without photosynthesis.",
-    "I have around 100 sugar-cutting enzymes for starch, xylan and other plant and algae carbohydrates.",
+    "My light-catching protein pumps protons, helping me make energy without photosynthesis.",
+    "I have around 100 sugar-cutting enzymes for starch, wood sugars and other plant and algae carbohydrates.",
     "My genome is about 95% complete, so scientists can trust most of what it says about me."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf08 Proteorhodopsin",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83e\uddf9 Bloom decomposer",
     "\ud83d\udee1\ufe0f CRISPR defence",
-    "\ud83d\udfe0 Carotenoid pigment",
+    "\ud83d\udfe0 Orange pigment",
     "\ud83c\udf0a Prairie bloom lakes"
    ],
    "genomeMb": 5.1,
@@ -11799,16 +11798,16 @@ window.MM_REAL = {
    "color": "#62dbed",
    "mag": "dastool-metabat_10796",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__JAAFJT01;s__",
-   "hello": "Hi! I'm Kiri, a gliding decomposer from prairie bloom lakes. My complete genome has a rhodopsin light pump, CRISPR virus defence, and enzymes for many algae and plant sugars.",
+   "hello": "Hi! I'm Kiri, a gliding decomposer from prairie bloom lakes. My complete genome has a light pump, CRISPR virus defence, and enzymes for many algae and plant sugars.",
    "facts": [
     "My genome is estimated 100% complete, so scientists can see my whole set of about 5,563 genes.",
-    "I can break down pectin, alginate, xylan and starch, sugars found in plants and algae.",
+    "I can break down pectin, starch and other sugars found in plants and algae.",
     "CRISPR stores pieces of virus DNA, like a wanted-poster wall, to recognise attackers.",
     "I make up about 0.9% of cells in the Prairie Bloom Lakes samples."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf08 rhodopsin",
+    "\ud83d\udef7 glides, no tail",
+    "\ud83c\udf08 light pump",
     "\ud83e\uddf0 many sugar enzymes",
     "\ud83e\uddec CRISPR defence",
     "\ud83d\udcc8 rank 30 of 76"
@@ -11843,18 +11842,18 @@ window.MM_REAL = {
    "color": "#f4d73d",
    "mag": "dastool-metabat_8124",
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Leptolyngbyales;f__Leptolyngbyaceae;g__JAAFJU01;s__JAAFJU01 sp043787035",
-   "hello": "Hey, I'm Tari, a cyanobacterium in Manitoba's bloom lakes. I photosynthesise, float with gas vesicles and keep time with a daily clock. Ask me how I protect myself from too much sun!",
+   "hello": "Hey, I'm Tari, a cyanobacterium in Manitoba's bloom lakes. I photosynthesise, float with gas bubbles and keep time with a daily clock. Ask me how I protect myself from too much sun!",
    "facts": [
-    "I have both photosystems, the light-catching machines plants also use, so I turn carbon dioxide and water into sugar and oxygen.",
+    "I have two light-catching machines that plants also use, so I turn carbon dioxide and water into sugar and oxygen.",
     "Gas vesicles are hollow protein bubbles in my cell; they let me float up toward light instead of sinking.",
-    "My genome has a cluster for shinorine, a mycosporine-like sunscreen molecule that absorbs ultraviolet light.",
+    "My genome has genes for a sunscreen molecule that absorbs ultraviolet light.",
     "KaiB and KaiC are clock proteins that keep a 24-hour rhythm, so I can get ready for sunrise before it happens."
    ],
    "traits": [
     "\ud83c\udf3f photosynthesis",
     "\ud83c\udf88 gas vesicles",
     "\ud83d\udd76\ufe0f UV sunscreen genes",
-    "\u23f0 circadian clock",
+    "\u23f0 24-hour clock",
     "\ud83d\udee1\ufe0f CRISPR virus defence",
     "\ud83e\uddf5 thin filaments"
    ],
@@ -11934,8 +11933,8 @@ window.MM_REAL = {
    "hello": "Hello, I'm Kosu, from a strange group of tiny bacteria with tiny genomes. I can't make most of my own nutrients, so I probably live attached to a bigger host microbe.",
    "facts": [
     "My genome has only about 1,100 genes. Many bacteria have 3,000 to 5,000, so I have given up a lot of jobs.",
-    "I lack genes to make most amino acids and vitamins, so I likely take them from a host cell (a symbiont lives closely with another organism).",
-    "My relatives read the DNA code word UGA as glycine instead of stop, a rare change to the genetic code.",
+    "I lack genes to make most building blocks and vitamins, so I likely take them from a host I live on.",
+    "My relatives read one DNA code word as a building block instead of stop, a rare change.",
     "I live in the Prairie Bloom Lakes slide's water, where about 0.8% of cells are me."
    ],
    "traits": [
@@ -11971,18 +11970,18 @@ window.MM_REAL = {
    "color": "#f43d44",
    "mag": "dastool-comebin_1416",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Spirosomataceae;g__Rudanella;s__",
-   "hello": "Hi, I'm Ruddy! I'm a lake bacterium with a light-powered pump, gliding genes and a giant collection of enzymes for breaking down sugars from algae. I'm a decomposer with solar backup.",
+   "hello": "Hi, I'm Ruddy! I'm a lake bacterium with a light-powered pump and genes for gliding. My many enzymes break down sugars from algae. I'm a decomposer with solar backup.",
    "facts": [
-    "Proteorhodopsin is a light-powered pump in my membrane that helps me make energy from sunlight, without making oxygen like plants do.",
+    "I have a light-catching protein that works like a pump. It helps me make energy from sunlight, without making oxygen like plants do.",
     "I am a decomposer, breaking down sugars and proteins from dead algae so nutrients go back into the lake.",
-    "CRISPR is my immune memory: I save bits of virus DNA so I can recognise and cut them next time.",
-    "I made up about 0.8% of cells in the Prairie Bloom Lakes slide's water, ranking 34th of 76."
+    "CRISPR is my virus memory. I save bits of virus DNA so I can spot and cut them next time.",
+    "I made up about 0.8% of cells in the Prairie Bloom Lakes water, ranking 34th of 76."
    ],
    "traits": [
-    "\ud83c\udf08 Proteorhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83d\udef7 Gliding genes",
-    "\ud83c\udf6d Algae-sugar decomposer",
-    "\ud83d\udee1\ufe0f CRISPR defence",
+    "\ud83c\udf6d Eats algae sugars",
+    "\ud83d\udee1\ufe0f Virus memory",
     "\ud83c\udf88 Maybe gas bubbles"
    ],
    "genomeMb": 5.7,
@@ -12020,15 +12019,15 @@ window.MM_REAL = {
    "hello": "Hey, I'm Gote, a gliding bacterium from Manitoba's prairie bloom lakes. I have a big genome full of tools: sugar-cutters, protein-cutters, a light pump and a CRISPR immune system.",
    "facts": [
     "My genome is over 5 million DNA letters, big for a lake bacterium, so I can do many different jobs.",
-    "CRISPR is a bacterial immune system that saves snippets of virus DNA to recognize them later.",
+    "CRISPR is a bacterial defence system. It saves bits of virus DNA to recognize them later.",
     "I glide with Gld proteins that move along my surface, instead of swimming with a flagellum.",
     "I have dozens of enzymes to break down sugars and proteins from dead algae, making me a decomposer."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83d\udcd2 CRISPR immunity",
     "\ud83c\udf7d\ufe0f Big enzyme toolkit",
-    "\ud83c\udf08 Rhodopsin pump",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf3f Bloom lakes",
     "\ud83e\uddea Arsenic handler"
    ],
@@ -12059,20 +12058,20 @@ window.MM_REAL = {
    "color": "#b9ed62",
    "mag": "dastool-comebin_509",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Parasediminibacterium;s__",
-   "hello": "Hey, I'm Parry, a gliding bacterium in Manitoba's bloom lakes. I'm a sugar-chain specialist: pectin, alginate, starch and chitin are all on my menu. Ask me how decomposers eat goo!",
+   "hello": "Hey, I'm Parry, a gliding bacterium in Manitoba's bloom lakes. I'm a sugar-chain specialist: plant jelly, seaweed slime, starch and shell stuff are all on my menu. Ask me how decomposers eat goo!",
    "facts": [
-    "Pectin and alginate are long sugar chains in plant cell walls and algae slime. I have enzymes called lyases that cut them into pieces I can absorb.",
-    "Rhodopsin is a light-powered pump that helps me make energy without photosynthesis.",
+    "Pectin is a long sugar chain in plant cell walls, and algae slime has others. My enzymes cut them into pieces I can absorb.",
+    "My light-powered pump, a protein, helps me make energy without photosynthesis.",
     "I carry a CRISPR-associated gene, part of a system that remembers viruses so the cell can fight them next time.",
     "In the Prairie Bloom Lakes slide I am about 0.7% of cells, ranking 36 of 76 microbes."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83c\udf6e pectin and alginate eater",
-    "\u2600\ufe0f rhodopsin light pump",
-    "\ud83e\udd90 chitinase",
+    "\ud83d\udef7 glides, no tail",
+    "\ud83c\udf6e plant jelly eater",
+    "\u2600\ufe0f light-powered pump",
+    "\ud83e\udd90 shell-cutting enzyme",
     "\u2702\ufe0f CRISPR virus memory",
-    "\ud83d\udc8e polyphosphate store"
+    "\ud83d\udc8e stores phosphorus"
    ],
    "genomeMb": 3.3,
    "morph": "rod",
@@ -12104,13 +12103,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
    "hello": "Hey, I'm Ripa, a Ferruginibacter. I glide without a flagellum, eat sugars and proteins in bloom lakes, and I can break down the signal molecules other bacteria use to talk to each other.",
    "facts": [
-    "Quorum sensing is how bacteria 'count' neighbours using signal chemicals; my lactonase enzymes can break some of those signals.",
+    "Bacteria 'count' their neighbours using signal molecules. My enzymes can break some of those signals.",
     "I glide with Gld proteins on my surface, like a tank tread, instead of swimming.",
-    "I may not make some amino acids, like valine and leucine, so I might get them from food or neighbours.",
+    "I may not make some protein building blocks, so I might get them from food or neighbours.",
     "In the Prairie Bloom Lakes slide's water, I made up about 0.7% of cells, ranking 37th of 76."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides on surfaces",
     "\ud83e\udd2b Quorum quencher",
     "\ud83e\udde1 Rusty-coloured genus",
     "\ud83c\udf6c Sugar + protein eater",
@@ -12141,18 +12140,18 @@ window.MM_REAL = {
    "color": "#62edd1",
    "mag": "dastool-comebin_6672",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Sediminibacterium;s__",
-   "hello": "Hello! I'm Nofe, a Sediminibacterium. I glide over algae in prairie bloom lakes and break down a huge menu of sugars, from starch to chitin, recycling the bloom.",
+   "hello": "Hello! I'm Nofe, a Sediminibacterium. I glide over algae in prairie bloom lakes. I break down a huge menu of sugars, from starch to shell sugars, recycling the bloom.",
    "facts": [
-    "I have eight gliding genes (Gld proteins), so I slide along surfaces without a flagellum.",
-    "My enzymes can break chitin, the material in crustacean shells, plus starch, xylan and alginate.",
-    "A rhodopsin lets me catch light to make a little extra energy, separate from photosynthesis.",
+    "I have eight gliding genes, so I slide along surfaces without a flagellum (a whip-like tail).",
+    "My enzymes can break down the tough stuff in shrimp shells, plus starch and seaweed sugars.",
+    "A light-catching protein lets me make a little extra energy, separate from photosynthesis.",
     "I am about 0.65% of cells in the Prairie Bloom Lakes slide, ranking 38th of 76."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83c\udf7d\ufe0f Big sugar menu",
-    "\ud83e\udd90 Chitin chewer",
-    "\ud83c\udf08 Rhodopsin battery",
+    "\ud83e\udd90 Shell chewer",
+    "\ud83c\udf08 Light-powered battery",
     "\ud83d\udee1\ufe0f Anti-virus tricks",
     "\ud83d\udfe2 Bloom-lake decomposer"
    ],
@@ -12187,17 +12186,17 @@ window.MM_REAL = {
    "hello": "I'm Fibby, a Fibrella. I live in bloom-filled prairie lakes, glide on surfaces, break down starch and other sugars, and catch a little extra energy from light.",
    "facts": [
     "I have about a dozen gliding genes (Gld proteins), so I can creep along surfaces without a flagellum, the whip-like tail many bacteria use.",
-    "My proteorhodopsin is a light-driven pump: sunlight pushes charged particles out of my cell, which helps me make energy, but I still need food.",
-    "I have 11 enzymes from the starch-cutting GH13 family, so I can break down starch and glycogen left by algae and other cells.",
+    "My light-driven pump is a protein. Sunlight makes it push charged particles out of my cell, which helps me make energy, but I still need food.",
+    "I have 11 starch-cutting enzymes, so I can break down the stored sugar chains left by algae and other cells.",
     "CRISPR is a gene library of past virus attacks. My cell uses it to recognise and cut viruses that come back."
    ],
    "traits": [
-    "\ud83d\udef7 Gliding motility",
+    "\ud83d\udef7 Glides, no tail",
     "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf5e Starch breaker",
     "\ud83e\uddec CRISPR memory",
     "\u267b\ufe0f Decomposer",
-    "\ud83d\udfe0 Carotenoid pigments"
+    "\ud83d\udfe0 Orange pigments"
    ],
    "genomeMb": 4.1,
    "morph": "rod",
@@ -12229,18 +12228,18 @@ window.MM_REAL = {
    "color": "#643df4",
    "mag": "dastool-comebin_3451",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingomicrobium;s__",
-   "hello": "Hey, I'm Sphini! I live in prairie bloom lakes, catch light with a rhodopsin pump, make orange carotenoid pigments, and store food as tiny plastic-like granules.",
+   "hello": "Hey, I'm Sphini! I live in prairie lakes that turn green. I catch light with a pump protein, make orange pigments, and store food as tiny plastic-like grains.",
    "facts": [
-    "My xanthorhodopsin is a light-powered pump that helps make energy in sunlight.",
-    "Carotenoids are orange pigments that act like sunscreen; one of mine is the astaxanthin type, the pink in salmon.",
+    "I have a light-powered pump protein that helps make energy in sunlight.",
+    "My orange pigments act like sunscreen. One of mine is the same kind as the pink in salmon.",
     "I store carbon as PHA, a natural plastic, when food is plentiful.",
     "Only about 57% of my genome was recovered, so I may have more genes than shown."
    ],
    "traits": [
     "\ud83c\udf08 Xanthorhodopsin",
-    "\ud83e\udde1 Carotenoids",
+    "\ud83e\udde1 Orange pigments",
     "\ud83c\udf6a PHA food storage",
-    "\ud83e\ude9d Flp sticky pili",
+    "\ud83e\ude9d Sticky hairs",
     "\ud83e\udec1 Breathes oxygen",
     "\u2744\ufe0f Cold-shock proteins"
    ],
@@ -12278,16 +12277,16 @@ window.MM_REAL = {
    "hello": "Hey, I'm Leadi, a Leadbetterella from Manitoba's bloom lakes. I glide over algal clumps, cut up tough cell-wall sugars and help remove a greenhouse gas. Ask me about my enzyme knife set!",
    "facts": [
     "Gliding is moving across surfaces without a tail; my genome has many Gld gliding genes for this.",
-    "My enzymes break down xylan and pectin, tough sugars in plant and algal cell walls, so I am an important decomposer.",
-    "Nitrous oxide is a greenhouse gas about 300 times stronger than carbon dioxide; my NosZ enzyme turns it into harmless nitrogen gas.",
+    "My enzymes break down tough sugars in plant and algal cell walls, so I am an important decomposer.",
+    "Laughing gas warms Earth about 300 times more than carbon dioxide; my enzyme, a cutting protein, turns it into harmless nitrogen gas.",
     "I live in lakes with cyanobacteria blooms, where I likely feed on the sugars that bloom cells release or leave behind."
    ],
    "traits": [
     "\ud83d\udef7 full gliding machine",
     "\ud83d\udd2a 100+ sugar enzymes",
-    "\ud83c\udf0d cleans nitrous oxide",
+    "\ud83c\udf0d cleans a strong gas",
     "\u267b\ufe0f decomposer",
-    "\ud83e\udd90 chitinase too",
+    "\ud83e\udd90 shell cutter too",
     "\ud83c\udf3f lives near blooms"
    ],
    "genomeMb": 4.4,
@@ -12358,16 +12357,16 @@ window.MM_REAL = {
    "hello": "Hi, I'm Tefe, a gliding bacterium from bloom-filled prairie lakes. I'm a decomposer that eats bloom leftovers, and I turn a greenhouse gas into harmless nitrogen.",
    "facts": [
     "I glide using a set of gliding proteins called Gld; I have more than ten of these genes but no flagellum.",
-    "Proteorhodopsin is a pigment protein that uses sunlight to pump protons, giving me a little extra energy without photosynthesis.",
-    "I have nitrous oxide reductase, an enzyme that turns nitrous oxide, a strong greenhouse gas, into nitrogen gas, which makes up most of our air.",
-    "I have many proteases (protein-cutting enzymes) and sugar enzymes for breaking down dead cells."
+    "I have a pigment protein that uses sunlight as a pump, giving me a little extra energy without photosynthesis.",
+    "I have an enzyme that turns laughing gas, a strong greenhouse gas, into nitrogen gas, which makes up most of our air.",
+    "I have many enzymes, proteins that cut other proteins and sugars, for breaking down dead cells."
    ],
    "traits": [
-    "\ud83d\udef9 Gliding motility",
+    "\ud83d\udef9 Glides on surfaces",
     "\ud83e\uddf9 Bloom clean-up crew",
-    "\u2600\ufe0f Proteorhodopsin",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf0d Destroys N2O gas",
-    "\ud83d\udd2a Lots of proteases"
+    "\ud83d\udd2a Many protein cutters"
    ],
    "genomeMb": 4.8,
    "morph": "rod",
@@ -12397,18 +12396,18 @@ window.MM_REAL = {
    "color": "#e7ed62",
    "mag": "dastool-metabat_5707",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingorhabdus_B;s__",
-   "hello": "Hey, I'm Mano, a sphingomonad from Manitoba's bloom lakes. I have a xanthorhodopsin light pump, store food as PHB, and carry enzymes that break down tricky chemicals. Ask me about my toolkit!",
+   "hello": "Hey, I'm Mano from Manitoba's bloom lakes. I have a light pump, store food as a natural plastic, and carry enzymes that break down tricky chemicals. Ask me about my toolkit!",
    "facts": [
-    "My xanthorhodopsin is a light-powered pump that can use a carotenoid as an extra antenna to catch more light.",
-    "I can make polyhydroxybutyrate (PHB), a natural plastic I store as granules and eat later when food is scarce.",
-    "I have a gene for dichloromethane dehalogenase, an enzyme that can break down a chlorine-containing solvent.",
-    "My relatives in the sphingomonad family are known for breaking down tough pollutants like aromatic compounds."
+    "My light-powered pump can use an orange pigment as an extra antenna to catch more light.",
+    "I can make PHB, a natural plastic I store as granules and eat later when food is scarce.",
+    "I have a gene for an enzyme that can break down a chlorine-containing solvent.",
+    "My relatives are known for breaking down tough pollutants like aromatic compounds."
    ],
    "traits": [
-    "\u2600\ufe0f xanthorhodopsin pump",
+    "\u2600\ufe0f light-powered pump",
     "\ud83c\udf71 PHB food storage",
-    "\ud83e\udde1 carotenoid pigments",
-    "\ud83e\ude9d Flp sticky pili",
+    "\ud83e\udde1 orange pigments",
+    "\ud83e\ude9d Flp sticky hairs",
     "\ud83e\uddea breaks down pollutants",
     "\ud83d\udc8e stores phosphorus"
    ],
@@ -12443,13 +12442,13 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__CAILMK01;f__CAILMK01;g__JBBRLW01;s__",
    "hello": "Hey, I'm Rosu, a Bacteroidota drifter in Manitoba's bloom lakes. I use a light pump for bonus energy and break down proteins that other microbes leave behind. Want to hear about my code-name family?",
    "facts": [
-    "My genome has a rhodopsin gene: a membrane protein that uses light to pump particles out of the cell, making bonus energy without photosynthesis.",
-    "I carry many peptidases, enzymes that chop proteins into small pieces I can absorb, so I help recycle the nitrogen in dead algae.",
+    "My genome has a gene for a light-powered pump. This protein makes bonus energy from light, without photosynthesis.",
+    "I carry many enzymes that chop proteins into small pieces I can absorb. This helps recycle the nitrogen in dead algae.",
     "Only 33% of my DNA letters are G or C, much lower than many lake bacteria; scientists call this low GC content.",
     "My order, family and genus have only code names, because no one has grown them in a lab yet."
    ],
    "traits": [
-    "\u2600\ufe0f rhodopsin light pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83c\udf43 no flagellum, drifts",
     "\ud83c\udf61 protein recycler",
     "\ud83d\udd24 low-GC DNA",
@@ -12482,19 +12481,19 @@ window.MM_REAL = {
    "color": "#3df491",
    "mag": "dastool-comebin_6590",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_C;g__JAQUDN01;s__",
-   "hello": "Hey, I'm Mari from Manitoba's prairie bloom lakes! I swim with a flagellum, steer with a complete chemotaxis system, store food as PHB granules and fight viruses with CRISPR-Cas9.",
+   "hello": "Hey, I'm Mari from Manitoba's prairie bloom lakes! I swim with a flagellum and steer toward food. I store food as plastic beads and fight viruses with CRISPR.",
    "facts": [
-    "PHB (polyhydroxybutyrate) is a natural plastic that I build inside my cell to store carbon for hungry times.",
-    "CRISPR-Cas9 is my immune system: I save bits of virus DNA and use Cas9 to cut viruses that match.",
-    "My type IV pili can grab DNA from the water, a way bacteria pick up new genes.",
+    "PHB is a natural plastic that I build inside me to store food for hungry times.",
+    "CRISPR-Cas9 is my defence: I save bits of virus DNA and cut viruses that match.",
+    "My tiny hairs can grab DNA from the water, a way bacteria pick up new genes.",
     "I make up about 0.43 percent of cells in the bloom-lake water."
    ],
    "traits": [
-    "\ud83c\udf00 Polar flagellum",
-    "\ud83d\udc43 Complete chemotaxis",
-    "\ud83c\udf92 PHB food storage",
+    "\ud83c\udf00 Tail-like flagellum",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83c\udf92 Plastic food beads",
     "\u2702\ufe0f CRISPR-Cas9",
-    "\ud83e\uddec DNA-grabbing pili",
+    "\ud83e\uddec DNA-grabbing hairs",
     "\ud83d\udc9a Bloom lakes"
    ],
    "genomeMb": 2.5,
@@ -12527,19 +12526,19 @@ window.MM_REAL = {
    "color": "#ed7a62",
    "mag": "dastool-comebin_019",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JANYDT01;g__JANLQX01;s__",
-   "hello": "Hey, I'm Lubo, an actinobacterium in Manitoba's bloom lakes. I top up my energy with a light pump and stash phosphorus for hard times. Ask me what a code-name genus is!",
+   "hello": "Hey, I'm Lubo, a bacterium in Manitoba's bloom lakes. I top up my energy with a light pump and stash phosphorus for hard times. Ask me about my code-name!",
    "facts": [
-    "My genome has actinorhodopsin, a protein that uses light to pump particles across my membrane, giving me a little extra energy without photosynthesis.",
-    "I keep phosphorus as polyphosphate, long chains stored inside my cell, so I can survive when lake phosphate runs low.",
-    "Chemotaxis means moving toward chemicals I like; my genome has the genes to swim with a flagellum and steer toward food.",
+    "My genome has a light-catching protein that pumps tiny charged bits out of my body. It gives me extra energy without photosynthesis.",
+    "I keep phosphorus as long chains stored inside my body. Then I can survive when the lake runs low on it.",
+    "My genome has the genes to swim with a flagellum, a spinning tail. I can steer toward food I smell.",
     "About three out of every four of my proteins have no known job, so scientists still have lots to learn about me."
    ],
    "traits": [
-    "\u2600\ufe0f light pump (rhodopsin)",
+    "\u2600\ufe0f light-catching pump",
     "\ud83c\udf00 flagellum swimmer",
-    "\ud83d\udc43 chemotaxis",
+    "\ud83d\udc43 swims toward food",
     "\ud83d\udc8e phosphorus hoarder",
-    "\ud83c\udf42 breaks down chitin",
+    "\ud83c\udf42 breaks down bug shells",
     "\u2753 mostly mystery genes"
    ],
    "genomeMb": 3.1,
@@ -12572,19 +12571,19 @@ window.MM_REAL = {
    "color": "#6273ed",
    "mag": "dastool-vamb_750",
    "lineage": "d__Bacteria;p__Chloroflexota;c__Chloroflexia;o__QHBQ01;f__QHBQ01;g__JBBROH01;s__JBBROH01 sp043754535",
-   "hello": "Hey, I'm Rori, a Chloroflexota bacterium from prairie bloom lakes. My family has only code names, I catch light with a rhodopsin, and I carry Cas9 virus-cutting scissors.",
+   "hello": "Hey, I'm Rori, a Chloroflexota bacterium from prairie bloom lakes. My family has only code names. I catch light with a tiny pump, and I carry Cas9 virus-cutting scissors.",
    "facts": [
     "Cas9 is a CRISPR protein that cuts virus DNA; scientists borrowed it from bacteria to build gene-editing tools.",
-    "A rhodopsin is a light-powered pump that helps me make energy without photosynthesis.",
+    "I have a light-catching protein, a pump that helps me make energy without photosynthesis.",
     "Only about 55% of my genome was recovered, so many of my genes are still missing from the data.",
     "My family name is a code, because scientists have never grown it in a lab."
    ],
    "traits": [
-    "\ud83c\udf08 rhodopsin pump",
+    "\ud83c\udf08 light-catching pump",
     "\u2702\ufe0f Cas9 CRISPR",
     "\ud83c\udff7\ufe0f code-name family",
     "\ud83c\udf6c sugar eater",
-    "\ud83c\udfa8 6 terpene clusters",
+    "\ud83c\udfa8 6 pigment recipes",
     "\u2753 55% complete"
    ],
    "genomeMb": 4.2,
@@ -12618,18 +12617,18 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Ferruginibacter;s__",
    "hello": "Hey, I'm Hapi, a gliding Ferruginibacter from prairie bloom lakes. I carry dozens of sugar-cutting enzymes and recycle plant and algae leftovers.",
    "facts": [
-    "CAZymes are enzymes that build or break sugars; I have many kinds, for xylan, beta-glucans, mannans and fucose-tagged sugars from plants and algae.",
-    "I glide with Gld proteins that move along my outside like a tank tread.",
-    "My rhodopsin is a light-powered pump that gives me extra energy without photosynthesis.",
-    "A lactonase enzyme may break down the signal chemicals other bacteria use to coordinate, a trick called quorum quenching."
+    "I have many enzymes, proteins that cut sugars, for the sugars in plant walls and algae.",
+    "I glide with tiny motors that move along my outside like a tank tread.",
+    "A light-catching protein gives me extra energy without photosynthesis.",
+    "One enzyme may break the signals other bacteria send to work together, like jamming their radio."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\u2702\ufe0f many CAZymes",
-    "\ud83c\udf3f xylan & mannan",
-    "\ud83c\udf08 rhodopsin pump",
-    "\ud83e\uddec CRISPR hint",
-    "\ud83e\udd2b quorum quencher"
+    "\ud83d\udef7 Glides, no tail",
+    "\u2702\ufe0f Many sugar cutters",
+    "\ud83c\udf3f Plant-wall sugars",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83e\uddec Virus-memory hint",
+    "\ud83e\udd2b Jams others' signals"
    ],
    "genomeMb": 4.3,
    "morph": "rod",
@@ -12671,7 +12670,7 @@ window.MM_REAL = {
     "\ud83e\udd0f Tiny genome",
     "\u2753 87% mystery genes",
     "\ud83c\udf73 Can't cook my food",
-    "\ud83e\uddea One terpene cluster"
+    "\ud83e\uddea One odd chemical recipe"
    ],
    "genomeMb": 0.6,
    "morph": "tiny",
@@ -12698,17 +12697,17 @@ window.MM_REAL = {
    "color": "#62eded",
    "mag": "dastool-metabat_5169",
    "lineage": "d__Bacteria;p__Deinococcota;c__Deinococci;o__Deinococcales;f__Deinococcaceae;g__JACMOA01;s__JACMOA01 sp014378225",
-   "hello": "Hey! I'm Luha, from the Deinococcus family, famous for surviving radiation. I use a xanthorhodopsin light pump and take up nitrate from bloom lakes.",
+   "hello": "Hey! I'm Luha, from the Deinococcus family, famous for surviving radiation. I use a light pump that borrows light from a pigment, and I take up nitrate from bloom lakes.",
    "facts": [
-    "A xanthorhodopsin is a light-powered pump that can borrow light from a carotenoid pigment, like adding a booster antenna.",
+    "My light-powered pump can borrow light from an orange pigment, like adding a booster antenna.",
     "I take in nitrate and turn it into ammonium to build proteins, helping cycle nitrogen in the lake.",
     "I have pumps for copper, lead, cadmium, zinc and mercury, toxic metals I push out of my cell.",
     "Deinococcus relatives can repair DNA shattered by radiation."
    ],
    "traits": [
     "\ud83d\udcaa Deinococcus family",
-    "\ud83c\udf08 xanthorhodopsin",
-    "\ud83e\ude9d type IV pili",
+    "\ud83c\udf08 light pump + antenna",
+    "\ud83e\ude9d sticky hairs",
     "\ud83c\udf31 nitrate taker",
     "\ud83d\udee1\ufe0f metal pumps"
    ],
@@ -12741,16 +12740,16 @@ window.MM_REAL = {
    "color": "#f4bf3d",
    "mag": "dastool-metabat_7417",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Sphingomonas_O;s__",
-   "hello": "Hey, I'm Juki, a Sphingomonas. My family breaks down tricky chemicals, and I carry xanthorhodopsin, a light pump with a built-in colour antenna.",
+   "hello": "Hey, I'm Juki, a Sphingomonas. My family breaks down tricky chemicals, and I carry a light pump with a built-in colour antenna.",
    "facts": [
-    "Xanthorhodopsin is a light-driven pump that uses an orange carotenoid pigment as an extra antenna to catch more light.",
-    "Chemotaxis means moving toward chemicals the cell likes, such as food, a bit like following a smell.",
+    "My light-driven pump uses an orange pigment as an extra antenna to catch more light.",
+    "I can move toward chemicals I like, such as food, a bit like following a smell.",
     "Sphingomonas relatives are used to clean up pollution because they can break down unusual chemicals.",
-    "I have a gene for dichloromethane dehalogenase, an enzyme that can break down a solvent that people use."
+    "I have a gene for an enzyme that can break down a solvent that people use."
    ],
    "traits": [
-    "\ud83c\udf08 Xanthorhodopsin",
-    "\ud83d\udc43 Chemotaxis senses",
+    "\ud83c\udf08 Light pump + antenna",
+    "\ud83d\udc43 Smells food",
     "\ud83e\uddea Chemical breaker",
     "\ud83d\udfe2 Prairie bloom lakes",
     "\ud83e\udde9 60% genome found",
@@ -12787,7 +12786,7 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Palsa-965;f__Palsa-965;g__GCA-2737665;s__",
    "hello": "Hey, I'm Viki! My group is so new it has only code names. My cousins came from frozen northern peat bogs, and I live in Manitoba bloom lakes.",
    "facts": [
-    "My order is called Palsa-965, named after palsas, frozen peat mounds in northern wetlands where related DNA was first found.",
+    "My order is called Palsa-965, named after frozen peat mounds in northern wetlands where related DNA was first found.",
     "Cold-shock proteins help cells keep making proteins when water gets very cold, like under lake ice.",
     "About 2,821 of my 3,386 predicted proteins have no known job, so my genome is mostly a mystery.",
     "Only about 60% of my genome was recovered, so some of my genes are simply missing from the data."
@@ -12828,7 +12827,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Zago, a Flavobacteriales bacterium from prairie bloom lakes. Only about half my genome was recovered, but it clearly shows a CRISPR system for fighting viruses.",
    "facts": [
     "I have Cas9, Cas1 and Cas2 genes, a CRISPR system that saves bits of virus DNA so I can recognise and cut them later.",
-    "I have two gene clusters for cyclodipeptides, small ring-shaped molecules made from two amino acids; what mine do is unknown.",
+    "I have two gene sets for tiny ring-shaped molecules. Each ring joins two amino acids, the building blocks of proteins. What mine do is unknown.",
     "Only about 55% of my genome was recovered, so many of my genes are still missing from the picture.",
     "I live in the Prairie Bloom Lakes slide's water, lakes that get cyanobacteria blooms."
    ],
@@ -12865,11 +12864,11 @@ window.MM_REAL = {
    "color": "#f43d5b",
    "mag": "dastool-maxbin_217_sub",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Flexibacteraceae;g__JAIYDB01;s__",
-   "hello": "Hey, I'm Suha, a scavenger bacterium in prairie lakes with cyanobacteria blooms. I break down starch, slime, and even bacterial cell walls.",
+   "hello": "Hey, I'm Suha, a scavenger bacterium in prairie bloom lakes. I break down starch, slime, and even bacterial cell walls.",
    "facts": [
-    "During a bloom, cyanobacteria release lots of sugars and slime, which decomposers like me recycle.",
-    "Lysozyme-type enzymes (GH24) let me break down peptidoglycan, the material bacterial cell walls are made of.",
-    "My CzcA pump pushes out heavy metals like cobalt, zinc and cadmium.",
+    "During a bloom, cyanobacteria release sugars and slime that decomposers like me recycle.",
+    "My enzymes can break down the mesh that bacterial cell walls are made of.",
+    "My metal pump pushes out heavy metals like zinc.",
     "My genome came out in 489 pieces, so some genes may be missing."
    ],
    "traits": [
@@ -12904,17 +12903,17 @@ window.MM_REAL = {
    "color": "#62a2ed",
    "mag": "dastool-comebin_1048_sub",
    "lineage": "d__Bacteria;p__Patescibacteriota;c__Saccharimonadia;o__Saccharimonadales;f__;g__;s__",
-   "hello": "Hey, I'm Saccy! My relatives are epibionts: tiny bacteria that live attached to the outside of bigger bacteria. I found my place in Manitoba's prairie bloom lakes.",
+   "hello": "Hey, I'm Saccy! My relatives are tiny bacteria that live stuck to the outside of bigger bacteria. I found my place in Manitoba's prairie bloom lakes.",
    "facts": [
-    "My relatives are epibionts, meaning they live stuck to the surface of a bigger bacterium and take nutrients from it.",
+    "My relatives live stuck to the surface of a bigger bacterium and take nutrients from it.",
     "My genome is under one million DNA letters, missing many genes other cells need, so I depend on a host.",
-    "I have heliorhodopsin, a light-catching protein; scientists still aren't sure what job it does.",
+    "I have a light-catching protein. Scientists still aren't sure what job it does.",
     "I likely get energy by fermenting sugars, which means breaking them down without using oxygen."
    ],
    "traits": [
     "\ud83c\udf92 Lives on a host cell",
     "\ud83e\udd0f Tiny genome",
-    "\u2600\ufe0f Heliorhodopsin",
+    "\u2600\ufe0f Light-catching protein",
     "\ud83c\udf6c Ferments sugars",
     "\ud83c\udf3e Prairie bloom lakes",
     "\ud83e\uddf2 Cadmium pump"
@@ -12945,18 +12944,18 @@ window.MM_REAL = {
    "color": "#caed62",
    "mag": "dastool-comebin_6686",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae_E;g__UBA4657;s__UBA4657 sp002405475",
-   "hello": "Hey, I'm Gosu, a fast-swimming Burkholderiales bacterium from Manitoba's bloom lakes. I steer toward food, cling with pili and store energy as PHB. Ask me how a bacterial propeller works!",
+   "hello": "Hey, I'm Gosu, a fast-swimming bacterium from Manitoba's bloom lakes. I steer toward food, cling with tiny hairs and store energy as plastic beads. Ask me how my propeller works!",
    "facts": [
     "My genome has all ten flagellum markers scientists checked, so I can build a spinning flagellum, a whip-like propeller driven by a tiny motor.",
-    "Chemotaxis means steering toward chemicals I like; I carry all six chemotaxis markers and several sensor proteins.",
-    "I can store carbon as PHB (polyhydroxybutyrate), a natural plastic kept in granules inside my cell for later.",
+    "I steer toward smells I like; I carry all six steering markers and several sensor proteins.",
+    "I can store food as PHB, a natural plastic kept in little beads inside me for later.",
     "I have special oxygen-using enzymes that work when oxygen is scarce, handy in still, bloom-filled water."
    ],
    "traits": [
     "\ud83c\udf00 full flagellum kit",
-    "\ud83d\udc43 chemotaxis pro",
-    "\ud83e\ude9d type IV pili",
-    "\ud83c\udf71 stores PHB granules",
+    "\ud83d\udc43 Swims toward food",
+    "\ud83e\ude9d Clinging hairs",
+    "\ud83c\udf71 Stores plastic beads",
     "\ud83d\udca8 low-oxygen breathing",
     "\u2753 code-name genus"
    ],
@@ -12992,8 +12991,8 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__Cyanobacteriales;f__Microcoleaceae;g__Microcoleus;s__",
    "hello": "Hey, I'm Miccy, a cyanobacterium. I do photosynthesis like plants, making sugar from sunlight, water and carbon dioxide, and releasing oxygen into prairie lakes.",
    "facts": [
-    "I have Photosystem II and the full Calvin cycle with RuBisCo, so I'm a producer at the base of the food web.",
-    "My orange carotenoid protein works like sunscreen, protecting me when light is too strong.",
+    "I have the full set of genes for photosynthesis, making food from light. That makes me a producer at the base of the food web.",
+    "I have an orange protein that works like sunscreen, protecting me when light is too strong.",
     "My relatives form filaments, chains of cells, in a shared slimy sheath.",
     "I'm about 0.33% of cells in the Prairie Bloom Lakes slide's water."
    ],
@@ -13002,7 +13001,7 @@ window.MM_REAL = {
     "\ud83c\udf5d Filament former",
     "\ud83e\udde1 Orange sunscreen protein",
     "\ud83d\udee1\ufe0f CRISPR defence",
-    "\u23f0 Circadian clock",
+    "\u23f0 Daily body clock",
     "\ud83d\udc22 Slow glider"
    ],
    "genomeMb": 6.3,
@@ -13042,13 +13041,13 @@ window.MM_REAL = {
    "facts": [
     "I am a predator, or consumer: I get my food by attacking other bacteria instead of making food from sunlight.",
     "My flagellum, a spinning tail-like motor, pushes me fast enough to slam into my prey.",
-    "My pili are sticky hairs that grab my prey and help pull me inside its outer wall.",
+    "My tiny sticky hairs grab my prey and help pull me inside its outer wall.",
     "Inside, I grow long, then split into several new cells that burst out to hunt again."
    ],
    "traits": [
     "\ud83c\udfc3 Flagellum sprinter",
     "\ud83e\udda0 Bacteria predator",
-    "\ud83e\ude9d Pili grappling hooks",
+    "\ud83e\ude9d Tiny grabbing hairs",
     "\u2702\ufe0f Protein-cutting enzymes",
     "\ud83c\udf0a Bloom-lake dweller"
    ],
@@ -13085,10 +13084,10 @@ window.MM_REAL = {
     "I glide using Gld proteins that move along my surface, so I don't need a flagellum.",
     "Arylpolyenes are pigments that protect cells from damage by light and oxygen, a bit like sunscreen.",
     "My quorum-quenching enzyme can break down chemical signals other bacteria use to communicate.",
-    "I have many peptidases, enzymes that cut proteins into pieces I can absorb and eat."
+    "I have many enzymes that cut proteins into pieces I can absorb and eat."
    ],
    "traits": [
-    "\u26f8\ufe0f Gliding motility",
+    "\u26f8\ufe0f Glides, no tail",
     "\ud83c\udfa8 Arylpolyene pigments",
     "\ud83c\udf3f Bloom lakes",
     "\u267b\ufe0f Protein recycler",
@@ -13122,9 +13121,9 @@ window.MM_REAL = {
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Paracaedibacterales;f__VGCI01;g__VGCI01;s__",
    "hello": "Hello, I'm Mako, from a group called VGCI01 with no proper name yet. My relatives live inside amoebae and other protists. I breathe oxygen, but I'm missing most sugar-eating genes.",
    "facts": [
-    "My order, Paracaedibacterales, includes bacteria that live inside amoebae, single-celled creatures that eat bacteria.",
+    "My order, Paracaedibacterales, includes bacteria that live inside amoebae. These are one-celled hunters that eat bacteria.",
     "Glycolysis, the usual pathway for breaking down sugar, was not detected in my genome, so I may borrow food from a host.",
-    "Jumping genes (transposases) are DNA pieces that copy themselves around a genome; I have many kinds.",
+    "Jumping genes are DNA pieces that copy themselves around a genome. I have many kinds.",
     "I was only about 0.25% of cells on the Prairie Bloom Lakes slide."
    ],
    "traits": [
@@ -13163,7 +13162,7 @@ window.MM_REAL = {
    "facts": [
     "I make up about 5% of the cells on the Churchill, Hudson Bay slide, rank 2 out of 49 microbes.",
     "My genome is only about 1.35 million DNA letters with about 1,500 genes, small for a free-living bacterium.",
-    "I have urease, an enzyme that splits urea into ammonia, giving me nitrogen to build proteins.",
+    "I have an enzyme that splits urea into ammonia, giving me nitrogen to build proteins.",
     "My genus is named SCGC-AAA076-P13, a lab code from a single cell that was sequenced on its own."
    ],
    "traits": [
@@ -13198,18 +13197,18 @@ window.MM_REAL = {
    "color": "#ed62a8",
    "mag": "dastool-metabat_9265",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__NS11-12g;f__UBA9320;g__UBA9320;s__UBA9320 sp003484585",
-   "hello": "Hey, I'm Ziggy, a Bacteroidota from Hudson Bay near Churchill. I was one of the top three microbes in the December water there. I glide, harvest light and cut algae sugars apart. Ask me about seaweed slime!",
+   "hello": "Hey, I'm Ziggy, a sea microbe from Hudson Bay near Churchill. I was one of the top three microbes in the December water there. I glide, catch light and cut seaweed sugars apart.",
    "facts": [
-    "Alginate is a slimy sugar in brown seaweed and some algae; my alginate lyase enzymes cut it into small pieces I can absorb.",
-    "Rhodopsin is a light-catching protein that pumps particles across my membrane, giving a bonus bit of energy, but it does not make food like photosynthesis.",
-    "In the Churchill, Hudson Bay slide I make up about 5% of all cells, ranking third of 49 microbes.",
-    "I am a decomposer, meaning I break down leftover algae material and help recycle carbon in the sea."
+    "Brown seaweed and some algae make a slimy sugar, and my enzymes, cutting proteins, chop it into bits.",
+    "I have a light-catching protein that gives me bonus energy, but it does not make food like photosynthesis.",
+    "In the Churchill sea water I make up about 5% of all cells, ranking third of 49 microbes.",
+    "I am a decomposer, meaning I break down leftover algae and help recycle carbon in the sea."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\u2702\ufe0f alginate lyases",
-    "\ud83c\udf08 rhodopsin light pump",
-    "\ud83e\udd47 #3 most common at CMO",
+    "\ud83d\udef7 glides, no tail",
+    "\u2702\ufe0f seaweed-sugar cutter",
+    "\ud83c\udf08 light-catching pump",
+    "\ud83e\udd47 #3 most common",
     "\ud83e\uddca winter sea water",
     "\ud83c\udf42 decomposer"
    ],
@@ -13241,19 +13240,19 @@ window.MM_REAL = {
    "color": "#3dcef4",
    "mag": "dastool-metabat_9234",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Polaribacter;s__",
-   "hello": "I'm Biscuit, a Polaribacter from Hudson Bay at Churchill, sampled in December. I'm a cold-loving marine bacterium that glides on surfaces and breaks down alginate, the slimy sugar in brown seaweed.",
+   "hello": "I'm Biscuit, a Polaribacter from Hudson Bay at Churchill, sampled in December. I'm a cold-loving sea bacterium. I glide on surfaces and eat the slimy sugar in brown seaweed.",
    "facts": [
-    "Alginate is a gooey sugar in brown seaweed; my alginate lyase enzymes cut it into small pieces I can eat.",
+    "Brown seaweed is full of a gooey sugar, and my enzymes, cutting proteins, chop it into bits.",
     "Polaribacter means polar bacterium, because many relatives were found in Arctic and Antarctic sea water and ice.",
-    "I'm the 5th most common microbe in the pooled Churchill water, about 4 of every 100 cells.",
+    "I'm the 5th most common microbe in the mixed Churchill water, about 4 of every 100 cells.",
     "Unlike most microbes in this game, I live in salt water, not fresh water."
    ],
    "traits": [
-    "\u2744\ufe0f Cold-adapted genus",
-    "\ud83e\uddc2 Marine, Hudson Bay",
-    "\ud83d\udef7 Gliding motility",
-    "\ud83c\udf3f Alginate lyases",
-    "\ud83d\udfe0 Carotenoid pigment",
+    "\u2744\ufe0f Cold-loving family",
+    "\ud83e\uddc2 Salty Hudson Bay",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83c\udf3f Seaweed-goo eater",
+    "\ud83d\udfe0 Orange colour",
     "\ud83c\udfc6 4.4% of bay cells"
    ],
    "genomeMb": 1.6,
@@ -13285,12 +13284,12 @@ window.MM_REAL = {
    "facts": [
     "SAR11 bacteria like me are thought to make up a large share of all bacteria in ocean surface water.",
     "DMSP is a sulfur compound algae make; when microbes break it down, some becomes the gas that gives the seaside its smell.",
-    "Proteorhodopsin is a light-catching protein that pumps protons, a little like a solar panel charging a battery.",
+    "My light-catching protein pumps protons, a little like a solar panel charging a battery.",
     "My genome is about one million DNA letters, very small for a free-living bacterium."
    ],
    "traits": [
     "\ud83c\udf0a SAR11 ocean family",
-    "\ud83c\udf08 Proteorhodopsin pump",
+    "\ud83c\udf08 Light-catching pump",
     "\ud83d\udc43 Eats DMSP",
     "\ud83e\uddec Tiny genome",
     "\ud83d\udeab No tail, I drift",
@@ -13321,18 +13320,18 @@ window.MM_REAL = {
    "color": "#b962ed",
    "mag": "dastool-vamb_1373_sub",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Balneatricaceae;g__Njordibacter;s__Njordibacter sp002470565",
-   "hello": "I'm Njori, a Njordibacter from Hudson Bay at Churchill, about 4 of every 100 cells in the pooled winter bay water. I drift and scavenge sea chemicals like DMSP from algae and urea from animals.",
+   "hello": "I'm Njori, a Njordibacter from Hudson Bay at Churchill. I am about 4 of every 100 cells in winter bay water. I float and eat leftover sea chemicals.",
    "facts": [
-    "DMSP is a sulfur chemical made by sea algae; bacteria that break it down help make the smell of the sea.",
-    "My urease genes let me split urea, a waste product of animals, into ammonia I can use.",
-    "I pump in osmoprotectants, molecules that balance salt so my cell doesn't dry out in seawater.",
+    "Sea algae make a sulfur chemical called DMSP. Bacteria that break it down help make the smell of the sea.",
+    "My enzymes, helper proteins, split urea, an animal waste, into ammonia I can use.",
+    "I pump in special molecules that balance salt, so I don't dry out in seawater.",
     "My genome is only 74% complete, so I may have abilities that weren't found."
    ],
    "traits": [
     "\u2693 Named for a sea god",
-    "\ud83e\uddc2 Marine scavenger",
-    "\ud83c\udf0a DMSP user",
-    "\ud83d\udca7 Urease",
+    "\ud83e\uddc2 Sea scavenger",
+    "\ud83c\udf0a Sea-smell maker",
+    "\ud83d\udca7 Waste recycler",
     "\u2744\ufe0f Cold-shock proteins",
     "\ud83c\udfc6 3.6% of bay cells"
    ],
@@ -13361,18 +13360,18 @@ window.MM_REAL = {
    "color": "#3df47a",
    "mag": "dastool-comebin_258",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MAG-121220-bin8;s__MAG-121220-bin8 sp905182765",
-   "hello": "Hey, I'm Nib, one of the most common bacteria in Hudson Bay seawater at Churchill in December. I drift with the currents, use a light-powered pump, and break down tough sugars like chitin.",
+   "hello": "Hey, I'm Nib, one of the most common bacteria in the seawater at Churchill in December. I drift with the currents, use a light-powered pump, and break down tough shell sugars.",
    "facts": [
     "I am in the top 10 microbes in the Churchill seawater samples, making up about 3% of cells.",
-    "Proteorhodopsin is a light-powered pump in my membrane; it helps me save energy when food is scarce.",
-    "I make chitinase, which breaks down chitin from the shells of tiny crustaceans such as copepods.",
+    "I have a light-powered pump in my outer skin; it helps me save energy when food is scarce.",
+    "I make an enzyme that breaks down the shells of tiny shrimp-like animals called copepods.",
     "My genome is small and has only 29% G and C letters, typical of thrifty ocean bacteria."
    ],
    "traits": [
     "\u2744\ufe0f Hudson Bay, December",
     "\ud83c\udf43 Drifter, no tail",
-    "\ud83c\udf08 Proteorhodopsin",
-    "\ud83e\udd80 Chitin breaker",
+    "\ud83c\udf08 Light-powered pump",
+    "\ud83e\udd80 Shell breaker",
     "\ud83e\uddec Lean genome"
    ],
    "genomeMb": 1.6,
@@ -13405,15 +13404,15 @@ window.MM_REAL = {
    "hello": "Hey, I'm Marry, a swimmer from Hudson Bay. I have a full flagellum, a sense of smell for chemicals, and gear for cold and salty water. Want to know my tricks?",
    "facts": [
     "I have all 10 flagellum marker genes, so I swim with a flagellum, a whip-like tail that spins like a propeller.",
-    "Chemotaxis genes let me sense chemicals and swim toward food. It's like a sense of smell.",
-    "I make ectoine, a molecule that balances salt so my cell doesn't lose water.",
+    "Some of my genes let me sense chemicals and swim toward food. It's like a sense of smell.",
+    "I make a molecule that balances salt so my cell doesn't lose water.",
     "I'm about 2.8% of cells in the Churchill, Hudson Bay slide's water, ranked 10th of 49."
    ],
    "traits": [
     "\ud83c\udf00 Polar flagellum",
-    "\ud83d\udc43 Chemotaxis",
+    "\ud83d\udc43 Swims toward food",
     "\u2744\ufe0f Cold-shock proteins",
-    "\ud83e\uddc2 Makes ectoine",
+    "\ud83e\uddc2 Makes a salt shield",
     "\ud83d\udc8a Vitamin B12 maker",
     "\ud83e\udec1 Breathes oxygen"
    ],
@@ -13446,20 +13445,20 @@ window.MM_REAL = {
    "color": "#6285ed",
    "mag": "dastool-comebin_1427",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Schleiferiaceae;g__UBA10364;s__UBA10364 sp905182675",
-   "hello": "Hey, I'm Taro, a flavobacterium from Hudson Bay at Churchill. In winter I'm about 2.6% of the cells there! I glide, catch light with a rhodopsin, and break down seaweed sugars.",
+   "hello": "Hey, I'm Taro, a gliding bacterium from Hudson Bay at Churchill. In winter I'm about 2.6% of the cells there! I catch light and break down seaweed sugars.",
    "facts": [
-    "Alginate is a slimy sugar from brown seaweed; my genome has two alginate lyase enzymes that cut it into bite-sized pieces.",
-    "A rhodopsin is a light-catching protein; mine likely pumps particles across my membrane to give me extra energy.",
-    "I glide using proteins on my surface, sliding over particles in the water.",
+    "Brown seaweed makes a slimy sugar. My genome has two enzymes, protein tools, that cut it into bite-sized pieces.",
+    "I have a light-catching protein. It likely pumps tiny bits across my skin to give me extra energy.",
+    "I glide using proteins on my surface, sliding over specks in the water.",
     "In the December Churchill samples I made up about 2.6% of all cells, ranking 11 of 49 microbes."
    ],
    "traits": [
-    "\ud83d\udef7 gliding motility",
-    "\ud83e\udd62 alginate cutter",
-    "\u2600\ufe0f rhodopsin pump",
-    "\ud83e\uddca winter Hudson Bay",
+    "\ud83d\udef7 Glides, no tail",
+    "\ud83e\udd62 Seaweed slime cutter",
+    "\u2600\ufe0f Light-catching pump",
+    "\ud83e\uddca Winter Hudson Bay",
     "\ud83d\udcc8 11th most common",
-    "\ud83e\uddc2 salt-water life"
+    "\ud83e\uddc2 Salt-water life"
    ],
    "genomeMb": 1.8,
    "morph": "rod",
@@ -13486,16 +13485,16 @@ window.MM_REAL = {
    "color": "#a0f43d",
    "mag": "dastool-metabat_10771",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MAG-120531;s__MAG-120531 sp000173115",
-   "hello": "Hey, I'm Ripple, a flavobacterium from Hudson Bay. I break down alginate, a slimy sugar from seaweed, and I have a light-powered pump called proteorhodopsin. Sunbeam bonus!",
+   "hello": "Hey, I'm Ripple, a tiny bacterium from Hudson Bay. I break down a slimy sugar from seaweed, and I have a light-powered pump. Sunbeam bonus!",
    "facts": [
-    "I have alginate lyases, enzymes that cut alginate, the gooey sugar chain that brown seaweeds and some algae make.",
-    "Proteorhodopsin is a protein that uses light to pump protons, a bit like a tiny solar panel charging a battery.",
-    "I have gliding motility genes, so I can slide along surfaces without a flagellum (whip-like tail).",
+    "I have enzymes that cut the gooey sugar chains that brown seaweeds and some algae make.",
+    "My light-catching protein uses light to pump protons, a bit like a tiny solar panel charging a battery.",
+    "I have genes for gliding, so I can slide along surfaces without a flagellum (whip-like tail).",
     "My genus has only a code name, MAG-120531, because it is known only from DNA, not from a lab culture."
    ],
    "traits": [
-    "\ud83c\udf3f Alginate chopper",
-    "\ud83c\udf08 Proteorhodopsin pump",
+    "\ud83c\udf3f Seaweed slime chopper",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83d\udef7 Gliding, no tail",
     "\u2744\ufe0f Hudson Bay in winter",
     "\u267b\ufe0f Seaweed recycler",
@@ -13529,16 +13528,16 @@ window.MM_REAL = {
    "color": "#ed62d6",
    "mag": "dastool-comebin_4001",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__CAJJBL01;s__CAJJBL01 sp905182395",
-   "hello": "Hi, I'm Sprout, a marine alphaproteobacterium from Hudson Bay at Churchill. I'm a cousin of a famous ocean group called SAR116. I handle salt and cold, and recycle waste like urea.",
+   "hello": "Hi, I'm Sprout, a sea bacterium from Hudson Bay at Churchill. I'm a cousin of a famous ocean group called SAR116. I handle salt and cold, and recycle waste like urea.",
    "facts": [
-    "In salty water, cells can lose water by osmosis; I pump in osmoprotectants, small molecules that balance the salt and keep water inside.",
-    "I have urease, which turns urea into ammonia, a nitrogen source.",
+    "In salty water, cells can lose water by osmosis; I pump in small molecules that balance the salt and keep water inside.",
+    "One of my enzymes turns urea, a waste, into ammonia that gives me nitrogen.",
     "My DNA is only 30% G and C letters, very low, which is common for ocean microbes with small, thrifty genomes.",
     "I make up about 2.4% of cells in the Hudson Bay samples, fairly common there."
    ],
    "traits": [
     "\ud83c\udf0a Hudson Bay resident",
-    "\ud83e\uddc2 Osmoprotectant pumps",
+    "\ud83e\uddc2 Salt-balance pumps",
     "\ud83e\udd76 Cold-shock protein",
     "\ud83e\uddea Breaks down urea",
     "\ud83d\udcc8 2.4% of cells",
@@ -13569,20 +13568,20 @@ window.MM_REAL = {
    "color": "#62eddc",
    "mag": "dastool-lorbin_240",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Magnimaribacterales;f__D2472;g__D2472;s__D2472 sp905181595",
-   "hello": "Hey, I'm Wisp, a streamlined sea bacterium from Hudson Bay. My genome is small because I dropped genes I don't need. Ask me how a microbe survives a dark Arctic winter!",
+   "hello": "Hey, I'm Wisp, a sea bacterium from Hudson Bay. My genome is small because I dropped genes I don't need. Ask me how I survive a dark Arctic winter!",
    "facts": [
-    "My genome is only about 1.6 million DNA letters, small for a bacterium; streamlining means losing genes to save energy and materials.",
-    "I am a heterotroph, meaning I eat food made by others, like dissolved sugars and fats leaking from algae.",
+    "My genome is only about 1.6 million DNA letters, small for a bacterium. Losing genes saves energy and materials.",
+    "I eat food made by others, like dissolved sugars and fats leaking from algae.",
     "I was about 1.9% of the cells counted at Churchill in December, ranking 15th of 49 microbes there.",
-    "I may use a sodium pump (Na-NQR) to make energy, a trick suited to salty seawater."
+    "I may use a salt-powered pump to make energy, a trick suited to salty seawater."
    ],
    "traits": [
     "\ud83c\udf0a Hudson Bay seawater",
-    "\ud83c\udf92 small, streamlined genome",
-    "\ud83c\udf6c eats dissolved food",
-    "\ud83e\uddca winter under the ice",
-    "\ud83c\udf43 drifter, no flagellum",
-    "\ud83e\uddc2 salt-balance pumps"
+    "\ud83c\udf92 Small, trim genome",
+    "\ud83c\udf6c Eats dissolved food",
+    "\ud83e\uddca Winter under the ice",
+    "\ud83c\udf43 Drifter, no tail",
+    "\ud83e\uddc2 Salt-balance pumps"
    ],
    "genomeMb": 1.6,
    "morph": "rod",
@@ -13609,19 +13608,19 @@ window.MM_REAL = {
    "color": "#f4a83d",
    "mag": "dastool-metabat_7163",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Aliivibrio;s__Aliivibrio salmonicida",
-   "hello": "Hey, I'm Ally, an Aliivibrio from Hudson Bay. I swim with a sodium-powered flagellum, track food by smell and digest chitin. My species can sicken farmed salmon, but here I'm a seawater recycler!",
+   "hello": "Hey, I'm Ally, an Aliivibrio from Hudson Bay. I swim with a sodium-powered flagellum, track food by smell and digest the tough stuff in shells. My species can sicken farmed salmon, but here I'm a seawater recycler!",
    "facts": [
-    "Chitin is the tough material in crab and shrimp shells; I have many enzymes, called chitinases, to break it down for food.",
-    "I make siderophores, small molecules that grab iron from seawater and bring it back to my cell.",
-    "My species, Aliivibrio salmonicida, causes cold-water vibriosis in farmed salmon, but vaccines now protect most farmed fish.",
+    "Crab and shrimp shells contain a tough material; I have many enzymes to break it down for food.",
+    "I make small molecules that grab iron from seawater and bring it back to my cell.",
+    "My species causes a cold-water disease in farmed salmon, but vaccines now protect most farmed fish.",
     "I was about 1.6% of the cells counted at Churchill in December, ranking 17th of 49 microbes."
    ],
    "traits": [
     "\ud83c\udf00 sodium-powered flagellum",
-    "\ud83d\udc43 21 chemotaxis genes",
-    "\ud83e\udd80 chitin digester",
-    "\ud83e\uddf2 siderophores for iron",
-    "\ud83e\uddca cold-loving vibrio",
+    "\ud83d\udc43 21 food-sniffing genes",
+    "\ud83e\udd80 shell digester",
+    "\ud83e\uddf2 iron grabbers",
+    "\ud83e\uddca cold-loving swimmer",
     "\ud83d\udc1f salmon-germ species"
    ],
    "genomeMb": 4.4,
@@ -13654,17 +13653,17 @@ window.MM_REAL = {
    "color": "#8b62ed",
    "mag": "dastool-vamb_782_sub",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__SYAC01;s__",
-   "hello": "Hello, I'm Cosmo, a Phycisphaerae planctomycete. I'm one of the more common microbes at Churchill on Hudson Bay. I use a rhodopsin light pump, eat starch, and keep a CRISPR record of viruses.",
+   "hello": "Hello, I'm Cosmo, from the Phycisphaerae group. I'm one of the more common microbes at Churchill on Hudson Bay. I use a light-catching pump, eat starch, and keep a CRISPR record of viruses.",
    "facts": [
     "I am about 1.5% of cells at the Churchill station, rank 18 of 49 microbes there.",
     "CRISPR stores bits of virus DNA so my Cas9 protein can recognize and cut the same virus next time.",
-    "A rhodopsin is a light-catching protein that pumps charged particles to make energy without photosynthesis.",
+    "A light-catching protein in my outer layer pumps tiny charged bits to make energy without photosynthesis.",
     "About 3,241 of my 3,597 genes have no known job, so I am mostly a mystery."
    ],
    "traits": [
     "\u2744\ufe0f Hudson Bay microbe",
-    "\ud83c\udf08 Rhodopsin pump",
-    "\ud83c\udf5e Starch and glycogen eater",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83c\udf5e Stored-sugar eater",
     "\ud83e\uddec CRISPR-Cas9",
     "\u2753 90% mystery genes"
    ],
@@ -13697,14 +13696,14 @@ window.MM_REAL = {
    "hello": "Hey, I'm Saffron, a marine Roseobacter from Hudson Bay. I break down DMSP, a sulfur chemical from algae that helps give the sea its smell.",
    "facts": [
     "I break down DMSP, a chemical made by ocean algae. Some of it becomes a gas that gives the sea its smell.",
-    "I take up osmoprotectants, molecules that balance salt so my cell doesn't dry out.",
+    "I take up special molecules that balance salt, so my cell doesn't dry out.",
     "I'm about 1.3% of cells in the Churchill, Hudson Bay slide's December water.",
     "Only about 61% of my genome was recovered, so I may have genes scientists haven't seen."
    ],
    "traits": [
     "\ud83c\udf0a Hudson Bay native",
     "\ud83d\udc43 DMSP breaker",
-    "\ud83c\udf08 Rhodopsin genes",
+    "\ud83c\udf08 Light-catching genes",
     "\ud83e\uddc2 Handles salt",
     "\ud83e\uddea Uses urea"
    ],
@@ -13734,18 +13733,18 @@ window.MM_REAL = {
    "color": "#f43d72",
    "mag": "dastool-comebin_6525",
    "lineage": "d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Microbacteriaceae;g__Aquiluna;s__Aquiluna sp905182225",
-   "hello": "Hey, I'm Aqqy, an Aquiluna from Hudson Bay at Churchill. I'm a small, drifting consumer with an actinorhodopsin, a light pump that helps me squeeze energy from weak winter light.",
+   "hello": "Hey, I'm Aqqy, an Aquiluna from Hudson Bay at Churchill. I'm a small, drifting consumer with a light-powered pump. It helps me squeeze energy from weak winter light.",
    "facts": [
-    "Actinorhodopsin is a light-powered pump that gives me extra energy, but unlike photosynthesis it makes no food or oxygen.",
+    "My light-powered pump gives me extra energy. Unlike photosynthesis, it makes no food or oxygen.",
     "My genome is small, about 1.4 million letters, a sign of a thrifty lifestyle in nutrient-poor water.",
     "I make up about 1.3% of cells in the December 2024 Churchill samples, ranking 20th of 49.",
     "My relatives in the Luna group are mostly freshwater bacteria, so finding me in the bay is interesting."
    ],
    "traits": [
-    "\u2600\ufe0f Actinorhodopsin pump",
+    "\u2600\ufe0f Light-powered pump",
     "\ud83e\udd76 Winter Hudson Bay",
     "\ud83c\udf43 No flagellum",
-    "\ud83d\udfe0 Carotenoid genes",
+    "\ud83d\udfe0 Orange pigment genes",
     "\ud83d\udce6 Small genome"
    ],
    "genomeMb": 1.4,
@@ -13775,19 +13774,19 @@ window.MM_REAL = {
    "color": "#62b4ed",
    "mag": "dastool-comebin_765",
    "lineage": "d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__Ascidiaceihabitans;s__Ascidiaceihabitans sp905182105",
-   "hello": "Hey, I'm Lusu from Hudson Bay at Churchill! My genus name means sea-squirt dweller. I drift in salty water, even in December under the ice, and I recycle sulfur, urea and tiny nitrogen compounds.",
+   "hello": "Hey, I'm Lusu from Hudson Bay at Churchill! My genus name means sea-squirt dweller. I drift in salty water, even in December under the ice. I recycle sulfur and nitrogen.",
    "facts": [
     "Ectoine is a small molecule I make to balance salt outside my cell, so water does not get pulled out of me.",
-    "My Sox enzymes take energy from thiosulfate, a sulfur compound, a bit like burning fuel.",
-    "Urease breaks urea into ammonia, giving me nitrogen to build proteins.",
+    "My Sox enzymes take energy from a sulfur compound, a bit like burning fuel.",
+    "A special enzyme breaks down urea, a waste in animal pee. That gives me nitrogen to build proteins.",
     "I made up about 1 percent of cells in the Churchill samples, ranked 22nd of 49."
    ],
    "traits": [
     "\ud83c\udf0a Hudson Bay marine",
     "\u2744\ufe0f Winter under ice",
     "\ud83e\uddc2 Ectoine salt shield",
-    "\ud83d\udfe1 Sox sulfur oxidiser",
-    "\ud83d\udca7 Urease enzyme",
+    "\ud83d\udfe1 Gets energy from sulfur",
+    "\ud83d\udca7 Pee recycler",
     "\ud83c\udf43 Drifter, no flagellum"
    ],
    "genomeMb": 3.2,
@@ -13819,7 +13818,7 @@ window.MM_REAL = {
    "hello": "Hey, I'm Hafe! I drift in Hudson Bay near Churchill, sampled in December. I'm built for cold water and use a light-powered pump for extra energy.",
    "facts": [
     "Cold-shock proteins help keep my DNA and RNA working properly when the water is near freezing.",
-    "My xanthorhodopsin is a light-catching protein that can use an extra pigment, like a solar panel with a satellite dish.",
+    "I have a light-catching protein that can use an extra pigment, like a solar panel with a satellite dish.",
     "My group has only a code name, IMCC26256, so scientists know very little about it.",
     "I am a heterotroph, eating organic molecules dissolved in seawater."
    ],
@@ -13858,17 +13857,17 @@ window.MM_REAL = {
    "color": "#d53df4",
    "mag": "dastool-lorbin_165",
    "lineage": "d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__UBA966;s__UBA966 sp945878575",
-   "hello": "Hello! I'm Viro, a planctomycete from Hudson Bay at Churchill. My group is so new to science it only has code names, and most of my genes are still unexplained.",
+   "hello": "Hello! I'm Viro, from the cold coast at Churchill. My group is so new to science it only has code names. Most of my genes are still unexplained.",
    "facts": [
-    "I belong to a group of bacteria called Planctomycetota, known for odd shapes and many unexplained genes.",
-    "I have a rhodopsin: a protein that uses light to pump charged particles and give me extra energy.",
-    "My enzymes break down starch, cellulose and chitin, so I am a decomposer that recycles dead algae.",
+    "I belong to a group of bacteria known for odd shapes and many unexplained genes.",
+    "I have a light-catching protein that pumps charged bits to give me extra energy.",
+    "My enzymes break down starch, plant fibre and the hard shells of tiny animals. I recycle dead algae.",
     "I show up only in Churchill water, at about 0.3% of the cells there."
    ],
    "traits": [
-    "\u2744\ufe0f Hudson Bay dweller",
-    "\ud83e\ude9d Pili, no swimming tail",
-    "\ud83c\udf08 Rhodopsin light pump",
+    "\u2744\ufe0f Churchill coast dweller",
+    "\ud83e\ude9d Tiny hairs, no tail",
+    "\ud83c\udf08 Light-powered pump",
     "\ud83c\udf5e Starch and sugar eater",
     "\ud83c\udf81 85% mystery proteins"
    ],
@@ -13898,18 +13897,18 @@ window.MM_REAL = {
    "color": "#62edad",
    "mag": "dastool-vamb_118",
    "lineage": "d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Chitinophagaceae;g__Sediminibacterium;s__Sediminibacterium sp017537025",
-   "hello": "Hey, I'm Roko, a Sediminibacterium! My relatives live in lakes and rivers, but I turn up in winter Hudson Bay. I glide, use a light pump, and pump out heavy metals.",
+   "hello": "Hey, I'm Roko, a Sediminibacterium! My relatives live in lakes and rivers, but I turn up in winter Hudson Bay. I glide, catch light, and pump out metals.",
    "facts": [
-    "I have pumps for copper, cadmium, zinc, chromate and mercury, which are toxic metals in high amounts.",
-    "My genome is 100% complete and in only 10 pieces, so scientists know my genes well.",
-    "CRISPR is my virus memory: Cas1 and Cas2 save bits of virus DNA to recognise them later.",
+    "I have pumps for copper, zinc, mercury and other metals that are toxic in high amounts.",
+    "My genome, my full set of genes, is 100% complete and in only 10 pieces.",
+    "I keep a virus memory: two proteins save bits of virus DNA to know them later.",
     "My genus is usually found in fresh water, so I may have washed into the bay from a river."
    ],
    "traits": [
     "\ud83d\udef7 10 gliding genes",
-    "\ud83c\udf08 rhodopsin",
-    "\ud83d\udee1\ufe0f metal-pump toolkit",
-    "\ud83e\uddec CRISPR defence",
+    "\ud83c\udf08 Light-catching pump",
+    "\ud83d\udee1\ufe0f Metal-pump toolkit",
+    "\ud83e\uddec Virus memory",
     "\u2744\ufe0f Hudson Bay, Dec"
    ],
    "genomeMb": 3.6,

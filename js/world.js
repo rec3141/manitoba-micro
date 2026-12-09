@@ -80,7 +80,7 @@
 
   // Taxonomy map (#layout=tree): a squarified treemap (Bruls, Huizing & van Wijk 2000) of
   // phylum → class → family → taxon over the coverslip, each box's area ∝ its share of cells.
-  const GAP = [0, 36, 16, 8], LEAF_GAP = 4; // µm between sibling boxes, by nesting level
+  const GAP = [0, 0, 0, 0], LEAF_GAP = 0; // µm between sibling boxes, by nesting level (none: boxes tile edge to edge)
   const rankOf = (L, r) => ((L.match(new RegExp('(?:^|;)' + r + '__([^;]*)')) || [])[1] || '').replace(/_[A-Z]+$/, '').replace(/"/g, '');
   function squarify(items, x0, y0, x1, y1) { // items sorted biggest first; sets x0..y1 on each
     let i = 0, rest = items.reduce((s, c) => s + c.v, 0);
@@ -229,7 +229,7 @@
   // wander is folded back (mirror bounce) at the edges of the cell's box, so it never leaves it.
   function pos(W, i, t, out) {
     move(W, i, t, out);
-    const R = W.rect; if (!R) return out;
+    const R = W.rect; if (!R) return W.anim ? blend(W, i, out) : out;
     const r = W.tax[i] * 4;
     for (let d = 0; d < 2; d++) {
       const a = R[r + d], b = R[r + 2 + d], w = b - a, v = d ? out.y : out.x;
@@ -242,7 +242,35 @@
       }
       if (d) out.y = nv; else out.x = nv;
     }
+    return W.anim ? blend(W, i, out) : out;
+  }
+  // Layout switch animation: each new cell flies in from where a cell of the same microbe was on the old
+  // layout. Starts are staggered a little per cell so the swarm streams rather than moving as one block.
+  const ease = u => u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+  function animProgress(W) {
+    const A = W.anim; if (!A) return 1;
+    const p = (performance.now() - A.t0) / A.dur;
+    if (p >= 1) { W.anim = null; return 1; }
+    return Math.max(0, p);
+  }
+  function animEase(W, i, p) { return ease(Math.min(1, Math.max(0, (p - 0.35 * W.ph[i]) / 0.65))); }
+  function blend(W, i, out) {
+    const A = W.anim, p = (performance.now() - A.t0) / A.dur;
+    if (p >= 1) { W.anim = null; return out; }
+    const e = animEase(W, i, p);
+    out.x = A.fx[i] + (out.x - A.fx[i]) * e; out.y = A.fy[i] + (out.y - A.fy[i]) * e;
     return out;
+  }
+  function animateFrom(oldW, W, t, dur) {
+    const NTX = W.taxa.length, byTax = Array.from({ length: NTX }, () => []), tmp = {};
+    for (let i = 0; i < oldW.n; i++) byTax[oldW.tax[i]].push(i);
+    const fx = new Float32Array(W.n), fy = new Float32Array(W.n), used = new Uint32Array(NTX);
+    for (let j = 0; j < W.n; j++) {
+      const L = byTax[W.tax[j]];
+      if (!L.length) { fx[j] = W.x[j]; fy[j] = W.y[j]; continue; }
+      const i = L[used[W.tax[j]]++ % L.length]; fx[j] = oldW.x[i]; fy[j] = oldW.y[i]; // its old home spot
+    }
+    W.anim = { fx, fy, t0: performance.now(), dur, oldTree: oldW.tree || null };
   }
   function move(W, i, t, out) {
     const T = W.taxa[W.tax[i]], p0 = W.ph[i];
@@ -310,5 +338,5 @@
     }
   }
 
-  window.World = { CARTOON, LAYOUT: 'mix', SIZE, TILE, NT, build, pos, rarityOf, hexRgb, mulberry32 };
+  window.World = { CARTOON, LAYOUT: 'mix', SIZE, TILE, NT, build, pos, animateFrom, animProgress, animEase, rarityOf, hexRgb, mulberry32 };
 })();

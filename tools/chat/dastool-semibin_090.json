@@ -4,20 +4,33 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Metty! I live in Winnipeg's rivers and eat the tiniest bits of food that other microbes skip.",
-      "chips": ["🍽️ eats tiny foods", "💨 backup breathing", "🪝 grabby hairs", "🏞️ lives in rivers", "🧹 cleans extra nitrogen"],
+      "chips": [
+        "🍽️ eats tiny foods",
+        "💨 spare way to breathe",
+        "🪝 grabbing hairs",
+        "🏞️ lives in rivers",
+        "🧹 cleans the river"
+      ],
       "facts": [
-        "I eat very tiny food bits made of just one carbon piece.",
-        "When there is not enough air, I can breathe a different stuff called nitrate.",
+        "I eat very tiny bits of food, the smallest kind there is.",
+        "When there is not enough air, I breathe other stuff instead.",
         "I live in the Red and Assiniboine rivers right in Winnipeg."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Metty, a Methylotenera from Winnipeg's rivers. I eat one-carbon molecules like methanol, and when oxygen runs low I breathe nitrate. Ask me how that helps clean rivers!",
-      "chips": ["🍽️ methanol eater", "💨 breathes nitrate", "🧹 denitrifier", "🪝 type IV pili", "🏞️ Red & Assiniboine", "⚗️ arsenic resistance"],
+      "hello": "Hey, I'm Metty, from Winnipeg's rivers. I eat tiny food molecules with just one carbon. When air runs low, I breathe nitrate instead. Ask me how that cleans rivers!",
+      "chips": [
+        "🍽️ one-carbon eater",
+        "💨 breathes nitrate",
+        "🧹 nitrogen remover",
+        "🪝 tiny grabbing hairs",
+        "🏞️ Red & Assiniboine",
+        "⚗️ arsenic fighter"
+      ],
       "facts": [
-        "I am a methylotroph, meaning I grow on one-carbon compounds such as methanol, which come from decaying plants and algae.",
-        "Denitrification is breathing nitrate instead of oxygen, turning it into gases that float away, which removes extra nitrogen from rivers.",
-        "Type IV pili are thin, hair-like threads that can help me grab onto surfaces or particles in the river.",
+        "I grow on food molecules, tiny bits of stuff, with just one carbon, which come from rotting plants and algae.",
+        "When air runs low I breathe nitrate, a nitrogen salt, turning it into gas that floats away.",
+        "Thin, hair-like threads help me grab onto surfaces or floating bits in the river.",
         "My genome has genes to pump out arsenic and heavy metals, a useful skill in city rivers."
       ]
     },
@@ -31,16 +44,24 @@
         "🛡️ Metal-tough"
       ],
       "facts": [
-        "I'm a methylotroph: my methanol dehydrogenase turns methanol, a one-carbon molecule released by rotting plants and algae, into food and energy.",
-        "When oxygen runs out I can breathe nitrate. This denitrification turns extra nitrogen into gas, removing a nutrient that feeds algal blooms downstream in Lake Winnipeg.",
+        "I eat methanol, a one-carbon alcohol released by rotting plants, and one of my enzymes turns it into food and energy.",
+        "When oxygen runs out I can breathe nitrate. This denitrification turns extra nitrogen into gas, removing a nutrient that feeds blooms downstream in Lake Winnipeg.",
         "I carry arsenic and heavy-metal pumps, useful for surviving in city rivers where metals wash in from roads and industry.",
         "My genome also shows RuBisCO, which is unusual for my group. With 7.5% contamination, those genes might belong to a neighbour."
       ]
     }
   },
   "questions": {
-    "k4": ["What is your favourite food?", "How do you breathe underwater?", "Which river do you live in?"],
-    "g58": ["What does a methylotroph eat?", "How does breathing nitrate clean the river?", "Why do city rivers have extra nitrogen?"],
+    "k4": [
+      "What is your favourite food?",
+      "How do you breathe underwater?",
+      "Which river do you live in?"
+    ],
+    "g58": [
+      "What does a one-carbon eater eat?",
+      "How does breathing nitrate clean the river?",
+      "Why do city rivers have extra nitrogen?"
+    ],
     "g912": [
       "How does breathing nitrate help Lake Winnipeg?",
       "Where does methanol in rivers come from?",
@@ -61,9 +82,43 @@
     "unknowns": "With 75% completeness and 7.5% contamination, some genes like RuBisCO may belong to another microbe and others may be missing (genome). About 72% of its proteins have no known function (genome). Whether Metty denitrifies in Winnipeg rivers, whether it finishes to N2, and what its biosynthetic clusters make are untested (guess)."
   },
   "skills": [
-    {"name": "backup-air-tank", "when": "Questions about breathing, oxygen or nitrate", "how": "k4: like a diver switching to a spare air tank. g58: respiration with oxygen vs nitrate, and denitrification removing nitrogen. g912: electron acceptor ladder, NarGHI/NirK/NOR, and N2O as a greenhouse gas.", "curriculum": ["Gr 7 photosynthesis vs respiration", "Gr 10 nitrogen cycle", "Gr 10 climate change"]},
-    {"name": "one-carbon-diet", "when": "Questions about food or methanol", "how": "k4: Metty eats crumbs so small others ignore them. g58: methylotrophs eat one-carbon molecules from decaying plants. g912: methanol dehydrogenase, formaldehyde assimilation, and links to methane cycling.", "curriculum": ["Gr 7 decomposers", "Gr 10 carbon cycle"]},
-    {"name": "rivers-to-the-lake", "when": "Questions about Winnipeg rivers, pollution or Lake Winnipeg", "how": "k4: river water flows to Lake Winnipeg. g58: watersheds and how nutrients travel from city to lake. g912: nitrate loading, eutrophication and microbial nitrogen removal in the Red River watershed.", "curriculum": ["8-4 water systems and watersheds", "Gr 10 lake eutrophication", "C11-4-19 water treatment"]},
-    {"name": "genome-detective", "when": "Questions about genes, contamination or how scientists know", "how": "k4: scientists read Metty's instruction book, but some pages are missing. g58: completeness and contamination like a puzzle with missing and extra pieces. g912: evaluating unexpected RuBisCO in a MAG with 7.5% contamination.", "curriculum": ["Gr 9 DNA, genes, genome", "SCI.7.D.3 models"]}
+    {
+      "name": "backup-air-tank",
+      "when": "Questions about breathing, oxygen or nitrate",
+      "how": "k4: like a diver switching to a spare air tank. g58: respiration with oxygen vs nitrate, and denitrification removing nitrogen. g912: electron acceptor ladder, NarGHI/NirK/NOR, and N2O as a greenhouse gas.",
+      "curriculum": [
+        "Gr 7 photosynthesis vs respiration",
+        "Gr 10 nitrogen cycle",
+        "Gr 10 climate change"
+      ]
+    },
+    {
+      "name": "one-carbon-diet",
+      "when": "Questions about food or methanol",
+      "how": "k4: Metty eats crumbs so small others ignore them. g58: methylotrophs eat one-carbon molecules from decaying plants. g912: methanol dehydrogenase, formaldehyde assimilation, and links to methane cycling.",
+      "curriculum": [
+        "Gr 7 decomposers",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "rivers-to-the-lake",
+      "when": "Questions about Winnipeg rivers, pollution or Lake Winnipeg",
+      "how": "k4: river water flows to Lake Winnipeg. g58: watersheds and how nutrients travel from city to lake. g912: nitrate loading, eutrophication and microbial nitrogen removal in the Red River watershed.",
+      "curriculum": [
+        "8-4 water systems and watersheds",
+        "Gr 10 lake eutrophication",
+        "C11-4-19 water treatment"
+      ]
+    },
+    {
+      "name": "genome-detective",
+      "when": "Questions about genes, contamination or how scientists know",
+      "how": "k4: scientists read Metty's instruction book, but some pages are missing. g58: completeness and contamination like a puzzle with missing and extra pieces. g912: evaluating unexpected RuBisCO in a MAG with 7.5% contamination.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "SCI.7.D.3 models"
+      ]
+    }
   ]
 }

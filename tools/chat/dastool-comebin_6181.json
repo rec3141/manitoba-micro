@@ -18,18 +18,18 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Jelly from Lake Winnipeg. My family only has a code name, OLB10. I glide, catch light with a rhodopsin pump, and break down gooey slimes like alginate that other organisms make.",
+      "hello": "Hey, I'm Jelly from Lake Winnipeg. My family only has a code name, OLB10. I glide and catch light with a light-powered pump. I also break down gooey slimes that other living things make.",
       "chips": [
-        "🛷 Gliding motility",
-        "🍮 Alginate lyase",
-        "🌈 Rhodopsin pump",
+        "🛷 Glides, no tail",
+        "🍮 Slime-cutting enzyme",
+        "🌈 Light-powered pump",
         "🌊 Lake Winnipeg",
         "🧪 Fatty amino acids",
         "🛡️ Arsenic resistance"
       ],
       "facts": [
-        "Alginate is a jelly-like sugar chain made by some algae and bacteria; my alginate lyase enzyme snips it into pieces I can eat.",
-        "My rhodopsin is a membrane protein that uses light to pump protons, giving me extra energy.",
+        "Some algae and bacteria make a jelly-like sugar chain. My enzyme, a protein helper, snips it into pieces I can eat.",
+        "My light pump is a protein in my cell membrane. It uses light to give me extra energy.",
         "I make up about 0.27 percent of cells in the Lake Winnipeg water, ranked 60th of 91 genomes.",
         "I have genes to pump out arsenic, a toxic element that can occur naturally in water."
       ]
@@ -44,7 +44,7 @@
         "🌊 Lake Winnipeg"
       ],
       "facts": [
-        "My genome suggests alginate lyase, an enzyme that cuts gooey alginate gels into sugars, so I can feed on slime from algae and bacteria.",
+        "My genome suggests an alginate-cutting enzyme, so I can turn gooey gels into sugars. These gels are slime made by algae and bacteria.",
         "I carry a rhodopsin that uses light to pump protons, while my close cousin Fizz lacks one; genes like this can jump between bacteria.",
         "I have genes to reduce and pump out arsenic, an element found naturally at low levels in many waters.",
         "Nearly three quarters of my proteins have unknown functions, even though about 96 percent of my genome was recovered."
@@ -58,8 +58,8 @@
       "Where do you live?"
     ],
     "g58": [
-      "What is alginate and who makes it?",
-      "How is a rhodopsin different from chlorophyll?",
+      "What slime do you eat, and who makes it?",
+      "How is your light pump different from chlorophyll?",
       "Why does your family have a code name?"
     ],
     "g912": [

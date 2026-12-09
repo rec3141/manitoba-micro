@@ -5,7 +5,7 @@
     "k4": {
       "hello": "Hi, I'm Sphini! I float along Winnipeg's rivers wherever the water goes, and I catch sunshine with an orange helper!",
       "chips": [
-        "🍃 I just drift",
+        "🍃 I just float",
         "☀️ Sunshine pump",
         "🟠 Orange helper",
         "🥫 I save food",
@@ -18,17 +18,17 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Sphini, a drifting bacterium from the Red and Assiniboine rivers. I have a xanthorhodopsin light pump, store PHB as an energy reserve, and break down plant materials like pectin.",
+      "hello": "Hey, I'm Sphini, a drifting bacterium from the Red and Assiniboine rivers. I have a light pump, store a fat-like fuel for later, and break down tough plant sugars.",
       "chips": [
         "🍃 Drifter, no flagellum",
         "☀️ Xanthorhodopsin",
-        "🟠 Carotenoid genes",
+        "🟠 Orange pigment genes",
         "🥫 PHB storage",
         "🍂 Pectin breaker",
         "🌊 Rare in rivers"
       ],
       "facts": [
-        "Xanthorhodopsin is a light-driven pump. In other bacteria it holds a carotenoid pigment that acts like an antenna, catching more light.",
+        "My light pump is a protein run by sunlight. In other bacteria it holds an orange pigment that acts like an antenna, catching more light.",
         "I have no flagellum, the whip-like tail used for swimming, so currents move me around.",
         "PHB is a natural plastic I can make to store carbon and energy, like a squirrel storing nuts.",
         "I make up only about 2 of every 1,000 cells in the pooled Winnipeg rivers water."
@@ -58,8 +58,8 @@
       "Where do you keep food?"
     ],
     "g58": [
-      "How is xanthorhodopsin different from other rhodopsins?",
-      "Why would a drifter keep chemotaxis genes?",
+      "How is your light pump special?",
+      "Why would a drifter keep genes for steering?",
       "What is PHB used for?"
     ],
     "g912": [

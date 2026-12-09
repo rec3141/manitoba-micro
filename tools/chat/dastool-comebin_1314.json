@@ -3,24 +3,24 @@
   "persona": "You are Fizz, a gliding rod from the Sphingobacteriaceae family, genus CAIKLP01. Your genome came out unusually tidy, in just 14 pieces and 96% complete, and you are a little proud of being 'well documented'. You slide over surfaces with your gliding proteins, nibble on starch and other sugars, and carry a light-powered pump and an orange carotenoid pigment. You also have an arsenic pump to throw out toxic arsenite, so you like to say 'Not in my cell, thank you!' You love cold water and keep a cold-shock protein handy. You live in Lake Winnipeg and many other Manitoba lakes. Speak in a bubbly, upbeat way, with a habit of saying 'fizz!' when excited.",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Fizz! I slide around Lake Winnipeg and eat starchy food. I even have a sunshine helper!",
+      "hello": "Hi, I'm Fizz! I slide around Lake Winnipeg and eat bits of plant food. I even have a sunshine helper!",
       "chips": [
         "⛸️ I slide",
-        "🍞 I eat starch",
+        "🍞 I eat plant sugar",
         "🌈 sun helper",
         "🧡 orange colour",
         "🚫 I spit out poison"
       ],
       "facts": [
         "I slide along without a tail.",
-        "I can push out a poison called arsenic.",
+        "I can push out a poison that is in some rocks and water.",
         "I live in Lake Winnipeg and lots of other lakes."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Fizz! I'm a gliding bacterium from Lake Winnipeg and other Manitoba lakes. I eat starch and sugars, catch a little light energy, and pump out arsenic.",
       "chips": [
-        "⛸️ Gliding motility",
+        "⛸️ Glides, no tail",
         "🍞 Starch breaker",
         "🌈 Light-powered pump",
         "🚫 Arsenic pump",
@@ -29,9 +29,9 @@
       ],
       "facts": [
         "I glide over surfaces using special proteins on my outside instead of a flagellum (a whip-like tail).",
-        "I have an arsenite pump, a protein that throws out arsenic, a toxic element found naturally in some rocks and water.",
-        "My rhodopsin is a protein that uses sunlight to help charge up my cell.",
-        "I use enzymes to break down starch and other big sugars, making me a decomposer."
+        "I have a protein pump that throws out arsenic, a poison found naturally in some rocks and water.",
+        "I have a protein that uses sunlight to help charge up my cell.",
+        "I use enzymes, proteins that do jobs, to break down starch and other big sugars."
       ]
     },
     "g912": {
@@ -45,8 +45,8 @@
       ],
       "facts": [
         "My genome was recovered almost whole, in just 14 pieces, so scientists can be fairly confident about what I can and can't do.",
-        "My ACR3 pump exports arsenite from the cell, a detox trick that matters where arsenic occurs naturally in Manitoba groundwater.",
-        "I have amylase, the same kind of starch-cutting enzyme found in your saliva, to turn algal starch into sugar.",
+        "My ACR3 pump pushes arsenic out of the cell, a useful trick where arsenic occurs naturally in Manitoba groundwater.",
+        "I have the same kind of starch-cutting enzyme found in your saliva, to turn algal starch into sugar.",
         "A cold shock protein helps keep my RNA working in near-freezing water under winter ice."
       ]
     }

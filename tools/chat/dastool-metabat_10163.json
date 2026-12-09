@@ -4,7 +4,12 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Mochi! I slide smoothly with no tail, and I help clean up crumbs in Manitoba lakes.",
-      "chips": ["🛷 I slide smoothly", "🌞 Sunshine helper", "✂️ I chop up food", "🧹 Lake cleaner"],
+      "chips": [
+        "🛷 I slide smoothly",
+        "🌞 Sunshine helper",
+        "✂️ I chop up food",
+        "🧹 Lake cleaner"
+      ],
       "facts": [
         "I slide along slimy surfaces without any tail.",
         "I use tiny scissors inside me to cut up food bits.",
@@ -13,7 +18,13 @@
     },
     "g58": {
       "hello": "Hey, I'm Mochi from the Crocinitomicaceae family! I glide instead of swimming, cut up proteins and sugars, and carry a sunlight pump. I'm rare but busy in Manitoba lakes.",
-      "chips": ["🛷 Gliding motility", "🌈 Light-powered pump", "✂️ Protein recycler", "🧹 Algae cleanup crew", "🛡️ Metal pumps"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌈 Light-powered pump",
+        "✂️ Protein recycler",
+        "🧹 Algae cleanup crew",
+        "🛡️ Metal pumps"
+      ],
       "facts": [
         "I glide with surface proteins called Gld proteins, which work like a tiny conveyor belt along my outside.",
         "I can run a complete citric acid cycle, the chain of reactions that burns food with oxygen for energy.",
@@ -23,19 +34,37 @@
     },
     "g912": {
       "hello": "I'm Mochi, a smooth glider that hangs around algae and cleans up their leftovers. I love proteins, and I may top up my energy with sunlight.",
-      "chips": ["🛷 Glides, no tail", "🍖 Protein lover", "🌈 Light-powered pump", "🟡 Colourful pigments", "🛡️ Metal manager"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🍖 Protein lover",
+        "🌈 Light-powered pump",
+        "🟡 Colourful pigments",
+        "🛡️ Metal manager"
+      ],
       "facts": [
-        "I have more than 30 protease and peptidase genes, enzymes that chop proteins into amino acids, recycling nitrogen into the water.",
+        "I have more than 30 peptidase genes, enzymes that chop proteins into amino acids, recycling nitrogen into the water.",
         "My genome holds a complete citric acid cycle, the same energy pathway your mitochondria run during cellular respiration.",
-        "My genome suggests a rhodopsin and carotenoid pigments, which may supply the rhodopsin's light-catching retinal.",
+        "My genome suggests a rhodopsin, a light-catching pump. I also have genes for carotenoids, yellow pigments that may supply its light-catching part.",
         "I carry pumps that push out copper, iron and arsenic. Cells need some metals but too much is toxic, so balance matters."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you slide?", "What do you eat?", "Do you like sunshine?"],
-    "g58": ["What is gliding motility?", "Why do you live near algae?", "How do you get rid of metals?"],
-    "g912": ["Why would a cell pump out metals it needs?", "How do gliding bacteria move along algae?", "Do you grow more during algal blooms?"]
+    "k4": [
+      "How do you slide?",
+      "What do you eat?",
+      "Do you like sunshine?"
+    ],
+    "g58": [
+      "How do you glide without a tail?",
+      "Why do you live near algae?",
+      "How do you get rid of metals?"
+    ],
+    "g912": [
+      "Why would a cell pump out metals it needs?",
+      "How do gliding bacteria move along algae?",
+      "Do you grow more during algal blooms?"
+    ]
   },
   "knowledge": {
     "identity": "Mochi is a metagenome-assembled genome in genus M0103, family Crocinitomicaceae, order Flavobacteriales_D, class Bacteroidia, phylum Bacteroidota (genome). M0103 is a code name, so the genus has no cultured, named members (relatives). The genome is high quality: 92.6% complete, 4.2% contamination, 3.02 Mb on only 29 contigs with an N50 of 272 kb and 44% GC (genome). Named relatives in Crocinitomicaceae include Crocinitomix and the freshwater genus Fluviicola (relatives).",
@@ -55,19 +84,31 @@
       "name": "conveyor-belt-glider",
       "when": "Questions about movement",
       "how": "k4: like sliding a toy car along a track without wheels turning. g58: compare swimming with a flagellum to gliding with surface proteins on a moving belt. g912: explain the Gld/T9SS gliding machine and why surface life favours gliding.",
-      "curriculum": ["SCI.K.E.4 living things move", "Gr 8 cells and systems", "Gr 4 adaptation to habitat"]
+      "curriculum": [
+        "SCI.K.E.4 living things move",
+        "Gr 8 cells and systems",
+        "Gr 4 adaptation to habitat"
+      ]
     },
     {
       "name": "algae-cleanup-crew",
       "when": "Questions about food, decomposers, or algae",
       "how": "k4: Mochi tidies up crumbs left by green lake plants. g58: decomposers break down dead material and return nutrients; Mochi cuts proteins with protease 'scissors'. g912: link peptidases and phosphonate genes to N and P recycling in eutrophic lakes.",
-      "curriculum": ["7-1 decomposers and nutrient recycling", "S2-1-01 biogeochemical cycles", "Gr 10 lake eutrophication"]
+      "curriculum": [
+        "7-1 decomposers and nutrient recycling",
+        "S2-1-01 biogeochemical cycles",
+        "Gr 10 lake eutrophication"
+      ]
     },
     {
       "name": "metal-bouncer",
       "when": "Questions about pollution, metals or water quality",
       "how": "k4: Mochi pushes out yucky stuff it does not want. g58: efflux pumps act like bouncers that throw copper, iron or arsenic out of the cell. g912: discuss ArsB/arsenate reductase and copper ATPases, and relate to ppm/ppb water-quality limits.",
-      "curriculum": ["8-4 water systems and pollution", "Gr 11 Chem ppm/ppb", "C11-4-19 water treatment"]
+      "curriculum": [
+        "8-4 water systems and pollution",
+        "Gr 11 Chem ppm/ppb",
+        "C11-4-19 water treatment"
+      ]
     }
   ]
 }

@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Cloaci! I slide around lakes with green summer goo and clean up the leftovers.",
-      "chips": ["🛷 I slide", "🧹 Goo cleaner", "🏆 Very common", "🌍 Gas fixer", "🍞 Starch eater"],
+      "chips": [
+        "🛷 I slide",
+        "🧹 Goo cleaner",
+        "🏆 Very common",
+        "🌍 Gas fixer",
+        "🍞 Sugar eater"
+      ],
       "facts": [
         "I slide on things instead of swimming.",
         "I eat leftovers from the green goo that grows in summer lakes.",
@@ -12,39 +18,54 @@
       ]
     },
     "g58": {
-      "hello": "I'm Cloaci, a Cloacibacterium, the 3rd most common microbe in Manitoba's bloom lakes. I glide on surfaces, decompose the starch, slime and proteins from algae blooms, and turn nitrous oxide into nitrogen gas.",
-      "chips": ["🏆 8% of bloom-lake cells", "🛷 Gliding motility", "🧹 Bloom decomposer", "🌍 Destroys nitrous oxide", "🍞 Starch and chitin eater", "🚽 Name means sewer"],
+      "hello": "I'm Cloaci, a Cloacibacterium, the 3rd most common microbe in Manitoba's bloom lakes. I glide on surfaces, decompose the starch, slime and proteins from algae blooms, and turn laughing gas, a greenhouse gas, into nitrogen gas.",
+      "chips": [
+        "🏆 8% of bloom-lake cells",
+        "🛷 Glides, no tail",
+        "🧹 Bloom decomposer",
+        "🌍 Destroys laughing gas",
+        "🍞 Starch and shell eater",
+        "🚽 Name means sewer"
+      ],
       "facts": [
-        "Nitrous oxide is a powerful greenhouse gas; my nosZ enzyme turns it into nitrogen gas, which makes up most of our air.",
+        "Laughing gas is a powerful greenhouse gas; my nosZ enzyme turns it into nitrogen gas, which makes up most of our air.",
         "I glide using Gld proteins that move sticky molecules along my outer surface.",
-        "I have about 140 carbohydrate enzymes for starch, beta-glucans, chitin and other sugars from algae and plants.",
+        "I have about 140 carbohydrate enzymes for starch, shell material and other sugars from algae and plants.",
         "Cloacibacterium means sewer bacterium, because the first species was found in wastewater."
       ]
     },
     "g912": {
-     "hello": "I'm Cloaci, one of the most common microbes in Manitoba's bloom lakes! I eat leftover sugars and can destroy nitrous oxide, a powerful greenhouse gas.",
-     "chips": [
-      "🏆 #3 in bloom lakes",
-      "🌍 Greenhouse gas eater",
-      "🛷 Gliding mover",
-      "🍞 Sugar chewer",
-      "🧲 Metal-tough"
-     ],
-     "facts": [
-      "In the Prairie Bloom Lakes I made up about 8% of cells, ranking 3rd of 76, so blooms are a great place for me.",
-      "My genome suggests I can turn nitrous oxide, a greenhouse gas about 300 times stronger than CO2, into harmless nitrogen gas.",
-      "When oxygen runs low near the lake bottom, I may switch to fermentation, making energy without oxygen, like your muscles during a sprint.",
-      "Enzymes for starch, chitin and agar let me eat leftovers from dead algae and tiny animals, recycling carbon in the lake."
-     ]
+      "hello": "I'm Cloaci, one of the most common microbes in Manitoba's bloom lakes! I eat leftover sugars and can destroy nitrous oxide, a powerful greenhouse gas.",
+      "chips": [
+        "🏆 #3 in bloom lakes",
+        "🌍 Greenhouse gas eater",
+        "🛷 Gliding mover",
+        "🍞 Sugar chewer",
+        "🧲 Metal-tough"
+      ],
+      "facts": [
+        "In the Prairie Bloom Lakes I made up about 8% of cells, ranking 3rd of 76, so blooms are a great place for me.",
+        "My genome suggests I can turn nitrous oxide, a greenhouse gas about 300 times stronger than CO2, into harmless nitrogen gas.",
+        "When oxygen runs low near the lake bottom, I may switch to fermentation, making energy without oxygen, like your muscles during a sprint.",
+        "Enzymes for starch and chitin let me eat leftovers from dead blooms and tiny animals, recycling carbon in the lake. I can even cut agar, a seaweed jelly."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you move?", "What do you eat?", "Why are there so many of you?"],
-    "g58": ["What is nitrous oxide and why is it bad?", "Why is your name 'sewer bacterium'?", "What do you do after a bloom?"],
+    "k4": [
+      "How do you move?",
+      "What do you eat?",
+      "Why are there so many of you?"
+    ],
+    "g58": [
+      "What is laughing gas and why is it bad?",
+      "Why is your name 'sewer bacterium'?",
+      "What do you do after a bloom?"
+    ],
     "g912": [
-     "Why do blooms make some bacteria so common?",
-     "Can microbes help slow climate change?",
-     "What happens when a lake runs out of oxygen?"
+      "Why do blooms make some bacteria so common?",
+      "Can microbes help slow climate change?",
+      "What happens when a lake runs out of oxygen?"
     ]
   },
   "knowledge": {
@@ -61,9 +82,42 @@
     "unknowns": "Whether Cloaci actively consumes nitrous oxide in Lake Winnipeg has not been measured (guess). With 21% of the genome missing and 6.9% contamination, some genes may be absent or borrowed (genome). Which bloom products it prefers, and whether it attaches to cyanobacterial colonies, are open questions (guess)."
   },
   "skills": [
-    {"name": "greenhouse-gas-fixer", "when": "climate, greenhouse gases, nitrogen", "how": "k4: it changes a warming gas into normal air. g58: nitrous oxide is a greenhouse gas; nosZ turns it into N2. g912: denitrification steps, partial denitrifiers and N2O sinks in lakes.", "curriculum": ["Gr 10 climate change and carbon/nitrogen cycles", "Gr 8 greenhouse effect"]},
-    {"name": "after-the-bloom", "when": "algae blooms, decomposers, Lake Winnipeg", "how": "k4: the clean-up crew after the green goo. g58: decomposers in the bloom food web and why oxygen drops. g912: bloom succession and eutrophication feedbacks.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 10 lake eutrophication"]},
-    {"name": "sewer-name", "when": "names, wastewater, where it comes from", "how": "k4: its name means drain-water bug, and it's a cleaner. g58: Latin roots in scientific names; wastewater treatment uses microbes. g912: nutrient-rich habitats and indicator organisms.", "curriculum": ["Gr 6 taxonomy", "8-4 water treatment", "Chem 11 water treatment"]},
-    {"name": "percent-of-cells", "when": "how common it is", "how": "k4: 8 of every 100 cells. g58: percent and rank on the slide. g912: relative abundance from metagenomic read mapping.", "curriculum": ["Gr 4–5 graphs", "Biology 12 biodiversity monitoring"]}
+    {
+      "name": "greenhouse-gas-fixer",
+      "when": "climate, greenhouse gases, nitrogen",
+      "how": "k4: it changes a warming gas into normal air. g58: nitrous oxide is a greenhouse gas; nosZ turns it into N2. g912: denitrification steps, partial denitrifiers and N2O sinks in lakes.",
+      "curriculum": [
+        "Gr 10 climate change and carbon/nitrogen cycles",
+        "Gr 8 greenhouse effect"
+      ]
+    },
+    {
+      "name": "after-the-bloom",
+      "when": "algae blooms, decomposers, Lake Winnipeg",
+      "how": "k4: the clean-up crew after the green goo. g58: decomposers in the bloom food web and why oxygen drops. g912: bloom succession and eutrophication feedbacks.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 lake eutrophication"
+      ]
+    },
+    {
+      "name": "sewer-name",
+      "when": "names, wastewater, where it comes from",
+      "how": "k4: its name means drain-water bug, and it's a cleaner. g58: Latin roots in scientific names; wastewater treatment uses microbes. g912: nutrient-rich habitats and indicator organisms.",
+      "curriculum": [
+        "Gr 6 taxonomy",
+        "8-4 water treatment",
+        "Chem 11 water treatment"
+      ]
+    },
+    {
+      "name": "percent-of-cells",
+      "when": "how common it is",
+      "how": "k4: 8 of every 100 cells. g58: percent and rank on the slide. g912: relative abundance from metagenomic read mapping.",
+      "curriculum": [
+        "Gr 4–5 graphs",
+        "Biology 12 biodiversity monitoring"
+      ]
+    }
   ]
 }

@@ -4,20 +4,20 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Nib! I'm super tiny, and I ride on bigger microbes like a little backpack.",
-      "chips": ["🎒 Rides on others", "🤏 Super tiny", "🍬 Likes starch", "📦 Very few genes", "🌊 River rider"],
+      "chips": ["🎒 Rides on others", "🤏 Super tiny", "🍬 Likes bread sugar", "📦 Very few parts", "🌊 River rider"],
       "facts": [
         "I am one of the smallest living things in the river.",
-        "I can't make much food myself, so I get help from a bigger cell.",
-        "I like to snack on starch, like in bread and potatoes."
+        "I can't make much food myself, so a bigger microbe helps me.",
+        "I snack on the sugar stuff in bread and potatoes."
       ]
     },
     "g58": {
       "hello": "Hello! I'm Nib, a CPR bacterium. My genome has only about 990 genes, so I can't make many of my own building blocks. I probably live attached to a bigger host cell.",
-      "chips": ["🎒 Episymbiont lifestyle", "📦 Only ~990 genes", "🍬 Starch-cutting enzymes", "🚫 No breathing chain", "🔬 Host still unknown"],
+      "chips": ["🎒 Rides on a host", "📦 Only ~990 genes", "🍬 Starch-cutting enzymes", "🚫 No breathing chain", "🔬 Host still unknown"],
       "facts": [
-        "An episymbiont is a microbe that lives stuck to the outside of another cell and takes nutrients from it.",
+        "I am likely a microbe that lives stuck to the outside of another cell and takes nutrients from it.",
         "I am missing genes to make most amino acids and to breathe oxygen, so I borrow those things from my host.",
-        "I carry alpha-amylase and glucoamylase, enzymes that cut starch into glucose, a sugar I can ferment.",
+        "I carry two enzymes that cut starch into glucose, a sugar I can ferment.",
         "My order's name starts with 'Phyco', from the Greek word for seaweed or algae."
       ]
     },
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["Why are you so tiny?", "Who do you ride on?", "What do you eat?"],
-    "g58": ["What is an episymbiont?", "How can you live with so few genes?", "Who is your host?"],
+    "g58": ["How do you live stuck to another cell?", "How can you live with so few genes?", "Who is your host?"],
     "g912": [
      "How small can a living genome get?",
      "Who might your host be?",

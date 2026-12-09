@@ -7,35 +7,41 @@
       "chips": [
         "🛷 I glide, no tail",
         "🦐 I eat old shells",
-        "🍂 I recycle leftovers",
+        "🍂 I clean up leftovers",
         "🌈 I catch some light",
         "🟠 I can be orange"
       ],
       "facts": [
         "I move by gliding, like a sled on snow, with no tail to swim.",
         "I can break down old bug and shrimp shells into food.",
-        "I help clean the lake by eating leftovers from green algae."
+        "I help clean the lake by eating leftovers from tiny green plant-like things."
       ]
     },
     "g58": {
       "hello": "Hi, I'm Pinny, a gliding recycler from Manitoba's bloom lakes. I break down shells, plant goo and old algae so their nutrients can be used again.",
       "chips": [
-        "🛷 Gliding motility",
-        "🦐 Chitin chomper",
+        "🛷 Glides, no tail",
+        "🦐 Shell chomper",
         "🍂 Decomposer",
-        "🌈 Light-catching rhodopsin",
+        "🌈 Light-catching protein",
         "🌍 Cleans up a greenhouse gas"
       ],
       "facts": [
         "I glide over surfaces using special motor proteins instead of a flagellum, the whip-like tail many bacteria use to swim.",
-        "I make chitinase, an enzyme that breaks down chitin, the tough material in insect and crustacean shells.",
+        "I make an enzyme that breaks down the tough material in insect and shrimp shells.",
         "I am a decomposer: I turn dead algae and plant material back into nutrients other living things can use.",
-        "I carry a gene for nitrous oxide reductase, which turns nitrous oxide, a strong greenhouse gas, into harmless nitrogen gas."
+        "I carry a gene for an enzyme that turns laughing gas, a strong greenhouse gas, into harmless nitrogen gas."
       ]
     },
     "g912": {
       "hello": "I'm Pinny, a steady glider in Manitoba's bloom lakes. I'm a recycler: I break down chitin, starch and plant jelly, and I may mop up a greenhouse gas too.",
-      "chips": ["🛷 Glides, no tail", "🦐 Eats shell chitin", "🍂 Master recycler", "🌍 Greenhouse gas mop", "🛡️ Shrugs off metals"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🦐 Eats shell chitin",
+        "🍂 Master recycler",
+        "🌍 Greenhouse gas mop",
+        "🛡️ Shrugs off metals"
+      ],
       "facts": [
         "My genome is 100% complete in just 14 pieces, so we can trust what's missing. About half my proteins still have no known job.",
         "My nosZ enzyme turns nitrous oxide, a greenhouse gas about 270 times stronger than CO2, into harmless nitrogen gas.",
@@ -52,10 +58,14 @@
     ],
     "g58": [
       "How does gliding work without a flagellum?",
-      "What is chitin and why eat it?",
+      "Why do you eat old shells?",
       "How do you help clean the lake?"
     ],
-    "g912": ["Can bacteria help slow climate change?", "Why is a complete genome so useful?", "What happens to a bloom after it dies?"]
+    "g912": [
+      "Can bacteria help slow climate change?",
+      "Why is a complete genome so useful?",
+      "What happens to a bloom after it dies?"
+    ]
   },
   "knowledge": {
     "identity": "Pinny is a metagenome-assembled genome placed by GTDB in the genus Pinibacter, family Chitinophagaceae, order Chitinophagales, class Bacteroidia, phylum Bacteroidota (genome). No species name has been assigned, so it may be an undescribed species (genome). CheckM2 estimates 100% completeness and 0.39% contamination, with 2.91 Mb on 14 contigs and 43% GC (genome). Pinibacter is a small, recently described genus known mostly from environmental isolates (relatives).",

@@ -7,9 +7,9 @@
       "chips": [
         "☀️ Sunshine helper",
         "🫘 Small and simple",
-        "🎈 Drifts, no tail",
+        "🎈 Floats, no tail",
         "🌊 Lake and sea",
-        "🪝 Grabby hairs"
+        "🪝 Sticky hairs"
       ],
       "facts": [
         "I don't swim. I float wherever the water takes me.",
@@ -18,37 +18,37 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Bean, an actinobacterium. My genome is small and came out in one piece. I drift in Lake Winnipeg and Hudson Bay, using a light-powered pump for bonus energy.",
+      "hello": "Hey, I'm Bean. My genome is small and came out in one piece. I drift in Lake Winnipeg and Hudson Bay, using a light-powered pump for bonus energy.",
       "chips": [
         "☀️ Actinorhodopsin pump",
         "🫘 Small, simple genome",
         "🎈 No flagellum, drifts",
         "🌊 Lake Winnipeg + Hudson Bay",
         "🍽️ Sips dissolved food",
-        "🪝 Twitchy pili"
+        "🪝 Twitchy hairs"
       ],
       "facts": [
-        "I have an actinorhodopsin, a protein that uses light to pump protons (tiny charged particles) out of my cell, like charging a battery.",
+        "I have a protein that uses light to pump tiny charged particles out of my cell, like charging a battery.",
         "I am a consumer that takes up small dissolved molecules, not a true plant-like producer: light is just my bonus energy.",
         "My genome is about 1.7 million DNA letters with around 2,000 genes, much smaller than many bacteria.",
         "I show up in both the Lake Winnipeg slide's fresh water and the Hudson Bay slide's salty water near Churchill, and I'm more common in the Hudson Bay samples."
       ]
     },
     "g912": {
-     "hello": "I'm Bean! My whole genome came out in one piece. I can't swim, but I catch light with a rhodopsin pump and drift around soaking up sunshine.",
-     "chips": [
-      "🧬 Genome in one piece",
-      "☀️ Light pump",
-      "🎈 Just drifts",
-      "🟠 Orange pigment",
-      "🌊 Fresh and salty"
-     ],
-     "facts": [
-      "My genome assembled as a single circle-sized piece of about 1.7 million letters, rare for DNA pieced from environmental samples.",
-      "An actinorhodopsin lets me use light to pump protons, giving bonus energy to a cell that mostly eats organic matter.",
-      "I have no flagellum genes, so I drift with the water, though pili may let me cling to surfaces.",
-      "I turn up both in Lake Winnipeg and at Churchill on Hudson Bay, so my group seems able to handle fresh and salty water."
-     ]
+      "hello": "I'm Bean! My whole genome came out in one piece. I can't swim, but I catch light with a rhodopsin pump and drift around soaking up sunshine.",
+      "chips": [
+        "🧬 Genome in one piece",
+        "☀️ Light pump",
+        "🎈 Just drifts",
+        "🟠 Orange pigment",
+        "🌊 Fresh and salty"
+      ],
+      "facts": [
+        "My genome assembled as a single circle-sized piece of about 1.7 million letters, rare for DNA pieced from environmental samples.",
+        "An actinorhodopsin lets me use light to pump protons, giving bonus energy to a cell that mostly eats organic matter.",
+        "I have no flagellum genes, so I drift with the water, though pili may let me cling to surfaces.",
+        "I turn up both in Lake Winnipeg and at Churchill on Hudson Bay, so my group seems able to handle fresh and salty water."
+      ]
     }
   },
   "questions": {
@@ -58,14 +58,14 @@
       "Do you live in the sea?"
     ],
     "g58": [
-      "What is an actinorhodopsin?",
+      "How does your light pump work?",
       "Why is your genome so small?",
       "How can you live in fresh and salt water?"
     ],
     "g912": [
-     "How can a drifting cell find food?",
-     "What does a light pump actually do?",
-     "Why is a one-piece genome special?"
+      "How can a drifting cell find food?",
+      "What does a light pump actually do?",
+      "Why is a one-piece genome special?"
     ]
   },
   "knowledge": {

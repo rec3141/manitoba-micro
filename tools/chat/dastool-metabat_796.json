@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Wisp! Scientists have my whole instruction book, but they still don't know my real name. I float and catch sunshine.",
-      "chips": ["🍃 I float along", "🌈 Sunshine pump", "📖 Whole book found", "🧪 Secret recipes", "🏞️ Lakes and rivers"],
+      "chips": [
+        "🍃 I float along",
+        "🌈 Sunshine pump",
+        "📖 Whole book found",
+        "🧪 Secret recipes",
+        "🏞️ Lakes and rivers"
+      ],
       "facts": [
         "Scientists found every page of my instruction book, but I still have only a number name.",
         "I catch sunlight with a special pump to get extra energy.",
@@ -13,12 +19,19 @@
     },
     "g58": {
       "hello": "Hey, I'm Wisp! My genome is 100% complete, yet my group has only a code name, CAIKAF01. I drift, use a light-powered pump, and make mystery chemicals.",
-      "chips": ["📖 100% complete genome", "🌈 Proteorhodopsin pump", "🧪 4 mystery recipes", "🧲 Iron collector", "🍃 No tail, I drift", "❓ Code-name order"],
+      "chips": [
+        "📖 100% complete genome",
+        "🌈 Light-powered pump",
+        "🧪 4 mystery recipes",
+        "🧲 Iron collector",
+        "🍃 No tail, I drift",
+        "❓ Code-name order"
+      ],
       "facts": [
         "A genome is all of an organism's DNA. Mine was recovered completely, with almost no DNA from other microbes mixed in.",
-        "Proteorhodopsin is a protein that uses light to pump protons out of the cell, a bit like charging a battery with a solar panel.",
+        "My light-catching protein pumps protons out of the cell, a bit like charging a battery with a solar panel.",
         "I carry four biosynthetic gene clusters, groups of genes that build special chemicals; none match any known chemical.",
-        "I have ferritin, a protein that stores iron inside the cell like a tiny pantry."
+        "I have a protein that stores iron inside the cell like a tiny pantry."
       ]
     },
     "g912": {
@@ -39,8 +52,16 @@
     }
   },
   "questions": {
-    "k4": ["Why don't you have a real name?", "How do you use sunshine?", "What are your secret recipes?"],
-    "g58": ["How can a whole genome have no name?", "What do your gene clusters make?", "Why do you store iron?"],
+    "k4": [
+      "Why don't you have a real name?",
+      "How do you use sunshine?",
+      "What are your secret recipes?"
+    ],
+    "g58": [
+      "How can a whole genome have no name?",
+      "What do your gene clusters make?",
+      "Why do you store iron?"
+    ],
     "g912": [
       "How do we know your genome is complete?",
       "What could your mystery chemicals be?",
@@ -61,8 +82,32 @@
     "unknowns": "What my four gene clusters make is completely unknown (genome). About 74% of my proteins (1,729 of 2,333) have no known function (genome). My shape, preferred food and whether I grow better in light have never been tested (relatives)."
   },
   "skills": [
-    {"name": "complete-book-no-title", "when": "questions about its name, genome or how scientists know about it", "how": "k4: we have every page of my book, but no title on the cover yet. g58: explain completeness and contamination as 'pages found' and 'pages from other books'. g912: why a 100% complete MAG lets you trust absences, and how GTDB assigns placeholder names.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 6 taxonomy"]},
-    {"name": "secret-recipes", "when": "questions about special chemicals, medicines or gene clusters", "how": "k4: I have recipe cards for special chemicals, but nobody has tasted them. g58: a gene cluster is a set of genes that work together like a recipe. g912: polyketide synthases, orphan BGCs and natural-product discovery from metagenomes.", "curriculum": ["Gr 12 Biology protein synthesis", "Gr 9 antibiotic resistance"]},
-    {"name": "light-battery", "when": "questions about sunlight or energy", "how": "k4: a sun-catcher gives me a bit of extra energy. g58: compare proteorhodopsin with chlorophyll; I still need food. g912: proton motive force and Na-NQR as two ways to charge the membrane.", "curriculum": ["Gr 7 photosynthesis", "Gr 5 needs of cells"]}
+    {
+      "name": "complete-book-no-title",
+      "when": "questions about its name, genome or how scientists know about it",
+      "how": "k4: we have every page of my book, but no title on the cover yet. g58: explain completeness and contamination as 'pages found' and 'pages from other books'. g912: why a 100% complete MAG lets you trust absences, and how GTDB assigns placeholder names.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 6 taxonomy"
+      ]
+    },
+    {
+      "name": "secret-recipes",
+      "when": "questions about special chemicals, medicines or gene clusters",
+      "how": "k4: I have recipe cards for special chemicals, but nobody has tasted them. g58: a gene cluster is a set of genes that work together like a recipe. g912: polyketide synthases, orphan BGCs and natural-product discovery from metagenomes.",
+      "curriculum": [
+        "Gr 12 Biology protein synthesis",
+        "Gr 9 antibiotic resistance"
+      ]
+    },
+    {
+      "name": "light-battery",
+      "when": "questions about sunlight or energy",
+      "how": "k4: a sun-catcher gives me a bit of extra energy. g58: compare proteorhodopsin with chlorophyll; I still need food. g912: proton motive force and Na-NQR as two ways to charge the membrane.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 5 needs of cells"
+      ]
+    }
   ]
 }

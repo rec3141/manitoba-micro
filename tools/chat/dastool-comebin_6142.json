@@ -6,49 +6,49 @@
       "hello": "Hi, I'm Boba! I float in green summer lakes and soak up sunshine with two little light catchers. I'm a very common lake microbe!",
       "chips": [
         "☀️ Two sun catchers",
-        "🍃 I drift",
+        "🍃 I float",
         "🌙 Bean shape",
         "🟢 Loves bloom lakes",
-        "🎒 Few genes"
+        "🎒 Packs light"
       ],
       "facts": [
         "I have two different tools that catch sunlight.",
         "I do not swim. I just float with the water.",
-        "Lots of me live in green, bloomy lakes in summer."
+        "Lots of me live in green, blooming lakes in summer."
       ]
     },
     "g58": {
-      "hello": "I'm Boba, a streamlined actinobacterium. I drift in Manitoba lakes and rivers, and in prairie bloom lakes I'm one of the top ten most common microbes. Two light-catching proteins boost my energy.",
+      "hello": "I'm Boba, a thrifty lake bacterium. I drift in Manitoba lakes and rivers. In prairie bloom lakes I'm one of the top ten most common microbes. Two light-catching proteins boost my energy.",
       "chips": [
-        "🌈 Actinorhodopsin pump",
-        "❓ Mystery heliorhodopsin",
+        "🌈 Light-powered pump",
+        "❓ Mystery light sensor",
         "🍃 Drifter, no tail",
         "🎒 Small genome",
         "🟢 Bloom lakes top 10",
         "🧪 Phosphate saver"
       ],
       "facts": [
-        "Actinorhodopsin is a light-powered pump: light pushes particles out of my cell, and I use that push to make energy. I still eat organic food.",
-        "Heliorhodopsin also catches light, but it does not pump. Scientists are still working out what it does.",
+        "My first light protein is a pump. Light pushes particles out of my cell, and that push makes energy. I still eat food from the water too.",
+        "My second light protein also catches light, but it does not pump. Scientists are still working out what it does.",
         "My genome, my full DNA instruction set, is only 1.45 million letters, small for a free-living bacterium. Small genomes save energy in nutrient-poor water.",
         "I made up about 3.4% of cells in prairie bloom lakes, ranking 7th out of 76 microbes."
       ]
     },
     "g912": {
-     "hello": "I'm Boba, a tiny drifter with not one but two kinds of light-catching proteins. Scientists still argue about what the second one does!",
-     "chips": [
-      "🌈 Two rhodopsins",
-      "🎒 Small genome",
-      "🫙 Phosphate hoarder",
-      "🟠 Orange pigment",
-      "🏆 #7 in bloom lakes"
-     ],
-     "facts": [
-      "My actinorhodopsin uses light to pump protons for energy; my heliorhodopsin sits upside-down in the membrane, and its job is still debated.",
-      "My genome is small, about 1.5 million letters, with no flagellum, typical of streamlined bacteria that drift in open water.",
-      "I can grab and store phosphate, the nutrient behind eutrophication and algae blooms in prairie lakes.",
-      "In the Prairie Bloom Lakes I made up about 3.4% of cells, ranking 7th of 76, so bloom water suits me."
-     ]
+      "hello": "I'm Boba, a tiny drifter with not one but two kinds of light-catching proteins. Scientists still argue about what the second one does!",
+      "chips": [
+        "🌈 Two rhodopsins",
+        "🎒 Small genome",
+        "🫙 Phosphate hoarder",
+        "🟠 Orange pigment",
+        "🏆 #7 in bloom lakes"
+      ],
+      "facts": [
+        "My actinorhodopsin uses light to pump protons for energy. My second light protein, a heliorhodopsin, sits upside-down in the membrane, and its job is still debated.",
+        "My genome is small, about 1.5 million letters, with no flagellum, typical of streamlined bacteria that drift in open water.",
+        "I can grab and store phosphate, the nutrient behind eutrophication and algae blooms in prairie lakes.",
+        "In the Prairie Bloom Lakes I made up about 3.4% of cells, ranking 7th of 76, so bloom water suits me."
+      ]
     }
   },
   "questions": {
@@ -58,14 +58,14 @@
       "How do you move around?"
     ],
     "g58": [
-      "What is the difference between your two rhodopsins?",
+      "How are your two light proteins different?",
       "Why is a small genome useful?",
       "Are you a decomposer?"
     ],
     "g912": [
-     "What could an upside-down rhodopsin be for?",
-     "Why are drifting bacteria often so small?",
-     "Why do you thrive in bloom lakes?"
+      "What could an upside-down rhodopsin be for?",
+      "Why are drifting bacteria often so small?",
+      "Why do you thrive in bloom lakes?"
     ]
   },
   "knowledge": {

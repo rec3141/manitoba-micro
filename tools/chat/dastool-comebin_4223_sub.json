@@ -6,17 +6,17 @@
       "hello": "Psst, down here! I'm Nano. There are lots and lots of my kind in Winnipeg's rivers.",
       "chips": ["☀️ sunshine pump", "🍃 floats along", "🤝 needs neighbours", "🏙️ Winnipeg rivers", "🥶 okay with cold"],
       "facts": [
-        "My family is one of the most common kinds of bacteria in lakes and rivers.",
+        "My family is one of the most common tiny living things in lakes and rivers.",
         "I use a sunshine pump to get extra energy.",
         "I borrow some vitamins from my neighbours, like sharing lunch."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Nano, from the acI group, often the most common bacteria in fresh water. I'm in Winnipeg's top 15 river microbes. Ask me how I live with a tiny genome!",
-      "chips": ["☀️ bacteriorhodopsin pump", "💡 heliorhodopsin too", "🤝 vitamin borrower", "🏙️ rank 13 in WPG rivers", "🍞 eats starch sugars", "🥶 cold-shock proteins"],
+      "chips": ["☀️ light-powered pump", "💡 mystery light sensor", "🤝 vitamin borrower", "🏙️ rank 13 in WPG rivers", "🍞 eats starch sugars", "🥶 cold-shock proteins"],
       "facts": [
         "My group, called acI, is often the most numerous bacterium in lakes around the world.",
-        "I carry a rhodopsin, a light-powered pump that helps make energy, and a heliorhodopsin, a light protein whose job is still a puzzle.",
+        "I carry a light-powered pump that helps make energy. I also have a light protein whose job is still a puzzle.",
         "I seem to use vitamin B12 without making it, so I depend on neighbouring microbes. That is an example of how living things in a habitat depend on each other.",
         "In the Winnipeg Rivers slide I make up about 1.8% of cells, ranking 13 of 136 microbes."
       ]
@@ -32,7 +32,7 @@
       ],
       "facts": [
         "My group, acI, is often the most numerous bacterium in lakes worldwide, proof that a small, simple genome can be a winning strategy.",
-        "I carry a rhodopsin light pump for energy and a heliorhodopsin, a light-sensing protein whose job scientists are still working out.",
+        "I carry a light pump for energy and a heliorhodopsin, a light-sensing protein whose job scientists are still working out.",
         "My genome suggests I use vitamin B12 without making it, so I depend on neighbouring microbes, an example of interdependence in an ecosystem.",
         "In pooled Winnipeg river water I was about 1.8% of cells, the 13th most common of 136 microbes."
       ]
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["Why are there so many of you?", "What do you borrow from neighbours?", "How do you use sunshine?"],
-    "g58": ["Why is acI so common in fresh water?", "What does depending on neighbours mean?", "What does heliorhodopsin do?"],
+    "g58": ["Why is acI so common in fresh water?", "What does depending on neighbours mean?", "What does your mystery light protein do?"],
     "g912": [
       "How can a tiny genome be an advantage?",
       "What does a heliorhodopsin actually do?",

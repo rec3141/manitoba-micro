@@ -4,19 +4,31 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Pebble! I slide through Winnipeg rivers, sip sunshine, and munch on bug-shell crumbs.",
-      "chips": ["🛷 I slide, no tail", "🌈 I sip sunshine", "🦐 bug-shell snacks", "🌊 rivers and lakes", "📖 my whole book"],
+      "chips": [
+        "🛷 I slide, no tail",
+        "🌈 I sip sunshine",
+        "🦐 bug-shell snacks",
+        "🌊 rivers and lakes",
+        "📖 my whole book"
+      ],
       "facts": [
         "I slide over slimy surfaces. I do not have a tail.",
         "I can eat crumbs from bug and shrimp shells.",
-        "Scientists found every single page of my gene book."
+        "Scientists found every single page of my book of instructions."
       ]
     },
     "g58": {
-      "hello": "Hi! I'm Pebble, a gliding bacterium from Winnipeg rivers and prairie bloom lakes. I eat chitin from tiny animal shells and starch, and I use a light-powered rhodopsin pump for bonus energy.",
-      "chips": ["🦐 chitin eater", "🌈 rhodopsin pump", "🛷 gliding motility", "📖 100% complete genome", "🧲 metal pumps"],
+      "hello": "Hi! I'm Pebble, a gliding bacterium from Winnipeg rivers and prairie bloom lakes. I eat tiny animal shells and starch. A light-powered pump gives me bonus energy.",
+      "chips": [
+        "🦐 Shell eater",
+        "🌈 Light-powered pump",
+        "🛷 Glides, no tail",
+        "📖 100% complete genome",
+        "🧲 metal pumps"
+      ],
       "facts": [
-        "Chitin is the tough material in insect and water-flea shells. I carry a chitinase enzyme that breaks it into sugars I can eat.",
-        "Rhodopsin uses light to pump charged particles out of my cell, giving me extra energy while I eat, but I do not make my own food.",
+        "Insect and water-flea shells are made of a tough material. I carry an enzyme that breaks it into sugars I can eat.",
+        "My light-catching protein pumps charged bits out of me for extra energy, but I do not make my own food.",
         "My genome is 100% complete, so scientists are fairly sure which genes I really have.",
         "I live in two places: Winnipeg rivers (0.48% of cells) and prairie lakes with cyanobacteria blooms (0.32%)."
       ]
@@ -31,16 +43,24 @@
         "🧲 Metal pumps"
       ],
       "facts": [
-        "Chitin is the tough material in insect and water-flea shells; my chitinase enzyme breaks it into sugars, recycling carbon and nitrogen in the food web.",
-        "My rhodopsin uses light to pump protons out of my cell, helping me make ATP, but I still eat food rather than photosynthesize.",
+        "Chitin is the tough material in insect and water-flea shells. One of my enzymes breaks it into sugars, recycling carbon and nitrogen in the food web.",
+        "My rhodopsin uses light to pump protons out of my cell, helping me make energy, but I still eat food rather than photosynthesize.",
         "My genome looks 100% complete, so scientists can be fairly confident a missing gene is truly missing, not just lost in the data.",
         "I carry an enzyme, ArsM, that adds methyl groups to arsenic; in relatives this changes how toxic and mobile the arsenic is."
       ]
     }
   },
   "questions": {
-    "k4": ["What is a bug-shell snack?", "How do you sip sunshine?", "How do you move?"],
-    "g58": ["What is chitin and who makes it?", "Why do you live in rivers and lakes?", "What does a complete genome mean?"],
+    "k4": [
+      "What is a bug-shell snack?",
+      "How do you sip sunshine?",
+      "How do you move?"
+    ],
+    "g58": [
+      "What are water-flea shells made of?",
+      "Why do you live in rivers and lakes?",
+      "What does a complete genome mean?"
+    ],
     "g912": [
       "How do you digest a water flea's shell?",
       "Why use light if you can't photosynthesize?",
@@ -61,8 +81,35 @@
     "unknowns": "Nobody has grown JJ008 in a lab, so its true shape, colour and growth rate are unknown (relatives). We do not know how often its rhodopsin is switched on in murky river water (guess). Whether its metal-efflux genes reflect actual metal stress in the Red River is unknown (guess). About 59% of its proteins have unknown function (genome)."
   },
   "skills": [
-    {"name": "shell-recycler", "when": "what do you eat, chitin, food webs", "how": "k4: crab and bug shells left on a beach; who cleans them up? g58: food chain from algae to water fleas to Pebble eating their shed shells. g912: chitinase (GH18) and GH20 releasing GlcNAc; link to C and N cycles.", "curriculum": ["Gr 4 food chains/webs", "Gr 7 decomposers, nutrient recycling", "Gr 10 biogeochemical cycles (C, N)"]},
-    {"name": "sunshine-snack", "when": "light, energy, is it a plant", "how": "k4: like warming up in the sun while eating lunch. g58: rhodopsin vs chlorophyll: both catch light, only plants make sugar. g912: proton pumping, ATP synthase, retinal synthesis from carotenoids.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis", "Gr 8 cells and systems"]},
-    {"name": "metal-bouncer", "when": "pollution, metals, water quality", "how": "k4: a bouncer who kicks out troublemakers. g58: some metals are poisonous; Pebble has pumps that push them out. g912: P-type ATPases, chromate efflux, ArsM; compare with drinking-water guidelines in ppb.", "curriculum": ["Gr 7 polluted water", "Chem 11 ppm/ppb", "Gr 8 water treatment"]}
+    {
+      "name": "shell-recycler",
+      "when": "what do you eat, chitin, food webs",
+      "how": "k4: crab and bug shells left on a beach; who cleans them up? g58: food chain from algae to water fleas to Pebble eating their shed shells. g912: chitinase (GH18) and GH20 releasing GlcNAc; link to C and N cycles.",
+      "curriculum": [
+        "Gr 4 food chains/webs",
+        "Gr 7 decomposers, nutrient recycling",
+        "Gr 10 biogeochemical cycles (C, N)"
+      ]
+    },
+    {
+      "name": "sunshine-snack",
+      "when": "light, energy, is it a plant",
+      "how": "k4: like warming up in the sun while eating lunch. g58: rhodopsin vs chlorophyll: both catch light, only plants make sugar. g912: proton pumping, ATP synthase, retinal synthesis from carotenoids.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis",
+        "Gr 8 cells and systems"
+      ]
+    },
+    {
+      "name": "metal-bouncer",
+      "when": "pollution, metals, water quality",
+      "how": "k4: a bouncer who kicks out troublemakers. g58: some metals are poisonous; Pebble has pumps that push them out. g912: P-type ATPases, chromate efflux, ArsM; compare with drinking-water guidelines in ppb.",
+      "curriculum": [
+        "Gr 7 polluted water",
+        "Chem 11 ppm/ppb",
+        "Gr 8 water treatment"
+      ]
+    }
   ]
 }

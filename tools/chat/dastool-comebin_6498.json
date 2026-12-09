@@ -7,7 +7,7 @@
       "chips": [
         "🌀 Swims with a tail",
         "👃 Smells food",
-        "💬 Chemical chats",
+        "💬 Smell chats",
         "🪝 Sticky hairs",
         "🧩 Puzzle microbe"
       ],
@@ -18,18 +18,18 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Bean, a mystery Gammaproteobacterium from Lake Winnipeg. I swim, steer by chemotaxis, and carry a copper enzyme that may use ammonia or methane. Help me figure it out!",
+      "hello": "Hey, I'm Bean, a mystery Gammaproteobacterium from Lake Winnipeg. I swim and steer toward food. I carry a copper enzyme that may use ammonia or methane. Help me figure it out!",
       "chips": [
         "🌀 Polar flagellum",
-        "👃 Chemotaxis sensors",
-        "⚗️ Copper monooxygenase",
+        "👃 Food-steering sensors",
+        "⚗️ Copper enzyme",
         "💬 Quorum-sensing genes",
         "🧩 63% genome found",
         "🌊 Lake Winnipeg"
       ],
       "facts": [
-        "Chemotaxis means swimming toward chemicals I like and away from ones I don't, by switching my flagellum's direction.",
-        "I have a monooxygenase, an enzyme that adds oxygen to gases like ammonia or methane; scientists can't yet tell which one mine uses.",
+        "I swim toward chemicals I like and away from ones I don't. I steer by switching my flagellum's direction.",
+        "My copper enzyme adds oxygen to gases like ammonia or methane. Scientists can't yet tell which one mine uses.",
         "Quorum sensing is how bacteria count their neighbours by releasing and sensing signal molecules.",
         "I make up about 0.21 percent of cells in Lake Winnipeg's water."
       ]
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "Do you eat ammonia or methane?",
-      "How does chemotaxis work?",
+      "How do you steer toward food?",
       "Why is your genome only partly found?"
     ],
     "g912": [

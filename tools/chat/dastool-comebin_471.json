@@ -18,10 +18,10 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Bean, from a bacterial group usually found in soil, but I live in Lake Winnipeg. I catch light with rhodopsins and can break down urea for nitrogen.",
+      "hello": "Hey, I'm Bean, from a bacterial group usually found in soil, but I live in Lake Winnipeg. I catch light with special proteins and can break down urea for nitrogen.",
       "chips": [
         "🫘 Curved drifter",
-        "🌈 Two rhodopsins",
+        "🌈 Two light catchers",
         "💧 Urea breaker",
         "🧪 Cyanide genes",
         "❓ Code-name family",
@@ -29,9 +29,9 @@
       ],
       "facts": [
         "My class, Thermoleophilia, is mostly known from soils, so finding me in a lake is interesting.",
-        "I have urease, an enzyme that breaks urea into ammonia, a form of nitrogen I can use to grow.",
+        "I have an enzyme that breaks urea into ammonia, a form of nitrogen I can use to grow.",
         "I carry genes for making hydrogen cyanide; some soil bacteria use it to fight competitors.",
-        "Rhodopsins are light-catching proteins; one of mine is a heliorhodopsin, whose job is still unknown."
+        "I have two light-catching proteins. The job of one of them is still unknown."
       ]
     },
     "g912": {
@@ -44,7 +44,7 @@
         "❓ Code-name family"
       ],
       "facts": [
-        "My urease turns urea, a nitrogen waste from animals, into ammonia, recycling nitrogen that can feed algae.",
+        "My urease turns urea, a nitrogen waste from animals, into ammonia. That recycles nitrogen that can feed tiny green producers.",
         "I carry genes for making hydrogen cyanide; in soil bacteria this chemical deters competitors and pests.",
         "My class, Thermoleophilia, is best known from soils, so finding me in a lake raises questions about how microbes move through watersheds.",
         "About 78% of my proteins have no known function, and my family has only a code name."

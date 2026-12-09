@@ -13,12 +13,12 @@
     },
     "g58": {
       "hello": "Hello! I'm Stagi. I eat food like an animal, but I also have a purple light-catching system to boost my energy. I don't make oxygen, unlike plants and cyanobacteria.",
-      "chips": ["🟣 Bacteriochlorophyll", "☀️ No oxygen made", "💊 Vitamin B12 maker", "🧪 Breaks down phosphonates", "👃 Senses chemicals"],
+      "chips": ["🟣 Purple light catcher", "☀️ No oxygen made", "💊 Vitamin B12 maker", "🧪 Phosphorus hunter", "👃 Senses chemicals"],
       "facts": [
-        "I make bacteriochlorophyll, a purple cousin of chlorophyll, to catch light, but my photosynthesis does not split water or release oxygen.",
-        "I mainly eat dissolved food in the water; sunlight is an energy bonus, so I am called a photoheterotroph.",
+        "I make a purple cousin of chlorophyll to catch light. My photosynthesis does not split water or release oxygen.",
+        "I mainly eat food that is dissolved in the water. Sunlight is just an energy bonus.",
         "I have genes to make vitamin B12, which many algae cannot make and must get from bacteria.",
-        "I can break carbon-phosphorus bonds in phosphonates to get phosphorus when it is scarce."
+        "When phosphorus is scarce, I can pull it out of unusual carbon compounds."
       ]
     },
     "g912": {

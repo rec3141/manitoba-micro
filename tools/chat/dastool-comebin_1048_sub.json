@@ -18,19 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Saccy! My relatives are epibionts: tiny bacteria that live attached to the outside of bigger bacteria. I found my place in Manitoba's prairie bloom lakes.",
+      "hello": "Hey, I'm Saccy! My relatives are tiny bacteria that live stuck to the outside of bigger bacteria. I found my place in Manitoba's prairie bloom lakes.",
       "chips": [
         "🎒 Lives on a host cell",
         "🤏 Tiny genome",
-        "☀️ Heliorhodopsin",
+        "☀️ Light-catching protein",
         "🍬 Ferments sugars",
         "🌾 Prairie bloom lakes",
         "🧲 Cadmium pump"
       ],
       "facts": [
-        "My relatives are epibionts, meaning they live stuck to the surface of a bigger bacterium and take nutrients from it.",
+        "My relatives live stuck to the surface of a bigger bacterium and take nutrients from it.",
         "My genome is under one million DNA letters, missing many genes other cells need, so I depend on a host.",
-        "I have heliorhodopsin, a light-catching protein; scientists still aren't sure what job it does.",
+        "I have a light-catching protein. Scientists still aren't sure what job it does.",
         "I likely get energy by fermenting sugars, which means breaking them down without using oxygen."
       ]
     },
@@ -46,7 +46,7 @@
       "facts": [
         "My genome is under a million DNA letters, and it lacks many pathways for building amino acids, so relatives depend on a host bacterium.",
         "I likely make energy by fermentation, breaking sugars down without oxygen, since no respiratory chain shows up in my genome.",
-        "My heliorhodopsin sits upside-down in the membrane compared with other rhodopsins; it may sense light, but nobody knows for sure.",
+        "My heliorhodopsin, a light-catching protein, sits upside-down in my membrane compared with its cousins. It may sense light, but nobody knows for sure.",
         "My group, the Candidate Phyla Radiation, was discovered by reading DNA straight from the environment, revealing a huge hidden branch of the tree of life."
       ]
     }
@@ -59,7 +59,7 @@
     ],
     "g58": [
       "How do you live on another bacterium?",
-      "What is heliorhodopsin for?",
+      "What does your light-catching protein do?",
       "Why is your genome so small?"
     ],
     "g912": [

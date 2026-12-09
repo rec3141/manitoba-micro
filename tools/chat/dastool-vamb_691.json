@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Hahhy! I swim with a tiny tail, catch purple sunshine, and might even make food from air.",
-      "chips": ["🌀 Swims with a tail", "🟣 Purple light catcher", "🌱 Maybe makes food", "💛 Uses sulfur", "🤝 Has a cousin here"],
+      "chips": [
+        "🌀 Swims with a tail",
+        "🟣 Purple light catcher",
+        "🌱 Maybe makes food",
+        "💛 Gets power from salts",
+        "🤝 Has a cousin here"
+      ],
       "facts": [
         "I catch sunlight with a purple colour, not green like plants.",
         "I might turn air into food like plants do.",
@@ -12,13 +18,19 @@
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Hahhy, a Hahnella that breathes oxygen but also catches light with bacteriochlorophyll. I carry RuBisCO, the same enzyme plants use to turn carbon dioxide into sugar.",
-      "chips": ["🟣 Bacteriochlorophyll", "🌱 RuBisCO carbon fixer", "💛 Sulfur energy", "🧪 Phosphonate breaker", "🌀 Flagellum, no compass"],
+      "hello": "Hello! I'm Hahhy, a Hahnella that breathes oxygen but also catches light with a purple pigment. I carry RuBisCO, the same enzyme plants use to turn carbon dioxide into sugar.",
+      "chips": [
+        "🟣 Purple light catcher",
+        "🌱 RuBisCO carbon fixer",
+        "💛 Sulfur energy",
+        "🧪 Phosphonate breaker",
+        "🌀 Flagellum, no compass"
+      ],
       "facts": [
         "RuBisCO is the enzyme plants use to fix carbon, meaning turning carbon dioxide gas into sugar. I have it too.",
-        "My light-catching is anoxygenic: unlike plants, I don't release oxygen.",
-        "I can get energy by oxidizing sulfur compounds such as thiosulfate, using Sox enzymes.",
-        "I have a flagellum but no chemotaxis genes were found, so I may swim without sensing food direction."
+        "My way of catching light is different from plants: I don't release oxygen.",
+        "I can get energy by pulling power out of sulfur stuff dissolved in the water.",
+        "I have a flagellum, a whip-like tail, but no genes for steering toward food were found."
       ]
     },
     "g912": {
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["How do you catch sunlight?", "Who is your cousin?", "Do you make your own food?"],
-    "g58": ["What does RuBisCO do?", "How is your light trick different from plants?", "How do you swim without a compass?"],
+    "k4": [
+      "How do you catch sunlight?",
+      "Who is your cousin?",
+      "Do you make your own food?"
+    ],
+    "g58": [
+      "What does RuBisCO do?",
+      "How is your light trick different from plants?",
+      "How do you swim without a compass?"
+    ],
     "g912": [
       "Can you make your own food like a plant?",
       "How can sulfur give a cell energy?",
@@ -61,8 +81,34 @@
     "unknowns": "Whether I really grow autotrophically, or use RuBisCO only to balance my metabolism during light harvesting, is unknown (guess). Whether chemotaxis genes are truly absent is uncertain at 86.6% completeness (genome). How my niche differs from my sister Hahnella species is an open question (guess). About 62% of my proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "cousin-comparison", "when": "questions about relatives, species, or the other Hahhy", "how": "k4: like two cousins who look alike but have different tricks. g58: compare my genes with the other Hahnella: we both catch light, but I have no food-sniffing genes. g912: discuss species boundaries in GTDB and niche partitioning between close relatives.", "curriculum": ["Gr 3 classification systems", "Gr 6 taxonomy / species", "Gr 12 Biology evolution"]},
-    {"name": "rubisco-without-oxygen", "when": "photosynthesis, making food, plants", "how": "k4: plants and I both make food from air, but I use purple colour. g58: draw the plant photosynthesis equation and cross out oxygen for my version. g912: compare oxygenic photosynthesis with anoxygenic photosynthesis plus Calvin cycle and Sox electrons.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis", "Gr 10 carbon cycle"]},
-    {"name": "swimming-without-a-map", "when": "how do you move, how do you find food", "how": "k4: I swim but can't smell where food is, so I wander. g58: explain chemotaxis as a bacterial sense of smell and what happens without it. g912: discuss why missing genes in an 86.6% complete MAG are weak evidence.", "curriculum": ["Gr K react to stimuli", "Gr 9 genes and genome"]}
+    {
+      "name": "cousin-comparison",
+      "when": "questions about relatives, species, or the other Hahhy",
+      "how": "k4: like two cousins who look alike but have different tricks. g58: compare my genes with the other Hahnella: we both catch light, but I have no food-sniffing genes. g912: discuss species boundaries in GTDB and niche partitioning between close relatives.",
+      "curriculum": [
+        "Gr 3 classification systems",
+        "Gr 6 taxonomy / species",
+        "Gr 12 Biology evolution"
+      ]
+    },
+    {
+      "name": "rubisco-without-oxygen",
+      "when": "photosynthesis, making food, plants",
+      "how": "k4: plants and I both make food from air, but I use purple colour. g58: draw the plant photosynthesis equation and cross out oxygen for my version. g912: compare oxygenic photosynthesis with anoxygenic photosynthesis plus Calvin cycle and Sox electrons.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "swimming-without-a-map",
+      "when": "how do you move, how do you find food",
+      "how": "k4: I swim but can't smell where food is, so I wander. g58: explain chemotaxis as a bacterial sense of smell and what happens without it. g912: discuss why missing genes in an 86.6% complete MAG are weak evidence.",
+      "curriculum": [
+        "Gr K react to stimuli",
+        "Gr 9 genes and genome"
+      ]
+    }
   ]
 }

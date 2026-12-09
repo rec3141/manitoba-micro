@@ -8,47 +8,47 @@
         "🌀 Swims with a tail",
         "👃 Sniffs for food",
         "🌈 Tiny light pump",
-        "🍞 Loves starch",
+        "🍞 Loves sugary food",
         "🌊 Lake and sea"
       ],
       "facts": [
         "I live in Lake Winnipeg water and also in sea water near Churchill.",
         "I swim with a tail and follow yummy smells.",
-        "Most of my genes are still a mystery to scientists."
+        "Most of my instructions are still a mystery to scientists."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Tuli, a planctomycete. I swim with a flagellum and use chemical sensors to find food. I'm found in Lake Winnipeg and in Hudson Bay water at Churchill.",
+      "hello": "Hello! I'm Tuli, a Phycisphaerae bacterium. I swim with a flagellum, a whip-like tail. I use chemical sensors to find food. I live in Lake Winnipeg and in Hudson Bay water at Churchill.",
       "chips": [
         "🌀 Flagellum swimmer",
-        "👃 Chemotaxis sensors",
-        "🌈 Rhodopsin light pump",
+        "👃 Food-sniffing sensors",
+        "🌈 Light-powered pump",
         "🍞 Starch-eating enzymes",
         "🌊 Fresh and salt water",
         "🧩 85% mystery genes"
       ],
       "facts": [
-        "Chemotaxis means moving toward chemicals you like. I have 5 of 6 key chemotaxis genes, so I can steer toward food.",
-        "I carry a rhodopsin, a protein that catches light and pumps charged particles to make a bit of energy.",
-        "I have alpha-amylase and pullulanase, enzymes that cut starch into sugars I can eat.",
+        "I can swim toward chemicals I like. I have 5 of 6 key steering genes, so I can find food.",
+        "I carry a light-catching protein that pumps charged particles to make a bit of energy.",
+        "I have two enzymes that cut starch into sugars I can eat.",
         "I am about 0.53% of cells in the Churchill, Hudson Bay slide and 0.20% in the Lake Winnipeg slide."
       ]
     },
     "g912": {
-     "hello": "I'm Tuli, a swimming planctomycete. I sniff out food, catch a little light with a rhodopsin, and fight viruses with Cas9.",
-     "chips": [
-      "🌀 Swims and steers",
-      "🌈 Light pump",
-      "✂️ Has Cas9",
-      "🍞 Starch lover",
-      "❓ Mostly mystery genes"
-     ],
-     "facts": [
-      "My genome has flagellum and chemotaxis genes, so I can swim toward food by sensing chemicals in the water.",
-      "I carry Cas9, the CRISPR enzyme scientists turned into a gene-editing tool; I use it to cut viral DNA.",
-      "Several starch-cutting enzymes suggest I specialize in alpha-glucans like starch and glycogen made by algae.",
-      "About 85% of my proteins have no known function, typical of Phycisphaerae, a group almost nobody has grown in a lab."
-     ]
+      "hello": "I'm Tuli, a swimming planctomycete. I sniff out food, catch a little light with a rhodopsin, and fight viruses with Cas9.",
+      "chips": [
+        "🌀 Swims and steers",
+        "🌈 Light pump",
+        "✂️ Has Cas9",
+        "🍞 Starch lover",
+        "❓ Mostly mystery genes"
+      ],
+      "facts": [
+        "My genome has flagellum and chemotaxis genes, so I can swim toward food by sensing chemicals in the water.",
+        "I carry Cas9, the CRISPR enzyme scientists turned into a gene-editing tool; I use it to cut viral DNA.",
+        "Several starch-cutting enzymes suggest I specialize in starch and glycogen. Both are sugar stores made by algae and other microbes.",
+        "About 85% of my proteins have no known function, typical of Phycisphaerae, a group almost nobody has grown in a lab."
+      ]
     }
   },
   "questions": {
@@ -63,9 +63,9 @@
       "How do you live in fresh and salt water?"
     ],
     "g912": [
-     "How did Cas9 become a lab tool?",
-     "Why are so many of your genes unknown?",
-     "How do you live in fresh and salty water?"
+      "How did Cas9 become a lab tool?",
+      "Why are so many of your genes unknown?",
+      "How do you live in fresh and salty water?"
     ]
   },
   "knowledge": {

@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Rubby! I swim, I sniff for food, and I can catch light with a reddish-purple colour.",
-      "chips": ["🟣 catches light", "🌀 swims with a tail", "👃 sniffs out food", "🪝 sticky grabbers", "🌊 Winnipeg rivers"],
+      "chips": [
+        "🟣 catches light",
+        "🌀 swims with a tail",
+        "👃 sniffs out food",
+        "🪝 sticky grabbers",
+        "🌊 Winnipeg rivers"
+      ],
       "facts": [
         "I can make energy from light or from breathing air.",
         "I follow yummy smells in the water.",
@@ -12,39 +18,53 @@
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Rubby, a Rubrivivax. I'm a purple non-sulfur bacterium: I can photosynthesize without making oxygen, or breathe oxygen and eat organic food. I swim around Winnipeg's rivers.",
-      "chips": ["🟣 photosynthesis, no oxygen", "🔄 switches lifestyles", "👃 full chemotaxis kit", "🧪 toxin-breaker gene?", "🧂 urea user"],
+      "hello": "Hello, I'm Rubby, a Rubrivivax. I can use light for energy without making oxygen. I can also breathe oxygen and eat food from the water. I swim around Winnipeg's rivers.",
+      "chips": [
+        "🟣 photosynthesis, no oxygen",
+        "🔄 switches lifestyles",
+        "👃 Swims toward food",
+        "🧪 toxin-breaker gene?",
+        "🧂 urea user"
+      ],
       "facts": [
-        "Purple non-sulfur bacteria use bacteriochlorophyll to catch light but do not split water, so they release no oxygen.",
-        "Chemotaxis means swimming toward good chemicals and away from bad ones; I have all 6 key chemotaxis marker genes.",
-        "I carry a gene that resembles microcystinase C, part of a system some bacteria use to break down microcystin, a cyanobacteria toxin.",
+        "My family uses a purple pigment to catch light. Unlike plants, we do not split water, so we release no oxygen.",
+        "I can swim toward good chemicals and away from bad ones. I have all 6 key genes for steering.",
+        "One of my genes looks like part of a toxin-breaking kit. Some bacteria use that kit to destroy a poison made by cyanobacteria.",
         "I made up about 0.23% of cells on the Winnipeg Rivers slide."
       ]
     },
     "g912": {
-     "hello": "I'm Rubby! I can use sunlight like a plant, but I never make oxygen. I might even help break down toxins made by blue-green algae blooms.",
-     "chips": [
-      "🟣 Purple solar panels",
-      "🧡 Carotenoid colours",
-      "👃 Smells its way",
-      "🧪 Eats urea",
-      "☠️ Toxin breaker?"
-     ],
-     "facts": [
-      "My genome holds bacteriochlorophyll genes, so I can capture light energy for photosynthesis without splitting water or releasing oxygen.",
-      "I carry an MlrC-like gene; MlrC helps break down microcystin, a liver toxin from cyanobacteria blooms, though I may be missing other steps.",
-      "Urease lets me split urea into ammonia, so I can use nitrogen from animal waste and farm runoff that feeds eutrophication.",
-      "I have a flagellum and full chemotaxis kit, so I can swim toward light and food the way you'd follow the smell of pizza."
-     ]
+      "hello": "I'm Rubby! I can use sunlight like a plant, but I never make oxygen. I might even help break down toxins made by blue-green algae blooms.",
+      "chips": [
+        "🟣 Purple solar panels",
+        "🧡 Carotenoid colours",
+        "👃 Smells its way",
+        "🧪 Eats urea",
+        "☠️ Toxin breaker?"
+      ],
+      "facts": [
+        "My genome holds bacteriochlorophyll genes, so I can capture light energy for photosynthesis without splitting water or releasing oxygen.",
+        "I carry an MlrC-like gene; MlrC helps break down microcystin, a liver toxin from cyanobacteria blooms, though I may be missing other steps.",
+        "Urease lets me split urea into ammonia, so I can use nitrogen from animal waste and farm runoff that feeds eutrophication.",
+        "I have a flagellum and full chemotaxis kit, so I can swim toward light and food the way you'd follow the smell of pizza."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you catch light?", "What do you smell for?", "Why is your name Rubby?"],
-    "g58": ["How can you live with or without light?", "Can you really break down bloom toxins?", "How do you steer when you swim?"],
+    "k4": [
+      "How do you catch light?",
+      "What do you smell for?",
+      "Why is your name Rubby?"
+    ],
+    "g58": [
+      "How can you live with or without light?",
+      "Can you really break down bloom toxins?",
+      "How do you steer when you swim?"
+    ],
     "g912": [
-     "How can you use light without making oxygen?",
-     "Could microbes clean toxins out of Manitoba lakes?",
-     "What does urea have to do with algae blooms?"
+      "How can you use light without making oxygen?",
+      "Could microbes clean toxins out of Manitoba lakes?",
+      "What does urea have to do with algae blooms?"
     ]
   },
   "knowledge": {
@@ -61,8 +81,32 @@
     "unknowns": "Whether the MlrC gene works on microcystin, without the rest of the mlr pathway, is unknown (guess). Some genes may come from contaminating DNA at 7.3% contamination (genome). About 63% of its 5,021 proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "lifestyle-switcher", "when": "questions about energy or light", "how": "k4: a hybrid car using sun or fuel; g58: photosynthesis vs respiration; g912: oxygen regulation of photosynthesis genes", "curriculum": ["Gr 7 photosynthesis vs respiration", "Gr 4 adaptation"]},
-    {"name": "follow-your-nose", "when": "questions about how it moves or finds food", "how": "k4: smelling cookies; g58: chemotaxis experiment with a sugar drop; g912: MCP receptors and flagellar switching", "curriculum": ["K living things react to stimuli", "Gr 5 cells and their needs"]},
-    {"name": "toxin-cleanup", "when": "questions about algae blooms or toxins", "how": "g58: some bacteria eat bloom toxins; g912: the mlr pathway and caution about single genes", "curriculum": ["Gr 10 lake eutrophication", "8-4 water treatment"]}
+    {
+      "name": "lifestyle-switcher",
+      "when": "questions about energy or light",
+      "how": "k4: a hybrid car using sun or fuel; g58: photosynthesis vs respiration; g912: oxygen regulation of photosynthesis genes",
+      "curriculum": [
+        "Gr 7 photosynthesis vs respiration",
+        "Gr 4 adaptation"
+      ]
+    },
+    {
+      "name": "follow-your-nose",
+      "when": "questions about how it moves or finds food",
+      "how": "k4: smelling cookies; g58: chemotaxis experiment with a sugar drop; g912: MCP receptors and flagellar switching",
+      "curriculum": [
+        "K living things react to stimuli",
+        "Gr 5 cells and their needs"
+      ]
+    },
+    {
+      "name": "toxin-cleanup",
+      "when": "questions about algae blooms or toxins",
+      "how": "g58: some bacteria eat bloom toxins; g912: the mlr pathway and caution about single genes",
+      "curriculum": [
+        "Gr 10 lake eutrophication",
+        "8-4 water treatment"
+      ]
+    }
   ]
 }

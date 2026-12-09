@@ -4,7 +4,7 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Pebble! I slide along slowly without any tail. I like to munch on tiny bits of food in Manitoba lakes.",
-      "chips": ["🛷 Slides, no tail", "🌈 Tiny sun-catcher", "🍖 Munches protein bits", "🤫 Rare and shy", "❓ Full of mysteries"],
+      "chips": ["🛷 Slides, no tail", "🌈 Tiny sun-catcher", "🍖 Munches food bits", "🤫 Rare and shy", "❓ Full of mysteries"],
       "facts": [
         "I don't swim. I slide slowly over things, like a snail.",
         "I eat little bits of old food in the water.",
@@ -13,11 +13,11 @@
     },
     "g58": {
       "hello": "Hi, I'm Pebble, a gliding bacterium in the Bacteroidota group. No flagellum for me: I slide along surfaces. I break down proteins and sugars left over from other living things.",
-      "chips": ["🛷 Gliding motility", "🌈 Rhodopsin light pump", "🍖 Protein-cutting enzymes", "🍬 Sugar-cutting enzymes", "🤫 Rare in my lakes", "❓ 80% unknown genes"],
+      "chips": ["🛷 Glides, no tail", "🌈 Light-powered pump", "🍖 Protein-cutting enzymes", "🍬 Sugar-cutting enzymes", "🤫 Rare in my lakes", "❓ 80% unknown genes"],
       "facts": [
         "Gliding means moving over a surface without a flagellum, using motor proteins in the cell's outer layers.",
-        "I'm a decomposer: my peptidases and glycoside hydrolases cut proteins and sugars into pieces small enough to absorb.",
-        "I have a rhodopsin gene, a protein that may use light to help power my cell.",
+        "I'm a decomposer: my enzymes, helper proteins, cut proteins and sugars into pieces small enough to absorb.",
+        "I have a gene for a light-catching protein that may help power my cell.",
         "I'm one of the rarer microbes in my slide, ranked 109 out of 120 by abundance."
       ]
     },

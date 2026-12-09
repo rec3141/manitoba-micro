@@ -17,18 +17,18 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Dot, a gliding bacterium from the Red and Assiniboine rivers. I recycle tough plant and insect material and catch a bit of light energy with a pump called rhodopsin.",
+      "hello": "Hey, I'm Dot, a gliding bacterium from the Red and Assiniboine rivers. I recycle tough plant and insect material. I catch a bit of light energy with a light-powered pump.",
       "chips": [
-        "🛷 Gliding motility",
-        "🦗 Chitin recycler",
+        "🛷 Gliding, no tail",
+        "🦗 Bug-shell recycler",
         "🌈 Light-driven pump",
         "🍂 Breaks down pectin",
         "🏙️ Winnipeg rivers"
       ],
       "facts": [
         "I have no flagellum (a spinning tail). Instead, proteins on my surface let me glide across particles.",
-        "I make chitinase, an enzyme that breaks down chitin, the hard material in insect and crustacean shells.",
-        "My rhodopsin is a light-powered pump in my cell membrane; it gives me extra energy when the sun shines.",
+        "I make an enzyme that breaks down the hard material in insect and crab-like shells.",
+        "My light-powered pump sits in my outer skin. It gives me extra energy when the sun shines.",
         "As a decomposer, I return nutrients from dead material to the river food web."
       ]
     },
@@ -42,7 +42,7 @@
         "🌍 Cleans up N₂O"
       ],
       "facts": [
-        "My chitinase breaks down chitin, the hard material in insect and crustacean shells, turning it into sugars I can eat.",
+        "One of my enzymes breaks down chitin, the hard material in insect and crustacean shells, turning it into sugars I can eat.",
         "I carry a complete nitrous-oxide reductase, which turns the greenhouse gas N₂O into harmless nitrogen gas.",
         "My genome has arsenic and mercury resistance genes, which help me survive toxic metals that can wash into rivers.",
         "As a decomposer I return nutrients from dead plants and insects to the river food web."

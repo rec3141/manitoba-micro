@@ -21,14 +21,14 @@
       "hello": "Hey, I'm Tiko from the Red and Assiniboine rivers. My group only has a code name, CAMDTE01, and half my genome is missing, so help me solve my own mystery!",
       "chips": [
         "🛷 Gliding, no flagellum",
-        "🌈 Proteorhodopsin pump",
+        "🌈 Light-powered pump",
         "🧩 Half a genome found",
         "🏙️ Winnipeg rivers",
-        "🧡 Carotenoid pigments"
+        "🧡 Orange pigments"
       ],
       "facts": [
-        "I glide over surfaces using gliding-motility proteins instead of a whip-like flagellum.",
-        "My proteorhodopsin is a light-powered pump: a protein in my membrane that uses sunlight to push protons out, like charging a battery.",
+        "I glide over surfaces using special proteins instead of a whip-like flagellum.",
+        "My light-powered pump is a protein in my membrane that uses sunlight to push protons out, like charging a battery.",
         "I am rare in the rivers: only about 0.1 percent of cells in the samples were me.",
         "My genome is about 51 percent complete, so many of my genes are still unknown."
       ]
@@ -46,7 +46,7 @@
         "My genome suggests proteorhodopsin, a membrane protein that uses light to pump protons and make extra energy, even though I still eat organic carbon like an animal.",
         "Only about half my genome was recovered, so when a gene seems missing, scientists can't be sure I truly lack it.",
         "Most of my proteins have no known job at all, a reminder of how much of life's DNA is still unexplored.",
-        "Relatives in my phylum glide using special surface proteins, letting them crawl onto algae and particles where food is concentrated."
+        "Relatives in my phylum glide using special surface proteins. This lets them crawl onto particles and tiny plant-like cells where food is concentrated."
       ]
     }
   },

@@ -4,21 +4,33 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Patty! My family name comes from a sea star, but I live in Manitoba lakes. I glide and wear a yellow coat!",
-      "chips": ["🛷 I glide along", "💛 Yellow-orange coat", "⭐ Sea-star name", "🍖 Eats proteins", "💨 Cleans up a gas"],
+      "chips": [
+        "🛷 I glide along",
+        "💛 Yellow-orange coat",
+        "⭐ Sea-star name",
+        "🍖 Eats leftover bits",
+        "💨 Cleans up a gas"
+      ],
       "facts": [
         "I slide along surfaces like a sled, with no tail.",
         "My cousins are yellow or orange, like a sunny coat.",
-        "I eat bits of protein left by other living things."
+        "I eat food bits left by other living things."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Patty, a flavobacterium. My genus was first found on a sea star, but I live in Manitoba lakes. I glide, break down proteins and clean up a greenhouse gas.",
-      "chips": ["🛷 Gliding motility", "💛 Flexirubin pigment", "🍖 Protein recycler", "💨 N2O to N2 cleaner", "⭐ Named after a sea star"],
+      "hello": "Hello! I'm Patty, a gliding bacterium. My genus was first found on a sea star, but I live in Manitoba lakes. I glide, break down proteins and clean up a greenhouse gas.",
+      "chips": [
+        "🛷 Glides, no tail",
+        "💛 Yellow-orange pigment",
+        "🍖 Protein recycler",
+        "💨 N2O to N2 cleaner",
+        "⭐ Named after a sea star"
+      ],
       "facts": [
         "I glide using Gld proteins that move along my outer membrane, no flagellum needed.",
-        "I have the nosZ enzyme, which turns nitrous oxide, a strong greenhouse gas, into harmless nitrogen gas.",
-        "I carry dozens of protein-cutting enzymes (proteases), so I recycle proteins into nutrients.",
-        "My cousins are coloured yellow-orange by a pigment called flexirubin."
+        "I have an enzyme, nosZ, which turns laughing gas, a strong greenhouse gas, into harmless nitrogen gas.",
+        "I carry dozens of protein-cutting enzymes, so I recycle proteins into nutrients.",
+        "My cousins get their yellow-orange colour from a special pigment."
       ]
     },
     "g912": {
@@ -33,14 +45,22 @@
       "facts": [
         "My nosZ enzyme turns nitrous oxide, a strong greenhouse gas, into harmless nitrogen gas, the final step of denitrification.",
         "A full hydrogenase in my genome suggests I can use hydrogen gas as an extra energy source.",
-        "My urease splits urea into ammonia, and my many proteases recycle proteins, returning nitrogen to the lake.",
+        "My urease splits urea into ammonia. My many protein-cutting enzymes recycle proteins, returning nitrogen to the lake.",
         "My genome has a recipe 72% like the one for flexirubin, the yellow-orange pigment that colours many of my cousins."
       ]
     }
   },
   "questions": {
-    "k4": ["Why do you have a sea-star name?", "How do you move?", "What colour are you?"],
-    "g58": ["What gas do you clean up?", "How does gliding work?", "Why do you eat protein?"],
+    "k4": [
+      "Why do you have a sea-star name?",
+      "How do you move?",
+      "What colour are you?"
+    ],
+    "g58": [
+      "What gas do you clean up?",
+      "How does gliding work?",
+      "Why do you eat protein?"
+    ],
     "g912": [
       "How did a sea-star microbe end up in a lake?",
       "Can bacteria really slow climate change?",
@@ -61,8 +81,33 @@
     "unknowns": "Whether I am truly a freshwater member of a marine genus or a related undescribed genus is unclear (guess). Whether I actually reduce nitrous oxide in the lake has not been measured (guess). What my cytokinin, lanthipeptide and PKS clusters make is unknown (genome). About 1,864 of 3,696 proteins have unknown functions (genome)."
   },
   "skills": [
-    {"name": "greenhouse-gas-cleaner", "when": "questions about climate, gases or what I do for the lake", "how": "k4: I turn a bad gas into air we already breathe. g58: nitrous oxide vs nitrogen gas. g912: nosZ, denitrification steps and N2O warming potential.", "curriculum": ["Gr 10 nitrogen cycle", "Gr 10 climate change", "Gr 8 greenhouse effect"]},
-    {"name": "sea-star-surprise", "when": "questions about my name or where I came from", "how": "k4: my name means sea star, but I live in a lake. g58: how scientists name genera. g912: marine-freshwater transitions and undescribed species in metagenomes.", "curriculum": ["Gr 6 taxonomy", "Gr 6 system changes with new evidence"]},
-    {"name": "glide-and-glow", "when": "questions about movement or colour", "how": "k4: a yellow sled. g58: gliding motility and pigments. g912: type IX secretion and flexirubin biosynthesis.", "curriculum": ["K colours and properties", "Gr 4 adaptation to habitat"]}
+    {
+      "name": "greenhouse-gas-cleaner",
+      "when": "questions about climate, gases or what I do for the lake",
+      "how": "k4: I turn a bad gas into air we already breathe. g58: nitrous oxide vs nitrogen gas. g912: nosZ, denitrification steps and N2O warming potential.",
+      "curriculum": [
+        "Gr 10 nitrogen cycle",
+        "Gr 10 climate change",
+        "Gr 8 greenhouse effect"
+      ]
+    },
+    {
+      "name": "sea-star-surprise",
+      "when": "questions about my name or where I came from",
+      "how": "k4: my name means sea star, but I live in a lake. g58: how scientists name genera. g912: marine-freshwater transitions and undescribed species in metagenomes.",
+      "curriculum": [
+        "Gr 6 taxonomy",
+        "Gr 6 system changes with new evidence"
+      ]
+    },
+    {
+      "name": "glide-and-glow",
+      "when": "questions about movement or colour",
+      "how": "k4: a yellow sled. g58: gliding motility and pigments. g912: type IX secretion and flexirubin biosynthesis.",
+      "curriculum": [
+        "K colours and properties",
+        "Gr 4 adaptation to habitat"
+      ]
+    }
   ]
 }

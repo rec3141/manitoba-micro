@@ -107,10 +107,12 @@
     drawStage();
     if (!F.W) return;
     const DF = dotFull(), SF = shapeFull(), dA = Math.max(0, Math.min(1, (SF - s) / (SF - DF)));
-    if (F.W.tree) drawTreeBoxes(s);
+    const ap = World.animProgress(F.W);
+    if (F.W.tree) drawTreeBoxes(s, F.W.tree, ap);
+    else if (F.W.anim && F.W.anim.oldTree) drawTreeBoxes(s, F.W.anim.oldTree, 1 - ap); // fading out
     if (dA > 0.02) drawDots(dA, s);
     if (dA < 0.98) drawShapes(1 - dA, s);
-    if (F.W.tree) drawTreeLabels(s, dA);
+    if (F.W.tree) drawTreeLabels(s, dA * ap);
     drawEyepiece(s);
     drawMarkers(s);
     for (const p of F.confetti) {
@@ -181,15 +183,16 @@
   }
 
   // ---------- taxonomy map (#layout=tree) ----------
-  // Boxes get a faint wash of their phylum's colour; the water shows through the gaps, wider between bigger groups.
-  function drawTreeBoxes(s) {
+  // Boxes tile edge to edge with a faint wash of their phylum's colour; outlines mark phyla (strong) and classes (faint).
+  function drawTreeBoxes(s, tree, fade) {
     const v = F.view();
     ctx.save();
-    for (const n of F.W.tree) {
+    for (const n of tree) {
       if (n.x1 < v.x0 || n.x0 > v.x1 || n.y1 < v.y0 || n.y0 > v.y1) continue;
       const x = sx(n.x0), y = sy(n.y0), w = (n.x1 - n.x0) * s, h = (n.y1 - n.y0) * s;
-      if (n.k != null) { ctx.globalAlpha = 0.2; ctx.fillStyle = n.tint; ctx.fillRect(x, y, w, h); }
-      if (n.level === 1) { ctx.globalAlpha = 0.55; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.35); ctx.lineWidth = Math.max(1, Math.min(3, 6 * s)); ctx.strokeRect(x, y, w, h); }
+      if (n.k != null) { ctx.globalAlpha = 0.2 * fade; ctx.fillStyle = n.tint; ctx.fillRect(x, y, w, h); }
+      if (n.level === 2) { ctx.globalAlpha = 0.25 * fade; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.35); ctx.lineWidth = Math.max(0.5, Math.min(1.5, 3 * s)); ctx.strokeRect(x, y, w, h); }
+      if (n.level === 1) { ctx.globalAlpha = 0.55 * fade; ctx.strokeStyle = Draw.mix(n.tint, Draw.INK, 0.35); ctx.lineWidth = Math.max(1, Math.min(3, 6 * s)); ctx.strokeRect(x, y, w, h); }
     }
     ctx.restore();
   }
@@ -264,8 +267,8 @@
       return;
     }
     // hundreds of thousands of still specks: write pixels, and reuse while the camera rests
-    const live = F.cellsInView() < 120000; // still show swimming, refreshed 5×/s, so nothing jumps at the switch
-    const key = [F.cam.x, F.cam.y, s, W.sample.id, dotCv.width, live ? Math.floor(F.t * 5) : 0].join();
+    const live = F.cellsInView() < 120000, A = W.anim, ap = A ? (performance.now() - A.t0) / A.dur : 1; // still show swimming, refreshed 5×/s, so nothing jumps at the switch
+    const key = [F.cam.x, F.cam.y, s, W.sample.id, dotCv.width, W.anim ? performance.now() : live ? Math.floor(F.t * 5) : 0].join();
     if (key !== dotKey) {
       dotKey = key; dotBuf.fill(0);
       const bw = dotCv.width, bh = dotCv.height, sd = s * dpr, ox = (Wc / 2) * dpr - F.cam.x * sd, oy = (Hc / 2) * dpr - F.cam.y * sd;
@@ -277,6 +280,7 @@
         for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
           let wx = W.x[i], wy = W.y[i];
           if (live) { World.pos(W, i, F.t, tmp); wx = tmp.x; wy = tmp.y; }
+          else if (A && ap < 1) { const e = World.animEase(W, i, ap); wx = A.fx[i] + (wx - A.fx[i]) * e; wy = A.fy[i] + (wy - A.fy[i]) * e; } // layout switch: glide home to home
           const k = W.tax[i], d = sizes[k], px = Math.round(wx * sd + ox - d / 2), py = Math.round(wy * sd + oy - d / 2);
           if (px < 0 || py < 0 || px + d > bw || py + d > bh) continue;
           const col = packed[k];

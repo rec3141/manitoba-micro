@@ -49,7 +49,8 @@
     if (World.LAYOUT === lay) return;
     World.LAYOUT = lay; if (!W) return;
     const t0 = performance.now();
-    W = World.build(D.samples[sampleIdx], D.taxa, D); F.W = W; F.sel = -1; F.hint = -1; F.follow = false;
+    const old = W;
+    W = World.build(D.samples[sampleIdx], D.taxa, D); World.animateFrom(old, W, F.t, 1600); F.W = W; F.sel = -1; F.hint = -1; F.follow = false;
     console.log(`[manitoba-micro] rebuilt ${fmt(W.n)} cells (${lay}) in ${Math.round(performance.now() - t0)} ms`);
     closeCard(); renderLog(); drawMini();
   }

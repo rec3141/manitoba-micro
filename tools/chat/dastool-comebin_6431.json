@@ -6,9 +6,9 @@
       "hello": "Hi, I'm Pip! I slide around Lake Winnipeg and use sunshine to help me. I can hush other microbes' messages!",
       "chips": [
         "⛸️ I glide",
-        "☀️ pocket solar panel",
+        "☀️ sunshine helper",
         "🤫 I hush messages",
-        "🍞 I eat starch",
+        "🍞 I eat bread stuff",
         "🏞️ Lake Winnipeg"
       ],
       "facts": [
@@ -18,20 +18,20 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Pip from Lake Winnipeg! I glide on surfaces, catch light with a proteorhodopsin, eat starch and proteins, and can disrupt other bacteria's chemical chats.",
+      "hello": "Hey, I'm Pip from Lake Winnipeg! I glide on surfaces and catch light with a light-powered pump. I eat starch and proteins. I can also disrupt other bacteria's chemical chats.",
       "chips": [
-        "⛸️ Gliding motility",
-        "☀️ Proteorhodopsin",
+        "⛸️ Glides, no tail",
+        "☀️ Light-powered pump",
         "🤫 Quorum quencher",
         "🍞 Starch and protein",
         "❄️ Cold-shock protein",
-        "🧪 Arsenite pump"
+        "🧪 Arsenic pump"
       ],
       "facts": [
-        "A proteorhodopsin is a light-powered pump that moves protons out of my cell to help make energy.",
-        "Quorum sensing is how bacteria count their numbers with chemicals; my lactonase enzyme can break those signals.",
+        "My light pump is a protein that moves charged particles out of my cell. This helps me make energy.",
+        "Bacteria count their numbers with chemical signals. One of my enzymes can break those signals.",
         "I glide using Gld proteins, without any flagellum.",
-        "My ArsB pump pushes arsenite, a toxic form of arsenic, out of my cell."
+        "My ArsB pump pushes a toxic form of arsenic out of my cell."
       ]
     },
     "g912": {
@@ -44,7 +44,7 @@
         "❄️ Cold-ready"
       ],
       "facts": [
-        "My proteorhodopsin pumps protons with light, and the returning protons drive ATP synthase, a shortcut to energy without photosynthesis.",
+        "My proteorhodopsin pumps protons with light. The protons flow back through a tiny turbine that makes ATP, a shortcut to energy without photosynthesis.",
         "My lactonase may destroy other bacteria's quorum-sensing signals, a quiet form of chemical competition.",
         "My genome is about 92% complete in 43 pieces, so most of what I can do is visible, though 65% of my proteins are still unexplained.",
         "As a decomposer of algal starch and proteins, I help return carbon and nitrogen to Lake Winnipeg's nutrient cycles."
@@ -58,7 +58,7 @@
       "How do you slide?"
     ],
     "g58": [
-      "What is a proteorhodopsin?",
+      "How does your light pump work?",
       "Why would you break other bacteria's signals?",
       "How do you get rid of arsenic?"
     ],

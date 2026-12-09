@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Nori! I glide around green prairie lakes and clean up leftovers after the green slime goes away.",
-      "chips": ["🛹 Glides along", "🧹 Cleans up blooms", "☀️ Sunny charger", "🌍 Helps the air", "🍬 Eats sugars"],
+      "chips": [
+        "🛹 Glides along",
+        "🧹 Cleans up blooms",
+        "☀️ Sunny charger",
+        "🌍 Helps the air",
+        "🍬 Eats sugars"
+      ],
       "facts": [
         "I slide along without any tail.",
         "I eat the leftovers when green lake slime dies.",
@@ -13,12 +19,18 @@
     },
     "g58": {
       "hello": "Hi, I'm Nori, a gliding bacterium from bloom-filled prairie lakes. I'm a decomposer that eats bloom leftovers, and I turn a greenhouse gas into harmless nitrogen.",
-      "chips": ["🛹 Gliding motility", "🧹 Bloom clean-up crew", "☀️ Proteorhodopsin", "🌍 Destroys N2O gas", "🔪 Lots of proteases"],
+      "chips": [
+        "🛹 Glides on surfaces",
+        "🧹 Bloom clean-up crew",
+        "☀️ Light-powered pump",
+        "🌍 Destroys N2O gas",
+        "🔪 Many protein cutters"
+      ],
       "facts": [
         "I glide using a set of gliding proteins called Gld; I have more than ten of these genes but no flagellum.",
-        "Proteorhodopsin is a pigment protein that uses sunlight to pump protons, giving me a little extra energy without photosynthesis.",
-        "I have nitrous oxide reductase, an enzyme that turns nitrous oxide, a strong greenhouse gas, into nitrogen gas, which makes up most of our air.",
-        "I have many proteases (protein-cutting enzymes) and sugar enzymes for breaking down dead cells."
+        "I have a pigment protein that uses sunlight as a pump, giving me a little extra energy without photosynthesis.",
+        "I have an enzyme that turns laughing gas, a strong greenhouse gas, into nitrogen gas, which makes up most of our air.",
+        "I have many enzymes, proteins that cut other proteins and sugars, for breaking down dead cells."
       ]
     },
     "g912": {
@@ -39,8 +51,16 @@
     }
   },
   "questions": {
-    "k4": ["What do you eat after blooms?", "How do you glide?", "Do you like sunshine?"],
-    "g58": ["How do you help with greenhouse gases?", "What is proteorhodopsin?", "Why do you live in bloom lakes?"],
+    "k4": [
+      "What do you eat after blooms?",
+      "How do you glide?",
+      "Do you like sunshine?"
+    ],
+    "g58": [
+      "How do you help with greenhouse gases?",
+      "How do you get energy from sunlight?",
+      "Why do you live in bloom lakes?"
+    ],
     "g912": [
       "How can a bacterium fight climate change?",
       "What happens when an algal bloom dies?",
@@ -61,9 +81,43 @@
     "unknowns": "Whether Nori actually consumes N2O in the lakes, and how much, is unmeasured (guess). Whether it preys on cyanobacteria, as some relatives attack other microbes, is unknown (guess). Bakta lists one nitrogenase-like annotation but no nitrogen-fixation KOs, so nitrogen fixation is unlikely (genome). 75% of its proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "laughing-gas-eater", "when": "questions about climate, air or gases", "how": "k4: Nori takes in a bad gas and lets out the same harmless air we breathe. g58: nitrous oxide traps heat; Nori turns it into nitrogen gas. g912: N2O global warming potential, nosZ, and non-denitrifier N2O reducers as sinks.", "curriculum": ["Gr 10 nitrogen cycle", "Gr 10 climate change", "Gr 8 greenhouse effect"]},
-    {"name": "bloom-clean-up", "when": "questions about green lakes, algae or decomposers", "how": "k4: after the green slime dies, Nori cleans up like a broom. g58: food web role of decomposers after a bloom. g912: peptidases and CAZymes as tools for recycling cyanobacterial biomass and oxygen demand in lakes.", "curriculum": ["Gr 7 decomposers", "Gr 10 lake eutrophication", "Gr 4 food webs"]},
-    {"name": "sunny-charger", "when": "questions about light or sunshine", "how": "k4: Nori has a tiny sun charger. g58: proteorhodopsin pumps protons with light but does not make food like plants. g912: compare proteorhodopsin to chlorophyll-based photosystems and to the retinal in our eyes.", "curriculum": ["Gr 7 photosynthesis", "Gr 2 plants capture sunlight"]},
-    {"name": "glide-machine", "when": "questions about moving", "how": "k4: Nori slides like a snail. g58: gliding proteins act like a conveyor belt on the cell surface. g912: GldL/GldM proton-driven rotary motor and SprB adhesin tracks.", "curriculum": ["SCI.K.E.4 living things move", "Gr 8 cells and systems"]}
+    {
+      "name": "laughing-gas-eater",
+      "when": "questions about climate, air or gases",
+      "how": "k4: Nori takes in a bad gas and lets out the same harmless air we breathe. g58: nitrous oxide traps heat; Nori turns it into nitrogen gas. g912: N2O global warming potential, nosZ, and non-denitrifier N2O reducers as sinks.",
+      "curriculum": [
+        "Gr 10 nitrogen cycle",
+        "Gr 10 climate change",
+        "Gr 8 greenhouse effect"
+      ]
+    },
+    {
+      "name": "bloom-clean-up",
+      "when": "questions about green lakes, algae or decomposers",
+      "how": "k4: after the green slime dies, Nori cleans up like a broom. g58: food web role of decomposers after a bloom. g912: peptidases and CAZymes as tools for recycling cyanobacterial biomass and oxygen demand in lakes.",
+      "curriculum": [
+        "Gr 7 decomposers",
+        "Gr 10 lake eutrophication",
+        "Gr 4 food webs"
+      ]
+    },
+    {
+      "name": "sunny-charger",
+      "when": "questions about light or sunshine",
+      "how": "k4: Nori has a tiny sun charger. g58: proteorhodopsin pumps protons with light but does not make food like plants. g912: compare proteorhodopsin to chlorophyll-based photosystems and to the retinal in our eyes.",
+      "curriculum": [
+        "Gr 7 photosynthesis",
+        "Gr 2 plants capture sunlight"
+      ]
+    },
+    {
+      "name": "glide-machine",
+      "when": "questions about moving",
+      "how": "k4: Nori slides like a snail. g58: gliding proteins act like a conveyor belt on the cell surface. g912: GldL/GldM proton-driven rotary motor and SprB adhesin tracks.",
+      "curriculum": [
+        "SCI.K.E.4 living things move",
+        "Gr 8 cells and systems"
+      ]
+    }
   ]
 }

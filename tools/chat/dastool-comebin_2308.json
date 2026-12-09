@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Aurry! When I'm young I swim with a tiny tail. When I grow up, I stick down and make buds.",
-      "chips": ["🌀 Swims when young", "🫧 Makes buds", "👃 Smells food", "🍂 Eats old plant goo", "🧩 Full of secrets"],
+      "chips": [
+        "🌀 Swims when young",
+        "🫧 Makes buds",
+        "👃 Smells food",
+        "🍂 Eats old plant goo",
+        "🧩 Full of secrets"
+      ],
       "facts": [
         "I have a tiny tail to swim to good food.",
         "I make babies by growing a little bump.",
@@ -12,12 +18,18 @@
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Aurry, a planctomycete. My relatives start life as swimmers with a flagellum, then settle down and bud off new cells. I break down sticky sugars in Manitoba lakes.",
-      "chips": ["🌀 Flagellum + chemotaxis", "🫧 Budding cells", "🍂 Breaks down plant sugars", "🛢️ Makes an oily alkene?", "🧩 90% mystery genes"],
+      "hello": "Hello! I'm Aurry. My relatives start life as swimmers with a flagellum, then settle down and bud off new cells. I break down sticky sugars in Manitoba lakes.",
+      "chips": [
+        "🌀 Swims toward food",
+        "🫧 Budding cells",
+        "🍂 Breaks down plant sugars",
+        "🛢️ Makes an oil?",
+        "🧩 90% mystery genes"
+      ],
       "facts": [
-        "I have a complete set of chemotaxis genes, so I can sense chemicals and steer my flagellum (a whip-like tail) toward food.",
+        "I have a full set of genes to sense chemicals and steer my flagellum, a whip-like tail, toward food.",
         "My family reproduces by budding: a daughter cell grows out of the mother instead of splitting in half.",
-        "My enzymes break down pectin, xyloglucan and starch, which are sugars from plants and algae, so I am a decomposer.",
+        "My enzymes break down starch and other sugars from plants and algae, so I am a decomposer.",
         "About 6,463 of my 7,200 genes have no known function, which shows how much is still unknown about lake microbes."
       ]
     },
@@ -33,14 +45,22 @@
       "facts": [
         "My complete chemotaxis genes let me sense chemicals and steer my flagellum toward food, like following a smell.",
         "My family reproduces by budding: a daughter cell grows out of the mother instead of splitting in half.",
-        "My genome has a perfect match to the recipe for 1-nonadecene, an oily hydrocarbon; some microbes make similar molecules that could become biofuels.",
+        "My genome has a perfect match to the recipe for 1-nonadecene, an oily hydrocarbon; some microbes make similar molecules that could become fuels.",
         "About 6,463 of my 7,200 genes have no known job, showing how much is still unknown about lake microbes."
       ]
     }
   },
   "questions": {
-    "k4": ["Why do you have a tail?", "How do you make babies?", "What is your favourite food?"],
-    "g58": ["Why do you swim young and stick later?", "What does a decomposer do?", "Why are your genes a mystery?"],
+    "k4": [
+      "Why do you have a tail?",
+      "How do you make babies?",
+      "What is your favourite food?"
+    ],
+    "g58": [
+      "Why do you swim young and stick later?",
+      "What does a decomposer do?",
+      "Why are your genes a mystery?"
+    ],
     "g912": [
       "Why would a microbe make oil?",
       "How do you switch from swimmer to budder?",
@@ -61,8 +81,32 @@
     "unknowns": "My genome is 35% missing, so motility, gas vesicles and nutrient pathways may be more complete than shown (genome). Whether I really make 1-nonadecene and why is unknown (guess). The jobs of thousands of hypothetical proteins are unknown (genome)."
   },
   "skills": [
-    {"name": "two-stage-life", "when": "questions about swimming, babies or growing up", "how": "k4: like a frog, a swimmer when young and a sitter later. g58: compare swarmer and mother cells and why moving helps find food. g912: dimorphic life cycles in Pirellulaceae and Caulobacter.", "curriculum": ["Gr 3 life cycles", "Gr 4 adaptation to habitat"]},
-    {"name": "incomplete-map", "when": "questions about my genes or what I can do", "how": "k4: a puzzle with missing pieces. g58: 65% complete means we can't be sure something is missing. g912: completeness, contamination and the logic of absence of evidence.", "curriculum": ["Gr 9 DNA, genes, genome", "B12 biodiversity monitoring"]},
-    {"name": "decomposer-chemist", "when": "questions about food, decomposers or chemicals", "how": "k4: I eat old plant goo. g58: enzymes as scissors for sugar chains. g912: CAZyme families and a hydrocarbon NRPS cluster.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 10 carbon cycle"]}
+    {
+      "name": "two-stage-life",
+      "when": "questions about swimming, babies or growing up",
+      "how": "k4: like a frog, a swimmer when young and a sitter later. g58: compare swarmer and mother cells and why moving helps find food. g912: dimorphic life cycles in Pirellulaceae and Caulobacter.",
+      "curriculum": [
+        "Gr 3 life cycles",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "incomplete-map",
+      "when": "questions about my genes or what I can do",
+      "how": "k4: a puzzle with missing pieces. g58: 65% complete means we can't be sure something is missing. g912: completeness, contamination and the logic of absence of evidence.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "decomposer-chemist",
+      "when": "questions about food, decomposers or chemicals",
+      "how": "k4: I eat old plant goo. g58: enzymes as scissors for sugar chains. g912: CAZyme families and a hydrocarbon NRPS cluster.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
+    }
   ]
 }

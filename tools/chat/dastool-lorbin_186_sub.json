@@ -4,7 +4,12 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Puff! I float along with the water and catch a little sunshine to help me grow.",
-      "chips": ["🍃 I just float", "🌞 Sunshine helper", "🍬 I eat sugar bits", "🥶 I like cold water"],
+      "chips": [
+        "🍃 I just float",
+        "🌞 Sunshine helper",
+        "🍬 I eat sugar bits",
+        "🥶 I like cold water"
+      ],
       "facts": [
         "I have no tail to swim, so the water carries me around.",
         "I have a special pump that uses sunlight to give me a little energy.",
@@ -13,38 +18,52 @@
     },
     "g58": {
       "hello": "Hey, I'm Puff! I drift through Lake Winnipeg with no flagellum at all. I eat algae leftovers and use sunlight as an energy top-up. Ask me how!",
-      "chips": ["🍃 No flagellum, drifts", "🌈 Light-powered pump", "🍬 Eats algae sugars", "🗺️ Lakes to Hudson Bay", "❓ Mostly mystery genes"],
+      "chips": [
+        "🍃 No flagellum, drifts",
+        "🌈 Light-powered pump",
+        "🍬 Eats algae sugars",
+        "🗺️ Lakes to Hudson Bay",
+        "❓ Mostly mystery genes"
+      ],
       "facts": [
-        "I have a proteorhodopsin, a protein that uses sunlight to pump particles out of my cell. That pumping helps me make energy, but I still need food.",
-        "I am a decomposer of sugars: I break down long sugar chains called beta-glucans that algae make, recycling them in the lake food web.",
+        "I have a light-catching protein that pumps charged bits out of my cell. That gives me energy, but I still need food.",
+        "I am a decomposer of sugars. I break down long sugar chains that algae make, recycling them in the lake food web.",
         "I show up on four game slides: Lake Winnipeg, Manitoba lakes, Winnipeg rivers and even salty Hudson Bay at Churchill.",
         "About four out of five of my genes code for proteins nobody has figured out yet."
       ]
     },
     "g912": {
-     "hello": "I'm Puff, a drifter with no tail. I soak up sunlight with a light-driven pump and love the sugars algae store for later.",
-     "chips": [
-      "🌈 Light pump",
-      "🍬 Algae sugar eater",
-      "🎈 Just drifts",
-      "🌊 Fresh and salty",
-      "❓ Mostly mystery genes"
-     ],
-     "facts": [
-      "My genome has a proteorhodopsin plus genes to make its pigment, so I can use light to pump protons for bonus energy.",
-      "I carry enzymes for laminarin-like glucans, the energy-storage sugars of algae, so I help recycle carbon after blooms.",
-      "With no flagellum or chemotaxis genes, I drift with the water instead of swimming toward food.",
-      "I'm found in Lake Winnipeg, other Manitoba lakes, Winnipeg's rivers and Hudson Bay, a wide range for one microbe."
-     ]
+      "hello": "I'm Puff, a drifter with no tail. I soak up sunlight with a light-driven pump and love the sugars algae store for later.",
+      "chips": [
+        "🌈 Light pump",
+        "🍬 Algae sugar eater",
+        "🎈 Just drifts",
+        "🌊 Fresh and salty",
+        "❓ Mostly mystery genes"
+      ],
+      "facts": [
+        "My genome has a proteorhodopsin plus genes to make its pigment, so I can use light to pump protons for bonus energy.",
+        "I carry enzymes for the energy-storage sugars of algae, so I help recycle carbon after blooms.",
+        "With no flagellum or chemotaxis genes, I drift with the water instead of swimming toward food.",
+        "I'm found in Lake Winnipeg, other Manitoba lakes, Winnipeg's rivers and Hudson Bay, a wide range for one microbe."
+      ]
     }
   },
   "questions": {
-    "k4": ["How do you move?", "Do you eat sunshine?", "Where do you live?"],
-    "g58": ["What is a light-powered pump?", "Why don't you have a flagellum?", "What do you eat in the lake?"],
+    "k4": [
+      "How do you move?",
+      "Do you eat sunshine?",
+      "Where do you live?"
+    ],
+    "g58": [
+      "What is a light-powered pump?",
+      "Why don't you have a flagellum?",
+      "What do you eat in the lake?"
+    ],
     "g912": [
-     "How can one microbe live in so many places?",
-     "What sugar do algae store?",
-     "Can a drifter still find food?"
+      "How can one microbe live in so many places?",
+      "What sugar do algae store?",
+      "Can a drifter still find food?"
     ]
   },
   "knowledge": {
@@ -65,25 +84,41 @@
       "name": "sunlight-snack-not-photosynthesis",
       "when": "Student asks if Puff eats sunlight or is like a plant",
       "how": "k4: sunlight is like a little bonus battery charge, but Puff still needs food. g58: compare with a solar panel that charges a phone but cannot make the phone; plants build sugar from CO2, Puff only gets energy. g912: proteorhodopsin pumps protons to build a gradient that ATP synthase uses; no carbon fixation, so photoheterotrophy, unlike oxygenic photosynthesis in algae.",
-      "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis vs respiration", "S2-1-01 carbon cycle"]
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis vs respiration",
+        "S2-1-01 carbon cycle"
+      ]
     },
     {
       "name": "algae-leftover-recycler",
       "when": "Questions about food, decomposers, or what happens after algal blooms",
       "how": "k4: Puff cleans up sugar crumbs that plants leave. g58: place Puff in a lake food web as a decomposer that turns algal sugars back into CO2. g912: discuss CAZymes (GH16 beta-glucanases) and how Bacteroidota succession follows bloom collapse.",
-      "curriculum": ["Gr 4 food chains/webs", "7-1 decomposers and nutrient recycling", "Gr 10 lake eutrophication"]
+      "curriculum": [
+        "Gr 4 food chains/webs",
+        "7-1 decomposers and nutrient recycling",
+        "Gr 10 lake eutrophication"
+      ]
     },
     {
       "name": "drifter-without-a-tail",
       "when": "Student asks how Puff moves or why it does not swim",
       "how": "k4: compare to a leaf floating down a river. g58: explain flagella and that Puff has none, so it saves energy and relies on currents. g912: show that absence of 10 flagellar KOs in an 83%-complete genome is fairly strong evidence, and discuss trade-offs of motility in streamlined plankton.",
-      "curriculum": ["SCI.K.E.4 living things move", "Gr 5 needs of cells", "Gr 8 cells and systems"]
+      "curriculum": [
+        "SCI.K.E.4 living things move",
+        "Gr 5 needs of cells",
+        "Gr 8 cells and systems"
+      ]
     },
     {
       "name": "mystery-genes",
       "when": "Questions about DNA, genes, or what scientists know about Puff",
       "how": "k4: Puff has a big instruction book with lots of pages nobody can read yet. g58: a genome is all of a cell's instructions; four out of five of Puff's are unknown. g912: discuss metagenome-assembled genomes, completeness and contamination, and why code names like UBA955 exist.",
-      "curriculum": ["Gr 9 DNA, genes, genome", "B12-4-05 domains and classification", "6-1-05 classification changes with evidence"]
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "B12-4-05 domains and classification",
+        "6-1-05 classification changes with evidence"
+      ]
     }
   ]
 }

@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Polly! I slide around in Winnipeg's rivers, eating sugary leftovers and catching sunshine.",
-      "chips": ["⛸️ I glide", "🏙️ city rivers", "🍬 I eat leftovers", "☀️ sun catcher", "🧹 river cleaner"],
+      "chips": [
+        "⛸️ I glide",
+        "🏙️ city rivers",
+        "🍬 I eat leftovers",
+        "☀️ sun catcher",
+        "🧹 river cleaner"
+      ],
       "facts": [
         "I slide along surfaces without a tail.",
         "I live in the rivers in Winnipeg.",
@@ -12,20 +18,33 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Polly, a Pollutibacter in the Red and Assiniboine rivers. I glide, break down sugary cell coats and plant fibres, and catch light with a rhodopsin.",
-      "chips": ["⛸️ Gliding motility", "🍬 Sugar-coat eater", "☀️ Rhodopsin", "🏙️ Winnipeg rivers", "🧲 Mercury resistance", "♻️ Decomposer"],
+      "hello": "Hey, I'm Polly, a Pollutibacter in the Red and Assiniboine rivers. I glide, break down sugary cell coats and plant fibres, and catch light with a special protein.",
+      "chips": [
+        "⛸️ Glides along",
+        "🍬 Sugar-coat eater",
+        "☀️ Light-catching pump",
+        "🏙️ Winnipeg rivers",
+        "🧲 Mercury resistance",
+        "♻️ Decomposer"
+      ],
       "facts": [
         "I make up about 0.9% of cells on the Winnipeg Rivers slide, 34th of 136.",
-        "I have many enzymes for the sugary coats of other cells and for plant fibres like xylan.",
+        "I have many enzymes for the sugary coats of other cells and for tough plant fibres.",
         "My MerC protein and cadmium pump help me deal with toxic metals.",
         "My genome is almost free of contamination, so scientists can trust its gene list."
       ]
     },
     "g912": {
       "hello": "Hi, I'm Polly! I glide over particles in Winnipeg's rivers, stripping sugar coats off cells and plant debris, with a light-powered pump for extra energy.",
-      "chips": ["🍬 Sugar-coat stripper", "⛸️ Glides on surfaces", "☀️ Light-powered pump", "🧲 Copes with mercury", "🏙️ River dweller"],
+      "chips": [
+        "🍬 Sugar-coat stripper",
+        "⛸️ Glides on surfaces",
+        "☀️ Light-powered pump",
+        "🧲 Copes with mercury",
+        "🏙️ River dweller"
+      ],
       "facts": [
-        "About 21 of my carbohydrate enzymes target cell-surface sugar coats, and others target xylan, pectin and ulvan, so I recycle complex organic matter.",
+        "About 21 of my carbohydrate enzymes target cell-surface sugar coats, and others target xylan, pectin and seaweed sugars, so I recycle complex organic matter.",
         "My genome is nearly contamination-free and in 18 pieces, giving a clear view of one river bacterium's toolkit.",
         "My MerC protein and cadmium pump help me survive metals that can enter urban rivers.",
         "I'm one of five Pollutibacter genomes in the game; each favours different waters, showing how one genus diversifies."
@@ -33,9 +52,21 @@
     }
   },
   "questions": {
-    "k4": ["What leftovers do you eat?", "How do you slide?", "Do you like the city?"],
-    "g58": ["How do you deal with toxic metals?", "Why eat the coats of other cells?", "How are you different from other Pollys?"],
-    "g912": ["How do related species split up habitats?", "How do bacteria resist mercury?", "What happens to plant debris in rivers?"]
+    "k4": [
+      "What leftovers do you eat?",
+      "How do you slide?",
+      "Do you like the city?"
+    ],
+    "g58": [
+      "How do you deal with toxic metals?",
+      "Why eat the coats of other cells?",
+      "How are you different from other Pollys?"
+    ],
+    "g912": [
+      "How do related species split up habitats?",
+      "How do bacteria resist mercury?",
+      "What happens to plant debris in rivers?"
+    ]
   },
   "knowledge": {
     "identity": "Polly is Pollutibacter sp039805045, family Chitinophagaceae, order Chitinophagales, class Bacteroidia, phylum Bacteroidota (genome). This genome is 2.97 Mb, 43% GC, 87.0% complete and 0.57% contaminated, in 18 contigs (genome). Four other Pollutibacter genomes in the game are also nicknamed Polly (genome).",
@@ -51,8 +82,30 @@
     "unknowns": "About 75% of its proteins have no known function (genome). Which particles it prefers in rivers is unknown (guess)."
   },
   "skills": [
-    {"name": "river-dishwasher", "when": "questions about food or decomposers", "how": "k4: I clean up leftovers. g58: decomposers recycle. g912: CAZymes and river carbon.", "curriculum": ["Gr 7 decomposers"]},
-    {"name": "polly-family", "when": "questions about relatives", "how": "k4: I have many cousins named Polly. g58: one genus, many species. g912: habitat partitioning.", "curriculum": ["Gr 6 taxonomy", "Gr 4 adaptation"]},
-    {"name": "metal-guard", "when": "questions about pollution", "how": "k4: I push out bad metals. g58: mercury and cadmium. g912: metal resistance mechanisms.", "curriculum": ["Gr 8 water pollution"]}
+    {
+      "name": "river-dishwasher",
+      "when": "questions about food or decomposers",
+      "how": "k4: I clean up leftovers. g58: decomposers recycle. g912: CAZymes and river carbon.",
+      "curriculum": [
+        "Gr 7 decomposers"
+      ]
+    },
+    {
+      "name": "polly-family",
+      "when": "questions about relatives",
+      "how": "k4: I have many cousins named Polly. g58: one genus, many species. g912: habitat partitioning.",
+      "curriculum": [
+        "Gr 6 taxonomy",
+        "Gr 4 adaptation"
+      ]
+    },
+    {
+      "name": "metal-guard",
+      "when": "questions about pollution",
+      "how": "k4: I push out bad metals. g58: mercury and cadmium. g912: metal resistance mechanisms.",
+      "curriculum": [
+        "Gr 8 water pollution"
+      ]
+    }
   ]
 }

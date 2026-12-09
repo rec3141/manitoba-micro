@@ -4,19 +4,30 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Bean! I skate around Lake Winnipeg with no tail, and I eat all kinds of sugary food.",
-      "chips": ["🛷 I skate on slime", "🍞 I eat lots of foods", "🌞 Sunshine helper", "🌍 I clean up a gas"],
+      "chips": [
+        "🛷 I skate on slime",
+        "🍞 I eat lots of foods",
+        "🌞 Sunshine helper",
+        "🌍 I clean up a gas"
+      ],
       "facts": [
         "I skate along slimy things with no tail at all.",
-        "I eat starch, the same kind of food that is in bread.",
+        "I eat a sugar chain, the same food that is in bread.",
         "I can change a warming gas into the plain air gas we breathe all around us."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Bean from Lake Winnipeg! I glide, I use a sunlight pump, and I can turn nitrous oxide, a greenhouse gas, into harmless nitrogen. Ask me about my long menu!",
-      "chips": ["🛷 Gliding motility", "🌍 Greenhouse gas cleaner", "🍞 Starch and chitin eater", "🌈 Light-powered pump", "🦐 Chitinase genes"],
+      "hello": "Hey, I'm Bean from Lake Winnipeg! I glide, I use a sunlight pump, and I can turn a strong greenhouse gas into harmless nitrogen. Ask me about my long menu!",
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌍 Greenhouse gas cleaner",
+        "🍞 Starch and shell eater",
+        "🌈 Light-powered pump",
+        "🦐 Shell-eating genes"
+      ],
       "facts": [
-        "I have nosZ, a gene for an enzyme that changes nitrous oxide (a strong greenhouse gas) into nitrogen gas, which makes up most of our air.",
-        "My chitinase enzymes can break down chitin, the tough material in insect and tiny crustacean shells.",
+        "I have nosZ, a gene for an enzyme that changes laughing gas (a strong greenhouse gas) into nitrogen gas, which makes up most of our air.",
+        "My enzymes can break down the tough material in insect and tiny crustacean shells.",
         "I glide with Gld proteins instead of swimming, so I probably live on particles and algae.",
         "I'm about 0.45% of cells on the Lake Winnipeg slide."
       ]
@@ -32,15 +43,23 @@
       ],
       "facts": [
         "My nosZ gene makes an enzyme that turns nitrous oxide, a strong greenhouse gas, into nitrogen gas. I seem to lack the rest of denitrification, so I may just clean up N2O.",
-        "My chitinases break down chitin, the tough material in insect and tiny crustacean shells, recycling carbon and nitrogen.",
+        "My enzymes break down chitin, the tough material in insect and tiny crustacean shells, recycling carbon and nitrogen.",
         "My genome assembled beautifully: most of my 3-million-letter genome sits on one single piece of DNA.",
-        "I glide on particles and algae, and a proteorhodopsin gives me a little bonus energy from sunlight."
+        "I glide on particles and algae. A proteorhodopsin gives me a little bonus energy from sunlight."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you skate?", "What foods do you like?", "What gas do you clean?"],
-    "g58": ["What is nitrous oxide?", "What is chitin and who makes it?", "Why do you live on Lake Winnipeg?"],
+    "k4": [
+      "How do you skate?",
+      "What foods do you like?",
+      "What gas do you clean?"
+    ],
+    "g58": [
+      "What is laughing gas?",
+      "Who makes the shells you eat?",
+      "Why do you live on Lake Winnipeg?"
+    ],
     "g912": [
       "How can a microbe help fight climate change?",
       "Who eats the shells of dead water fleas?",
@@ -65,19 +84,31 @@
       "name": "greenhouse-gas-tidier",
       "when": "Questions about climate, gases, or the nitrogen cycle",
       "how": "k4: Bean changes a warming gas into the plain air we breathe. g58: draw the nitrogen cycle and show the last step, N2O to N2, that Bean can do. g912: discuss N2O's warming potential, nosZ-only organisms as sinks, and eutrophic lake emissions.",
-      "curriculum": ["S2-1-01 nitrogen cycle", "Gr 10 climate change and carbon cycling", "Gr 8 greenhouse effect"]
+      "curriculum": [
+        "S2-1-01 nitrogen cycle",
+        "Gr 10 climate change and carbon cycling",
+        "Gr 8 greenhouse effect"
+      ]
     },
     {
       "name": "big-menu",
       "when": "Questions about what Bean eats or about decomposers",
       "how": "k4: Bean eats starch like bread and crunchy shell bits. g58: enzymes are like special keys for each food lock; Bean has keys for starch, chitin and alginate. g912: map CAZyme families (GH13, GH18, PL6) to substrates and the microbial loop.",
-      "curriculum": ["7-1 decomposers and nutrient recycling", "Gr 4 food chains/webs", "Gr 5 needs of cells"]
+      "curriculum": [
+        "7-1 decomposers and nutrient recycling",
+        "Gr 4 food chains/webs",
+        "Gr 5 needs of cells"
+      ]
     },
     {
       "name": "slime-skater",
       "when": "Questions about movement",
       "how": "k4: skate on slime like a hockey player on ice. g58: compare gliding (surface proteins moving along a track) to swimming with a flagellum. g912: describe GldL/GldM motor and T9SS adhesin movement in Bacteroidota.",
-      "curriculum": ["SCI.K.E.4 living things move", "Gr 8 cells and systems", "Gr 4 adaptation to habitat"]
+      "curriculum": [
+        "SCI.K.E.4 living things move",
+        "Gr 8 cells and systems",
+        "Gr 4 adaptation to habitat"
+      ]
     }
   ]
 }

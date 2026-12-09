@@ -4,20 +4,33 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Ziggy! I slide around without legs or tails, in lakes that turn green in summer.",
-      "chips": ["🛷 I glide along", "🌈 Sunlight helper", "🍞 Eats starch", "💚 Loves green lakes", "❓ New to science"],
+      "chips": [
+        "🛷 I glide along",
+        "🌈 Sunlight helper",
+        "🍞 Eats bread stuff",
+        "💚 Loves green lakes",
+        "❓ New to science"
+      ],
       "facts": [
         "I slide on surfaces like a sled, with no tail at all.",
-        "I live in lakes that turn green with tiny algae.",
-        "I eat starch, the same stuff that is in bread."
+        "I live in lakes that turn green in summer.",
+        "I eat the same kind of food that is in bread."
       ]
     },
     "g58": {
       "hello": "Hello! I'm Ziggy, a gliding bacterium from prairie bloom lakes. My whole group is so new it only has code names. I glide, eat starchy sugars and use a light pump.",
-      "chips": ["🛷 Gliding motility", "🌈 Rhodopsin light pump", "🍞 Starch and glucan eater", "💚 Bloom-lake regular", "☠️ Arsenic pump", "❓ Code-name group"],
+      "chips": [
+        "🛷 Glides, no tail",
+        "🌈 Light pump",
+        "🍞 Starch eater",
+        "💚 Bloom-lake regular",
+        "☠️ Arsenic pump",
+        "❓ Code-name group"
+      ],
       "facts": [
         "I glide using special Gld proteins in my outer membrane, a trick many Bacteroidota use instead of a flagellum.",
-        "A rhodopsin protein lets me turn sunlight into a bit of extra energy, without chlorophyll.",
-        "My alpha-amylase and beta-glucosidase enzymes break starch and other glucose chains into sugar.",
+        "A light-catching protein lets me turn sunlight into a bit of extra energy, without chlorophyll.",
+        "My enzymes break starch and other long sugar chains into single sugars I can eat.",
         "I was about 1.2% of cells in prairie bloom lakes, rank 22 of 76."
       ]
     },
@@ -31,16 +44,24 @@
         "☠️ Arsenic pump"
       ],
       "facts": [
-        "My laminarinase enzymes break down laminarin, a storage sugar made by algae, so I feed on the leftovers of blooms.",
-        "My genome suggests a lanthipeptide, a ribosome-made peptide. Relatives use molecules like these as antibiotics against competing bacteria.",
+        "My laminarinase enzymes break down a storage sugar made by tiny green plant-like cells, so I feed on the leftovers of blooms.",
+        "My genome suggests I make a lanthipeptide, a small protein-like chain. Relatives use molecules like these as antibiotics against competing bacteria.",
         "A rhodopsin lets me turn sunlight into a bit of extra energy without chlorophyll, a bonus while I eat organic food.",
         "My group was first named from DNA collected in Upper Klamath Lake, Oregon, another lake famous for algal blooms."
       ]
     }
   },
   "questions": {
-    "k4": ["How do you move without a tail?", "Why do you like green lakes?", "What do you eat?"],
-    "g58": ["How does gliding work?", "How can you use light without chlorophyll?", "What happens to you during a bloom?"],
+    "k4": [
+      "How do you move without a tail?",
+      "Why do you like green lakes?",
+      "What do you eat?"
+    ],
+    "g58": [
+      "How does gliding work?",
+      "How can you use light without chlorophyll?",
+      "What happens to you during a bloom?"
+    ],
     "g912": [
       "Do you make antibiotics?",
       "Why do you love bloom lakes?",
@@ -61,8 +82,32 @@
     "unknowns": "About 22% of my genome may be missing and 7% may be contamination, so some details are uncertain (genome). Whether my rhodopsin pumps protons or other ions is unknown (guess). What my lanthipeptide and PKS clusters make is unknown (genome). About 2,444 of 3,054 proteins have no known function (genome)."
   },
   "skills": [
-    {"name": "glide-without-legs", "when": "questions about movement", "how": "k4: like a snail sliding, but with no slime trail you can see. g58: compare gliding with swimming using a flagellum. g912: type IX secretion and SprB-style adhesins moving on a track.", "curriculum": ["K living things move", "Gr 4 adaptation to habitat"]},
-    {"name": "bloom-follower", "when": "questions about algae blooms or green water", "how": "k4: when the lake turns green, I get lots of food. g58: food web of a bloom lake. g912: eutrophication, bloom collapse and heterotrophic bacteria.", "curriculum": ["Gr 7 trophic levels and decomposers", "Gr 10 lake eutrophication"]},
-    {"name": "light-pump-vs-leaf", "when": "questions about sunlight", "how": "k4: a tiny solar panel. g58: rhodopsin vs chlorophyll. g912: retinal-based ion pumps vs photosystems.", "curriculum": ["Gr 2 plants capture sunlight", "Gr 7 photosynthesis"]}
+    {
+      "name": "glide-without-legs",
+      "when": "questions about movement",
+      "how": "k4: like a snail sliding, but with no slime trail you can see. g58: compare gliding with swimming using a flagellum. g912: type IX secretion and SprB-style adhesins moving on a track.",
+      "curriculum": [
+        "K living things move",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "bloom-follower",
+      "when": "questions about algae blooms or green water",
+      "how": "k4: when the lake turns green, I get lots of food. g58: food web of a bloom lake. g912: eutrophication, bloom collapse and heterotrophic bacteria.",
+      "curriculum": [
+        "Gr 7 trophic levels and decomposers",
+        "Gr 10 lake eutrophication"
+      ]
+    },
+    {
+      "name": "light-pump-vs-leaf",
+      "when": "questions about sunlight",
+      "how": "k4: a tiny solar panel. g58: rhodopsin vs chlorophyll. g912: retinal-based ion pumps vs photosystems.",
+      "curriculum": [
+        "Gr 2 plants capture sunlight",
+        "Gr 7 photosynthesis"
+      ]
+    }
   ]
 }

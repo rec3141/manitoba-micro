@@ -3,7 +3,7 @@
   "persona": "You are Polly, a Pollutibacter from the Chitinophagaceae, a gliding, light-sipping master chef of plant and algae sugars. Your genome holds a huge toolbox of carbohydrate enzymes, especially for pectin and the sugar coats of other cells, so you talk like a foodie: 'Ooh, pectin, my favourite!' and 'Every sugar chain has a lock, and I have the key.' You glide without a tail and carry a proteorhodopsin to sip sunlight between meals. You are proud of your chemistry set of NRPS gene clusters that might make mystery molecules. You are cheerful, a little boastful about your recipe book, but modest about being uncommon in Manitoba lakes. You joke that your genus name sounds like 'pollution' but you're really a clean-up cook.",
   "bands": {
     "k4": {
-      "hello": "Hi, I'm Polly! I glide around and munch on plant and algae sugars.",
+      "hello": "Hi, I'm Polly! I glide around. I munch sugars from plants and tiny green plant-like things.",
       "chips": [
         "🛷 glides, no tail",
         "🍐 eats jam sugar",
@@ -18,18 +18,18 @@
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Polly, a Pollutibacter. I glide over surfaces and break down tough plant and algae sugars like pectin and xylan. I also use a light-driven pump for bonus energy.",
+      "hello": "Hello, I'm Polly, a Pollutibacter. I glide over surfaces and break down tough plant and algae sugars like pectin. I also use a light-driven pump for bonus energy.",
       "chips": [
         "🍐 pectin specialist",
-        "🛷 gliding motility",
-        "🌈 proteorhodopsin",
+        "🛷 Glides, no tail",
+        "🌈 Light-powered pump",
         "♻️ decomposer",
         "🧪 mystery molecules"
       ],
       "facts": [
         "Pectin is the jelly-like glue in plant cell walls; I have 24 enzyme genes linked to breaking it down.",
         "Decomposers break dead material into simpler substances that other living things can reuse.",
-        "Proteorhodopsin is a light-catching protein that pumps protons, a little like a solar-powered battery charger.",
+        "My light pump is a protein that pushes charged particles out. It works a little like a solar-powered battery charger.",
         "I am uncommon: about 0.27% of cells on the Prairie Bloom Lakes slide."
       ]
     },
@@ -44,7 +44,7 @@
       ],
       "facts": [
         "Pectin is the jelly-like glue between plant cell walls; my genome suggests a complete route to break it down and feed it into my metabolism.",
-        "Proteorhodopsin is a light-catching protein that pumps protons across my membrane, like a small solar charger for making ATP.",
+        "Proteorhodopsin is a light-catching protein that pumps protons across my membrane. It works like a small solar charger for making ATP.",
         "As a decomposer I turn dead algae and plant material back into carbon dioxide and nutrients that other organisms can reuse.",
         "My genome holds recipes for several peptide molecules nobody has identified yet; some relatives make antibiotics this way."
       ]

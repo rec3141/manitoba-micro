@@ -7,17 +7,17 @@
       "chips": ["🦐 lives in tiny shrimp", "🏠 sneaky houseguest", "🧲 grabs iron", "🍃 no swimming tail", "🏞️ Manitoba lakes"],
       "facts": [
         "My relatives live inside tiny shrimp-like animals in lakes.",
-        "I have fewer tools than most bacteria, because my host shares its food.",
+        "I have fewer tools than most tiny living things, because my host shares its food.",
         "I can make special grabbers to catch iron, which I need to live."
       ]
     },
     "g58": {
-      "hello": "Hello, I'm Aqqy, an Aquirickettsiella from Manitoba lakes. My relatives are intracellular bacteria: they live inside the cells of small crustaceans. My small genome shows I rely on a host for lots of things.",
-      "chips": ["🦐 lives inside crustaceans", "📉 small genome", "🧲 siderophore iron grab", "🧪 toxin-antitoxin pairs", "🏞️ Manitoba Lakes slide", "🍃 no flagellum"],
+      "hello": "Hello, I'm Aqqy, an Aquirickettsiella from Manitoba lakes. My relatives are bacteria that live inside the cells of small shrimp-like animals. My small genome shows I rely on a host for lots of things.",
+      "chips": ["🦐 lives inside crustaceans", "📉 small genome", "🧲 iron grabber", "🧪 toxin-antitoxin pairs", "🏞️ Manitoba Lakes slide", "🍃 no flagellum"],
       "facts": [
-        "My relatives are intracellular, meaning they live inside another organism's cells, here small crustaceans like amphipods.",
+        "My relatives live inside the cells of other living things, such as tiny shrimp-like animals.",
         "My genome is only about 1.5 million letters, about half the size of many free-living lake bacteria, because hosts supply many nutrients.",
-        "I carry genes for a siderophore, a molecule that grabs iron, which is scarce inside a host.",
+        "I carry genes for a molecule that grabs iron, which is scarce inside a host.",
         "I live in the Manitoba Lakes slide's water, which pools 41 lake samples; there I am about 0.5% of cells."
       ]
     },
@@ -40,7 +40,7 @@
   },
   "questions": {
     "k4": ["Where do you live?", "Are you a germ?", "Why do you need iron?"],
-    "g58": ["What does intracellular mean?", "Why is your genome so small?", "Which animals do you live in?"],
+    "g58": ["How do you live inside another cell?", "Why is your genome so small?", "Which animals do you live in?"],
     "g912": [
       "Do you make crustaceans sick?",
       "Why is iron so hard to get?",

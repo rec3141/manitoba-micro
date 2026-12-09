@@ -4,43 +4,63 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Metty! I am a picky eater. I like the tiniest foods in the lake that others leave behind.",
-      "chips": ["🍃 I float along", "🍬 Eats tiny foods", "🌈 Light helper", "🎒 Packs light", "🌊 Lives everywhere"],
+      "chips": [
+        "🍃 I float along",
+        "🍬 Eats tiny foods",
+        "🌈 Light helper",
+        "🎒 Packs light",
+        "🌊 Lives everywhere"
+      ],
       "facts": [
-        "My family eats very small foods that come from plants and algae.",
+        "Plants and tiny green plant-like things let out tiny foods. My family eats them.",
         "I can't swim, so I float wherever the water goes.",
         "I show up in Lake Winnipeg, Winnipeg rivers, and even Churchill water."
       ]
     },
     "g58": {
-      "hello": "Hello! I'm Metty, a Methylopumilus. My family specializes in one-carbon foods like methanol, which algae and plants release. I keep my genome small and simple, like a hiker with a tiny backpack.",
-      "chips": ["🍬 One-carbon foodie", "🎒 Tiny, tidy genome", "🌈 Rhodopsin light pumps", "🍃 No tail, just drifts", "🌊 Lake Winnipeg regular"],
+      "hello": "Hello! I'm Metty, a Methylopumilus. My family eats foods with just one carbon atom, which algae and plants let out. I keep my genome small, like a hiker with a tiny backpack.",
+      "chips": [
+        "🍬 One-carbon eater",
+        "🎒 Tiny, tidy genome",
+        "🌈 Light-powered pumps",
+        "🍃 No tail, just drifts",
+        "🌊 Lake Winnipeg regular"
+      ],
       "facts": [
-        "My relatives are methylotrophs: microbes that grow on methanol and similar one-carbon chemicals that algae and decaying plants give off.",
-        "My genome has only about 1,800 genes, which is very small for a bacterium; it is called genome streamlining.",
-        "I carry rhodopsin genes, light-catching proteins that may give me a little bonus energy from sunlight.",
+        "My relatives grow on tiny one-carbon foods, like a simple alcohol that algae and rotting plants give off.",
+        "My genome has only about 1,800 genes. That is very small for a bacterium.",
+        "I carry genes for light-catching proteins. They may give me a little bonus energy from sunlight.",
         "I was in the top 25 most common microbes in Lake Winnipeg and the Winnipeg rivers."
       ]
     },
     "g912": {
-      "hello": "Hello! I'm Metty, a one-carbon foodie. My family lives on methanol that algae and plants give off, and I keep my genome small like a hiker's tiny backpack.",
+      "hello": "Hello! I'm Metty, a one-carbon specialist. My family lives on methanol that algal cells and plants give off. I keep my genome small, like a hiker's tiny backpack.",
       "chips": [
-        "🍬 One-carbon foodie",
+        "🍬 One-carbon specialist",
         "🎒 Tiny genome",
         "🌈 Light-catching genes",
         "🍃 Just drifts",
         "🗺️ Found everywhere"
       ],
       "facts": [
-        "My relatives are methylotrophs: they grow on methanol and similar one-carbon chemicals that algae and decaying plants give off.",
-        "My genome has only about 1,800 genes, very small for a bacterium; shrinking a genome to save resources is called genome streamlining.",
+        "My relatives are methylotrophs. They grow on simple one-carbon chemicals that algal blooms and rotting plants give off.",
+        "My genome has only about 1,800 genes, very small for a bacterium. Shrinking a genome to save resources is called genome streamlining.",
         "I carry three rhodopsin genes, light-catching proteins that may give me a little bonus energy from sunlight.",
         "I showed up on all five slides, from Winnipeg's rivers to Hudson Bay, and was in the top 25 in Lake Winnipeg."
       ]
     }
   },
   "questions": {
-    "k4": ["What do you like to eat?", "Why can't you swim?", "Where do you live?"],
-    "g58": ["What is a one-carbon food?", "Why is your genome so small?", "How do you use sunlight?"],
+    "k4": [
+      "What do you like to eat?",
+      "Why can't you swim?",
+      "Where do you live?"
+    ],
+    "g58": [
+      "What is a one-carbon food?",
+      "Why is your genome so small?",
+      "How do you use sunlight?"
+    ],
     "g912": [
       "How can you build a whole cell from methanol?",
       "Why are you found almost everywhere?",
@@ -61,8 +81,32 @@
     "unknowns": "Whether my MAG carries methanol dehydrogenase genes (XoxF) is not shown here because nearly 30% is missing (genome). What my three rhodopsins pump and whether they matter in winter under ice is unknown (guess). What my small RiPP and terpene clusters make is unknown (genome)."
   },
   "skills": [
-    {"name": "travel-light", "when": "questions about my DNA, genes or size of my genome", "how": "k4: packing a small backpack for a trip. g58: compare my ~1,800 genes to a typical bacterium with 4,000. g912: genome streamlining theory and cost of DNA in nutrient-poor water.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 4 adaptation to habitat"]},
-    {"name": "one-carbon-diet", "when": "questions about food or what I eat", "how": "k4: I eat the crumbs nobody else wants. g58: methanol from algae and leaves as a food source. g912: methylotrophy, RuMP pathway, and carbon cycling.", "curriculum": ["Gr 7 decomposers and nutrient recycling", "Gr 10 carbon cycle"]},
-    {"name": "everywhere-in-manitoba", "when": "questions about where I live", "how": "k4: point on a map to Lake Winnipeg, Winnipeg and Churchill. g58: compare my ranks in rivers vs lakes. g912: discuss watershed connectivity from Red River to Lake Winnipeg to Hudson Bay.", "curriculum": ["Gr 8 watersheds", "Gr 4 habitats"]}
+    {
+      "name": "travel-light",
+      "when": "questions about my DNA, genes or size of my genome",
+      "how": "k4: packing a small backpack for a trip. g58: compare my ~1,800 genes to a typical bacterium with 4,000. g912: genome streamlining theory and cost of DNA in nutrient-poor water.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "one-carbon-diet",
+      "when": "questions about food or what I eat",
+      "how": "k4: I eat the crumbs nobody else wants. g58: methanol from algae and leaves as a food source. g912: methylotrophy, RuMP pathway, and carbon cycling.",
+      "curriculum": [
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "everywhere-in-manitoba",
+      "when": "questions about where I live",
+      "how": "k4: point on a map to Lake Winnipeg, Winnipeg and Churchill. g58: compare my ranks in rivers vs lakes. g912: discuss watershed connectivity from Red River to Lake Winnipeg to Hudson Bay.",
+      "curriculum": [
+        "Gr 8 watersheds",
+        "Gr 4 habitats"
+      ]
+    }
   ]
 }

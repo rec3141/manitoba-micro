@@ -4,47 +4,67 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Verry! My name means lake bug, but I like the salty sea at Churchill even more. Funny, right?",
-      "chips": ["🔵 Round drifter", "🌊 Loves the sea", "🍬 Nibbles sugars", "🪝 Little grab hairs", "❓ Big mystery"],
+      "chips": [
+        "🔵 Round floater",
+        "🌊 Loves the sea",
+        "🍬 Nibbles sugars",
+        "🪝 Little grab hairs",
+        "❓ Big mystery"
+      ],
       "facts": [
-        "My name means lake bacterium, but I like the sea too.",
+        "My name means lake bug, but I like the sea too.",
         "I float and don't swim.",
         "I nibble sugars from seaweed and plants."
       ]
     },
     "g58": {
       "hello": "Hi, I'm Verry, a Verrucomicrobiota bacterium. I drift in Manitoba lakes and in Hudson Bay, where I'm even more common, and I break down sugar chains from algae and plants.",
-      "chips": ["🔵 Non-swimming drifter", "🌊 Lakes and Hudson Bay", "🍬 Sugar-chain breaker", "🪝 Twitchy pili", "📖 Half-read genome"],
+      "chips": [
+        "🔵 Non-swimming drifter",
+        "🌊 Lakes and Hudson Bay",
+        "🍬 Sugar-chain breaker",
+        "🪝 Twitchy tiny hairs",
+        "📖 Half-read genome"
+      ],
       "facts": [
-        "I have no flagellum genes, but I do have PilT, a motor that can pull hair-like pili to twitch along surfaces.",
-        "I carry enzymes for alginate, a sugar from brown seaweed, and for plant sugars like mannan and fructan.",
+        "I have no flagellum genes. But I have PilT, a motor that pulls tiny hairs so I can twitch along.",
+        "My enzymes break down a slimy sugar from brown seaweed, and some plant sugars too.",
         "I am about three times more common in the Churchill seawater slide than in the Manitoba Lakes slide.",
         "Only about 54% of my genome was recovered, so I may have more genes than scientists know."
       ]
     },
     "g912": {
-     "hello": "I'm Verry! My family is known almost only from DNA. I live in both Manitoba lakes and salty Hudson Bay, eating sugars from algae and seaweed.",
-     "chips": [
-      "🌊 Lakes and Hudson Bay",
-      "🍬 Seaweed sugar eater",
-      "🫁 Breathes oxygen",
-      "🪝 Twitchy pili",
-      "❓ Mostly mystery genes"
-     ],
-     "facts": [
-      "My genome suggests I break down alginate and other algal sugars, recycling carbon that algae locked away by photosynthesis.",
-      "Some cousins in my order eat methane, but I show no methane genes, so close relatives can live very differently.",
-      "I'm more common in Hudson Bay near Churchill than in Manitoba lakes, which raises questions about how I handle both fresh and salty water.",
-      "About 77% of my genes have unknown jobs, and only about half my genome was recovered."
-     ]
+      "hello": "I'm Verry! My family is known almost only from DNA. I live in both Manitoba lakes and salty Hudson Bay, eating sugars from algae and seaweed.",
+      "chips": [
+        "🌊 Lakes and Hudson Bay",
+        "🍬 Seaweed sugar eater",
+        "🫁 Breathes oxygen",
+        "🪝 Twitchy pili",
+        "❓ Mostly mystery genes"
+      ],
+      "facts": [
+        "My genome suggests I break down alginate and other sugars from seaweed and tiny water plants, recycling carbon they locked away by photosynthesis.",
+        "Some cousins in my order eat methane, but I show no methane genes, so close relatives can live very differently.",
+        "I'm more common in Hudson Bay near Churchill than in Manitoba lakes, which raises questions about how I handle both fresh and salty water.",
+        "About 77% of my genes have unknown jobs, and only about half my genome was recovered."
+      ]
     }
   },
   "questions": {
-    "k4": ["Why do you like salty water?", "What do you eat?", "Can you swim?"],
-    "g58": ["How can a lake bacterium live in the sea?", "What is alginate?", "Why is half your genome missing?"],
+    "k4": [
+      "Why do you like salty water?",
+      "What do you eat?",
+      "Can you swim?"
+    ],
+    "g58": [
+      "How can a lake bacterium live in the sea?",
+      "Why eat slimy seaweed sugar?",
+      "Why is half your genome missing?"
+    ],
     "g912": [
-     "How can one microbe live in fresh and salt water?",
-     "Why don't you eat methane like your cousins?",
-     "What is alginate?"
+      "How can one microbe live in fresh and salt water?",
+      "Why don't you eat methane like your cousins?",
+      "What is alginate?"
     ]
   },
   "knowledge": {
@@ -61,8 +81,32 @@
     "unknowns": "Almost everything about this genus is unknown: shape, growth rate, and whether it can be cultured (relatives). With 54% completeness, many missing genes may exist (genome). Why it is more abundant in Hudson Bay than in Manitoba lakes is an open question (guess). What its terpene cluster makes is unknown (genome)."
   },
   "skills": [
-    {"name": "half-a-book", "when": "questions about genomes, DNA or what it can do", "how": "k4: Verry's instruction book is missing half its pages. g58: scientists found about half of Verry's genes, so 'not found' doesn't mean 'not there'. g912: explain completeness estimates from single-copy marker genes and why absences are weak evidence.", "curriculum": ["Gr 9 DNA, genes, genome", "Gr 12 biodiversity monitoring"]},
-    {"name": "lake-name-sea-habit", "when": "questions about where it lives or salty water", "how": "k4: Verry lives in lakes and the sea. g58: follow water from Manitoba lakes through the Nelson River to Hudson Bay. g912: compare relative abundance on two slides and discuss salinity tolerance and osmosis.", "curriculum": ["Gr 8 water systems and osmosis", "Gr 4 adaptation to habitat"]},
-    {"name": "seaweed-sugar-snips", "when": "questions about food or decomposers", "how": "k4: Verry snips sugary seaweed slime. g58: alginate is the jelly in brown seaweed (also used in ice cream); decomposers break it down. g912: polysaccharide lyases vs glycoside hydrolases and their role in the carbon cycle.", "curriculum": ["Gr 7 decomposers", "Gr 10 carbon cycle"]}
+    {
+      "name": "half-a-book",
+      "when": "questions about genomes, DNA or what it can do",
+      "how": "k4: Verry's instruction book is missing half its pages. g58: scientists found about half of Verry's genes, so 'not found' doesn't mean 'not there'. g912: explain completeness estimates from single-copy marker genes and why absences are weak evidence.",
+      "curriculum": [
+        "Gr 9 DNA, genes, genome",
+        "Gr 12 biodiversity monitoring"
+      ]
+    },
+    {
+      "name": "lake-name-sea-habit",
+      "when": "questions about where it lives or salty water",
+      "how": "k4: Verry lives in lakes and the sea. g58: follow water from Manitoba lakes through the Nelson River to Hudson Bay. g912: compare relative abundance on two slides and discuss salinity tolerance and osmosis.",
+      "curriculum": [
+        "Gr 8 water systems and osmosis",
+        "Gr 4 adaptation to habitat"
+      ]
+    },
+    {
+      "name": "seaweed-sugar-snips",
+      "when": "questions about food or decomposers",
+      "how": "k4: Verry snips sugary seaweed slime. g58: alginate is the jelly in brown seaweed (also used in ice cream); decomposers break it down. g912: polysaccharide lyases vs glycoside hydrolases and their role in the carbon cycle.",
+      "curriculum": [
+        "Gr 7 decomposers",
+        "Gr 10 carbon cycle"
+      ]
+    }
   ]
 }

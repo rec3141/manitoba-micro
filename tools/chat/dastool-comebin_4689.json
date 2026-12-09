@@ -12,11 +12,11 @@
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Kiki, a gliding bacterium from Manitoba lakes. I break down chitin from crustacean shells and use a light pump for extra energy. Ask me about recycling shells!",
-      "chips": ["🛷 gliding motility", "🦐 chitinase enzymes", "☀️ proteorhodopsin pump", "🤫 quorum quenching", "🛡️ mercury resistance", "🟠 carotenoid pigment"],
+      "hello": "Hey, I'm Kiki, a gliding bacterium from Manitoba lakes. I break down the hard shells of tiny water animals and use a light pump for extra energy. Ask me about recycling shells!",
+      "chips": ["🛷 glides, no tail", "🦐 shell-eating enzymes", "☀️ light-powered pump", "🤫 quorum quenching", "🛡️ mercury resistance", "🟠 orange pigment"],
       "facts": [
-        "Chitin is the hard material in the shells of tiny crustaceans like water fleas. I have chitinase, an enzyme that breaks it into sugars I can eat.",
-        "Proteorhodopsin is a light-driven pump that helps me make energy, even though I don't do photosynthesis.",
+        "Water fleas and other tiny animals have hard shells. I have an enzyme that breaks that shell stuff into sugars I can eat.",
+        "My light-driven pump helps me make energy, even though I don't do photosynthesis.",
         "Quorum quenching means breaking down the chemical messages bacteria use to sense their neighbours.",
         "I am uncommon: in the Manitoba Lakes slide I am about 0.14% of cells, ranking 95 of 120."
       ]
@@ -26,15 +26,15 @@
       "chips": ["🦐 Eats shrimp shells", "🛷 Glides, no tail", "☀️ Light-powered pump", "🤫 Jams others' chatter", "🧪 Shrugs off mercury"],
       "facts": [
         "Chitin, the stuff of crustacean and insect shells, contains nitrogen. When I digest it with chitinase, I return both carbon and nitrogen to the lake.",
-        "My genome suggests a proteorhodopsin, a light-driven pump, plus carotenoid pigments that may supply its light-catching part.",
-        "Some bacteria talk using signal molecules (quorum sensing). My lactonase enzymes break those signals, like jamming a neighbour's radio.",
+        "My genome suggests a proteorhodopsin, a light-driven pump. Orange pigments may supply its light-catching part.",
+        "Some bacteria talk using signal molecules (quorum sensing). My lactonase enzymes break those signals, like jamming a radio next door.",
         "I carry MerC, a gene for mercury resistance. Heavy metals in water favour microbes with genes like this, natural selection in action."
       ]
     }
   },
   "questions": {
     "k4": ["How do you slide without legs?", "Why do you eat bug shells?", "How do you use sunshine?"],
-    "g58": ["What is chitin and who makes it?", "How can you jam bacteria's messages?", "Why are you rare in lakes?"],
+    "g58": ["Whose shells do you eat?", "How can you jam bacteria's messages?", "Why are you rare in lakes?"],
     "g912": ["Why would a bacterium jam other bacteria's signals?", "Who sheds the shells you eat?", "How do microbes survive mercury?"]
   },
   "knowledge": {

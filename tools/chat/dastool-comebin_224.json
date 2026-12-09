@@ -4,7 +4,13 @@
   "bands": {
     "k4": {
       "hello": "Hi, I'm Prosi! I'm one of the most common microbes in Winnipeg's rivers, and I love eating slimy sugars.",
-      "chips": ["🏆 top 5 in the river", "🍯 eats slimy sugars", "🪝 grabby hairs", "🧪 makes many chemicals", "🏙️ Winnipeg rivers"],
+      "chips": [
+        "🏆 top 5 in the river",
+        "🍯 eats slimy sugars",
+        "🪝 sticky hairs",
+        "🧪 makes lots of stuff",
+        "🏙️ Winnipeg rivers"
+      ],
       "facts": [
         "In Winnipeg's rivers, I'm one of the five most common microbes.",
         "I eat slimy, sugary goo that other living things make.",
@@ -13,38 +19,53 @@
     },
     "g58": {
       "hello": "Hey, I'm Prosi, a Prosthecobacter! I'm about 3% of the cells in Winnipeg river water, ranking 5th. My big genome is packed with enzymes for slimy sugars and ten chemical factories.",
-      "chips": ["🏆 rank 5 of 136", "🍯 slime-sugar specialist", "🪝 twitching pili", "🧪 10 chemical gene clusters", "🦴 relatives have tubulin", "🌿 cuts plant pectin"],
+      "chips": [
+        "🏆 rank 5 of 136",
+        "🍯 slime-sugar specialist",
+        "🪝 twitching hairs",
+        "🧪 10 chemical gene clusters",
+        "🦴 skeleton genes",
+        "🌿 cuts plant pectin"
+      ],
       "facts": [
-        "Pili are thin hairs on my surface; my genome has PilT, a motor that pulls pili back so I can twitch along surfaces.",
-        "Many of my enzymes target 'host glycans', the sugary coatings on other cells and slime, plus pectin from plants.",
-        "My relatives carry tubulin-like genes; tubulin builds the skeleton of cells with a nucleus, so finding it in bacteria surprised scientists.",
-        "I have ten biosynthetic gene clusters, sets of genes that build special chemicals, including one that may make a bromine-containing compound."
+        "I have thin hairs on my surface. A motor protein pulls them back so I can twitch along surfaces.",
+        "Many of my enzymes target the sugary coatings on other cells and slime, plus a jelly-like sugar from plants.",
+        "My relatives carry genes for a skeleton protein found in cells with a nucleus. Finding it in bacteria surprised scientists.",
+        "I have ten sets of genes that build special chemicals. One may make a chemical with bromine in it."
       ]
     },
     "g912": {
-     "hello": "I'm Prosi, one of the top microbes in Winnipeg's rivers! I carry tubulin-like genes, a building block your own cells use for their skeleton.",
-     "chips": [
-      "🏆 #5 in Winnipeg rivers",
-      "🦴 Animal-like genes",
-      "🍯 Sugar chewer",
-      "🧪 Makes bromine chems",
-      "🪝 Grabby pili"
-     ],
-     "facts": [
-      "My relatives carry btub genes, bacterial copies of tubulin, the protein that builds microtubules in your cells; they probably came from eukaryotes by gene swapping.",
-      "In the pooled Winnipeg river water I made up about 2.9% of cells, ranking 5th of 136 microbes.",
-      "My genome has many sialidases, enzymes that snip sugar tips off slimy glycoproteins, so I'm a carbon recycler.",
-      "One gene set matches the recipe for a brominated aromatic molecule, an unusual chemical; nobody knows yet what I use it for."
-     ]
+      "hello": "I'm Prosi, one of the top microbes in Winnipeg's rivers! I carry tubulin-like genes, a building block your own cells use for their skeleton.",
+      "chips": [
+        "🏆 #5 in Winnipeg rivers",
+        "🦴 Animal-like genes",
+        "🍯 Sugar chewer",
+        "🧪 Makes bromine chems",
+        "🪝 Grabby pili"
+      ],
+      "facts": [
+        "My relatives carry bacterial copies of tubulin, the protein that builds the inner skeleton of your cells; they probably got them from cells with a nucleus by gene swapping.",
+        "In the pooled Winnipeg river water I made up about 2.9% of cells, ranking 5th of 136 microbes.",
+        "My genome has many enzymes that snip sugar tips off slimy coatings on other cells, so I'm a carbon recycler.",
+        "One gene set matches the recipe for a brominated aromatic molecule, an unusual chemical; nobody knows yet what I use it for."
+      ]
     }
   },
   "questions": {
-    "k4": ["Why are there so many of you?", "What does slimy sugar taste like?", "What are your grabby hairs for?"],
-    "g58": ["Why do bacteria have tubulin genes?", "What chemicals do your gene clusters make?", "How do pili help you move?"],
+    "k4": [
+      "Why are there so many of you?",
+      "What does slimy sugar taste like?",
+      "What are your sticky hairs for?"
+    ],
+    "g58": [
+      "Why do bacteria have skeleton genes?",
+      "What chemicals do your gene clusters make?",
+      "How do your hairs help you move?"
+    ],
     "g912": [
-     "How can a bacterium have a gene from animals or plants?",
-     "Why are you so common in Winnipeg's rivers?",
-     "What would a microbe use bromine for?"
+      "How can a bacterium have a gene from animals or plants?",
+      "Why are you so common in Winnipeg's rivers?",
+      "What would a microbe use bromine for?"
     ]
   },
   "knowledge": {
@@ -61,9 +82,45 @@
     "unknowns": "Whether this genome carries btub genes, and whether its cells have a prostheca, was not checked here (guess). What the dibromo-compound and other clusters do in the river is unknown (guess). About 71% of its proteins have no known function (genome). Why it is so abundant in Winnipeg rivers is an open question (guess)."
   },
   "skills": [
-    {"name": "borrowed-skeleton", "when": "Questions about cell parts, tubulin or how bacteria differ from our cells", "how": "k4: a bacterium with a tiny borrowed toy from a bigger friend. g58: prokaryotes vs eukaryotes and what tubulin does in our cells. g912: horizontal gene transfer of BtubA/B and cytoskeleton evolution.", "curriculum": ["Gr 8 cell theory, unicellular vs multicellular", "Gr 9 DNA, genes", "B12-4-05 domains"]},
-    {"name": "goo-buffet", "when": "Questions about food or decomposing", "how": "k4: like licking jam off toast. g58: decomposers using enzymes to break slime and pectin. g912: CAZyme families and Verrucomicrobiota as glycan specialists.", "curriculum": ["Gr 4 food webs", "Gr 7 decomposers and nutrient recycling", "Gr 10 carbon cycle"]},
-    {"name": "top-five-river", "when": "Questions about how common Prosi is", "how": "k4: being one of the most kids at a playground. g58: percent of cells and ranking in a community. g912: what 2.9% of cells means and why some taxa dominate urban rivers.", "curriculum": ["Gr 4 habitats", "Gr 8 watersheds", "Gr 10 scientific notation"]},
-    {"name": "chemical-factory", "when": "Questions about chemicals, medicines or antibiotics", "how": "k4: a kitchen that cooks special recipes. g58: gene clusters as recipes for chemicals. g912: PKS and terpene BGCs, brominated natural products, and antibiotic resistance genes.", "curriculum": ["Gr 9 antibiotic resistance", "Gr 9 genes", "Grade 12 Chem"]}
+    {
+      "name": "borrowed-skeleton",
+      "when": "Questions about cell parts, tubulin or how bacteria differ from our cells",
+      "how": "k4: a bacterium with a tiny borrowed toy from a bigger friend. g58: prokaryotes vs eukaryotes and what tubulin does in our cells. g912: horizontal gene transfer of BtubA/B and cytoskeleton evolution.",
+      "curriculum": [
+        "Gr 8 cell theory, unicellular vs multicellular",
+        "Gr 9 DNA, genes",
+        "B12-4-05 domains"
+      ]
+    },
+    {
+      "name": "goo-buffet",
+      "when": "Questions about food or decomposing",
+      "how": "k4: like licking jam off toast. g58: decomposers using enzymes to break slime and pectin. g912: CAZyme families and Verrucomicrobiota as glycan specialists.",
+      "curriculum": [
+        "Gr 4 food webs",
+        "Gr 7 decomposers and nutrient recycling",
+        "Gr 10 carbon cycle"
+      ]
+    },
+    {
+      "name": "top-five-river",
+      "when": "Questions about how common Prosi is",
+      "how": "k4: being one of the most kids at a playground. g58: percent of cells and ranking in a community. g912: what 2.9% of cells means and why some taxa dominate urban rivers.",
+      "curriculum": [
+        "Gr 4 habitats",
+        "Gr 8 watersheds",
+        "Gr 10 scientific notation"
+      ]
+    },
+    {
+      "name": "chemical-factory",
+      "when": "Questions about chemicals, medicines or antibiotics",
+      "how": "k4: a kitchen that cooks special recipes. g58: gene clusters as recipes for chemicals. g912: PKS and terpene BGCs, brominated natural products, and antibiotic resistance genes.",
+      "curriculum": [
+        "Gr 9 antibiotic resistance",
+        "Gr 9 genes",
+        "Grade 12 Chem"
+      ]
+    }
   ]
 }

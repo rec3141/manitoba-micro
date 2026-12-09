@@ -12,13 +12,13 @@
       ]
     },
     "g58": {
-      "hello": "A little bit of everything! I'm Perry, Pernthalerella communis. I swim, I eat food from the water, and I can catch sunlight with a purple-bacteria style light kit.",
-      "chips": ["🌀 Polar flagellum", "☀️ Bacteriochlorophyll", "🌱 RuBisCO genes", "🧪 Splits urea", "🏞️ Lakes + Winnipeg rivers", "🟠 Carotenoid pigments"],
+      "hello": "A little bit of everything! I'm Perry, a Pernthalerella. I swim, I eat food from the water, and I can catch sunlight with a purple-bacteria style light kit.",
+      "chips": ["🌀 Polar flagellum", "☀️ Light-catching pigment", "🌱 RuBisCO genes", "🧪 Splits urea", "🏞️ Lakes + Winnipeg rivers", "🟠 Orange pigments"],
       "facts": [
         "I swim with a flagellum, a whip-like tail that spins like a propeller.",
-        "I carry genes for bacteriochlorophyll, a light-catching pigment different from the chlorophyll in plants, and it does not release oxygen.",
+        "I carry genes for a light-catching pigment that differs from plant chlorophyll. It does not release oxygen.",
         "I have RuBisCO, the same carbon-fixing enzyme plants use, so I might turn some CO2 into food.",
-        "I have urease, an enzyme that splits urea (a waste in animal urine) into ammonia that I can use as nitrogen."
+        "I have an enzyme that splits urea, a waste in animal pee, into nitrogen I can use."
       ]
     },
     "g912": {
@@ -27,7 +27,7 @@
       "facts": [
         "My genome suggests bacteriochlorophyll, a light-catching pigment that makes energy without releasing oxygen, unlike plant photosynthesis.",
         "I carry RuBisCO, the same enzyme plants use in the Calvin cycle, so I might fix some CO2 as well as eat organic carbon.",
-        "My urease splits urea into ammonia and CO2, recycling nitrogen, a nutrient that can feed algae blooms.",
+        "My genome suggests a protein that splits urea into ammonia and CO2. That recycles nitrogen, a nutrient that can feed algae blooms.",
         "My orange carotenoid pigments likely protect my light-catching machinery from damage."
       ]
     }

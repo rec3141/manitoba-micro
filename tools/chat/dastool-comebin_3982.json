@@ -8,28 +8,28 @@
         "☀️ two sunshine tools",
         "🟡 golden colour",
         "🍃 floats along",
-        "🎒 no extra genes",
+        "🎒 no extra parts",
         "🏞️ many Manitoba lakes"
       ],
       "facts": [
         "I have two different tools that catch sunlight.",
         "I live in lots of lakes, from the south to far up north.",
-        "I keep only the genes I really need, like a tidy backpack."
+        "I keep only the parts I really need, like a neat backpack."
       ]
     },
     "g58": {
-      "hello": "Hey, I'm Pip, a common lake actinobacterium. I have two kinds of light-catching proteins and a golden pigment. I'm a top-20 microbe in Manitoba lakes. Ask me why tiny genomes win!",
+      "hello": "Hey, I'm Pip, one of the most common bacteria in lakes. I have two kinds of light-catching proteins and a golden pigment. I'm a top-20 microbe in Manitoba lakes. Ask me why tiny genomes win!",
       "chips": [
-        "☀️ actinorhodopsin pump",
-        "💡 heliorhodopsin sensor?",
-        "🟡 carotenoid pigment",
+        "☀️ light-powered pump",
+        "💡 mystery light sensor",
+        "🟡 golden pigment",
         "🎒 streamlined genome",
         "🏞️ rank 16 of 120 in lakes",
         "🍞 eats starch-like sugars"
       ],
       "facts": [
-        "Actinorhodopsin is a protein that uses light to pump particles across my membrane, giving me extra energy without photosynthesis.",
-        "Heliorhodopsin is a different light-catching protein discovered in 2018. Scientists still aren't sure what it does.",
+        "My light pump is a protein that uses light to pump particles across my membrane, giving me extra energy without photosynthesis.",
+        "My other light-catching protein is a kind discovered in 2018. Scientists still aren't sure what it does.",
         "My genome is streamlined, meaning small with few spare genes. That saves energy and helps me thrive where nutrients are scarce.",
         "In the Manitoba Lakes slide I make up about 0.8% of cells, ranking 16 of 120 microbes."
       ]
@@ -45,8 +45,8 @@
       ],
       "facts": [
         "My genome is streamlined, a small genome with few spare genes. Copying less DNA saves energy, a winning strategy where nutrients are scarce.",
-        "I carry actinorhodopsin, which pumps protons with light, and heliorhodopsin, a mystery light protein discovered only in 2018.",
-        "My genome suggests a golden carotenoid pigment, which may also supply the retinal my rhodopsins need to catch light.",
+        "I carry actinorhodopsin, which pumps protons with light. I also have a mystery light protein of a kind discovered only in 2018.",
+        "My genome suggests a golden carotenoid pigment. It may also supply the light-catching part my two light proteins need.",
         "I rank 16th of 120 microbes in Manitoba lakes but near last in Winnipeg's muddy rivers, so I seem to prefer clear lake water."
       ]
     }
@@ -58,7 +58,7 @@
       "Which lakes do you like?"
     ],
     "g58": [
-      "What's the difference between your two rhodopsins?",
+      "How are your two light proteins different?",
       "Why is a small genome helpful?",
       "Why are you rare in rivers?"
     ],

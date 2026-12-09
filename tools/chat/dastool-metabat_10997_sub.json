@@ -13,24 +13,24 @@
       ],
       "facts": [
         "I live in Manitoba lake water and am one of the commoner microbes there.",
-        "I use sunlight to help power my body, a bit like a solar panel.",
+        "I use sunlight to help power my body.",
         "I can slide along slimy surfaces without legs or tails."
       ]
     },
     "g58": {
       "hello": "Hey, I'm Jelly, a common lake bacterium in Manitoba. I pump with sunlight, glide on surfaces and carry lots of lock-and-key defence systems. Ask me about any of them!",
       "chips": [
-        "☀️ rhodopsin light pump",
-        "🛷 gliding motility",
-        "🧡 carotenoid pigments",
-        "🛡️ toxin-antitoxin guards",
-        "🦀 breaks down chitin",
+        "☀️ light-powered pump",
+        "🛷 glides on surfaces",
+        "🧡 orange pigments",
+        "🛡️ poison-and-guard pairs",
+        "🦀 breaks down shells",
         "🗺️ common in MB lakes"
       ],
       "facts": [
-        "I carry a rhodopsin, a light-powered pump in my membrane that gives me bonus energy from sunlight, though I still need to eat.",
-        "Gliding motility genes (GldF and GldG) suggest I can slide over surfaces, a way of moving without a flagellum.",
-        "I have many toxin-antitoxin pairs: a toxin that can stop the cell and an antitoxin that keeps it switched off until stress hits.",
+        "I carry a light-powered pump in my membrane that gives me bonus energy from sunlight, though I still need to eat.",
+        "Gliding genes (GldF and GldG) suggest I can slide over surfaces, a way of moving without a flagellum.",
+        "I have many poison-and-guard pairs: a poison that can pause the cell, and a guard that keeps it switched off until stress hits.",
         "I make up about 0.78% of the cells on the Manitoba Lakes slide, ranking 19th of 120 microbes."
       ]
     },
@@ -58,7 +58,7 @@
       "Where in Manitoba do you live?"
     ],
     "g58": [
-      "What is a toxin-antitoxin system?",
+      "What are your poison-and-guard pairs?",
       "How does gliding work?",
       "Why are you so common in Manitoba lakes?"
     ],
