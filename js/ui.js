@@ -22,13 +22,12 @@
       D.taxa[id] = base ? Object.assign({}, base, e, e.ownText ? {} : { facts: base.facts }) : e;
     }
     D.samples = MM_REAL.samples; // the hand-made demo slides in data.js are no longer shown
-    // mixture slides: every slide's drop (or every freshwater / saltwater slide's) mixed in equal parts,
-    // cut like the real slides to the commonest microbes that make up 95% of the cells (at most 900 kinds)
+    // mixture slides: every slide's drop (or every freshwater / saltwater slide's) mixed in equal parts, keeping every
+    // microbe from those slides (no second cut: All Waters holds every microbe in the game)
     const mixOf = (list, extra) => {
       const mix = {};
       for (const sm of list) { const tot = Object.values(sm.mix).reduce((a, b) => a + b, 0); for (const [id, v] of Object.entries(sm.mix)) mix[id] = (mix[id] || 0) + v / tot / list.length; }
-      const ids = Object.keys(mix).sort((a, b) => mix[b] - mix[a]), keep = {}; let acc = 0;
-      for (const id of ids) { if (acc >= 0.95 || Object.keys(keep).length >= 900) break; keep[id] = mix[id]; acc += mix[id]; }
+      const keep = {}; Object.keys(mix).sort((a, b) => mix[b] - mix[a]).forEach(id => { keep[id] = mix[id]; });
       const sites = list.flatMap(sm => sm.sites || []), nS = list.reduce((a, sm) => a + (sm.nSamples || 0), 0);
       return Object.assign({ mixture: true, nSamples: nS, sites, mix: keep, habitats: {}, projects: {} }, extra({ n: list.length, nS, kinds: Object.keys(keep).length }));
     };
