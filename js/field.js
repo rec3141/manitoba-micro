@@ -95,6 +95,28 @@
     const v = F.view(), w = Math.max(0, Math.min(SIZE, v.x1) - Math.max(0, v.x0)), h = Math.max(0, Math.min(SIZE, v.y1) - Math.max(0, v.y0));
     return Math.round(w * h / (SIZE * SIZE) * F.W.n);
   };
+  // Cells to draw for a range of tiles: those living there and, while the layout-switch animation runs, those
+  // flying out of it (their new home is elsewhere), so the view empties and fills smoothly instead of blinking.
+  let visBuf = new Uint32Array(0);
+  function visible(W, tx0, tx1, ty0, ty1) {
+    if (visBuf.length < W.n) visBuf = new Uint32Array(W.n);
+    let n = 0;
+    for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+      const tile = ty * NT + tx;
+      for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) visBuf[n++] = i;
+    }
+    const A = W.anim;
+    if (A && A.oStart && performance.now() - A.t0 < A.dur)
+      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
+        const tile = ty * NT + tx;
+        for (let j = A.oStart[tile], e = A.oStart[tile + 1]; j < e; j++) {
+          const i = A.oIdx[j], dx = Math.min(NT - 1, Math.floor(W.x[i] / TILE)), dy = Math.min(NT - 1, Math.floor(W.y[i] / TILE));
+          if (dx >= tx0 && dx <= tx1 && dy >= ty0 && dy <= ty1) continue; // already listed under its new tile
+          visBuf[n++] = i;
+        }
+      }
+    return { buf: visBuf, n };
+  }
   function tileRange(v, m) {
     return [Math.max(0, Math.floor((v.x0 - m) / TILE)), Math.min(NT - 1, Math.floor((v.x1 + m) / TILE)),
             Math.max(0, Math.floor((v.y0 - m) / TILE)), Math.min(NT - 1, Math.floor((v.y1 + m) / TILE))];
@@ -252,9 +274,8 @@
       const paths = W.taxa.map(() => new Path2D());
       const sizes = W.taxa.map(T => Math.max(1, Math.min(5, T.len * s * (T.morph === 'colony' || T.morph === 'filament' ? 0.4 : 0.7))));
       const [tx0, tx1, ty0, ty1] = tileRange(v, MARGIN);
-      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
-        const tile = ty * NT + tx;
-        for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+      { const V = visible(W, tx0, tx1, ty0, ty1);
+        for (let q = 0, i; q < V.n; q++) { i = V.buf[q];
           World.pos(W, i, F.t, tmp);
           const k = W.tax[i], d = sizes[k], X = sx(tmp.x), Y = sy(tmp.y);
           if (X < -d || Y < -d || X > Wc + d || Y > Hc + d) continue;
@@ -275,9 +296,8 @@
       const sizes = W.taxa.map(T => Math.max(1, Math.min(5, Math.round(T.len * sd * (T.morph === 'colony' || T.morph === 'filament' ? 0.5 : 1)))));
       const packed = W.taxa.map(T => { const [r, g, b] = World.hexRgb(T.color); return (255 << 24 | b << 16 | g << 8 | r) >>> 0; });
       const [tx0, tx1, ty0, ty1] = tileRange(v, 0);
-      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
-        const tile = ty * NT + tx;
-        for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+      { const V = visible(W, tx0, tx1, ty0, ty1);
+        for (let q = 0, i; q < V.n; q++) { i = V.buf[q];
           let wx = W.x[i], wy = W.y[i];
           if (live) { World.pos(W, i, F.t, tmp); wx = tmp.x; wy = tmp.y; }
           else if (A && ap < 1) { const e = World.animEase(W, i, ap); wx = A.fx[i] + (wx - A.fx[i]) * e; wy = A.fy[i] + (wy - A.fy[i]) * e; } // layout switch: glide home to home
@@ -307,9 +327,8 @@
       ctx.fill();
     }
     for (let pass = 0; pass < 2; pass++)
-      for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) {
-        const tile = ty * NT + tx;
-        for (let i = W.tileStart[tile], e = W.tileStart[tile + 1]; i < e; i++) {
+      { const V = visible(W, tx0, tx1, ty0, ty1);
+        for (let q = 0, i; q < V.n; q++) { i = V.buf[q];
           const T = W.taxa[W.tax[i]];
           if ((T.move === 'hitch') !== (pass === 1)) continue;
           World.pos(W, i, t, tmp);

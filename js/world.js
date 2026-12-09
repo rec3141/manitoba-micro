@@ -270,7 +270,13 @@
       if (!L.length) { fx[j] = W.x[j]; fy[j] = W.y[j]; continue; }
       const i = L[used[W.tax[j]]++ % L.length]; fx[j] = oldW.x[i]; fy[j] = oldW.y[i]; // its old home spot
     }
-    W.anim = { fx, fy, t0: performance.now(), dur, oldTree: oldW.tree || null };
+    // index the new cells by the tile they start from, so the renderer can draw the ones leaving the view too
+    const ot = new Uint32Array(W.n), oStart = new Uint32Array(NT * NT + 1), oIdx = new Uint32Array(W.n);
+    for (let j = 0; j < W.n; j++) { ot[j] = Math.min(NT - 1, Math.max(0, Math.floor(fy[j] / TILE))) * NT + Math.min(NT - 1, Math.max(0, Math.floor(fx[j] / TILE))); oStart[ot[j] + 1]++; }
+    for (let k = 0; k < NT * NT; k++) oStart[k + 1] += oStart[k];
+    const fill = oStart.slice(0, NT * NT);
+    for (let j = 0; j < W.n; j++) oIdx[fill[ot[j]]++] = j;
+    W.anim = { fx, fy, oStart, oIdx, t0: performance.now(), dur, oldTree: oldW.tree || null };
   }
   function move(W, i, t, out) {
     const T = W.taxa[W.tax[i]], p0 = W.ph[i];
