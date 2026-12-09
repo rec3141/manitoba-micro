@@ -171,7 +171,13 @@
   ['pointerdown', 'wheel'].forEach(ev => $('field').addEventListener(ev, () => { camMoved = true; }, { passive: true }));
   function findOne(k, select) {
     camMoved = true;
-    const ex = W.examples[k]; if (!ex.length) return;
+    let ex = W.examples[k]; if (!ex.length) return;
+    if (W.phylo) { // on a tree, show one in its wedge at the rim, not one of its cells along the branches
+      const C = W.phylo.C, inRing = i => { const q = World.pos(W, i, F.t, {}); return Math.hypot(q.x - C, q.y - C) >= W.phylo.R0; };
+      let ring = ex.filter(inRing);
+      if (!ring.length) for (let i = 0; i < W.n && ring.length < 16; i++) if (W.tax[i] === k && inRing(i)) ring.push(i);
+      if (ring.length) ex = ring;
+    }
     const i = ex[Math.floor(Math.random() * ex.length)], p = World.pos(W, i, F.t, {});
     const T = W.taxa[k], mag = Math.max(1200, 27000 / T.len);
     F.flyTo(p.x, p.y, F.sForMag(mag)); F.hint = i; F.hintUntil = performance.now() + 6000;
