@@ -287,9 +287,15 @@
     if (loading[T.mag]) return; loading[T.mag] = 1;
     const s = document.createElement('script'); s.src = `js/mags/${encodeURIComponent(T.mag)}.js`; s.onload = cb; document.head.appendChild(s);
   }
+  // which sorting views each level gets: the trees are not shown at Basic, the GTDB tree only at Professional
+  function layoutFor(lay, b) {
+    if (lay === 'gtdb' && (b !== 'pro' || !window.MM_GTDB_TREE)) lay = 'phylo';
+    if (lay === 'phylo' && b === 'k4') lay = 'tree';
+    return lay;
+  }
   function setBand(b) {
     band = b; store.set('band', b); $('bandName').textContent = BANDS[b];
-    if (World.LAYOUT === 'gtdb' && b !== 'pro') { store.set('layout', 'phylo'); setLayout('phylo'); } // the GTDB tree is for Professional only
+    const fit = layoutFor(World.LAYOUT, b); if (fit !== World.LAYOUT) { store.set('layout', fit); setLayout(fit); }
     if (cardCell >= 0) openCard(cardCell);
   }
 
@@ -606,7 +612,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       sel.value = mv; $('intro').showModal(); };
     // 🧩 cycles: the mixed-up drop → taxonomy map (boxes) → tree of life by rank → GTDB tree → back
     const treeUI = () => { const on = World.LAYOUT !== 'mix'; $('treeBtn').classList.toggle('on', on); $('treeBtn').setAttribute('aria-pressed', on); };
-    $('treeBtn').onclick = () => { const lay = { mix: 'tree', tree: 'phylo', phylo: window.MM_GTDB_TREE && band === 'pro' ? 'gtdb' : 'mix', gtdb: 'mix' }[World.LAYOUT] || 'mix'; store.set('layout', lay); setLayout(lay); treeUI();
+    $('treeBtn').onclick = () => { const next = { mix: 'tree', tree: 'phylo', phylo: 'gtdb', gtdb: 'mix' }; let lay = next[World.LAYOUT] || 'mix'; while (layoutFor(lay, band) !== lay) lay = next[lay]; store.set('layout', lay); setLayout(lay); treeUI();
       if (lay === 'phylo' || lay === 'gtdb') F.flyTo(World.SIZE / 2, World.SIZE / 2, Math.min(innerWidth, innerHeight) * 0.9 / 6200); // the whole tree
       toast({ tree: '🧩 Taxonomy map: microbes sorted into boxes by family', phylo: '🌳 Tree of life by rank: each branch holds a mix of every microbe beyond it', gtdb: '🧬 The GTDB tree: branch lengths show how different the genomes are', mix: '🔬 Back to the mixed-up drop' }[lay]); };
     const saveSettings = () => { store.set('orKey', $('orKey').value.trim()); store.set('orModel', $('orModel').value.trim() || DEFAULT_MODEL); store.set('orWeb', $('orWeb').checked); };
@@ -619,7 +625,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     // deep link: #slide=group-c&mag=1000&x=10000&y=10000
     const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
     World.LAYOUT = ['tree', 'mix', 'phylo', 'gtdb'].includes(h.layout) ? h.layout : store.get('layout', 'mix'); // #layout=tree: taxonomy map, #layout=phylo: tree of life, #layout=gtdb: GTDB tree
-    if (World.LAYOUT === 'gtdb' && (BANDS[h.band] ? h.band : band) !== 'pro') World.LAYOUT = 'phylo'; // GTDB tree: Professional only
+    World.LAYOUT = layoutFor(World.LAYOUT, BANDS[h.band] ? h.band : band); // views this level doesn't get fall back
     treeUI();
     if (h.size === 'real') World.CARTOON = 1; else if (+h.size > 0) World.CARTOON = +h.size; // #size=real or #size=2
     const want = h.slide || store.get('sample', D.samples[0].id);
