@@ -1018,5 +1018,2165 @@
  "dastool-vamb_782_sub": {
   "new": "Cosmo",
   "old": "Nib"
+ },
+ "sea-binette_011": {
+  "new": "Wesa",
+  "old": "Polly"
+ },
+ "sea-binette_020": {
+  "new": "Milu",
+  "old": "Colly"
+ },
+ "sea-binette_021": {
+  "new": "Zano",
+  "old": "Pebble"
+ },
+ "sea-binette_022": {
+  "new": "Buwu",
+  "old": "Nori"
+ },
+ "sea-binette_023": {
+  "new": "Koha",
+  "old": "Marry"
+ },
+ "sea-binette_024": {
+  "new": "Gebe",
+  "old": "Assy"
+ },
+ "sea-binette_025": {
+  "new": "Biwi",
+  "old": "Sprout"
+ },
+ "sea-binette_026": {
+  "new": "Pavi",
+  "old": "Bean"
+ },
+ "sea-binette_027": {
+  "new": "Nogo",
+  "old": "Aqqy"
+ },
+ "sea-binette_028": {
+  "new": "Suku",
+  "old": "Fizz"
+ },
+ "sea-binette_029": {
+  "new": "Boki",
+  "old": "Glaci"
+ },
+ "sea-binette_030": {
+  "new": "Lute",
+  "old": "Polly"
+ },
+ "sea-binette_032": {
+  "new": "Teza",
+  "old": "Aqqy"
+ },
+ "sea-binette_036": {
+  "new": "Fenu",
+  "old": "Occy"
+ },
+ "sea-binette_037": {
+  "new": "Rafa",
+  "old": "Momo"
+ },
+ "sea-binette_038": {
+  "new": "Kude",
+  "old": "Tuli"
+ },
+ "sea-binette_040": {
+  "new": "Wada",
+  "old": "Aqqy"
+ },
+ "sea-binette_041": {
+  "new": "Kuda",
+  "old": "Zuzu"
+ },
+ "sea-binette_043": {
+  "new": "Pevo",
+  "old": "Polly"
+ },
+ "sea-binette_044": {
+  "new": "Temi",
+  "old": "Kiki"
+ },
+ "sea-binette_045": {
+  "new": "Jahi",
+  "old": "Urry"
+ },
+ "sea-binette_046": {
+  "new": "Dote",
+  "old": "Tuli"
+ },
+ "sea-binette_048": {
+  "new": "Nilo",
+  "old": "Ally"
+ },
+ "sea-binette_049": {
+  "new": "Teha",
+  "old": "Njori"
+ },
+ "sea-binette_051": {
+  "new": "Wure",
+  "old": "Bloop"
+ },
+ "sea-binette_053": {
+  "new": "Bewi",
+  "old": "Arry"
+ },
+ "sea-binette_055": {
+  "new": "Wisi",
+  "old": "Zuzu"
+ },
+ "sea-binette_057": {
+  "new": "Kiro",
+  "old": "Shewi"
+ },
+ "sea-binette_058": {
+  "new": "Kadu",
+  "old": "Ziggy"
+ },
+ "sea-binette_060": {
+  "new": "Rofa",
+  "old": "Cyccy"
+ },
+ "sea-binette_061": {
+  "new": "Weru",
+  "old": "Momo"
+ },
+ "sea-binette_063": {
+  "new": "Tego",
+  "old": "Colly"
+ },
+ "sea-binette_064": {
+  "new": "Zudo",
+  "old": "Croci"
+ },
+ "sea-binette_065": {
+  "new": "Refi",
+  "old": "Tuli"
+ },
+ "sea-binette_066": {
+  "new": "Riju",
+  "old": "Dot"
+ },
+ "sea-binette_068": {
+  "new": "Piko",
+  "old": "Polly"
+ },
+ "sea-binette_069": {
+  "new": "Gabe",
+  "old": "Wisp"
+ },
+ "sea-binette_072": {
+  "new": "Wasa",
+  "old": "Nib"
+ },
+ "sea-binette_073": {
+  "new": "Feno",
+  "old": "Sprout"
+ },
+ "sea-binette_076": {
+  "new": "Mefa",
+  "old": "Shewi"
+ },
+ "sea-binette_079": {
+  "new": "Dabu",
+  "old": "Marry"
+ },
+ "sea-binette_080": {
+  "new": "Dite",
+  "old": "Plani"
+ },
+ "sea-binette_081": {
+  "new": "Tami",
+  "old": "Flavi"
+ },
+ "sea-binette_086": {
+  "new": "Puwo",
+  "old": "Parry"
+ },
+ "sea-binette_087": {
+  "new": "Joto",
+  "old": "Bloop"
+ },
+ "sea-binette_088": {
+  "new": "Lewo",
+  "old": "Pelly"
+ },
+ "sea-binette_089": {
+  "new": "Dita",
+  "old": "Occy"
+ },
+ "sea-binette_091": {
+  "new": "Lika",
+  "old": "Boba"
+ },
+ "sea-binette_094": {
+  "new": "Naga",
+  "old": "Aqqy"
+ },
+ "sea-binette_095": {
+  "new": "Fevi",
+  "old": "Marry"
+ },
+ "sea-binette_096": {
+  "new": "Feso",
+  "old": "Colly"
+ },
+ "sea-binette_099": {
+  "new": "Paku",
+  "old": "Kiki"
+ },
+ "sea-binette_100": {
+  "new": "Kobo",
+  "old": "Yooni"
+ },
+ "sea-binette_1004": {
+  "new": "Fepi",
+  "old": "Polly"
+ },
+ "sea-binette_102": {
+  "new": "Mofe",
+  "old": "Nib"
+ },
+ "sea-binette_103": {
+  "new": "Maki",
+  "old": "Kiki"
+ },
+ "sea-binette_107": {
+  "new": "Wuno",
+  "old": "Occy"
+ },
+ "sea-binette_108": {
+  "new": "Hure",
+  "old": "Kiki"
+ },
+ "sea-binette_109": {
+  "new": "Rilu",
+  "old": "Nib"
+ },
+ "sea-binette_111": {
+  "new": "Pivi",
+  "old": "Mochi"
+ },
+ "sea-binette_112": {
+  "new": "Jehe",
+  "old": "Wisp"
+ },
+ "sea-binette_115": {
+  "new": "Nogi",
+  "old": "Psyci"
+ },
+ "sea-binette_116": {
+  "new": "Zari",
+  "old": "Nib"
+ },
+ "sea-binette_118": {
+  "new": "Seka",
+  "old": "Pebble"
+ },
+ "sea-binette_119": {
+  "new": "Zoni",
+  "old": "Zuzu"
+ },
+ "sea-binette_121": {
+  "new": "Jahe",
+  "old": "Nib"
+ },
+ "sea-binette_122": {
+  "new": "Feta",
+  "old": "Pip"
+ },
+ "sea-binette_125": {
+  "new": "Fepa",
+  "old": "Zuzu"
+ },
+ "sea-binette_126": {
+  "new": "Peku",
+  "old": "Fizz"
+ },
+ "sea-binette_128": {
+  "new": "Juri",
+  "old": "Polly"
+ },
+ "sea-binette_129": {
+  "new": "Goju",
+  "old": "Tuli"
+ },
+ "sea-binette_130": {
+  "new": "Tama",
+  "old": "Lumi"
+ },
+ "sea-binette_131": {
+  "new": "Saki",
+  "old": "Zuzu"
+ },
+ "sea-binette_132": {
+  "new": "Rifi",
+  "old": "Sappy"
+ },
+ "sea-binette_134": {
+  "new": "Tire",
+  "old": "Njori"
+ },
+ "sea-binette_136": {
+  "new": "Kogo",
+  "old": "Coggy"
+ },
+ "sea-binette_137": {
+  "new": "Tisu",
+  "old": "Boba"
+ },
+ "sea-binette_140": {
+  "new": "Hisi",
+  "old": "Nib"
+ },
+ "sea-binette_141": {
+  "new": "Diho",
+  "old": "Sprout"
+ },
+ "sea-binette_142": {
+  "new": "Bomi",
+  "old": "Ponny"
+ },
+ "sea-binette_143": {
+  "new": "Suje",
+  "old": "Sully"
+ },
+ "sea-binette_144": {
+  "new": "Funi",
+  "old": "Lutty"
+ },
+ "sea-binette_145": {
+  "new": "Mufu",
+  "old": "Pebble"
+ },
+ "sea-binette_147": {
+  "new": "Nage",
+  "old": "Mochi"
+ },
+ "sea-binette_149": {
+  "new": "Tidu",
+  "old": "Boba"
+ },
+ "sea-binette_150": {
+  "new": "Tora",
+  "old": "Zuzu"
+ },
+ "sea-binette_152": {
+  "new": "Rofi",
+  "old": "Tiko"
+ },
+ "sea-binette_155": {
+  "new": "Hida",
+  "old": "Sprout"
+ },
+ "sea-binette_157": {
+  "new": "Miza",
+  "old": "Tuli"
+ },
+ "sea-binette_158": {
+  "new": "Jihe",
+  "old": "Parry"
+ },
+ "sea-binette_159": {
+  "new": "Dati",
+  "old": "Lenny"
+ },
+ "sea-binette_160": {
+  "new": "Roza",
+  "old": "Porry"
+ },
+ "sea-binette_161": {
+  "new": "Lake",
+  "old": "Bean"
+ },
+ "sea-binette_162": {
+  "new": "Suji",
+  "old": "Kiki"
+ },
+ "sea-binette_165": {
+  "new": "Faso",
+  "old": "Parry"
+ },
+ "sea-binette_166": {
+  "new": "Dutu",
+  "old": "Taro"
+ },
+ "sea-binette_167": {
+  "new": "Kasu",
+  "old": "Zuzu"
+ },
+ "sea-binette_168": {
+  "new": "Hama",
+  "old": "Dot"
+ },
+ "sea-binette_170": {
+  "new": "Buva",
+  "old": "Fizz"
+ },
+ "sea-binette_173": {
+  "new": "Diti",
+  "old": "Wisp"
+ },
+ "sea-binette_174": {
+  "new": "Vino",
+  "old": "Jelly"
+ },
+ "sea-binette_176": {
+  "new": "Nolu",
+  "old": "Sprout"
+ },
+ "sea-binette_178": {
+  "new": "Jihi",
+  "old": "Zuzu"
+ },
+ "sea-binette_179": {
+  "new": "Nufe",
+  "old": "Ponny"
+ },
+ "sea-binette_180": {
+  "new": "Maro",
+  "old": "Boba"
+ },
+ "sea-binette_182": {
+  "new": "Fido",
+  "old": "Dot"
+ },
+ "sea-binette_183": {
+  "new": "Sike",
+  "old": "Ally"
+ },
+ "sea-binette_184": {
+  "new": "Romo",
+  "old": "Tiko"
+ },
+ "sea-binette_185": {
+  "new": "Tero",
+  "old": "Momo"
+ },
+ "sea-binette_187": {
+  "new": "Viri",
+  "old": "Lumi"
+ },
+ "sea-binette_188": {
+  "new": "Rapu",
+  "old": "Laccy"
+ },
+ "sea-binette_189": {
+  "new": "Jito",
+  "old": "Arry"
+ },
+ "sea-binette_190": {
+  "new": "Rofu",
+  "old": "Marry"
+ },
+ "sea-binette_193": {
+  "new": "Miro",
+  "old": "Lumi"
+ },
+ "sea-binette_194": {
+  "new": "Bowa",
+  "old": "Ziggy"
+ },
+ "sea-binette_195": {
+  "new": "Supa",
+  "old": "Tuli"
+ },
+ "sea-binette_197": {
+  "new": "Tiri",
+  "old": "Sprout"
+ },
+ "sea-binette_198": {
+  "new": "Tori",
+  "old": "Pseudi"
+ },
+ "sea-binette_199": {
+  "new": "Vobo",
+  "old": "Rubby"
+ },
+ "sea-binette_200": {
+  "new": "Kimi",
+  "old": "Tiko"
+ },
+ "sea-binette_203": {
+  "new": "Mima",
+  "old": "Taro"
+ },
+ "sea-binette_204": {
+  "new": "Rolu",
+  "old": "Assy"
+ },
+ "sea-binette_206": {
+  "new": "Sute",
+  "old": "Njori"
+ },
+ "sea-binette_207": {
+  "new": "Bowi",
+  "old": "Peppy"
+ },
+ "sea-binette_209": {
+  "new": "Luri",
+  "old": "Aqqy"
+ },
+ "sea-binette_210": {
+  "new": "Gabi",
+  "old": "Boba"
+ },
+ "sea-binette_212": {
+  "new": "Nuzo",
+  "old": "Dot"
+ },
+ "sea-binette_213": {
+  "new": "Getu",
+  "old": "Occy"
+ },
+ "sea-binette_216": {
+  "new": "Wusu",
+  "old": "Aqqy"
+ },
+ "sea-binette_217": {
+  "new": "Bovu",
+  "old": "Psyci"
+ },
+ "sea-binette_218": {
+  "new": "Nega",
+  "old": "Sprout"
+ },
+ "sea-binette_220": {
+  "new": "Rozo",
+  "old": "Yooni"
+ },
+ "sea-binette_221": {
+  "new": "Jeha",
+  "old": "Aurry"
+ },
+ "sea-binette_222": {
+  "new": "Liwo",
+  "old": "Fueri"
+ },
+ "sea-binette_223": {
+  "new": "Waru",
+  "old": "Tiko"
+ },
+ "sea-binette_224": {
+  "new": "Finu",
+  "old": "Peppy"
+ },
+ "sea-binette_225": {
+  "new": "Heda",
+  "old": "Dot"
+ },
+ "sea-binette_226": {
+  "new": "Regu",
+  "old": "Polly"
+ },
+ "sea-binette_227": {
+  "new": "Dibu",
+  "old": "Metty"
+ },
+ "sea-binette_228": {
+  "new": "Tema",
+  "old": "Nori"
+ },
+ "sea-binette_229": {
+  "new": "Teju",
+  "old": "Njori"
+ },
+ "sea-binette_230": {
+  "new": "Piku",
+  "old": "Peppy"
+ },
+ "sea-binette_232": {
+  "new": "Zako",
+  "old": "Tuli"
+ },
+ "sea-binette_233": {
+  "new": "Goma",
+  "old": "Patty"
+ },
+ "sea-binette_235": {
+  "new": "Gobe",
+  "old": "Zuzu"
+ },
+ "sea-binette_236": {
+  "new": "Gaba",
+  "old": "Ally"
+ },
+ "sea-binette_238": {
+  "new": "Tabo",
+  "old": "Coggy"
+ },
+ "sea-binette_239": {
+  "new": "Siju",
+  "old": "Tuli"
+ },
+ "sea-binette_242": {
+  "new": "Ramo",
+  "old": "Tiko"
+ },
+ "sea-binette_243": {
+  "new": "Fete",
+  "old": "Pseudi"
+ },
+ "sea-binette_244": {
+  "new": "Leki",
+  "old": "Nib"
+ },
+ "sea-binette_247": {
+  "new": "Magu",
+  "old": "Hoefi"
+ },
+ "sea-binette_249": {
+  "new": "Haro",
+  "old": "Patty"
+ },
+ "sea-binette_250": {
+  "new": "Ribo",
+  "old": "Sully"
+ },
+ "sea-binette_253": {
+  "new": "Johe",
+  "old": "Litty"
+ },
+ "sea-binette_254": {
+  "new": "Hede",
+  "old": "Occy"
+ },
+ "sea-binette_255": {
+  "new": "Boma",
+  "old": "Taro"
+ },
+ "sea-binette_256": {
+  "new": "Puka",
+  "old": "Hyppy"
+ },
+ "sea-binette_257": {
+  "new": "Goki",
+  "old": "Sully"
+ },
+ "sea-binette_258": {
+  "new": "Nomi",
+  "old": "Pip"
+ },
+ "sea-binette_260": {
+  "new": "Zata",
+  "old": "Ally"
+ },
+ "sea-binette_261": {
+  "new": "Kiha",
+  "old": "Sully"
+ },
+ "sea-binette_262": {
+  "new": "Mupi",
+  "old": "Taro"
+ },
+ "sea-binette_263": {
+  "new": "Koza",
+  "old": "Marry"
+ },
+ "sea-binette_264": {
+  "new": "Zoro",
+  "old": "Tuli"
+ },
+ "sea-binette_265": {
+  "new": "Vipi",
+  "old": "Boba"
+ },
+ "sea-binette_266": {
+  "new": "Kosa",
+  "old": "Dokky"
+ },
+ "sea-binette_268": {
+  "new": "Funa",
+  "old": "Rhodi"
+ },
+ "sea-binette_269": {
+  "new": "Povo",
+  "old": "Pebble"
+ },
+ "sea-binette_270": {
+  "new": "Fodo",
+  "old": "Assy"
+ },
+ "sea-binette_273": {
+  "new": "Maza",
+  "old": "Dot"
+ },
+ "sea-binette_274": {
+  "new": "Jato",
+  "old": "Sully"
+ },
+ "sea-binette_276": {
+  "new": "Wisa",
+  "old": "Pebble"
+ },
+ "sea-binette_277": {
+  "new": "Rigo",
+  "old": "Zuzu"
+ },
+ "sea-binette_278": {
+  "new": "Gibi",
+  "old": "Aqqy"
+ },
+ "sea-binette_279": {
+  "new": "Kusi",
+  "old": "Marry"
+ },
+ "sea-binette_280": {
+  "new": "Nepe",
+  "old": "Ally"
+ },
+ "sea-binette_281": {
+  "new": "Tadu",
+  "old": "Momo"
+ },
+ "sea-binette_282": {
+  "new": "Liki",
+  "old": "Ully"
+ },
+ "sea-binette_283": {
+  "new": "Noro",
+  "old": "Pebble"
+ },
+ "sea-binette_285": {
+  "new": "Pife",
+  "old": "Pseudi"
+ },
+ "sea-binette_286": {
+  "new": "Boro",
+  "old": "Bloop"
+ },
+ "sea-binette_287": {
+  "new": "Husu",
+  "old": "Sprout"
+ },
+ "sea-binette_288": {
+  "new": "Wura",
+  "old": "Lumi"
+ },
+ "sea-binette_290": {
+  "new": "Juvi",
+  "old": "Bean"
+ },
+ "sea-binette_291": {
+  "new": "Tago",
+  "old": "Pip"
+ },
+ "sea-binette_292": {
+  "new": "Bewe",
+  "old": "Photi"
+ },
+ "sea-binette_293": {
+  "new": "Lupi",
+  "old": "Sprout"
+ },
+ "sea-binette_294": {
+  "new": "Repu",
+  "old": "Pseudi"
+ },
+ "sea-binette_295": {
+  "new": "Jusu",
+  "old": "Momo"
+ },
+ "sea-binette_296": {
+  "new": "Gobo",
+  "old": "Marry"
+ },
+ "sea-binette_298": {
+  "new": "Daho",
+  "old": "Gimmy"
+ },
+ "sea-binette_299": {
+  "new": "Tira",
+  "old": "Dot"
+ },
+ "sea-binette_303": {
+  "new": "Mepu",
+  "old": "Nib"
+ },
+ "sea-binette_304": {
+  "new": "Noma",
+  "old": "Mochi"
+ },
+ "sea-binette_306": {
+  "new": "Vuhe",
+  "old": "Dokky"
+ },
+ "sea-binette_307": {
+  "new": "Nefu",
+  "old": "Zuzu"
+ },
+ "sea-binette_308": {
+  "new": "Nugu",
+  "old": "Bloop"
+ },
+ "sea-binette_309": {
+  "new": "Sufe",
+  "old": "Assy"
+ },
+ "sea-binette_311": {
+  "new": "Dota",
+  "old": "Verry"
+ },
+ "sea-binette_314": {
+  "new": "Bawi",
+  "old": "Pip"
+ },
+ "sea-binette_316": {
+  "new": "Juta",
+  "old": "Litty"
+ },
+ "sea-binette_317": {
+  "new": "Bogo",
+  "old": "Marry"
+ },
+ "sea-binette_319": {
+  "new": "Goba",
+  "old": "Pebble"
+ },
+ "sea-binette_320": {
+  "new": "Laka",
+  "old": "Colly"
+ },
+ "sea-binette_321": {
+  "new": "Luta",
+  "old": "Sprout"
+ },
+ "sea-binette_324": {
+  "new": "Sika",
+  "old": "Zuzu"
+ },
+ "sea-binette_325": {
+  "new": "Leka",
+  "old": "Lumi"
+ },
+ "sea-binette_328": {
+  "new": "Data",
+  "old": "Marry"
+ },
+ "sea-binette_329": {
+  "new": "Tino",
+  "old": "Marry"
+ },
+ "sea-binette_331": {
+  "new": "Wosi",
+  "old": "Lumi"
+ },
+ "sea-binette_332": {
+  "new": "Dube",
+  "old": "Bubbles"
+ },
+ "sea-binette_333": {
+  "new": "Loki",
+  "old": "Mochi"
+ },
+ "sea-binette_334": {
+  "new": "Boha",
+  "old": "Fonny"
+ },
+ "sea-binette_336": {
+  "new": "Kiza",
+  "old": "Bean"
+ },
+ "sea-binette_339": {
+  "new": "Vebo",
+  "old": "Sully"
+ },
+ "sea-binette_340": {
+  "new": "Fado",
+  "old": "Kiki"
+ },
+ "sea-binette_341": {
+  "new": "Tera",
+  "old": "Henny"
+ },
+ "sea-binette_342": {
+  "new": "Zani",
+  "old": "Urry"
+ },
+ "sea-binette_343": {
+  "new": "Hade",
+  "old": "Bean"
+ },
+ "sea-binette_346": {
+  "new": "Rafi",
+  "old": "Marry"
+ },
+ "sea-binette_347": {
+  "new": "Vahu",
+  "old": "Dokky"
+ },
+ "sea-binette_349": {
+  "new": "Zone",
+  "old": "Pip"
+ },
+ "sea-binette_354": {
+  "new": "Zini",
+  "old": "Sprout"
+ },
+ "sea-binette_355": {
+  "new": "Numo",
+  "old": "Psyci"
+ },
+ "sea-binette_356": {
+  "new": "Hese",
+  "old": "Arry"
+ },
+ "sea-binette_357": {
+  "new": "Feri",
+  "old": "Sully"
+ },
+ "sea-binette_359": {
+  "new": "Ruga",
+  "old": "Fizz"
+ },
+ "sea-binette_360": {
+  "new": "Joha",
+  "old": "Plani"
+ },
+ "sea-binette_362": {
+  "new": "Telu",
+  "old": "Dot"
+ },
+ "sea-binette_363": {
+  "new": "Suko",
+  "old": "Ammy"
+ },
+ "sea-binette_364": {
+  "new": "Hami",
+  "old": "Nori"
+ },
+ "sea-binette_365": {
+  "new": "Zafe",
+  "old": "Pseudi"
+ },
+ "sea-binette_367": {
+  "new": "Zene",
+  "old": "Pebble"
+ },
+ "sea-binette_368": {
+  "new": "Luko",
+  "old": "Assy"
+ },
+ "sea-binette_370": {
+  "new": "Deta",
+  "old": "Tiko"
+ },
+ "sea-binette_371": {
+  "new": "Taju",
+  "old": "Momo"
+ },
+ "sea-binette_374": {
+  "new": "Zona",
+  "old": "Nano"
+ },
+ "sea-binette_376": {
+  "new": "Seki",
+  "old": "Aqqy"
+ },
+ "sea-binette_377": {
+  "new": "Paja",
+  "old": "Kiki"
+ },
+ "sea-binette_378": {
+  "new": "Pije",
+  "old": "Taro"
+ },
+ "sea-binette_380": {
+  "new": "Hasa",
+  "old": "Pelly"
+ },
+ "sea-binette_381": {
+  "new": "Hidi",
+  "old": "Lutty"
+ },
+ "sea-binette_383": {
+  "new": "Noza",
+  "old": "Nib"
+ },
+ "sea-binette_384": {
+  "new": "Mabo",
+  "old": "Polly"
+ },
+ "sea-binette_385": {
+  "new": "Foso",
+  "old": "Illy"
+ },
+ "sea-binette_386": {
+  "new": "Kora",
+  "old": "Pebble"
+ },
+ "sea-binette_387": {
+  "new": "Kare",
+  "old": "Puff"
+ },
+ "sea-binette_388": {
+  "new": "Hide",
+  "old": "Bloop"
+ },
+ "sea-binette_389": {
+  "new": "Juhu",
+  "old": "Sprout"
+ },
+ "sea-binette_391": {
+  "new": "Vipa",
+  "old": "Aqqy"
+ },
+ "sea-binette_392": {
+  "new": "Loka",
+  "old": "Rhodi"
+ },
+ "sea-binette_393": {
+  "new": "Rugi",
+  "old": "Zuzu"
+ },
+ "sea-binette_394": {
+  "new": "Tere",
+  "old": "Tuli"
+ },
+ "sea-binette_395": {
+  "new": "Taza",
+  "old": "Bean"
+ },
+ "sea-binette_397": {
+  "new": "Lawo",
+  "old": "Nib"
+ },
+ "sea-binette_399": {
+  "new": "Biwe",
+  "old": "Arry"
+ },
+ "sea-binette_402": {
+  "new": "Mozo",
+  "old": "Psyci"
+ },
+ "sea-binette_403": {
+  "new": "Roju",
+  "old": "Bubbles"
+ },
+ "sea-binette_404": {
+  "new": "Fanu",
+  "old": "Peppy"
+ },
+ "sea-binette_405": {
+  "new": "Miki",
+  "old": "Nib"
+ },
+ "sea-binette_408": {
+  "new": "Woda",
+  "old": "Nori"
+ },
+ "sea-binette_409": {
+  "new": "Rige",
+  "old": "Yooni"
+ },
+ "sea-binette_411": {
+  "new": "Guti",
+  "old": "Bloop"
+ },
+ "sea-binette_412": {
+  "new": "Kusa",
+  "old": "Pip"
+ },
+ "sea-binette_413": {
+  "new": "Soki",
+  "old": "Parry"
+ },
+ "sea-binette_414": {
+  "new": "Negi",
+  "old": "Ally"
+ },
+ "sea-binette_417": {
+  "new": "Siki",
+  "old": "Aurry"
+ },
+ "sea-binette_418": {
+  "new": "Wudi",
+  "old": "Plani"
+ },
+ "sea-binette_419": {
+  "new": "Paji",
+  "old": "Occy"
+ },
+ "sea-binette_420": {
+  "new": "Soke",
+  "old": "Coggy"
+ },
+ "sea-binette_421": {
+  "new": "Hode",
+  "old": "Polly"
+ },
+ "sea-binette_422": {
+  "new": "Suno",
+  "old": "Puff"
+ },
+ "sea-binette_423": {
+  "new": "Luku",
+  "old": "Pebble"
+ },
+ "sea-binette_424": {
+  "new": "Rima",
+  "old": "Bean"
+ },
+ "sea-binette_426": {
+  "new": "Like",
+  "old": "Bloop"
+ },
+ "sea-binette_427": {
+  "new": "Pipa",
+  "old": "Sprout"
+ },
+ "sea-binette_428": {
+  "new": "Hedi",
+  "old": "Pebble"
+ },
+ "sea-binette_429": {
+  "new": "Mofa",
+  "old": "Cyccy"
+ },
+ "sea-binette_430": {
+  "new": "Kibo",
+  "old": "Boba"
+ },
+ "sea-binette_431": {
+  "new": "Vato",
+  "old": "Nano"
+ },
+ "sea-binette_435": {
+  "new": "Hasi",
+  "old": "Fizz"
+ },
+ "sea-binette_436": {
+  "new": "Vita",
+  "old": "Polly"
+ },
+ "sea-binette_438": {
+  "new": "Dubi",
+  "old": "Flavi"
+ },
+ "sea-binette_442": {
+  "new": "Romi",
+  "old": "Lumi"
+ },
+ "sea-binette_443": {
+  "new": "Mugi",
+  "old": "Zuzu"
+ },
+ "sea-binette_445": {
+  "new": "Pija",
+  "old": "Parry"
+ },
+ "sea-binette_446": {
+  "new": "Razo",
+  "old": "Kiki"
+ },
+ "sea-binette_448": {
+  "new": "Puju",
+  "old": "Puff"
+ },
+ "sea-binette_449": {
+  "new": "Pita",
+  "old": "Sully"
+ },
+ "sea-binette_450": {
+  "new": "Luja",
+  "old": "Sneati"
+ },
+ "sea-binette_451": {
+  "new": "Vuha",
+  "old": "Miccy"
+ },
+ "sea-binette_452": {
+  "new": "Hudu",
+  "old": "Marry"
+ },
+ "sea-binette_454": {
+  "new": "Mogu",
+  "old": "Mochi"
+ },
+ "sea-binette_456": {
+  "new": "Tusi",
+  "old": "Litty"
+ },
+ "sea-binette_457": {
+  "new": "Doho",
+  "old": "Plani"
+ },
+ "sea-binette_459": {
+  "new": "Riha",
+  "old": "Peppy"
+ },
+ "sea-binette_460": {
+  "new": "Noju",
+  "old": "Parry"
+ },
+ "sea-binette_461": {
+  "new": "Nobo",
+  "old": "Taro"
+ },
+ "sea-binette_462": {
+  "new": "Luvi",
+  "old": "Polly"
+ },
+ "sea-binette_463": {
+  "new": "Kera",
+  "old": "Occy"
+ },
+ "sea-binette_469": {
+  "new": "Jaha",
+  "old": "Bubbles"
+ },
+ "sea-binette_470": {
+  "new": "Kolu",
+  "old": "Polly"
+ },
+ "sea-binette_471": {
+  "new": "Mulo",
+  "old": "Njori"
+ },
+ "sea-binette_476": {
+  "new": "Hiru",
+  "old": "Seddy"
+ },
+ "sea-binette_478": {
+  "new": "Keno",
+  "old": "Pelly"
+ },
+ "sea-binette_480": {
+  "new": "Taha",
+  "old": "Pelly"
+ },
+ "sea-binette_482": {
+  "new": "Riki",
+  "old": "Marry"
+ },
+ "sea-binette_483": {
+  "new": "Zine",
+  "old": "Pseudi"
+ },
+ "sea-binette_485": {
+  "new": "Poje",
+  "old": "Ammy"
+ },
+ "sea-binette_489": {
+  "new": "Memo",
+  "old": "Marry"
+ },
+ "sea-binette_493": {
+  "new": "Hodi",
+  "old": "Marry"
+ },
+ "sea-binette_499": {
+  "new": "Mapu",
+  "old": "Tuli"
+ },
+ "sea-binette_501": {
+  "new": "Tosu",
+  "old": "Sprout"
+ },
+ "sea-binette_503": {
+  "new": "Talu",
+  "old": "Pseudi"
+ },
+ "sea-binette_505": {
+  "new": "Nipa",
+  "old": "Taro"
+ },
+ "sea-binette_507": {
+  "new": "Hise",
+  "old": "Polly"
+ },
+ "sea-binette_510": {
+  "new": "Detu",
+  "old": "Puff"
+ },
+ "sea-binette_511": {
+  "new": "Tuda",
+  "old": "Yooni"
+ },
+ "sea-binette_512": {
+  "new": "Mafi",
+  "old": "Aqqy"
+ },
+ "sea-binette_514": {
+  "new": "Golu",
+  "old": "Pseudi"
+ },
+ "sea-binette_515": {
+  "new": "Hada",
+  "old": "Kiki"
+ },
+ "sea-binette_516": {
+  "new": "Kedu",
+  "old": "Ziggy"
+ },
+ "sea-binette_519": {
+  "new": "Hesi",
+  "old": "Parry"
+ },
+ "sea-binette_521": {
+  "new": "Widi",
+  "old": "Coggy"
+ },
+ "sea-binette_536": {
+  "new": "Bewa",
+  "old": "Porry"
+ },
+ "sea-binette_537": {
+  "new": "Puki",
+  "old": "Dot"
+ },
+ "sea-binette_538": {
+  "new": "Bawe",
+  "old": "Polly"
+ },
+ "sea-binette_539": {
+  "new": "Furo",
+  "old": "Lumi"
+ },
+ "sea-binette_541": {
+  "new": "Migu",
+  "old": "Photi"
+ },
+ "sea-binette_542": {
+  "new": "Suvo",
+  "old": "Dot"
+ },
+ "sea-binette_546": {
+  "new": "Wese",
+  "old": "Zuzu"
+ },
+ "sea-binette_547": {
+  "new": "Lowo",
+  "old": "Pebble"
+ },
+ "sea-binette_549": {
+  "new": "Jupa",
+  "old": "Parry"
+ },
+ "sea-binette_550": {
+  "new": "Mafa",
+  "old": "Nano"
+ },
+ "sea-binette_553": {
+  "new": "Biko",
+  "old": "Psyci"
+ },
+ "sea-binette_556": {
+  "new": "Rizo",
+  "old": "Rhodi"
+ },
+ "sea-binette_558": {
+  "new": "Siwo",
+  "old": "Lumi"
+ },
+ "sea-binette_559": {
+  "new": "Wosa",
+  "old": "Puff"
+ },
+ "sea-binette_560": {
+  "new": "Seju",
+  "old": "Kiki"
+ },
+ "sea-binette_565": {
+  "new": "Hoda",
+  "old": "Flavi"
+ },
+ "sea-binette_566": {
+  "new": "Muge",
+  "old": "Momo"
+ },
+ "sea-binette_567": {
+  "new": "Bivu",
+  "old": "Glaci"
+ },
+ "sea-binette_568": {
+  "new": "Johi",
+  "old": "Boba"
+ },
+ "sea-binette_569": {
+  "new": "Bowe",
+  "old": "Arry"
+ },
+ "sea-binette_570": {
+  "new": "Teki",
+  "old": "Plani"
+ },
+ "sea-binette_573": {
+  "new": "Bevu",
+  "old": "Nori"
+ },
+ "sea-binette_575": {
+  "new": "Jehi",
+  "old": "Bloop"
+ },
+ "sea-binette_580": {
+  "new": "Nufa",
+  "old": "Polly"
+ },
+ "sea-binette_583": {
+  "new": "Miha",
+  "old": "Perry"
+ },
+ "sea-binette_584": {
+  "new": "Nelo",
+  "old": "Assy"
+ },
+ "sea-binette_589": {
+  "new": "Weda",
+  "old": "Bean"
+ },
+ "sea-binette_590": {
+  "new": "Zunu",
+  "old": "Yooni"
+ },
+ "sea-binette_592": {
+  "new": "Ragu",
+  "old": "Tiko"
+ },
+ "sea-binette_594": {
+  "new": "Kiju",
+  "old": "Colly"
+ },
+ "sea-binette_598": {
+  "new": "Geba",
+  "old": "Polly"
+ },
+ "sea-binette_602": {
+  "new": "Zena",
+  "old": "Tiko"
+ },
+ "sea-binette_603": {
+  "new": "Zero",
+  "old": "Marry"
+ },
+ "sea-binette_616": {
+  "new": "Deti",
+  "old": "Nori"
+ },
+ "sea-binette_618": {
+  "new": "Dete",
+  "old": "Jelly"
+ },
+ "sea-binette_622": {
+  "new": "Zapa",
+  "old": "Pseudi"
+ },
+ "sea-binette_626": {
+  "new": "Peji",
+  "old": "Shewi"
+ },
+ "sea-binette_627": {
+  "new": "Nalo",
+  "old": "Nib"
+ },
+ "sea-binette_632": {
+  "new": "Maju",
+  "old": "Aqqy"
+ },
+ "sea-binette_637": {
+  "new": "Kilu",
+  "old": "Polly"
+ },
+ "sea-binette_638": {
+  "new": "Miju",
+  "old": "Nib"
+ },
+ "sea-binette_639": {
+  "new": "Goha",
+  "old": "Pelly"
+ },
+ "sea-binette_640": {
+  "new": "Fonu",
+  "old": "Tiko"
+ },
+ "sea-binette_642": {
+  "new": "Hadi",
+  "old": "Puff"
+ },
+ "sea-binette_646": {
+  "new": "Bako",
+  "old": "Fonny"
+ },
+ "sea-binette_649": {
+  "new": "Nape",
+  "old": "Puff"
+ },
+ "sea-binette_650": {
+  "new": "Tude",
+  "old": "Ziggy"
+ },
+ "sea-binette_652": {
+  "new": "Bawa",
+  "old": "Bloop"
+ },
+ "sea-binette_653": {
+  "new": "Nepi",
+  "old": "Pukky"
+ },
+ "sea-binette_657": {
+  "new": "Vuhu",
+  "old": "Taro"
+ },
+ "sea-binette_658": {
+  "new": "Koro",
+  "old": "Psyci"
+ },
+ "sea-binette_663": {
+  "new": "Suja",
+  "old": "Nori"
+ },
+ "sea-binette_668": {
+  "new": "Wise",
+  "old": "Lenny"
+ },
+ "sea-binette_670": {
+  "new": "Remo",
+  "old": "Syn"
+ },
+ "sea-binette_681": {
+  "new": "Buvi",
+  "old": "Marry"
+ },
+ "sea-binette_683": {
+  "new": "Tebo",
+  "old": "Yooni"
+ },
+ "sea-binette_684": {
+  "new": "Poji",
+  "old": "Nib"
+ },
+ "sea-binette_685": {
+  "new": "Nufi",
+  "old": "Peppy"
+ },
+ "sea-binette_690": {
+  "new": "Mofi",
+  "old": "Dot"
+ },
+ "sea-binette_694": {
+  "new": "Ripu",
+  "old": "Puff"
+ },
+ "sea-binette_697": {
+  "new": "Gute",
+  "old": "Fonny"
+ },
+ "sea-binette_702": {
+  "new": "Date",
+  "old": "Marry"
+ },
+ "sea-binette_705": {
+  "new": "Komi",
+  "old": "Yooni"
+ },
+ "sea-binette_711": {
+  "new": "Kere",
+  "old": "Wisp"
+ },
+ "sea-binette_712": {
+  "new": "Mipu",
+  "old": "Baccy"
+ },
+ "sea-binette_714": {
+  "new": "Mimo",
+  "old": "Hally"
+ },
+ "sea-binette_716": {
+  "new": "Juko",
+  "old": "Pseudi"
+ },
+ "sea-binette_717": {
+  "new": "Koju",
+  "old": "Pelly"
+ },
+ "sea-binette_722": {
+  "new": "Hase",
+  "old": "Marry"
+ },
+ "sea-binette_727": {
+  "new": "Roki",
+  "old": "Taro"
+ },
+ "sea-binette_728": {
+  "new": "Gibe",
+  "old": "Pelly"
+ },
+ "sea-binette_730": {
+  "new": "Rogo",
+  "old": "Bubbles"
+ },
+ "sea-binette_735": {
+  "new": "Kuse",
+  "old": "Archie"
+ },
+ "sea-binette_738": {
+  "new": "Viko",
+  "old": "Lumi"
+ },
+ "sea-binette_742": {
+  "new": "Tono",
+  "old": "Pelly"
+ },
+ "sea-binette_749": {
+  "new": "Zina",
+  "old": "Sprout"
+ },
+ "sea-binette_756": {
+  "new": "Laki",
+  "old": "Nitty"
+ },
+ "sea-binette_757": {
+  "new": "Laju",
+  "old": "Polly"
+ },
+ "sea-binette_763": {
+  "new": "Supi",
+  "old": "Polly"
+ },
+ "sea-binette_769": {
+  "new": "Lufe",
+  "old": "Pseudi"
+ },
+ "sea-binette_771": {
+  "new": "Nepa",
+  "old": "Njori"
+ },
+ "sea-binette_775": {
+  "new": "Todu",
+  "old": "Flavi"
+ },
+ "sea-binette_776": {
+  "new": "Hisa",
+  "old": "Bean"
+ },
+ "sea-binette_782": {
+  "new": "Nupu",
+  "old": "Arry"
+ },
+ "sea-binette_784": {
+  "new": "Zapi",
+  "old": "Pelly"
+ },
+ "sea-binette_787": {
+  "new": "Mazo",
+  "old": "Tiko"
+ },
+ "sea-binette_799": {
+  "new": "Luje",
+  "old": "Pelly"
+ },
+ "sea-binette_800": {
+  "new": "Lupa",
+  "old": "Pseudi"
+ },
+ "sea-binette_804": {
+  "new": "Soju",
+  "old": "Jelly"
+ },
+ "sea-binette_812": {
+  "new": "Fiso",
+  "old": "Kiki"
+ },
+ "sea-binette_816": {
+  "new": "Mizo",
+  "old": "Rossy"
+ },
+ "sea-binette_822": {
+  "new": "Seku",
+  "old": "Tiko"
+ },
+ "sea-binette_823": {
+  "new": "Mago",
+  "old": "Psyci"
+ },
+ "sea-binette_827": {
+  "new": "Suvi",
+  "old": "Jelly"
+ },
+ "sea-binette_859": {
+  "new": "Beko",
+  "old": "Archie"
+ },
+ "sea-binette_860": {
+  "new": "Sake",
+  "old": "Bubbles"
+ },
+ "sea-binette_861": {
+  "new": "Muga",
+  "old": "Seddy"
+ },
+ "sea-binette_863": {
+  "new": "Nifu",
+  "old": "Polly"
+ },
+ "sea-binette_868": {
+  "new": "Napa",
+  "old": "Baccy"
+ },
+ "sea-binette_869": {
+  "new": "Habo",
+  "old": "Aqqy"
+ },
+ "sea-binette_871": {
+  "new": "Ziro",
+  "old": "Tuli"
+ },
+ "sea-binette_882": {
+  "new": "Hosa",
+  "old": "Assy"
+ },
+ "sea-binette_889": {
+  "new": "Tore",
+  "old": "Porry"
+ },
+ "sea-binette_895": {
+  "new": "Peja",
+  "old": "Plani"
+ },
+ "sea-binette_908": {
+  "new": "Pivo",
+  "old": "Flavi"
+ },
+ "sea-binette_913": {
+  "new": "Nege",
+  "old": "Colly"
+ },
+ "sea-binette_926": {
+  "new": "Saka",
+  "old": "Ully"
+ },
+ "sea-binette_927": {
+  "new": "Kigo",
+  "old": "Nori"
+ },
+ "sea-binette_929": {
+  "new": "Pite",
+  "old": "Jelly"
+ },
+ "sea-binette_930": {
+  "new": "Rimi",
+  "old": "Metty"
+ },
+ "sea-binette_938": {
+  "new": "Visu",
+  "old": "Tiko"
+ },
+ "sea-binette_949": {
+  "new": "Zasu",
+  "old": "Boba"
+ },
+ "sea-binette_960": {
+  "new": "Bavu",
+  "old": "Jelly"
+ },
+ "sea-binette_982": {
+  "new": "Migo",
+  "old": "Bloop"
+ },
+ "sea-binette_993": {
+  "new": "Ruge",
+  "old": "Pebble"
+ },
+ "sea-dastool-comebin_165": {
+  "new": "Guho",
+  "old": "Arry"
+ },
+ "sea-dastool-comebin_1850_sub": {
+  "new": "Sewo",
+  "old": "Nib"
+ },
+ "sea-dastool-comebin_1879_sub": {
+  "new": "Tara",
+  "old": "Arry"
+ },
+ "sea-dastool-comebin_1957": {
+  "new": "Wode",
+  "old": "Accy"
+ },
+ "sea-dastool-comebin_2108": {
+  "new": "Gotu",
+  "old": "Sprout"
+ },
+ "sea-dastool-comebin_2273_sub": {
+  "new": "Bova",
+  "old": "Thali"
+ },
+ "sea-dastool-comebin_2643": {
+  "new": "Wiru",
+  "old": "Lumi"
+ },
+ "sea-dastool-comebin_2654": {
+  "new": "Poku",
+  "old": "Nori"
+ },
+ "sea-dastool-comebin_2881": {
+  "new": "Kari",
+  "old": "Pseudi"
+ },
+ "sea-dastool-comebin_3005": {
+  "new": "Wose",
+  "old": "Zuzu"
+ },
+ "sea-dastool-comebin_3483_sub": {
+  "new": "Mamo",
+  "old": "Lumi"
+ },
+ "sea-dastool-comebin_3633_sub": {
+  "new": "Megu",
+  "old": "Nori"
+ },
+ "sea-dastool-comebin_3776": {
+  "new": "Luvo",
+  "old": "Wisp"
+ },
+ "sea-dastool-comebin_3959": {
+  "new": "Seke",
+  "old": "Marry"
+ },
+ "sea-dastool-comebin_3996": {
+  "new": "Mupe",
+  "old": "Tiko"
+ },
+ "sea-dastool-comebin_4054": {
+  "new": "Wida",
+  "old": "Momo"
+ },
+ "sea-dastool-comebin_4074": {
+  "new": "Hesa",
+  "old": "Wisp"
+ },
+ "sea-dastool-comebin_4076": {
+  "new": "Rigu",
+  "old": "Bubbles"
+ },
+ "sea-dastool-comebin_4276": {
+  "new": "Kira",
+  "old": "Marry"
+ },
+ "sea-dastool-comebin_4417_sub": {
+  "new": "Boju",
+  "old": "Polly"
+ },
+ "sea-dastool-comebin_4612": {
+  "new": "Rimo",
+  "old": "Bloop"
+ },
+ "sea-dastool-comebin_4646_sub": {
+  "new": "Wuri",
+  "old": "Tatty"
+ },
+ "sea-dastool-comebin_4689": {
+  "new": "Fune",
+  "old": "Zuzu"
+ },
+ "sea-dastool-comebin_617": {
+  "new": "Peje",
+  "old": "Kiki"
+ },
+ "sea-dastool-lorbin_032": {
+  "new": "Taki",
+  "old": "Sully"
+ },
+ "sea-dastool-lorbin_043": {
+  "new": "Boza",
+  "old": "Wisp"
+ },
+ "sea-dastool-lorbin_054": {
+  "new": "Koki",
+  "old": "Mochi"
+ },
+ "sea-dastool-lorbin_081": {
+  "new": "Noha",
+  "old": "Zuzu"
+ },
+ "sea-dastool-lorbin_098": {
+  "new": "Bolu",
+  "old": "Boba"
+ },
+ "sea-dastool-lorbin_266": {
+  "new": "Riro",
+  "old": "Tuli"
+ },
+ "sea-dastool-lorbin_323": {
+  "new": "Malu",
+  "old": "Kiki"
+ },
+ "sea-dastool-lorbin_331_sub": {
+  "new": "Kesu",
+  "old": "Limmy"
+ },
+ "sea-dastool-lorbin_363_sub": {
+  "new": "Kudi",
+  "old": "Aurry"
+ },
+ "sea-dastool-lorbin_414": {
+  "new": "Debu",
+  "old": "Momo"
+ },
+ "sea-dastool-lorbin_440_sub": {
+  "new": "Duba",
+  "old": "Bean"
+ },
+ "sea-dastool-maxbin_421_sub": {
+  "new": "Wodi",
+  "old": "Kiki"
+ },
+ "sea-dastool-metabat_10632": {
+  "new": "Horu",
+  "old": "Polly"
+ },
+ "sea-dastool-metabat_10647": {
+  "new": "Teda",
+  "old": "Zuzu"
+ },
+ "sea-dastool-metabat_10662": {
+  "new": "Vite",
+  "old": "Ziggy"
+ },
+ "sea-dastool-metabat_1070_sub": {
+  "new": "Pako",
+  "old": "Litty"
+ },
+ "sea-dastool-metabat_10802": {
+  "new": "Rupe",
+  "old": "Sully"
+ },
+ "sea-dastool-metabat_10897": {
+  "new": "Leke",
+  "old": "Flavi"
+ },
+ "sea-dastool-metabat_11223": {
+  "new": "Leju",
+  "old": "Lumi"
+ },
+ "sea-dastool-metabat_11525": {
+  "new": "Bujo",
+  "old": "Lumi"
+ },
+ "sea-dastool-metabat_3409": {
+  "new": "Wade",
+  "old": "Dot"
+ },
+ "sea-dastool-metabat_5597": {
+  "new": "Deho",
+  "old": "Marry"
+ },
+ "sea-dastool-metabat_7088": {
+  "new": "Soka",
+  "old": "Polly"
+ },
+ "sea-dastool-metabat_8533_sub": {
+  "new": "Rafe",
+  "old": "Sneati"
+ },
+ "sea-dastool-metabat_9595_sub": {
+  "new": "Wudu",
+  "old": "Glaci"
+ },
+ "sea-dastool-semibin_010": {
+  "new": "Fesu",
+  "old": "Pip"
+ },
+ "sea-dastool-semibin_075": {
+  "new": "Rifa",
+  "old": "Mochi"
+ },
+ "sea-dastool-semibin_093": {
+  "new": "Kano",
+  "old": "Arry"
+ },
+ "sea-dastool-semibin_149_sub": {
+  "new": "Haru",
+  "old": "Sully"
+ },
+ "sea-dastool-vamb_2261_sub": {
+  "new": "Rogu",
+  "old": "Nano"
+ },
+ "sea-dastool-vamb_2362": {
+  "new": "Liju",
+  "old": "Dot"
+ },
+ "sea-dastool-vamb_2367": {
+  "new": "Wadi",
+  "old": "Pebble"
+ },
+ "sea-dastool-vamb_2848_sub": {
+  "new": "Vuhi",
+  "old": "Fonny"
+ },
+ "sea-dastool-vamb_2926": {
+  "new": "Poja",
+  "old": "Fizz"
+ },
+ "sea-dastool-vamb_4297": {
+  "new": "Rufu",
+  "old": "Plani"
+ },
+ "sea-dastool-vamb_4333": {
+  "new": "Tudi",
+  "old": "Rubby"
+ },
+ "sea-magscot_002": {
+  "new": "Maha",
+  "old": "Patty"
+ },
+ "sea-magscot_016": {
+  "new": "Halu",
+  "old": "Winny"
+ },
+ "sea-magscot_017": {
+  "new": "Roha",
+  "old": "Nonny"
+ },
+ "sea-magscot_018": {
+  "new": "Zate",
+  "old": "Pebble"
+ },
+ "sea-magscot_021": {
+  "new": "Jupi",
+  "old": "Dot"
+ },
+ "sea-magscot_026": {
+  "new": "Pafe",
+  "old": "Porry"
+ },
+ "sea-magscot_058": {
+  "new": "Hago",
+  "old": "Polly"
+ },
+ "sea-magscot_063": {
+  "new": "Haza",
+  "old": "Nib"
+ },
+ "sea-magscot_074": {
+  "new": "Paje",
+  "old": "Pseudi"
+ },
+ "sea-magscot_093": {
+  "new": "Goro",
+  "old": "Taro"
+ },
+ "sea-magscot_099": {
+  "new": "Huri",
+  "old": "Zuzu"
+ },
+ "sea-magscot_105": {
+  "new": "Juno",
+  "old": "Sully"
+ },
+ "sea-magscot_127": {
+  "new": "Sowo",
+  "old": "Tuli"
+ },
+ "sea-magscot_129": {
+  "new": "Kima",
+  "old": "Nori"
+ },
+ "sea-magscot_150": {
+  "new": "Mefi",
+  "old": "Ally"
+ },
+ "sea-magscot_161": {
+  "new": "Noki",
+  "old": "Mochi"
+ },
+ "sea-magscot_217": {
+  "new": "Hose",
+  "old": "Dot"
+ },
+ "sea-magscot_224": {
+  "new": "Koma",
+  "old": "Polly"
+ },
+ "sea-magscot_232": {
+  "new": "Buve",
+  "old": "Accy"
+ },
+ "sea-magscot_237": {
+  "new": "Nagi",
+  "old": "Metty"
+ },
+ "sea-magscot_295": {
+  "new": "Pavo",
+  "old": "Hyddy"
+ },
+ "sea-magscot_330": {
+  "new": "Rezo",
+  "old": "Psyci"
+ },
+ "sea-magscot_341": {
+  "new": "Noge",
+  "old": "Pebble"
+ },
+ "sea-magscot_359": {
+  "new": "Pate",
+  "old": "Flavi"
+ },
+ "sea-magscot_422": {
+  "new": "Mifi",
+  "old": "Thali"
+ },
+ "sea-magscot_427": {
+  "new": "Tuse",
+  "old": "Zuzu"
+ },
+ "sea-magscot_455": {
+  "new": "Hura",
+  "old": "Euddy"
+ },
+ "sea-magscot_474": {
+  "new": "Zado",
+  "old": "Sponi"
+ },
+ "sea-magscot_501": {
+  "new": "Suta",
+  "old": "Zuzu"
+ },
+ "sea-magscot_530": {
+  "new": "Noga",
+  "old": "Cyccy"
+ },
+ "sea-magscot_536": {
+  "new": "Vabo",
+  "old": "Puff"
+ },
+ "sea-magscot_538": {
+  "new": "Nafu",
+  "old": "Kiki"
+ },
+ "sea-magscot_557": {
+  "new": "Jute",
+  "old": "Aqqy"
+ },
+ "sea-magscot_568": {
+  "new": "Refe",
+  "old": "Olly"
+ },
+ "sea-magscot_598": {
+  "new": "Mopu",
+  "old": "Bean"
+ },
+ "sea-magscot_625": {
+  "new": "Pata",
+  "old": "Marry"
+ },
+ "sea-magscot_639": {
+  "new": "Vohu",
+  "old": "Polly"
+ },
+ "sea-magscot_671": {
+  "new": "Dobu",
+  "old": "Taro"
+ },
+ "sea-magscot_719": {
+  "new": "Riza",
+  "old": "Boba"
+ },
+ "sea-magscot_746": {
+  "new": "Kara",
+  "old": "Marry"
  }
 }
