@@ -55,8 +55,9 @@
 
   function clampTarget() {
     F.tgt.s = clampS(F.tgt.s);
-    F.tgt.x = Math.max(SLIDE.x0, Math.min(SLIDE.x1, F.tgt.x));
-    F.tgt.y = Math.max(SLIDE.y0, Math.min(SLIDE.y1, F.tgt.y));
+    const b = window.Sizes && Sizes.bounds(); // things dropped off the slide can be visited too
+    F.tgt.x = Math.max(Math.min(SLIDE.x0, b ? b.x0 : Infinity), Math.min(Math.max(SLIDE.x1, b ? b.x1 : -Infinity), F.tgt.x));
+    F.tgt.y = Math.max(Math.min(SLIDE.y0, b ? b.y0 : Infinity), Math.min(Math.max(SLIDE.y1, b ? b.y1 : -Infinity), F.tgt.y));
   }
   F.flyTo = function (x, y, s) { F.anchor = null; F.tgt.x = x; F.tgt.y = y; if (s) F.tgt.s = s; clampTarget(); };
   F.jump = function (x, y, s) { F.flyTo(x, y, s); Object.assign(F.cam, F.tgt); };
@@ -317,6 +318,8 @@
           ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(px, py, r, 0, 7); ctx.fill();
         }
     }
+    // familiar things the student dropped onto the slide (js/sizes.js), on the water, under the microbes
+    F.stackView = window.Sizes ? Sizes.draw(ctx, F.cam, Wc, Hc) : null;
   }
   function hash(n) { const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); }
   function roundRect(x, y, w, h, r) {

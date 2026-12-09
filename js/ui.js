@@ -221,7 +221,7 @@
     $('barLabel').textContent = mv ? `${b.label} = ${mapDist(b.px * mv.mpp)} on the map` : b.label;
     const n = F.cellsInView();
     const onSlip = F.cam.x > 0 && F.cam.y > 0 && F.cam.x < World.SIZE && F.cam.y < World.SIZE;
-    $('inView').textContent = n ? `${approx(n)} microbe${n === 1 ? '' : 's'} in view` : onSlip ? 'Just water here: keep exploring!' : F.mapView ? 'This map shows where this slide\'s water came from' : 'No microbes here: try the coverslip!';
+    $('inView').textContent = n ? `${approx(n)} microbe${n === 1 ? '' : 's'} in view` : F.stackView ? `${F.stackView.name} at true size: ${F.stackView.size}` : onSlip ? 'Just water here: keep exploring!' : F.mapView ? 'This map shows where this slide\'s water came from' : 'No microbes here: try the coverslip!';
     $('hint').textContent = F.cam.s < 1.1 ? 'Every speck is a microbe. Zoom in to meet them!' : 'Tap a microbe to say hi 👋';
     updateMini();
     if (cardCell >= 0) drawPortrait();
@@ -313,6 +313,39 @@
     const qs = m[1].split(/\s*\|\s*|\n+/).map(q => q.replace(/^[\s\-*•\d.)"]+|["\s]+$/g, '')).filter(q => q.length > 2 && q.length < 120).slice(0, 3);
     return { text: c.slice(0, m.index).trimEnd(), qs };
   }
+  // a reply that still ends with an offer ("Would you like to know how my balloons work?", "ask me about X, or about Y"):
+  // the offer leaves the text and becomes a pill in the student's voice
+  const swapPerson = t => t.replace(/\b(I am|I'm|I|me|my|mine|myself|you|your)\b/g, w => ({ 'I am': 'you are', "I'm": "you're", I: 'you', me: 'you', my: 'your', mine: 'yours', myself: 'yourself', you: 'me', your: 'my' })[w]);
+  function offersToPills(text, qs) {
+    const pills = [], sents = text.match(/[^.!?]+[.!?]+["')]*\s*|[^.!?]+$/g) || [text];
+    while (sents.length > 1) {
+      const last = sents[sents.length - 1].trim();
+      let m = last.match(/^(?:So,?\s*)?(?:would|do|did) you (?:like|want|wanna)(?: me)? to (?:know|hear|learn|find out|talk|explore)(?: (?:a bit |a little )?more)?(?: about)? (.+?)\?$/i)
+        || last.match(/^(?:Want|Wanna) (?:to )?(?:know|hear|learn)(?: more)?(?: about)? (.+?)\?$/i)
+        || last.match(/^(?:Shall|Should) I (?:tell you|explain)(?: more)?(?: about)? (.+?)\?$/i)
+        || last.match(/^(?:Want|Would you like) me to (?:tell you|explain|talk)(?: (?:a bit |a little )?more)?(?: about)? (.+?)\?$/i)
+        || last.match(/^I(?:'d| would) love to (?:tell you|share|explain)(?: (?:a bit |a little )?more)? about (.+?)[.!]$/i)
+        || last.match(/^I(?:'m| am) (?:happy|glad) to (?:tell you|share|explain)(?: (?:a bit |a little )?more)? about (.+?)[.!]$/i)
+        || last.match(/^I can (?:tell you|explain)(?: (?:a bit |a little )?more)? about (.+?)(?: if you(?:'d like| want| like)(?: to know)?)?[.!]$/i);
+      // offers to do something rather than tell something ("Want me to look into one of them?") just go
+      if (!m && /^(?:Want|Would you like|Shall|Should) (?:me|I) to\b.*\?$/i.test(last)) { sents.pop(); continue; }
+      if (m) {
+        const topic = swapPerson(m[1].replace(/^(?:more )?about /i, ''));
+        pills.push(/^(how|why|what|where|when|whether|who|which)\b/i.test(topic) ? 'Tell me ' + topic : 'Tell me about ' + topic);
+        sents.pop(); continue;
+      }
+      m = last.match(/^(?:If you(?:'d like| want)[^,]*, )?(?:just )?ask me (?:about )?(.+?)[.!]$/i);
+      if (m) {
+        for (const part of m[1].split(/,? or (?:about )?|, (?:about )?/i)) if (part.trim().length > 3) { const tp = swapPerson(part.trim().replace(/^about /i, '')); pills.push(/^(how|why|what|where|when|whether|who|which)\b/i.test(tp) ? 'Tell me ' + tp : 'Tell me about ' + tp); }
+        sents.pop(); continue;
+      }
+      break;
+    }
+    // an offer pill that says much the same as one of the model's own is left out
+    const words = t => new Set(t.toLowerCase().match(/[a-z]{4,}/g) || []);
+    const like = (a, b) => { const A = words(a), B = words(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(1, Math.min(A.size, B.size)) >= 0.5; };
+    return { text: sents.join('').trim(), qs: [...pills.filter(p => !qs.some(q => like(p, q))), ...qs].slice(0, 3) };
+  }
   function showFollowups(reply) {
     const box = $('chatStarters'); box.innerHTML = '';
     (reply && reply.followups || []).forEach(q => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip ask'; b.textContent = q; b.onclick = () => send(q); box.appendChild(b); });
@@ -341,7 +374,7 @@ On this slide there are about ${W.count[T.k].toLocaleString('en-US')} cells like
 Your cartoon personality: ${T.mood}.
 
 How to talk:
-- Speak in the first person as this microbe: warm, playful and a little funny.
+- Speak in the first person as this microbe: warm, playful and a little funny. Greet the student only in your first reply; after that, answer straight away, without repeating your greeting or a catchphrase.
 - Keep replies short: 1 to 3 sentences in simple words.
 - Be scientifically accurate. If scientists don't know something yet, say so. Don't invent facts about yourself.
 - If asked, explain that real microbes don't have faces or brains; the face is just for fun in this game.
@@ -373,13 +406,14 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
 
 # How to talk
 - LENGTH: ${LENGTH[band]} This is a hard limit, even for big questions: pick the one most interesting thing and offer to say more.
-- Speak in the first person as this microbe: warm, playful and a little funny.
+- Speak in the first person as this microbe: warm, playful and a little funny. Greet the student only in your first reply; after that, answer straight away, without repeating your greeting or a catchphrase.
 - Match the student's level: ${band === 'k4' ? 'everyday words a 6-year-old knows, no numbers bigger than 100, no science jargon.' : band === 'g58' ? 'explain any science word you use, simple numbers are fine.' : band === 'g912' ? 'proper terms (pathway names, gene names, scientific notation) are welcome, briefly explained.' : 'full technical vocabulary, no need to define standard terms: gene and protein names, KEGG modules and KOs, Pfam domains, CAZy families, antiSMASH classes, numbers with units. Stay in character but put precision first. Always weigh the evidence: MAG completeness and contamination, a gene not found is not proof of absence, single genes versus complete pathways, and what is inferred from relatives.'}${band === 'pro' && B.facts ? '\n\n# Technical fact sheet (from your genome annotation)\n' + B.hello + '\n' + B.facts.map(f => '- ' + f).join('\n') : ''}
 - Be scientifically accurate. Separate what your genome shows from what is known about relatives, and say plainly when scientists don't know. Never invent facts, numbers or studies.
 - Your look and movement in this game are educated guesses; real microbes have no faces or brains.${webOn() ? '\n- You can search the web for things you do not know. Prefer scientific and educational sources and keep anything you find age-appropriate. Do not say that you are searching; just answer. Never put links or URLs in your reply: the sources are shown to the student separately.' : ''}
 - If the conversation turns to something unsafe, personal or off-topic, kindly steer it back to life in the water. Never ask for personal information. Use at most one emoji. Write plain text only: no Markdown, asterisks, headings or bullet lists.
 - Remember the LENGTH limit: ${LENGTH[band]}
-- After your reply, add one last line that the student will see as tap-to-ask buttons, not as text: FOLLOWUPS: then three short questions the student might want to ask you next, separated by " | ". Write them in the student's voice ("What do you eat?"), at the same reading level, each under ${band === 'k4' ? 6 : band === 'g58' ? 9 : 12} words, about you, your life in the water or what you just said. This line does not count toward LENGTH.`;
+- Do not end your reply with a question or an offer (no "Would you like to know...?", "Want to hear...?" or "Ask me about..."): put those ideas in the follow-up line instead, where the student can tap them.
+- After your reply, add one last line that the student will see as tap-to-ask buttons, not as text: FOLLOWUPS: then three short questions the student might want to ask you next, separated by " | ". Never leave this line out. Write them in the student's voice, calling you "you" ("What do you eat?", never "my" for your things), at the same reading level, each under ${band === 'k4' ? 6 : band === 'g58' ? 9 : 12} words, about you, your life in the water or what you just said. This line does not count toward LENGTH.`;
   }
   const webOn = () => store.get('orWeb', true);
   const LENGTH = { k4: 'at most 2 short sentences, under 30 words.', g58: 'at most 4 sentences, under 80 words.', g912: 'at most 6 sentences, under 150 words.', pro: 'at most 2 short paragraphs, under 220 words.' };
@@ -390,7 +424,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       if (!srcs.some(s => s.url === url)) srcs.push({ url, title: label });
       return /^[\w.-]+\.[a-z]{2,}$/i.test(label) ? '' : label; // ([site.org](url)) citations vanish, [words](url) keep the words
     });
-    t = t.replace(/^\s*(?:I'll|I will|Let me|I'm going to)\s+(?:look|search|check|find|dig)[^.!?\n]*[.!?:]\s*/i, ''); // "Let me look that up."
+    t = t.replace(/(^|[.!?]\s+)(?:I'll|I will|Let me|I'm going to|I need to)\s+(?:look|search|check|find|dig)[^.!?\n]*[.!?:]\s*/gi, '$1'); // "Let me search for that."
     t = t.replace(/\*\*|__|`/g, '').replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)]|$)/g, '$1$2').replace(/^#{1,6}\s*/gm, '').replace(/^\s*[-*•]\s+/gm, '').replace(/^\s*\d+\.\s+/gm, '')
       .replace(/([a-z][.!?])([A-Z][a-z])/g, '$1 $2').replace(/[ \t]+([.,!?])/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
     if (cut) { const i = Math.max(t.lastIndexOf('. '), t.lastIndexOf('! '), t.lastIndexOf('? '), t.lastIndexOf('.\n')); if (i > t.length * 0.4) t = t.slice(0, i + 1); }
@@ -450,6 +484,11 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       }
       const fu = splitFollowups(reply.content); reply.followups = fu.qs;
       reply.content = tidy(fu.text, srcs, finish === 'length');
+      { const o = offersToPills(reply.content, fu.qs.map(q => /\b(my|me|I)\b/.test(q) && !/\byou(r)?\b/i.test(q) ? swapPerson(q) : q)); reply.content = o.text; reply.followups = o.qs; }
+      if (!reply.followups.length) { // the model forgot its follow-ups: offer the card's starter questions not asked yet
+        const I = magInfo(T), asked = new Set(msgs.filter(m => m.role === 'user').map(m => m.content));
+        reply.followups = (I && I.questions && I.questions[band] || []).filter(q => !asked.has(q)).slice(0, 3);
+      }
       if (!reply.content) reply.content = "Hmm, that's not something I can talk about. Ask me about my life in the water instead!"; // e.g. a model's safety filter returned nothing
       bubble.textContent = reply.content;
       if (srcs.length) { reply.sources = srcs.slice(0, 4); appendSources(bubble, reply.sources); }
@@ -458,6 +497,49 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
       reply.content = '📡 Oops, my signal got lost. ' + err.message + ` Meanwhile, here's a fact: ${T.facts[Math.floor(Math.random() * T.facts.length)]}`;
       bubble.classList.remove('typing'); bubble.textContent = reply.content;
     }
+  }
+
+  // ---------- 📏 compare sizes: drag familiar things onto the slide, then fly in on them ----------
+  function initSizes() {
+    const box = $('sizes'), items = $('sizesItems');
+    const SHORT = { dime: ['Dime', '18 mm'], rice: ['Rice grain', '7 mm'], sand: ['Sand grain', '0.5 mm'], hair: ['Hair', '70 µm wide'], rbc: ['Blood cell', '7.5 µm'], bug: ['Bacterium', '2 µm'] };
+    const open = on => { box.hidden = !on; $('sizesBtn').setAttribute('aria-pressed', on); if (on) items.querySelectorAll('canvas').forEach(cv => Sizes.icon(cv, cv.dataset.k)); };
+    for (const o of Sizes.KINDS) {
+      const b = document.createElement('div'); b.className = 'sizeitem'; b.dataset.k = o.k; b.title = `${o.name}, ${o.size}: drag it onto the slide`;
+      b.innerHTML = `<canvas data-k="${o.k}"></canvas>${SHORT[o.k][0]}<small>${SHORT[o.k][1]}</small>`;
+      items.appendChild(b);
+      b.addEventListener('pointerdown', e => {
+        e.preventDefault(); b.setPointerCapture(e.pointerId);
+        const x0 = e.clientX, y0 = e.clientY; let ghost = null;
+        const move = ev => {
+          if (!ghost && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
+          if (!ghost) { ghost = document.createElement('canvas'); ghost.className = 'sizeghost'; document.body.appendChild(ghost); Sizes.icon(ghost, o.k); }
+          ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        };
+        const up = ev => {
+          b.removeEventListener('pointermove', move); b.removeEventListener('pointerup', up); b.removeEventListener('pointercancel', up);
+          let x = innerWidth / 2, y = innerHeight / 2; // a tap drops it in the middle of the view
+          if (ghost) {
+            ghost.remove(); if (ev.type === 'pointercancel') return;
+            const under = document.elementFromPoint(ev.clientX, ev.clientY);
+            if (under && under !== $('field')) return; // dropped back on the tray or a button: nothing happens
+            x = ev.clientX; y = ev.clientY;
+          }
+          drop(o.k, x, y); b.classList.add('placed');
+          if (innerWidth <= 720) open(false); // on a phone, get the tray out of the way of the view
+        };
+        b.addEventListener('pointermove', move); b.addEventListener('pointerup', up); b.addEventListener('pointercancel', up);
+      });
+    }
+    function drop(k, px, py) {
+      const s = F.cam.s, wx = F.cam.x + (px - innerWidth / 2) / s, wy = F.cam.y + (py - innerHeight / 2) / s;
+      Sizes.place(k, wx, wy);
+      camMoved = true; F.follow = false; $('followBtn').classList.remove('on');
+      F.flyTo(wx, wy, Sizes.viewScale(k, innerWidth, innerHeight));
+    }
+    $('sizesBtn').onclick = () => open(box.hidden);
+    $('sizesClose').onclick = () => open(false);
+    $('sizesClear').onclick = () => { Sizes.clear(); items.querySelectorAll('.placed').forEach(b => b.classList.remove('placed')); };
   }
 
   // ---------- wiring ----------
@@ -481,6 +563,7 @@ About ${W.count[T.k].toLocaleString('en-US')} cells like you, out of ${W.n.toLoc
     $('chatBack').onclick = () => { $('chatInput').blur(); setChatting(false); };
     $('chatForm').onsubmit = e => { e.preventDefault(); const v = $('chatInput').value.trim(); if (!v || cardCell < 0) return; $('chatInput').value = ''; send(v); };
     $('zin').onclick = () => F.zoomAt(innerWidth / 2, innerHeight / 2, 1.8);
+    initSizes();
     $('zout').onclick = () => F.zoomAt(innerWidth / 2, innerHeight / 2, 1 / 1.8);
     $('mini').onclick = e => { const r = e.target.getBoundingClientRect(); F.follow = false; F.flyTo((e.clientX - r.left) / r.width * World.SIZE, (e.clientY - r.top) / r.height * World.SIZE); };
     const pause = () => { F.paused = !F.paused; $('pauseBtn').textContent = F.paused ? '▶' : '⏸'; $('pauseBtn').title = F.paused ? 'Play' : 'Pause'; $('pauseBtn').classList.toggle('on', F.paused); };
