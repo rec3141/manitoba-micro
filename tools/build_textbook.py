@@ -39,6 +39,7 @@ BOXES = {'curriculum': 'Manitoba curriculum', 'try': 'Try it in the game', 'thin
          'fact': 'Did you know?', 'note': 'Note', 'caveat': 'Caveat'}
 BOOK = 'Manitoba Micro'
 SUBTITLE = 'Microbes in Manitoba waters'
+GAME_URL = 'https://rec3141.github.io/manitoba-micro/'  # deployed game (README.md); the PDFs link here
 WARN = []
 
 
@@ -161,7 +162,7 @@ def resolve_links(text, level, gl, where):
                 if ident not in SLIDE_NAME:
                     warn(loc, f'unknown slide id [[slide:{ident}]]')
                     return html.escape(label or ident)
-                return f'<a class="slide" href="../../#slide={html.escape(ident)}" target="_blank" rel="noopener">{html.escape(label or SLIDE_NAME[ident])}</a>'
+                return f'<a class="slide" href="../../#slide={html.escape(ident)}&amp;band={band}" target="_blank" rel="noopener">{html.escape(label or SLIDE_NAME[ident])}</a>'
             # term
             k = find_term(gl, ident)
             if not k:
@@ -184,8 +185,7 @@ def short_url(u):
 def md_instance(prefix):
     return markdown.Markdown(
         extensions=['extra', 'admonition', 'toc', 'attr_list'],
-        extension_configs={'toc': {'slugify': lambda v, sep: prefix + slug(v), 'toc_depth': '2-3'},
-                           'footnotes': {'SEPARATOR': '-' + prefix}})
+        extension_configs={'toc': {'slugify': lambda v, sep: prefix + slug(v), 'toc_depth': '2-3'}})
 
 
 SVG_N = [0]
@@ -269,6 +269,82 @@ def link_sections(h, prefix):
     return h
 
 
+def norm_doi(s):
+    m = re.search(r'doi\.org/([^"\s<]+)', s)
+    return html.unescape(m.group(1)).lower().rstrip('.') if m else None
+
+
+def merge_refs(h, prefix, where):
+    """One numbered reference list per chapter. Markdown footnotes ([^key]) hold abbreviated entries and the
+    chapter's "## References" list holds the full ones; footnote ids also collide across chapters on the one-page
+    book. Number the full list, point every citation at its entry with chapter-prefixed ids, give each entry
+    backlinks to its citations, and drop the footnote block. A footnote with no full entry is appended to the list."""
+    foot = re.search(r'<div class="footnote">.*?</ol>\s*</div>', h, re.S)
+    if not foot:
+        return h
+    notes = {}  # key -> inner html
+    for m in re.finditer(r'<li id="fn:([^"]+)">\s*(.*?)\s*</li>', foot.group(0), re.S):
+        inner = re.sub(r'(&#160;)?<a class="footnote-backref"[^>]*>.*?</a>', '', m.group(2))
+        notes[html.unescape(m.group(1))] = re.sub(r'^<p>(.*)</p>$', r'\1', inner.strip(), flags=re.S)
+    h = h[:foot.start()] + h[foot.end():]
+    sec = re.search(r'(<h2[^>]*>\s*References\s*</h2>\s*)<ul>(.*?)</ul>', h, re.S | re.I)
+    entries = [m.group(1).strip() for m in re.finditer(r'<li>(.*?)</li>', sec.group(2), re.S)] if sec else []
+    bydoi = {}
+    for i, e in enumerate(entries):
+        d = norm_doi(e)
+        if d:
+            bydoi.setdefault(d, i)
+    num = {}
+    for key, inner in notes.items():
+        d = norm_doi(inner)
+        if d in bydoi:
+            num[key] = bydoi[d] + 1
+        else:
+            entries.append(inner)
+            num[key] = len(entries)
+            if sec:
+                warn(where, f'footnote [^{key}] has no full entry in References; its short form is listed')
+    back = {}
+
+    def cite(m):
+        key = html.unescape(m.group(2))
+        if key not in num:
+            return m.group(0)
+        n = num[key]
+        back.setdefault(n, [])
+        cid = f'{prefix}cite-{n}-{len(back[n]) + 1}'
+        back[n].append(cid)
+        return f'<sup class="cite" id="{cid}"><a class="footnote-ref" href="#{prefix}ref-{n}">{n}</a></sup>'
+    h = re.sub(r'<sup id="fnref(\d*):([^"]+)"><a class="footnote-ref" href="#fn:[^"]+">\d+</a></sup>', cite, h)
+    items = []
+    for i, e in enumerate(entries, 1):
+        bl = ''.join(f'<a class="backref" href="#{c}" title="Back to citation {k} in the text">↩</a>' for k, c in enumerate(back.get(i, []), 1))
+        items.append(f'<li id="{prefix}ref-{i}">{e}{" <span class=backrefs>" + bl + "</span>" if bl else ""}</li>')
+    lst = f'<ol class="refs">{"".join(items)}</ol>'
+    sec = re.search(r'(<h2[^>]*>\s*References\s*</h2>\s*)<ul>(.*?)</ul>', h, re.S | re.I)  # offsets moved with the citations
+    if sec:
+        return h[:sec.start()] + sec.group(1) + lst + h[sec.end():]
+    return h + f'<h2 id="{prefix}references">References</h2>' + lst
+
+
+def end_matter(h):
+    """Wrap the chapter's end (questions, reading links, references) so print can keep short pieces together."""
+    m = re.search(r'<h2[^>]*>\s*Check your understanding', h, re.I) or re.search(r'<h2 class="linkhead"', h)
+    if not m:
+        return h
+    secs = []
+    for p in re.split(r'(?=<h2[ >])', h[m.start():]):
+        if not p.strip():
+            continue
+        t = re.sub('<[^>]+>', '', (re.match(r'<h2[^>]*>(.*?)</h2>', p, re.S) or [None, ''])[1]).lower()
+        kind = 'check' if t.startswith('check') else 'refs' if 'reference' in t else 'links' if LISTY.search(t) else 'other'
+        if kind == 'links':
+            n = len(re.findall(r'<li[ >]', p.split('<div class="printlinks"')[0]))
+            kind += ' links-many' if n > 3 else ''
+        secs.append(f'<section class="end end-{kind}">{p}</section>')
+    return h[:m.start()] + '<div class="endmatter">' + ''.join(secs) + '</div>'
+
+
 def boxes_check(text, fname, level, is_chapter):
     types = re.findall(r'^\s*!!!\s+([\w-]+)', text, re.M)
     for t in types:
@@ -294,12 +370,13 @@ def render(path, level, gl, prefix, is_chapter=True):
     boxes_check(body, rel, level, is_chapter)
     body = resolve_links(body, level, gl, (rel, off))
     md = md_instance(prefix)
-    h = md.convert(body)
+    h = merge_refs(md.convert(body), prefix, rel)
     toc = [(t['id'], t['name'], [(c['id'], c['name']) for c in t.get('children', [])]) for t in md.toc_tokens]
     title = fm.get('title')
     m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
     if m:
-        title = title or re.sub('<[^>]+>', '', m.group(1))
+        fm['_h1'] = html.unescape(re.sub('<[^>]+>', '', m.group(1))).strip()
+        title = title or fm['_h1']
         h = h[:m.start()] + h[m.end():]
         if toc and toc[0][1] == html.unescape(re.sub('<[^>]+>', '', m.group(1))):
             toc = toc[0][2] + toc[1:]
@@ -309,6 +386,8 @@ def render(path, level, gl, prefix, is_chapter=True):
     h = figures(h, level, rel)
     h = ext_links(h)
     h = link_sections(h, prefix)
+    if is_chapter:
+        h = end_matter(h)
     h = re.sub(r'<div class="admonition (\w+)">', lambda m: f'<div class="box box-{m.group(1)}">', h)
     h = h.replace('<p class="admonition-title">', '<p class="box-title">')
     return fm, title or os.path.basename(path), h, flat
@@ -348,6 +427,22 @@ def build_level(level, pdf=True):
         except (TypeError, ValueError):
             pass
         chapters.append((num, title, h, toc, fm))
+    # the front file opens with its own title lines; they go on the cover instead of repeating after the contents
+    cover_sub, cover_sub2 = SUBTITLE, ''
+    if front:
+        ffm, ftitle, fh, ftoc = front
+        cover_sub = ffm.get('_h1') or SUBTITLE
+        cover_sub = re.sub(rf'^{re.escape(BOOK)}\s*[:,–-]\s*', '', cover_sub) or SUBTITLE  # no 'Manitoba Micro' twice
+        m = re.match(r'\s*<h2[^>]*>(.*?)</h2>\s*', fh, re.S)
+        if m:
+            cover_sub2 = re.sub('<[^>]+>', '', m.group(1)).strip()
+            fh = fh[m.end():]
+        while True:  # short tagline paragraphs ("A book for kindergarten to grade 4") duplicate the level badge
+            m = re.match(r'\s*<p>(.*?)</p>\s*', fh, re.S)
+            if not m or len(re.sub('<[^>]+>', '', m.group(1)).split()) > 20:
+                break
+            fh = fh[m.end():]
+        front = (ffm, ftitle, fh, ftoc)
     if not os.path.exists(os.path.join(d, 'glossary.md')) and files:
         warn(f'textbook/src/{level}', 'no glossary.md')
 
@@ -358,7 +453,7 @@ def build_level(level, pdf=True):
     out_dir = os.path.join(TB, level)
     os.makedirs(out_dir, exist_ok=True)
 
-    def page(pagenums=None):
+    def page(pagenums=None, for_print=False):
         side, ptoc, secs = [], [], []
         pagecss = [f'@page {{ @top-left {{ content: {css_str(f"{BOOK} · {label}")}; }} }} @page title {{ @top-left {{ content: none; }} }}']
         if front:
@@ -390,11 +485,11 @@ def build_level(level, pdf=True):
         fronth = ''
         if front:
             fm, ftitle, fh, _ = front
-            fronth = f'<section class="front" id="front" style="page: front"><h1 class="front-title">{html.escape(ftitle)}</h1>{fh}</section>'
+            fronth = f'<section class="front" id="front" style="page: front"><h1 class="front-title">About this book</h1>{fh}</section>'
         if not chapters:
             secs.append('<section class="chapter empty"><header class="opener"><h1>Being written</h1></header><p>The chapters of this level are being written. Please check back soon, or try another level.</p></section>')
         pdfbtn = f'<a class="pill pdf" href="../pdf/{pdfname}" download>⬇ <span class="lw">Download</span> PDF</a>' if has_pdf or os.path.exists(os.path.join(TB, 'pdf', pdfname)) else ''
-        return f'''<!doctype html>
+        doc = f'''<!doctype html>
 <html lang="en-CA">
 <head>
 <meta charset="utf-8">
@@ -421,9 +516,11 @@ def build_level(level, pdf=True):
 <section class="titlepage" style="page: title">
   <p class="tp-logo" aria-hidden="true">🔬</p>
   <h1 class="tp-title">{BOOK}</h1>
-  <p class="tp-sub">{SUBTITLE}</p>
+  <p class="tp-sub">{html.escape(cover_sub)}</p>
+  {f'<p class="tp-sub2">{html.escape(cover_sub2)}</p>' if cover_sub2 else ''}
   <p class="tp-level">{label} · {readers}</p>
-  <p class="tp-foot">A textbook for the Manitoba Micro microscope game</p>
+  <a class="tp-play" href="../../#band={band}"><b>🎮 Play {BOOK}</b><span>{short_url(GAME_URL)}</span></a>
+  <p class="tp-foot">A textbook for the {BOOK} microscope game</p>
 </section>
 <nav class="printtoc" style="page: toc"><h2>Contents</h2><ol>{''.join(ptoc)}</ol></nav>
 {fronth}
@@ -436,6 +533,11 @@ document.querySelectorAll('.sidebar a[href^="#"]').forEach(a => a.addEventListen
 </body>
 </html>
 '''
+        if for_print:  # a PDF travels: relative links (game, other levels) become deployed addresses; #ids stay internal
+            base = urllib.parse.urljoin(GAME_URL, f'textbook/{level}/')
+            doc = re.sub(r'(<a\b[^>]*?\bhref=")(?!#|https?:|mailto:)([^"]*)"',
+                         lambda m: m.group(1) + html.escape(urllib.parse.urljoin(base, html.unescape(m.group(2)))) + '"', doc)
+        return doc
 
     index = os.path.join(out_dir, 'index.html')
     open(index, 'w', encoding='utf-8').write(page())
@@ -443,12 +545,18 @@ document.querySelectorAll('.sidebar a[href^="#"]').forEach(a => a.addEventListen
     if has_pdf:
         out = os.path.join(TB, 'pdf', pdfname)
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        if print_pdf(index, out):
-            pages = find_pages(out, chapters, bool(gl))
-            if pages:
-                open(index, 'w', encoding='utf-8').write(page(pages))
-                print_pdf(index, out)
-                open(index, 'w', encoding='utf-8').write(page(pages))  # screen copy keeps numbers hidden by CSS
+        pindex = os.path.join(out_dir, '.print.html')  # beside index.html so ../book.css and fonts resolve
+        try:
+            open(pindex, 'w', encoding='utf-8').write(page(None, True))
+            if print_pdf(pindex, out):
+                pages = find_pages(out, chapters, bool(gl))
+                if pages:
+                    open(pindex, 'w', encoding='utf-8').write(page(pages, True))
+                    print_pdf(pindex, out)
+                    open(index, 'w', encoding='utf-8').write(page(pages))  # screen copy keeps numbers hidden by CSS
+        finally:
+            if os.path.exists(pindex):
+                os.remove(pindex)
     return len(chapters), pages
 
 
