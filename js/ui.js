@@ -113,7 +113,7 @@
       maxZoom: 13, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
     const all = [];
-    D.samples.forEach((s, i) => (s.sites || []).forEach(p => {
+    D.samples.forEach((s, i) => !s.mixture && (s.sites || []).forEach(p => {
       all.push([p.lat, p.lon]);
       L.circleMarker([p.lat, p.lon], { radius: 6 + 3 * Math.sqrt(p.n), color: '#2a1b5c', weight: 2.5, fillColor: s.color, fillOpacity: 0.9 })
         .bindTooltip(`<b>${esc(s.name)}</b><br>${esc(p.name)}${p.n > 1 ? ` · ${p.n} samples` : ''}<br><i>Click to load this slide</i>`)
